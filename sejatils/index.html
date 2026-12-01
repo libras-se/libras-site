@@ -775,6 +775,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
             </div>
 
+            <div id="formErr" role="alert" style="color:#b42318;font-size:.8rem;font-weight:600;margin-bottom:10px"></div>
             <div class="form-foot">
               <button type="submit" class="btn bgl" style="width:100%;padding:15px;font-size:.93rem">
                 <svg class="svg-ico svg-ico-send" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M22 2L11 13"/><path d="M22 2l-7 20-4-9-9-4 20-7z"/></svg> Enviar candidatura
@@ -792,7 +793,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="form-suc" id="formSuc" role="status" aria-live="polite">
           <div class="form-suc-ico"><svg class="svg-ico svg-ico-hand" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M18 11V6a2 2 0 0 0-4 0v4"/><path d="M14 10V4a2 2 0 0 0-4 0v7"/><path d="M10 11V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-6-2.3l-3.6-3.6a2 2 0 0 1 2.8-2.8L7 15"/></svg></div>
           <h3>Candidatura enviada!</h3>
-          <p>Recebemos seu cadastro. Retornamos em at&eacute; 3 dias &uacute;teis<br/>pelo WhatsApp que voc&ecirc; informou.</p>
+          <p>Recebemos seu cadastro e enviamos uma confirma&ccedil;&atilde;o no seu WhatsApp.<br/>Retornamos em at&eacute; 3 dias &uacute;teis por l&aacute;.</p>
         </div>
       </div>
 
@@ -942,9 +943,26 @@ document.getElementById('tilForm').addEventListener('submit', async function(e){
     });
   }
 
+  const errBox = document.getElementById('formErr');
+  errBox.textContent = '';
+  const fileInput = document.getElementById('ffile');
+  if (fileInput.files.length && fileInput.files[0].size > 50 * 1024 * 1024) {
+    errBox.textContent = 'O arquivo passa de 50 MB. Envie um menor ou deixe em branco.';
+    btn.disabled = false; btn.textContent = 'Enviar candidatura';
+    return;
+  }
   try {
-    await fetch('https://n8n.libras.se/webhook/cadastro-til', { method:'POST', body: new FormData(this), mode:'no-cors' });
-  } catch(_){}
+    /* Candidatura + currículo vão direto para a API (guarda o arquivo, avisa o Luis e confirma ao candidato pelo WhatsApp) */
+    const res = await fetch('https://api.libras.se/v1/til-applications', { method:'POST', body: new FormData(this) });
+    const out = await res.json().catch(() => null);
+    if (!res.ok || !out || !out.success) {
+      throw new Error((out && out.safeMessage) || 'Não foi possível enviar agora. Tente novamente em instantes.');
+    }
+  } catch (err) {
+    errBox.textContent = err && err.message ? err.message : 'Não foi possível enviar agora. Tente novamente em instantes.';
+    btn.disabled = false; btn.textContent = 'Enviar candidatura';
+    return;
+  }
   document.getElementById('formFields').style.display = 'none';
   document.getElementById('formSuc').classList.add('show');
 });

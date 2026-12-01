@@ -206,6 +206,7 @@ a{{text-decoration:none;color:inherit}}
     sobra = re.findall(r"\{\{[A-Z_]+\}\}", out)
     assert not sobra, f"{url}: marcadores sem substituição {sobra}"
     dest.parent.mkdir(parents=True, exist_ok=True)
+    out = ap.novidades.aplica(out)
     mudou = not dest.exists() or dest.read_text() != out
     if mudou:
         dest.write_text(out)

@@ -24,6 +24,7 @@ BASE_CSS = (HERE / "base.css").read_text()
 _spec = importlib.util.spec_from_file_location("home", ROOT / "tools/blog/home.py")
 home = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(home)  # miniaturas leves das capas do blog
+novidades = home.novidades  # faixa de inscrição por e-mail (LSE:NEWS)
 SKIP = '<a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>'
 
 # Medição igual em todas as páginas: gtag.js (eventos gtag('event') chegam ao GA4) + GTM (tags do container).
@@ -250,6 +251,7 @@ a{{text-decoration:none;color:inherit}}
     assert not sobra, f"{src.name}: marcadores sem substituição {sobra}"
     dest = ROOT / meta["url"].strip("/") / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
+    out = novidades.aplica(out)
     if not dest.exists() or dest.read_text() != out:
         MUDOU.add(meta["url"])
     dest.write_text(out)

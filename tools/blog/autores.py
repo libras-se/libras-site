@@ -158,7 +158,7 @@ def main():
                        key=lambda x: x[1]["a"]["datePublished"], reverse=True)
         destino = ROOT / autor["pasta"] / autor["slug"] / "index.html"
         destino.parent.mkdir(parents=True, exist_ok=True)
-        novo = pagina(autor, posts)
+        novo = home.novidades.aplica(pagina(autor, posts))
         if not destino.exists() or destino.read_text() != novo:
             # preserva o bloco gerado pelo links.py (LSE:APRENDA), que é reinjetado por ele
             if destino.exists():

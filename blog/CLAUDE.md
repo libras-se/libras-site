@@ -33,7 +33,8 @@ Se é um conteúdo que queremos ranquear e manter por anos, vá de **alta comple
 
 1. **Header e footer canônicos do site** (da raiz `CLAUDE.md`), com o badge `Blog`
    no logo e `aria-current="page"` no link do Blog, ver §4.
-2. **Fechamento com CTA**, mais o banner interno e o "Continue lendo" gerados por `tools/seo/links.py`, ver §8.
+2. **Fechamento com CTA**, mais o banner interno e o "Continue lendo" gerados por `tools/seo/links.py`, ver §8. A faixa "Novidades"
+   (captação de e-mail) entra sozinha entre o texto e o "Continue lendo" (`tools/seo/novidades.py`, rodado pelo `links.py`).
 3. **Citação ao Glossário** sempre que um termo for mencionado, ver §6.
 4. **Imagens vindas do banco editorial** quando não houver foto própria, ver §7.
 5. **Botão flutuante de WhatsApp** (`.wppf`) e **skip-link**.

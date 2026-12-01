@@ -14,6 +14,7 @@ aparece como "outra versão". Sem nenhum vídeo, a página sai em modo "vídeo e
 sitemap de vídeo). Os jogos e atividades (tools/aprender) continuam só com os vídeos da intérprete.
 """
 import html
+import importlib.util
 import json
 import re
 import subprocess
@@ -35,6 +36,9 @@ CART_DIR = ILU_DIR + "/cartoes"  # ilustração + figurinha (figurinhas.py); os 
 data = json.loads((ROOT / "sinal" / "sinais.json").read_text())
 partials = {p.stem + "_" + p.suffix[1:]: p.read_text() for p in (HERE / "partials").iterdir() if p.is_file()}
 template = (HERE / "template-sinal.html").read_text()
+_nv = importlib.util.spec_from_file_location("novidades", ROOT / "tools/seo/novidades.py")
+novidades = importlib.util.module_from_spec(_nv)
+_nv.loader.exec_module(novidades)  # faixa de inscrição por e-mail (LSE:NEWS)
 esc = html.escape
 
 
@@ -283,7 +287,7 @@ def page(s):
     assert "{{" not in out, re.findall(r"\{\{\w+\}\}", out)
     dest = ROOT / "sinal" / s["slug"] / "index.html"
     dest.parent.mkdir(parents=True, exist_ok=True)
-    dest.write_text(out)
+    dest.write_text(novidades.aplica(out))
 
 
 CANAL_TXT = (" Este vídeo é do quadro Sinal novo todo dia, do nosso canal no YouTube, gravado no dia a dia, fora do"
@@ -420,7 +424,7 @@ def index():
     text = replace_block(text, "CARDS", cards)
     text = replace_block(text, "CONTAGEM", count)
     text = replace_block(text, "ITEMLIST", f'\n<script type="application/ld+json">\n{itemlist}\n</script>\n')
-    p.write_text(text)
+    p.write_text(novidades.aplica(text))
 
 
 def sem_tags(s):
@@ -505,7 +509,7 @@ def categorias():
         out = replace_block(out, "ITEMLIST", f'\n<script type="application/ld+json">\n{itemlist}\n</script>\n')
         dest = ROOT / rel.strip("/") / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(out)
+        dest.write_text(novidades.aplica(out))
 
 
 def sitemap():

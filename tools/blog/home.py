@@ -19,6 +19,7 @@ filtros (data-cat) e as palavras de busca (data-search). A imagem do cartão é 
 Uso:  python3 tools/blog/home.py
 """
 import html
+import importlib.util
 import json
 from xml.sax.saxutils import escape as xesc, quoteattr
 import re
@@ -33,6 +34,9 @@ ROOT = HERE.parent.parent
 SITE = "https://libras.se"
 CFG = json.loads((HERE / "home.json").read_text())
 PARTIALS = {p.stem + "_" + p.suffix[1:]: p.read_text() for p in (ROOT / "tools/sinais/partials").iterdir() if p.is_file()}
+_nv = importlib.util.spec_from_file_location("novidades", ROOT / "tools/seo/novidades.py")
+novidades = importlib.util.module_from_spec(_nv)
+_nv.loader.exec_module(novidades)  # faixa de inscrição por e-mail (LSE:NEWS)
 CARD = re.compile(r'<article\b[^>]*\bdata-post\b[^>]*>[\s\S]*?</article>')
 JSONLD = re.compile(r'(<script type="application/ld\+json">)([\s\S]*?)(</script>)')
 MESES = "jan fev mar abr mai jun jul ago set out nov dez".split()
@@ -583,7 +587,7 @@ def main():
     cards = {s: normaliza(cartao(s, arts[s], temas_de[s], existentes.get(s)), arts[s], temas_de[s]) for s in ordem}
     posts = [dados(s, cards[s], arts[s], temas_de[s]) for s in ordem]
     out = render(posts, [cards[s] for s in ordem], len(ordem), itemlist_ld(ordem, arts))
-    (ROOT / "blog/index.html").write_text(out)
+    (ROOT / "blog/index.html").write_text(novidades.aplica(out))
     derivadas(cards, ordem, temas_de)
     atom(ordem, arts, temas_de)
     sitemap(arts)

@@ -63,7 +63,7 @@ TERMO_RE = re.compile(r'href="(?:https://libras\.se)?/glossario/([a-z0-9-]+)/"')
 
 def corpo_texto(t):
     """Texto do artigo (sem blocos gerados, scripts, estilos, header, rodapé e créditos), para o TF-IDF."""
-    for nome in ("MAIS", "BANNER", "CSS", "LEIA"):
+    for nome in ("MAIS", "BANNER", "CSS", "LEIA", "NEWS"):
         t = tira(t, nome)
     t = re.sub(r"<(script|style|nav|footer|noscript)\b[\s\S]*?</\1>", " ", t)
     i = t.find("<main")
@@ -229,7 +229,7 @@ def do_glossario(posts):
     cita = defaultdict(set)
     for s in posts:
         t = (ROOT / "blog" / s / "index.html").read_text()
-        for nome in ("MAIS", "BANNER", "CSS", "LEIA"):
+        for nome in ("MAIS", "BANNER", "CSS", "LEIA", "NEWS"):
             t = tira(t, nome)
         for termo in TERMO_RE.findall(t):
             cita[termo].add(s)
@@ -724,6 +724,7 @@ def main():
     print(f"    {len(glos)} verbetes do glossário com 'Este termo no blog'; sem post que cite o termo: {sem_cit}")
     print(f"    banners no texto: {dict(banners)}; só o banner fixo (post curto): {so_fixo}; sem lugar para banner: {sem_banner}")
     print(f"    links de entrada por post (posts relacionados): mínimo {min(entrada.values())}, máximo {max(entrada.values())}")
+    home.novidades.main()  # faixa de inscrição por e-mail nos posts novos (tools/seo/novidades.py)
 
 
 if __name__ == "__main__":

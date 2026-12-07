@@ -61,7 +61,7 @@ mark.grifo.on{background-position:0 0}
 .g-faq details[open]{border-color:rgba(79,209,197,.45)}
 .g-faq summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:700;font-size:.96rem;color:var(--p1);display:flex;justify-content:space-between;gap:14px;align-items:center}
 .g-faq summary::-webkit-details-marker{display:none}
-.g-faq summary::after{content:'+';font-size:1.25rem;line-height:1;color:var(--teal-d);transition:transform .2s;flex:none}
+.g-faq summary::after{content:'+';font-size:1.25rem;line-height:1;color:var(--teal-dd);transition:transform .2s;flex:none}
 .g-faq details[open] summary::after{transform:rotate(45deg)}
 .g-faq summary:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:var(--rmd)}
 .g-faq details p{padding:0 20px 18px;font-size:.95rem;font-weight:300;line-height:1.8;color:var(--txs)}

@@ -133,6 +133,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://libras.se/acessibilidade/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://libras.se/politica/</loc>
     <lastmod>2026-05-30</lastmod>
     <changefreq>yearly</changefreq>

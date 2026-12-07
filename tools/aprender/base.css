@@ -47,9 +47,9 @@
 .hub-ico svg{width:22px;height:22px}
 .hub-card h3{font-size:1.12rem;font-weight:900;letter-spacing:-.02em;color:var(--p1);line-height:1.2}
 .hub-card p{font-size:.86rem;font-weight:300;color:var(--txs);line-height:1.6;flex:1}
-.hub-tag{font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-d);border:1px solid rgba(46,184,192,.25);border-radius:var(--rpill);padding:3px 10px;width:fit-content}
-.hub-tag.novo{color:#fff;background:var(--teal-d);border-color:var(--teal-d)}
-.hub-go{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;color:var(--teal-d);transition:gap .2s}
+.hub-tag{font-size:.6rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-dd);border:1px solid rgba(46,184,192,.25);border-radius:var(--rpill);padding:3px 10px;width:fit-content}
+.hub-tag.novo{color:#fff;background:var(--teal-dd);border-color:var(--teal-dd)}
+.hub-go{display:inline-flex;align-items:center;gap:6px;font-size:.76rem;font-weight:700;color:var(--teal-dd);transition:gap .2s}
 .hub-card:hover .hub-go{gap:10px;color:var(--p1)}
 .hub-go svg{width:13px;height:13px}
 .hub-card.dark{background:var(--gc);border-color:transparent}
@@ -76,7 +76,7 @@
 .read-item{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid rgba(255,255,255,.72);border-radius:18px;box-shadow:var(--sh);padding:14px 18px;transition:transform var(--tr),box-shadow var(--tr)}
 .read-item:hover{transform:translateY(-2px);box-shadow:var(--shm)}
 .read-item:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
-.read-item span{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-d);white-space:nowrap}
+.read-item span{font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-dd);white-space:nowrap}
 .read-item b{font-size:.9rem;font-weight:700;color:var(--p1);line-height:1.35}
 
 /* FAQ */

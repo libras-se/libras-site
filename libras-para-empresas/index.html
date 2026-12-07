@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<!-- LSE:A11Y v2 (tools/seo/acessibilidade.py) -->
+<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=2">
+<script src="/assets/js/a11y.js?v=2" defer></script>
+<!-- /LSE:A11Y -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GD3C5XV1L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2GD3C5XV1L');gtag('config','AW-16996694944');</script>
 <!-- Google Tag Manager -->
@@ -198,11 +203,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --bg:#f0fafa;--bg2:#e8f6f5;--bg3:#dff2f0;
   --p1:#0e3538;--p2:#154245;--p3:#2a6069;
   --teal:#4fd1c5;--tl:#81e6d9;--txl:#b2f5ea;
-  --teal-d:#2eb8c0;--teal-dd:#1a9ca4;
-  --green:#22c55e;
+  --teal-d:#2eb8c0;--teal-dd:#14767c;
+  --green:#15803d;
   --card:rgba(255,255,255,.72);--card-s:rgba(255,255,255,.85);
   --border:rgba(79,209,197,.18);--border2:rgba(10,34,37,.07);
-  --txt:#12393d;--txs:#3d6063;--txm:#7aacad;
+  --txt:#12393d;--txs:#3d6063;--txm:#477273;
   --gb:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);
   --gb2:linear-gradient(135deg,#1aa8b0,#81e6d9);
   --gc:linear-gradient(135deg,#0e3538,#2a6069);
@@ -237,7 +242,7 @@ button{font-family:'M',sans-serif;cursor:pointer;border:none;outline:none}
 .bt:hover{background:rgba(79,209,197,.08);border-color:var(--teal)}
 @keyframes wppBeat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.02)}}
 .wppf{position:fixed;bottom:26px;right:26px;z-index:900;display:flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:var(--rpill);padding:12px 20px;font-size:.82rem;font-weight:700;animation:wppBeat 3s ease-in-out infinite;transition:var(--tr);box-shadow:0 4px 20px rgba(34,197,94,.4)}
-.wppf:hover{transform:translateY(-2px) scale(1.02);background:#16a34a}
+.wppf:hover{transform:translateY(-2px) scale(1.02);background:#166534}
 .wppf:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .wppf svg{width:16px;height:16px;fill:#fff;flex-shrink:0}
 @media(max-width:480px){.wppf span{display:none}.wppf{padding:13px;border-radius:50%;width:50px;height:50px;justify-content:center}}
@@ -344,7 +349,7 @@ button{font-family:'M',sans-serif;cursor:pointer;border:none;outline:none}
 .srv-card p{font-size:.86rem;font-weight:300;color:var(--txs);line-height:1.8;margin-bottom:16px}
 .srv-card ul{list-style:none;display:flex;flex-direction:column;gap:7px}
 .srv-card ul li{display:flex;align-items:flex-start;gap:8px;font-size:.82rem;color:var(--txs);font-weight:300;line-height:1.55}
-.srv-card ul li::before{content:'→';color:var(--teal-d);font-size:.8rem;margin-top:1px;flex-shrink:0}
+.srv-card ul li::before{content:'→';color:var(--teal-dd);font-size:.8rem;margin-top:1px;flex-shrink:0}
 .srv-live{grid-column:1/-1;background:var(--gc);color:#fff}
 .srv-live .srv-tag{background:rgba(79,209,197,.15);border-color:rgba(79,209,197,.25);color:var(--tl)}
 .srv-live h3{color:#fff}
@@ -439,7 +444,7 @@ button{font-family:'M',sans-serif;cursor:pointer;border:none;outline:none}
 .faq-item:hover{border-color:rgba(79,209,197,.3)}
 .faq-q{width:100%;text-align:left;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:none;font-family:'M',sans-serif;font-size:.9rem;font-weight:700;color:var(--p1);cursor:pointer;transition:var(--tr)}
 .faq-q:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
-.faq-arrow{width:20px;height:20px;border-radius:50%;background:rgba(79,209,197,.1);display:flex;align-items:center;justify-content:center;font-size:.7rem;color:var(--teal-d);flex-shrink:0;transition:transform .3s}
+.faq-arrow{width:20px;height:20px;border-radius:50%;background:rgba(79,209,197,.1);display:flex;align-items:center;justify-content:center;font-size:.7rem;color:var(--teal-dd);flex-shrink:0;transition:transform .3s}
 .faq-item.open .faq-arrow{transform:rotate(180deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease}
 .faq-a-inner{padding:0 24px 20px;font-size:.86rem;font-weight:300;color:var(--txs);line-height:1.8}
@@ -569,7 +574,7 @@ button{font-family:'M',sans-serif;cursor:pointer;border:none;outline:none}
 .lse-i{display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid rgba(10,34,37,.08);border-radius:16px;padding:14px 12px;text-decoration:none;color:#0e3538;transition:transform .25s,box-shadow .25s}
 .lse-i:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(10,34,37,.1)}
 .lse-i:first-child{background:linear-gradient(135deg,#0e3538,#2a6069);color:#fff;border-color:transparent}
-.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#1a9ca4;display:flex;align-items:center;justify-content:center}
+.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#14767c;display:flex;align-items:center;justify-content:center}
 .lse-i:first-child .lse-ii{color:#4fd1c5}
 .lse-ii svg{width:19px;height:19px}
 .lse-ii .lse-dat{font-family:'LseDat',monospace;font-size:22px;line-height:1}
@@ -639,6 +644,9 @@ mark.grifo.on{background-position:0 0}
 .body-list a{color:#12737a;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 </style>
 <!-- /LSE:CSS -->
+<style id="lse-contraste">/* contraste WCAG AA (declaração em /acessibilidade/) */
+.interp-stat .lbl2{color:#9aaaac}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -661,10 +669,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 {"@context":"https://schema.org","@type":"Offer","name":"10% de desconto na primeira compra para novos parceiros","description":"Novos parceiros da LIBRAS.SE ganham 10% de desconto na primeira compra de tradu\u00e7\u00e3o de v\u00eddeos em Libras. Acesse a plataforma Huet para come\u00e7ar.","url":"https://huet.libras.se/","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"Tradu\u00e7\u00e3o de v\u00eddeos em Libras","serviceType":"Tradu\u00e7\u00e3o e interpreta\u00e7\u00e3o de v\u00eddeos em Libras","provider":{"@type":"Organization","@id":"https://libras.se/#organization","name":"LIBRAS.SE","url":"https://libras.se/"}},"offeredBy":{"@type":"Organization","@id":"https://libras.se/#organization","name":"LIBRAS.SE","url":"https://libras.se/","sameAs":["https://instagram.com/libras.se","https://youtube.com/@librasse","https://linkedin.com/company/librasse","https://facebook.com/librasse","https://tiktok.com/@libras.se"]}}
 </script>
 
+<aside class="wppf-area" aria-label="Atendimento pelo WhatsApp">
 <a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+estava+na+p%C3%A1gina+de+endomarketing+e+quero+acessibilizar+os+v%C3%ADdeos+da+minha+empresa!" target="_blank" rel="noopener noreferrer" class="wppf" aria-label="Falar com a LIBRAS.SE pelo WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
   <span>WhatsApp</span>
 </a>
+</aside>
 
 <div class="mob" id="mobm" role="dialog" aria-modal="true" aria-label="Menu de navegação">
   <button class="mob-x" id="mobx" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:1.2rem;height:1.2rem;display:block"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
@@ -1105,21 +1115,21 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p class="sec-sub">Produções corporativas, institucionais e audiovisuais entregues com acessibilidade real.</p>
       </div>
       <div class="port-grid">
-        <a href="/portfolio/" class="port-img" aria-label="Ver portfólio LIBRAS.SE">
+        <a href="/portfolio/" class="port-img">
           <picture>
             <source srcset="/assets/img/banco-editorial/LIBRAS.SE_1.avif" type="image/avif"/>
             <img src="/assets/img/banco-editorial/LIBRAS.SE_1.webp" alt="Intérprete LIBRAS.SE em produção corporativa" loading="lazy" width="400" height="300"/>
           </picture>
           <div class="port-img-overlay"><span class="port-img-label">Produção corporativa</span></div>
         </a>
-        <a href="/portfolio/" class="port-img" aria-label="Ver portfólio LIBRAS.SE">
+        <a href="/portfolio/" class="port-img">
           <picture>
             <source srcset="/assets/img/banco-editorial/LIBRAS.SE_4.webp" type="image/webp"/>
             <img src="/assets/img/banco-editorial/LIBRAS.SE_4.webp" alt="Tradução em Libras para vídeo institucional" loading="lazy" width="400" height="300"/>
           </picture>
           <div class="port-img-overlay"><span class="port-img-label">Vídeo institucional</span></div>
         </a>
-        <a href="/portfolio/" class="port-img" aria-label="Ver portfólio LIBRAS.SE">
+        <a href="/portfolio/" class="port-img">
           <picture>
             <source srcset="/assets/img/banco-editorial/LIBRAS.SE_7.avif" type="image/avif"/>
             <img src="/assets/img/banco-editorial/LIBRAS.SE_9.webp" alt="Intérprete de Libras em produção para empresa" loading="lazy" width="400" height="300"/>
@@ -1143,19 +1153,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <h2 id="cont-h2">Conteúdo e ferramentas para empresas que levam inclusão a sério</h2>
         </div>
         <div class="cont-grid">
-          <a href="https://libras.se/blog/" target="_blank" rel="noopener noreferrer" class="cont-card rv d1" aria-label="Acessar blog da LIBRAS.SE">
+          <a href="https://libras.se/blog/" target="_blank" rel="noopener noreferrer" class="cont-card rv d1">
             <div class="cont-card-ico" aria-hidden="true"><svg class="svg-ico svg-ico-file" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M14 2H6a2 2 0 0 0-2 2v18h16V8z"/><path d="M14 2v6h6"/><path d="M8 13h8M8 17h5"/></svg></div>
             <h3>Blog LIBRAS.SE</h3>
             <p>Artigos sobre acessibilidade audiovisual, Libras, LSE, legislação e boas práticas de inclusão para RH e comunicação interna.</p>
             <span class="cont-link">Acessar o blog →</span>
           </a>
-          <a href="/glossario/" class="cont-card rv d2" aria-label="Acessar glossário de Libras">
+          <a href="/glossario/" class="cont-card rv d2">
             <div class="cont-card-ico" aria-hidden="true"><svg class="svg-ico svg-ico-book" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5z"/></svg></div>
             <h3>Glossário de Libras</h3>
             <p>Aprenda sinais de termos corporativos, de saúde e do cotidiano. Útil para equipes de RH e colaboradores que querem se comunicar com colegas surdos.</p>
             <span class="cont-link">Ver glossário →</span>
           </a>
-          <a href="/jogo/" class="cont-card rv d3" aria-label="Acessar jogo de Libras">
+          <a href="/jogo/" class="cont-card rv d3">
             <div class="cont-card-ico" aria-hidden="true"><svg class="svg-ico svg-ico-gamepad" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M6 12h4M8 10v4"/><path d="M15 13h.01M18 11h.01"/><path d="M7 18h10a4 4 0 0 0 4-4v-1a5 5 0 0 0-5-5H8a5 5 0 0 0-5 5v1a4 4 0 0 0 4 4z"/></svg></div>
             <h3>Jogo de Libras</h3>
             <p>Ferramenta interativa para aprender Libras de forma lúdica. Compartilhe com sua equipe como ação de diversidade e sensibilização para inclusão de surdos.</p>
@@ -1279,27 +1289,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="faq-list">
         <div class="faq-item rv">
           <button class="faq-q" aria-expanded="false">A empresa é obrigada a oferecer Libras nos vídeos internos?<span class="faq-arrow" aria-hidden="true">▼</span></button>
-          <div class="faq-a" role="region"><div class="faq-a-inner">A Lei Brasileira de Inclusão (13.146/2015) estabelece que empresas devem garantir acessibilidade em seus processos internos e de comunicação. Vídeos de treinamento obrigatório, comunicados institucionais e conteúdo de integração sem recursos de acessibilidade podem configurar violação dos direitos de colaboradores com deficiência auditiva. Além da obrigação legal, acessibilidade é uma evidência concreta de ESG e D&I.</div></div>
+          <div class="faq-a"><div class="faq-a-inner">A Lei Brasileira de Inclusão (13.146/2015) estabelece que empresas devem garantir acessibilidade em seus processos internos e de comunicação. Vídeos de treinamento obrigatório, comunicados institucionais e conteúdo de integração sem recursos de acessibilidade podem configurar violação dos direitos de colaboradores com deficiência auditiva. Além da obrigação legal, acessibilidade é uma evidência concreta de ESG e D&I.</div></div>
         </div>
         <div class="faq-item rv d1">
           <button class="faq-q" aria-expanded="false">O que é intérprete remoto ao vivo e como funciona?<span class="faq-arrow" aria-hidden="true">▼</span></button>
-          <div class="faq-a" role="region"><div class="faq-a-inner">A LIBRAS.SE disponibiliza intérpretes certificados em chamadas de vídeo, reuniões online e eventos corporativos em tempo real. O intérprete entra diretamente na plataforma da empresa, Teams, Zoom, Google Meet ou outra, e realiza a interpretação simultânea. Não há necessidade de presença física nem deslocamento.</div></div>
+          <div class="faq-a"><div class="faq-a-inner">A LIBRAS.SE disponibiliza intérpretes certificados em chamadas de vídeo, reuniões online e eventos corporativos em tempo real. O intérprete entra diretamente na plataforma da empresa, Teams, Zoom, Google Meet ou outra, e realiza a interpretação simultânea. Não há necessidade de presença física nem deslocamento.</div></div>
         </div>
         <div class="faq-item rv d2">
           <button class="faq-q" aria-expanded="false">Quanto custa acessibilizar vídeos de treinamento?<span class="faq-arrow" aria-hidden="true">▼</span></button>
-          <div class="faq-a" role="region"><div class="faq-a-inner">Para vídeos com Libras, o valor de referência é R$ 100/min na entrega em 7 dias, R$ 150/min em 24h e R$ 450/min em 1h. Para LSE, a referência é R$ 28/min. Empresas com volume mensal têm condições de pacote negociadas diretamente, quanto maior o volume, melhor a condição. Entre em contato pelo WhatsApp com o volume estimado de minutos por mês para receber uma proposta.</div></div>
+          <div class="faq-a"><div class="faq-a-inner">Para vídeos com Libras, o valor de referência é R$ 100/min na entrega em 7 dias, R$ 150/min em 24h e R$ 450/min em 1h. Para LSE, a referência é R$ 28/min. Empresas com volume mensal têm condições de pacote negociadas diretamente, quanto maior o volume, melhor a condição. Entre em contato pelo WhatsApp com o volume estimado de minutos por mês para receber uma proposta.</div></div>
         </div>
         <div class="faq-item rv d3">
           <button class="faq-q" aria-expanded="false">Posso contratar um pacote mensal recorrente?<span class="faq-arrow" aria-hidden="true">▼</span></button>
-          <div class="faq-a" role="region"><div class="faq-a-inner">Sim. A LIBRAS.SE oferece pacotes mensais recorrentes para empresas que produzem vídeos regularmente, treinamentos, comunicados de liderança, campanhas internas, compliance e diversidade. O volume mensal é acordado com desconto sobre a tabela padrão. Contratos anuais têm condições ainda mais diferenciadas.</div></div>
+          <div class="faq-a"><div class="faq-a-inner">Sim. A LIBRAS.SE oferece pacotes mensais recorrentes para empresas que produzem vídeos regularmente, treinamentos, comunicados de liderança, campanhas internas, compliance e diversidade. O volume mensal é acordado com desconto sobre a tabela padrão. Contratos anuais têm condições ainda mais diferenciadas.</div></div>
         </div>
         <div class="faq-item rv d4">
           <button class="faq-q" aria-expanded="false">A LIBRAS.SE usa IA ou avatar?<span class="faq-arrow" aria-hidden="true">▼</span></button>
-          <div class="faq-a" role="region"><div class="faq-a-inner">Não. Todas as traduções são feitas por TILs, Tradutores e Intérpretes de Língua de Sinais, certificados e humanos. A LIBRAS.SE não utiliza IA generativa, síntese automática de sinais nem avatares digitais em nenhuma produção. Isso é importante para a sua empresa porque colaboradores surdos percebem a diferença, e avatar não é acessibilidade real.</div></div>
+          <div class="faq-a"><div class="faq-a-inner">Não. Todas as traduções são feitas por TILs, Tradutores e Intérpretes de Língua de Sinais, certificados e humanos. A LIBRAS.SE não utiliza IA generativa, síntese automática de sinais nem avatares digitais em nenhuma produção. Isso é importante para a sua empresa porque colaboradores surdos percebem a diferença, e avatar não é acessibilidade real.</div></div>
         </div>
         <div class="faq-item rv d5">
           <button class="faq-q" aria-expanded="false">A LIBRAS.SE atende hospitais e universidades?<span class="faq-arrow" aria-hidden="true">▼</span></button>
-          <div class="faq-a" role="region"><div class="faq-a-inner">Sim. Além de empresas privadas, a LIBRAS.SE atende hospitais, clínicas, universidades, faculdades, órgãos públicos e qualquer organização que precise de comunicação acessível para colaboradores, pacientes, alunos ou usuários surdos. Montamos propostas adequadas ao tipo de instituição, incluindo documentação para licitação ou contrato anual.</div></div>
+          <div class="faq-a"><div class="faq-a-inner">Sim. Além de empresas privadas, a LIBRAS.SE atende hospitais, clínicas, universidades, faculdades, órgãos públicos e qualquer organização que precise de comunicação acessível para colaboradores, pacientes, alunos ou usuários surdos. Montamos propostas adequadas ao tipo de instituição, incluindo documentação para licitação ou contrato anual.</div></div>
         </div>
       </div>
     </div>
@@ -1398,6 +1408,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><a href="https://libras.se/tecnologia/">Nossa Tecnologia</a></li>
           <li><a href="/sejatils/">Seja TILs no LIBRAS.SE</a></li>
           <li><a href="https://libras.se/politica/">Nossa Política</a></li>
+          <li><a href="/acessibilidade/">Acessibilidade</a></li>
           <li><a href="https://libras.se/blog/">Blog</a></li>
         </ul>
       </div>

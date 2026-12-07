@@ -122,7 +122,7 @@ def alfabeto_colorir():
                 f'{rodape("Alfabeto em Libras para colorir", "libras.se/aprender-libras/alfabeto-em-libras")}</section>')
     nome = ('<div class="tile" style="grid-column:1/-1;border-style:dashed;align-items:flex-start;padding:5mm 7mm;justify-content:flex-start">'
             '<span style="font-size:13pt;font-weight:900">Meu nome é:</span><span style="width:100%;border-bottom:.4mm solid #000;height:14mm"></span>'
-            '<span style="font-size:9pt;color:#5d8487;margin-top:3mm">Soletre o seu nome com as mãos olhando o alfabeto.</span></div>')
+            '<span style="font-size:9pt;color:#4e6f72;margin-top:3mm">Soletre o seu nome com as mãos olhando o alfabeto.</span></div>')
     return pagina("Alfabeto em Libras para colorir | LIBRAS.SE", pag(ABC[:15]) + pag(ABC[15:], nome))
 
 
@@ -156,7 +156,7 @@ def memoria_alfabeto():
     for i in range(0, len(cartas), 20):
         bloco = cartas[i:i + 20]
         pags.append(f'<section class="page"><div class="mini-head"><h1 style="font-size:16pt">Jogo da memória <em>do alfabeto em Libras</em></h1>'
-                    f'<span style="font-size:8pt;color:#5d8487">Recorte nas linhas · página {i // 20 + 1} de {-(-len(cartas) // 20)}</span></div>'
+                    f'<span style="font-size:8pt;color:#4e6f72">Recorte nas linhas · página {i // 20 + 1} de {-(-len(cartas) // 20)}</span></div>'
                     f'<div class="mem">{"".join(bloco)}</div>{rodape("Jogo da memória do alfabeto em Libras", "libras.se/materiais")}</section>')
     instr = ('<section class="page">' + cab("Jogo da memória <em>do alfabeto</em>", "Para imprimir e recortar") +
              '<div class="cols"><div class="box"><h2><i>1</i>Prepare</h2><ul><li>Imprima as próximas páginas, de preferência em papel mais grosso.</li>'

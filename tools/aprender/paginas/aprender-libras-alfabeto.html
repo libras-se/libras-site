@@ -50,6 +50,7 @@ META-->
 .letra{background:var(--card);border:1px solid rgba(255,255,255,.72);border-radius:18px;box-shadow:var(--sh);padding:10px 6px 10px;text-align:center;position:relative;font-family:'M',sans-serif;cursor:pointer;transition:transform var(--tr),box-shadow var(--tr)}
 .letra:hover{transform:translateY(-3px);box-shadow:var(--shm)}
 .letra:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.letra .dat::before{content:attr(data-l)}
 .letra .dat{display:block;font-size:clamp(2.6rem,6vw,4.2rem);color:var(--p1);padding:6px 0 4px}
 .letra b{display:block;font-size:1.1rem;font-weight:900;color:var(--teal-dd);transition:opacity .2s}
 .letra .mov{position:absolute;top:8px;right:8px;width:8px;height:8px;border-radius:50%;background:var(--teal-d)}
@@ -107,13 +108,13 @@ META-->
   body.imprimindo main>*:not(.plaquinha-sec),body.imprimindo .hero,body.imprimindo .areas-strip{display:none!important}
   body.imprimindo .plaquinha-sec{display:block!important;padding:0}
   .plaquinha{display:flex!important;flex-direction:column;align-items:center;justify-content:center;gap:8mm;height:180mm;border:1.5mm solid #0e3538;border-radius:8mm;font-family:'M',sans-serif;color:#0e3538}
-  .plaquinha .pl-top{font-size:13pt;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#1a9ca4}
+  .plaquinha .pl-top{font-size:13pt;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:#14767c}
   .plaquinha .pl-maos{display:flex;flex-wrap:wrap;justify-content:center;gap:3mm;max-width:250mm}
   .plaquinha .pl-maos span{display:flex;flex-direction:column;align-items:center}
   .plaquinha .pl-maos .dat{font-size:var(--pl-fs,68pt)}
   .plaquinha .pl-maos b{font-size:14pt;font-weight:900}
   .plaquinha .pl-nome{font-size:30pt;font-weight:900;letter-spacing:-.01em}
-  .plaquinha .pl-foot{font-size:9pt;color:#5d8487}
+  .plaquinha .pl-foot{font-size:9pt;color:#4e6f72}
 }
 </style>
 
@@ -281,7 +282,7 @@ META-->
   abc.innerHTML = LETRAS.map(function(l){
     return '<button type="button" class="letra" aria-label="Letra ' + l + (MOV[l] ? ', com movimento' : '') + '">' +
       (MOV[l] ? '<span class="mov" aria-hidden="true"></span>' : '') +
-      '<span class="dat" aria-hidden="true">' + l + '</span><b>' + l + '</b></button>';
+      '<span class="dat" aria-hidden="true" data-l="' + l + '"></span><b>' + l + '</b></button>';
   }).join('');
   var treino = document.getElementById('treino');
   treino.addEventListener('click', function(){

@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<!-- LSE:A11Y v2 (tools/seo/acessibilidade.py) -->
+<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=2">
+<script src="/assets/js/a11y.js?v=2" defer></script>
+<!-- /LSE:A11Y -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GD3C5XV1L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2GD3C5XV1L');gtag('config','AW-16996694944');</script>
 <!-- Google Tag Manager -->
@@ -238,11 +243,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --bg:#f0fafa;--bg2:#e8f6f5;--bg3:#dff2f0;
   --p1:#0e3538;--p2:#154245;--p3:#2a6069;
   --teal:#4fd1c5;--tl:#81e6d9;--txl:#b2f5ea;
-  --teal-d:#2eb8c0;--teal-dd:#1a9ca4;
-  --green:#22c55e;
+  --teal-d:#2eb8c0;--teal-dd:#14767c;
+  --green:#15803d;
   --card:rgba(255,255,255,.72);--card-s:rgba(255,255,255,.85);
   --border:rgba(79,209,197,.18);--border2:rgba(10,34,37,.07);
-  --txt:#12393d;--txs:#3d6063;--txm:#7aacad;
+  --txt:#12393d;--txs:#3d6063;--txm:#477273;
   --gb:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);
   --gb2:linear-gradient(135deg,#1aa8b0,#81e6d9);
   --gc:linear-gradient(135deg,#0e3538,#2a6069);
@@ -275,7 +280,7 @@ button{font-family:'M',sans-serif;cursor:pointer;border:none;outline:none}
 .bw:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(34,197,94,.38)}
 @keyframes wppBeat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.02)}}
 .wppf{position:fixed;bottom:26px;right:26px;z-index:900;display:flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:var(--rpill);padding:12px 20px;font-size:.82rem;font-weight:700;animation:wppBeat 3s ease-in-out infinite;transition:var(--tr);box-shadow:0 4px 20px rgba(34,197,94,.4)}
-.wppf:hover{transform:translateY(-2px) scale(1.02);background:#16a34a}
+.wppf:hover{transform:translateY(-2px) scale(1.02);background:#166534}
 .wppf:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .wppf svg{width:16px;height:16px;fill:#fff;flex-shrink:0}
 @media(max-width:480px){.wppf span{display:none}.wppf{padding:13px;border-radius:50%;width:50px;height:50px;justify-content:center}}
@@ -343,7 +348,7 @@ button{font-family:'M',sans-serif;cursor:pointer;border:none;outline:none}
 .hero-microcopy{font-size:.75rem;color:var(--txm);font-weight:300}
 .hero-card{background:rgba(255,255,255,.82);backdrop-filter:blur(28px);-webkit-backdrop-filter:blur(28px);border:1.5px solid rgba(79,209,197,.22);border-radius:var(--rx2);padding:36px;box-shadow:var(--shl),inset 0 1px 0 rgba(255,255,255,.95);position:relative;overflow:hidden}
 .hero-card::before{content:'';position:absolute;top:-60px;right:-60px;width:200px;height:200px;border-radius:50%;background:rgba(79,209,197,.08);filter:blur(40px);pointer-events:none}
-.hero-card-lbl{font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-d);margin-bottom:18px}
+.hero-card-lbl{font-size:.64rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-dd);margin-bottom:18px}
 .hero-card-title{font-family:'M',sans-serif;font-weight:900;font-size:1.25rem;color:var(--p1);letter-spacing:-.03em;margin-bottom:20px}
 .hero-card-items{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:24px}
 .hero-card-items li{display:flex;align-items:center;gap:10px;font-size:.86rem;color:var(--txs);font-weight:700}
@@ -461,7 +466,7 @@ table.ptable-sm td:not(:first-child){text-align:right;font-weight:700;color:var(
 .auth-text p{font-size:.9rem;font-weight:300;color:var(--txs);line-height:1.8;margin-bottom:20px}
 .auth-points{display:flex;flex-direction:column;gap:10px}
 .auth-pt{display:flex;align-items:flex-start;gap:10px;font-size:.86rem;color:var(--txs);font-weight:300;line-height:1.6}
-.auth-pt::before{content:'●';color:var(--teal-d);font-size:.5rem;margin-top:6px;flex-shrink:0}
+.auth-pt::before{content:'●';color:var(--teal-dd);font-size:.5rem;margin-top:6px;flex-shrink:0}
 .auth-visual{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .auth-stat{background:rgba(255,255,255,.8);border:1px solid rgba(79,209,197,.15);border-radius:var(--rlg);padding:22px 20px;text-align:center;transition:var(--tr)}
 .auth-stat:hover{transform:translateY(-3px);box-shadow:var(--shm)}
@@ -493,7 +498,7 @@ table.ptable-sm td:not(:first-child){text-align:right;font-weight:700;color:var(
 .faq-item:hover{border-color:rgba(79,209,197,.3)}
 .faq-q{width:100%;text-align:left;padding:20px 24px;display:flex;align-items:center;justify-content:space-between;gap:16px;background:none;font-family:'M',sans-serif;font-size:.9rem;font-weight:700;color:var(--p1);cursor:pointer;transition:var(--tr)}
 .faq-q:focus-visible{outline:2px solid var(--teal);outline-offset:-2px}
-.faq-arrow{width:20px;height:20px;border-radius:50%;background:rgba(79,209,197,.1);display:flex;align-items:center;justify-content:center;font-size:.7rem;color:var(--teal-d);flex-shrink:0;transition:transform .3s}
+.faq-arrow{width:20px;height:20px;border-radius:50%;background:rgba(79,209,197,.1);display:flex;align-items:center;justify-content:center;font-size:.7rem;color:var(--teal-dd);flex-shrink:0;transition:transform .3s}
 .faq-item.open .faq-arrow{transform:rotate(180deg)}
 .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .3s}
 .faq-a-inner{padding:0 24px 20px;font-size:.86rem;font-weight:300;color:var(--txs);line-height:1.8}
@@ -620,7 +625,7 @@ table.ptable-sm td:not(:first-child){text-align:right;font-weight:700;color:var(
 .lse-i{display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid rgba(10,34,37,.08);border-radius:16px;padding:14px 12px;text-decoration:none;color:#0e3538;transition:transform .25s,box-shadow .25s}
 .lse-i:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(10,34,37,.1)}
 .lse-i:first-child{background:linear-gradient(135deg,#0e3538,#2a6069);color:#fff;border-color:transparent}
-.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#1a9ca4;display:flex;align-items:center;justify-content:center}
+.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#14767c;display:flex;align-items:center;justify-content:center}
 .lse-i:first-child .lse-ii{color:#4fd1c5}
 .lse-ii svg{width:19px;height:19px}
 .lse-ii .lse-dat{font-family:'LseDat',monospace;font-size:22px;line-height:1}
@@ -690,6 +695,9 @@ mark.grifo.on{background-position:0 0}
 .body-list a{color:#12737a;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 </style>
 <!-- /LSE:CSS -->
+<style id="lse-contraste">/* contraste WCAG AA (declaração em /acessibilidade/) */
+.ed-note{color:#98a8aa}
+</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -712,10 +720,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 {"@context":"https://schema.org","@type":"Offer","name":"10% de desconto na primeira compra para novos parceiros","description":"Novos parceiros da LIBRAS.SE ganham 10% de desconto na primeira compra de tradu\u00e7\u00e3o de v\u00eddeos em Libras. Acesse a plataforma Huet para come\u00e7ar.","url":"https://huet.libras.se/","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"Tradu\u00e7\u00e3o de v\u00eddeos em Libras","serviceType":"Tradu\u00e7\u00e3o e interpreta\u00e7\u00e3o de v\u00eddeos em Libras","provider":{"@type":"Organization","@id":"https://libras.se/#organization","name":"LIBRAS.SE","url":"https://libras.se/"}},"offeredBy":{"@type":"Organization","@id":"https://libras.se/#organization","name":"LIBRAS.SE","url":"https://libras.se/","sameAs":["https://instagram.com/libras.se","https://youtube.com/@librasse","https://linkedin.com/company/librasse","https://facebook.com/librasse","https://tiktok.com/@libras.se"]}}
 </script>
 
+<aside class="wppf-area" aria-label="Atendimento pelo WhatsApp">
 <a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+estava+no+site+do+Libras.se+e+quero+saber+mais!" target="_blank" rel="noopener noreferrer" class="wppf" aria-label="Entrar em contato pelo WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
   <span>WhatsApp</span>
 </a>
+</aside>
 
 <div class="mob" id="mobm" role="dialog" aria-modal="true" aria-label="Menu de navegação">
   <button class="mob-x" id="mobx" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:1.2rem;height:1.2rem;display:block"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
@@ -1358,124 +1368,124 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="lbl">Perguntas frequentes</div>
         <h2 id="faq-h2">Dúvidas sobre acessibilidade para longa-metragem</h2>
       </div>
-      <div class="faq-list" role="list">
+      <div class="faq-list">
 
-        <div class="faq-item rv" role="listitem">
+        <div class="faq-item rv">
           <button class="faq-q" aria-expanded="false">
             O que é acessibilidade para longa-metragem?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Acessibilidade para longa-metragem envolve a produção de recursos como Libras (Língua Brasileira de Sinais), LSE (Legenda para Surdos e Ensurdecidos) e audiodescrição, tornando o filme acessível a pessoas surdas, ensurdecidas, cegas ou com baixa visão. Esses recursos são exigidos por editais, festivais, distribuidoras e plataformas.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d1" role="listitem">
+        <div class="faq-item rv d1">
           <button class="faq-q" aria-expanded="false">
             Um longa-metragem precisa ter Libras, LSE e audiodescrição?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Depende do destino da obra e das exigências do edital, festival, distribuidora ou plataforma. Cada contexto pode solicitar recursos específicos. A LIBRAS.SE ajuda a identificar o escopo adequado conforme as informações fornecidas pela produtora.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d2" role="listitem">
+        <div class="faq-item rv d2">
           <button class="faq-q" aria-expanded="false">
             Quanto custa acessibilizar um filme de 60 minutos?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Uma estimativa preliminar para um filme de 60 minutos com Libras, LSE e audiodescrição é de R$ 12.180, considerando Libras a R$ 100/min, LSE a R$ 28/min e audiodescrição a R$ 75/min. O valor final depende da análise da obra, do tipo de narrativa, da complexidade sonora, do prazo e dos requisitos técnicos de entrega.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d3" role="listitem">
+        <div class="faq-item rv d3">
           <button class="faq-q" aria-expanded="false">
             O preço muda conforme o tipo de filme?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Sim. Documentários, ficções, musicais e animações podem ter complexidades diferentes. Obras com muita música, densidade de diálogos, muitos personagens ou ritmo narrativo intenso podem exigir maior esforço de adaptação. Por isso, o orçamento final é confirmado após análise prévia do material.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d4" role="listitem">
+        <div class="faq-item rv d4">
           <button class="faq-q" aria-expanded="false">
             O que é LSE para filme?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">LSE é a Legenda para Surdos e Ensurdecidos. Diferente da legenda comum, a LSE inclui identificação de personagens, descrição de sons relevantes, efeitos sonoros e elementos auditivos importantes para a compreensão da narrativa por pessoas surdas ou ensurdecidas.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d5" role="listitem">
+        <div class="faq-item rv d5">
           <button class="faq-q" aria-expanded="false">
             O que é audiodescrição para longa-metragem?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Audiodescrição é o recurso que descreve, em áudio, os elementos visuais relevantes da obra, ações, expressões, cenários, textos na tela, para pessoas cegas ou com baixa visão. A produção respeita o ritmo e a linguagem narrativa do filme.</div>
           </div>
         </div>
 
-        <div class="faq-item rv" role="listitem">
+        <div class="faq-item rv">
           <button class="faq-q" aria-expanded="false">
             A LIBRAS.SE atende projetos aprovados em edital?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Sim. A LIBRAS.SE atende produtoras com projetos aprovados em editais, oferecendo orçamento por minutagem, escopo claro e proposta consolidada. As exigências variam conforme o edital, por isso a proposta considera os requisitos específicos informados pela produtora.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d1" role="listitem">
+        <div class="faq-item rv d1">
           <button class="faq-q" aria-expanded="false">
             A entrega serve para festivais e streaming?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Os formatos finais podem ser ajustados conforme as exigências do festival, plataforma de streaming, distribuidora ou edital. A LIBRAS.SE organiza a entrega de acordo com as informações fornecidas pela produtora e os requisitos do projeto.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d2" role="listitem">
+        <div class="faq-item rv d2">
           <button class="faq-q" aria-expanded="false">
             Posso contratar apenas Libras, apenas LSE ou apenas audiodescrição?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Sim. É possível contratar cada recurso de forma independente. A LIBRAS.SE também oferece o pacote completo para longas-metragens, com Libras, LSE e audiodescrição em um único fluxo centralizado, o que facilita a gestão de prazo, escopo e entrega.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d3" role="listitem">
+        <div class="faq-item rv d3">
           <button class="faq-q" aria-expanded="false">
             LSE e audiodescrição são feitas pela LIBRAS.SE?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">LSE e audiodescrição podem ser realizadas por parceiros técnicos especializados da LIBRAS.SE. Para o cliente, porém, o contrato, a coordenação, o prazo e a entrega são centralizados pela LIBRAS.SE, garantindo um único fluxo de atendimento e padrão de qualidade.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d4" role="listitem">
+        <div class="faq-item rv d4">
           <button class="faq-q" aria-expanded="false">
             A tradução em Libras é feita por intérpretes reais?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Sim. A LIBRAS.SE trabalha exclusivamente com intérpretes reais. Não utilizamos avatar nem substituímos intérpretes humanos por inteligência artificial. A tradução respeita o contexto, o ritmo e o vocabulário da obra audiovisual.</div>
           </div>
         </div>
 
-        <div class="faq-item rv d5" role="listitem">
+        <div class="faq-item rv d5">
           <button class="faq-q" aria-expanded="false">
             Como envio meu filme para orçamento?
             <span class="faq-arrow" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" role="region">
+          <div class="faq-a">
             <div class="faq-a-inner">Entre em contato pelo WhatsApp ou envie o material pelo HUET (huet.libras.se), informando a minutagem, o tipo de obra, o prazo desejado, o destino da entrega e, quando possível, um trecho de referência. A LIBRAS.SE retorna com uma proposta ajustada ao seu projeto.</div>
           </div>
         </div>
@@ -1581,6 +1591,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><a href="https://libras.se/tecnologia/">Nossa Tecnologia</a></li>
           <li><a href="/sejatils/">Seja TILs no LIBRAS.SE</a></li>
           <li><a href="https://libras.se/politica/">Nossa Política</a></li>
+          <li><a href="/acessibilidade/">Acessibilidade</a></li>
           <li><a href="https://libras.se/blog/">Blog</a></li>
         </ul>
       </div>

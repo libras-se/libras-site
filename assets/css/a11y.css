@@ -1,0 +1,93 @@
+/* LIBRAS.SE, recursos de acessibilidade (barra + modos). Carregado em todas as páginas por
+   tools/seo/acessibilidade.py. Os modos ficam como classes no <html>:
+   a11y-hc (alto contraste), a11y-fs1..3 (texto maior), a11y-links (destacar links),
+   a11y-esp (espaçamento de texto), a11y-stop (pausar animações), a11y-desc (descrição de símbolos). */
+
+/* ---------- links dentro de texto (WCAG 1.4.1): sublinhados, não só pela cor ---------- */
+main p a:not([class]),main li a:not([class]),main td a:not([class]),main dd a:not([class]),main figcaption a,main blockquote a,main p a.ilink{text-decoration:underline;text-underline-offset:.18em;text-decoration-thickness:1px}
+
+/* ---------- botão e painel ---------- */
+.a11y-root{position:static}
+.a11y-btn{position:fixed;left:20px;bottom:26px;z-index:950;width:52px;height:52px;border-radius:50%;border:2px solid #fff;background:#0e3538;color:#fff;display:flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 4px 20px rgba(10,34,37,.35);transition:transform .2s,background .2s;padding:0}
+.a11y-btn:hover{transform:scale(1.06);background:#154245}
+.a11y-btn:focus-visible{outline:3px solid #4fd1c5;outline-offset:3px}
+.a11y-btn svg{width:34px;height:34px}
+.a11y-panel{position:fixed;left:20px;bottom:90px;z-index:951;width:min(340px,calc(100vw - 40px));max-height:calc(100vh - 120px);overflow:auto;background:#fff;color:#12393d;border-radius:20px;box-shadow:0 20px 72px rgba(10,34,37,.25);border:1px solid rgba(10,34,37,.12);font-family:'M',system-ui,sans-serif;padding:18px 18px 14px;display:none;text-align:left;line-height:1.4}
+.a11y-panel.open{display:block}
+.a11y-panel *{box-sizing:border-box}
+.a11y-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:12px}
+.a11y-head h2{font-size:1rem;font-weight:900;margin:0;color:#0e3538}
+.a11y-close{background:none;border:none;cursor:pointer;font-size:1rem;color:#0e3538;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.a11y-close:hover{background:#e8f6f5}
+.a11y-close:focus-visible,.a11y-opt:focus-visible,.a11y-fs button:focus-visible,.a11y-reset:focus-visible,.a11y-panel a:focus-visible{outline:3px solid #0b7177;outline-offset:2px}
+.a11y-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.a11y-opt{display:flex;flex-direction:column;align-items:flex-start;gap:6px;padding:12px;border-radius:14px;border:2px solid #dff2f0;background:#f6fcfc;color:#12393d;font:inherit;font-size:.8rem;font-weight:700;cursor:pointer;text-align:left;min-height:76px}
+.a11y-opt svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.a11y-opt[aria-pressed="true"]{border-color:#0b7177;background:#0e3538;color:#fff}
+.a11y-opt:hover{border-color:#0b7177}
+.a11y-fs{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:10px 12px;border-radius:14px;border:2px solid #dff2f0;background:#f6fcfc;font-size:.8rem;font-weight:700}
+.a11y-fs div{display:flex;gap:6px}
+.a11y-fs button{min-width:44px;height:40px;border-radius:10px;border:2px solid #0b7177;background:#fff;color:#0e3538;font:inherit;font-weight:900;cursor:pointer}
+.a11y-fs button[aria-pressed="true"]{background:#0e3538;color:#fff}
+.a11y-libras{margin-top:12px;padding:12px;border-radius:14px;background:#e8f6f5;font-size:.78rem;color:#12393d}
+.a11y-libras strong{display:block;font-size:.82rem;margin-bottom:4px;color:#0e3538}
+.a11y-libras a{color:#0b5f64;text-decoration:underline;font-weight:700}
+.a11y-foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:12px;font-size:.78rem}
+.a11y-foot a{color:#0b5f64;font-weight:700;text-decoration:underline}
+.a11y-reset{background:none;border:2px solid #0b7177;color:#0e3538;border-radius:999px;padding:8px 14px;font:inherit;font-size:.78rem;font-weight:700;cursor:pointer}
+.a11y-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(max-width:480px){.a11y-btn{left:14px;bottom:20px;width:50px;height:50px}.a11y-panel{left:10px;bottom:80px;width:calc(100vw - 20px)}}
+
+/* VLibras dentro da barra: o botão flutuante próprio dele fica escondido */
+#vlibras-access-wrapper{display:none!important}
+.a11y-libras-btn{grid-column:1/-1;flex-direction:row;align-items:center;gap:12px;min-height:64px;background:#0e3538;color:#fff;border-color:#0e3538}
+.a11y-libras-btn svg{width:28px;height:28px;flex-shrink:0}
+.a11y-libras-btn b{display:block;font-size:.88rem;font-weight:900}
+.a11y-libras-btn small{display:block;font-size:.72rem;font-weight:700;opacity:.85;margin-top:2px}
+.a11y-libras-btn:hover{background:#154245}
+
+/* ---------- tooltip da descrição de símbolos ---------- */
+.a11y-tip{position:fixed;z-index:10000;max-width:280px;background:#0e3538;color:#fff;font:700 .8rem/1.35 'M',system-ui,sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.3);pointer-events:none;display:none}
+.a11y-tip.on{display:block}
+html.a11y-desc [data-a11y-sym]{outline:1px dashed currentColor;outline-offset:2px;border-radius:3px}
+
+/* ---------- texto maior ---------- */
+html.a11y-fs1{font-size:112.5%!important}
+html.a11y-fs2{font-size:125%!important}
+html.a11y-fs3{font-size:150%!important}
+
+/* ---------- destacar links ---------- */
+html.a11y-links a:not(.a11y-btn){text-decoration:underline!important;text-underline-offset:3px!important;text-decoration-thickness:2px!important}
+html.a11y-links a:not(.a11y-btn):focus,html.a11y-links a:not(.a11y-btn):hover{outline:3px solid #4fd1c5!important;outline-offset:2px}
+
+/* ---------- espaçamento de texto (WCAG 1.4.12) ---------- */
+html.a11y-esp body *:not(svg):not(svg *){line-height:1.8!important;letter-spacing:.08em!important;word-spacing:.16em!important}
+html.a11y-esp p{margin-bottom:1.6em}
+
+/* ---------- pausar animações ---------- */
+html.a11y-stop *,html.a11y-stop *::before,html.a11y-stop *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+html.a11y-stop .rv,html.a11y-stop .rvx{opacity:1!important;transform:none!important}
+
+/* ---------- alto contraste ----------
+   Fundo preto, texto branco, links e botões em amarelo: o padrão de alto contraste usado no gov.br.
+   Vale para todo elemento, porque cada página tem CSS próprio. Imagens e vídeos ficam como estão. */
+html.a11y-hc,html.a11y-hc body{background:#000!important;color:#fff!important}
+html.a11y-hc body *:not(svg):not(svg *):not(img):not(video):not(picture):not(source):not(iframe):not(canvas):not(.a11y-keep):not(.a11y-keep *){background-color:#000!important;background-image:none!important;color:#fff!important;border-color:#fff!important;box-shadow:none!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important}
+html.a11y-hc body *::before,html.a11y-hc body *::after{background-image:none!important;box-shadow:none!important}
+html.a11y-hc a,html.a11y-hc a *,html.a11y-hc button:not(.a11y-opt):not(.a11y-close):not(.a11y-fs button),html.a11y-hc button:not(.a11y-opt) *{color:#ff0!important}
+html.a11y-hc a{text-decoration:underline!important}
+html.a11y-hc a:focus,html.a11y-hc button:focus,html.a11y-hc input:focus,html.a11y-hc select:focus,html.a11y-hc textarea:focus,html.a11y-hc [tabindex]:focus{outline:3px solid #ff0!important;outline-offset:2px!important}
+html.a11y-hc .btn,html.a11y-hc button,html.a11y-hc input,html.a11y-hc select,html.a11y-hc textarea,html.a11y-hc .wppf{border:2px solid #ff0!important}
+html.a11y-hc input::placeholder,html.a11y-hc textarea::placeholder{color:#ccc!important}
+html.a11y-hc svg{fill:currentColor}
+html.a11y-hc .a11y-opt svg,html.a11y-hc .a11y-btn svg{fill:none}
+html.a11y-hc svg [fill]:not([fill="none"]){fill:currentColor!important}
+html.a11y-hc svg [stroke]:not([stroke="none"]){stroke:currentColor!important}
+html.a11y-hc img,html.a11y-hc video{filter:none!important}
+html.a11y-hc .a11y-btn{background:#000!important;color:#ff0!important;border:3px solid #ff0!important}
+html.a11y-hc .a11y-panel{background:#000!important;border:2px solid #fff!important}
+/* Destaques do alto contraste: :not(#a11y-x) dá peso de id ao seletor para vencer a regra geral acima */
+html.a11y-hc body .a11y-opt[aria-pressed="true"]:not(#a11y-x),html.a11y-hc body .a11y-fs button[aria-pressed="true"]:not(#a11y-x){background-color:#ff0!important;color:#000!important}
+html.a11y-hc body .a11y-opt[aria-pressed="true"]:not(#a11y-x) *{background-color:#ff0!important;color:#000!important}
+html.a11y-hc body .a11y-tip:not(#a11y-x){background-color:#ff0!important;color:#000!important}
+html.a11y-hc body mark:not(#a11y-x),html.a11y-hc body mark:not(#a11y-x) *{background-color:#ff0!important;color:#000!important}

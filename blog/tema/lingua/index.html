@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<!-- LSE:A11Y v2 (tools/seo/acessibilidade.py) -->
+<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=2">
+<script src="/assets/js/a11y.js?v=2" defer></script>
+<!-- /LSE:A11Y -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GD3C5XV1L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2GD3C5XV1L');gtag('config','AW-16996694944');</script>
 <!-- Google Tag Manager -->
@@ -194,11 +199,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --bg:#f0fafa;--bg2:#e8f6f5;--bg3:#dff2f0;
   --p1:#0e3538;--p2:#154245;--p3:#2a6069;
   --teal:#4fd1c5;--tl:#81e6d9;--txl:#b2f5ea;
-  --teal-d:#2eb8c0;--teal-dd:#1a9ca4;
-  --green:#22c55e;
+  --teal-d:#2eb8c0;--teal-dd:#14767c;
+  --green:#15803d;
   --card:rgba(255,255,255,.72);--card-s:rgba(255,255,255,.85);
   --border:rgba(79,209,197,.18);--border2:rgba(10,34,37,.07);
-  --txt:#12393d;--txs:#3d6063;--txm:#7aacad;
+  --txt:#12393d;--txs:#3d6063;--txm:#477273;
   --gb:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);
   --gb2:linear-gradient(135deg,#1aa8b0,#81e6d9);
   --gc:linear-gradient(135deg,#0e3538,#2a6069);
@@ -233,7 +238,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .bw:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(34,197,94,.38)}
 @keyframes wppBeat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.02)}}
 .wppf{position:fixed;bottom:26px;right:26px;z-index:900;display:flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:var(--rpill);padding:12px 20px;font-size:.82rem;font-weight:700;animation:wppBeat 3s ease-in-out infinite;transition:var(--tr);box-shadow:0 4px 20px rgba(34,197,94,.4)}
-.wppf:hover{transform:translateY(-2px) scale(1.02);background:#16a34a}
+.wppf:hover{transform:translateY(-2px) scale(1.02);background:#166534}
 .wppf:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .wppf svg{width:16px;height:16px;fill:#fff;flex-shrink:0}
 @media(max-width:480px){.wppf span{display:none}.wppf{padding:13px;border-radius:50%;width:50px;height:50px;justify-content:center}}
@@ -359,7 +364,7 @@ main{padding-top:80px}
 .bl-card__body{padding:22px;display:flex;flex-direction:column;flex:1}
 .bl-card--lg{height:auto}
 .bl-card--lg .bl-card__body{padding:26px 28px}
-.bl-card__meta{display:flex;align-items:center;gap:8px;font-size:.72rem;color:var(--bk-s);opacity:.65;margin-bottom:10px}
+.bl-card__meta{display:flex;align-items:center;gap:8px;font-size:.72rem;color:var(--bk-s);margin-bottom:10px}
 .bl-card__dot{width:3px;height:3px;border-radius:50%;background:currentColor}
 .bl-card__title{font-size:1rem;font-weight:700;color:var(--bk);line-height:1.35;margin-bottom:10px;letter-spacing:-.015em}
 .bl-card--lg .bl-card__title{font-size:1.28rem;margin-bottom:12px}
@@ -545,7 +550,7 @@ main{padding-top:80px}
 .lse-news-p{margin:14px 0 0!important;font-size:16px!important;font-weight:300!important;line-height:1.6!important;color:rgba(255,255,255,.84)!important;max-width:560px}
 .lse-news-f{display:flex;gap:10px;margin:26px 0 0;max-width:540px}
 .lse-news-f input[type=email]{flex:1;min-width:0;height:54px;margin:0;padding:0 22px;border-radius:999px;border:2px solid transparent;background:#fff;color:#0e3538;font:700 15px/1 'LseM',system-ui,sans-serif;outline:none;box-shadow:none;transition:border-color .2s,box-shadow .2s}
-.lse-news-f input[type=email]::placeholder{color:#7aacad;font-weight:300;opacity:1}
+.lse-news-f input[type=email]::placeholder{color:#477273;font-weight:300;opacity:1}
 .lse-news-f input[type=email]:focus{border-color:#4fd1c5;box-shadow:0 0 0 4px rgba(79,209,197,.35)}
 .lse-news-f input[type=email][aria-invalid=true]{border-color:#fca5a5;box-shadow:0 0 0 4px rgba(252,165,165,.28)}
 .lse-news-b{flex:none;height:54px;margin:0;padding:0 28px;border:0;border-radius:999px;background:linear-gradient(130deg,#4fd1c5,#81e6d9);color:#0e3538;font:900 15px/1 'LseM',system-ui,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer;white-space:nowrap;box-shadow:0 6px 22px rgba(79,209,197,.35);transition:transform .2s,box-shadow .2s}
@@ -635,7 +640,7 @@ main{padding-top:80px}
 .lse-i{display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid rgba(10,34,37,.08);border-radius:16px;padding:14px 12px;text-decoration:none;color:#0e3538;transition:transform .25s,box-shadow .25s}
 .lse-i:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(10,34,37,.1)}
 .lse-i:first-child{background:linear-gradient(135deg,#0e3538,#2a6069);color:#fff;border-color:transparent}
-.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#1a9ca4;display:flex;align-items:center;justify-content:center}
+.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#14767c;display:flex;align-items:center;justify-content:center}
 .lse-i:first-child .lse-ii{color:#4fd1c5}
 .lse-ii svg{width:19px;height:19px}
 .lse-ii .lse-dat{font-family:'LseDat',monospace;font-size:22px;line-height:1}
@@ -713,10 +718,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
+<aside class="wppf-area" aria-label="Atendimento pelo WhatsApp">
 <a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+estava+no+blog+do+Libras.se+e+quero+saber+mais!" target="_blank" rel="noopener noreferrer" class="wppf" aria-label="Entrar em contato pelo WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
   <span>WhatsApp</span>
 </a>
+</aside>
 
 <div class="mob" id="mobm" role="dialog" aria-modal="true" aria-label="Menu de navegação">
   <button class="mob-x" id="mobx" aria-label="Fechar menu">&#x2715;</button>
@@ -731,7 +738,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav id="nav" aria-label="Navegação principal">
   <div class="w">
     <div class="navi">
-      <a href="/" class="nlogo" aria-label="LIBRAS.SE, Página inicial">
+      <a href="/" class="nlogo" aria-label="LIBRAS.SE Conteúdos, Página inicial">
         <span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>
         <span class="nsub" aria-hidden="true">Conteúdos</span>
       </a>
@@ -767,7 +774,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/surdocegueira-o-que-e-e-guia-interprete/" class="bl-card__link-cover" aria-label="Ler artigo: Surdocegueira: o que é, como a pessoa se comunica e o papel do guia-intérprete"></a>
-          <a href="/blog/surdocegueira-o-que-e-e-guia-interprete/" class="bl-card__thumb" aria-label="Surdocegueira: o que é, como a pessoa se comunica e o papel do guia-intérprete">
+          <a href="/blog/surdocegueira-o-que-e-e-guia-interprete/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/surdocegueira-o-que-e-e-guia-interprete-480.webp" srcset="/assets/img/blog/thumbs/surdocegueira-o-que-e-e-guia-interprete-480.webp 480w, /assets/img/blog/thumbs/surdocegueira-o-que-e-e-guia-interprete-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/surdocegueira-o-que-e-e-guia-interprete/surdocegueira-o-que-e-e-guia-interprete.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -793,7 +800,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/feliz-natal-em-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Feliz Natal em Libras: como sinalizar e mandar mensagens de fim de ano"></a>
-          <a href="/blog/feliz-natal-em-libras/" class="bl-card__thumb" aria-label="Feliz Natal em Libras: como sinalizar e mandar mensagens de fim de ano">
+          <a href="/blog/feliz-natal-em-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/feliz-natal-em-libras-480.webp" srcset="/assets/img/blog/thumbs/feliz-natal-em-libras-480.webp 480w, /assets/img/blog/thumbs/feliz-natal-em-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/feliz-natal-em-libras/feliz-natal-em-libras.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -819,7 +826,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Quem ajudou a construir os estudos sobre Libras? A homenagem a Lucinda Ferreira"></a>
-          <a href="/blog/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras/" class="bl-card__thumb" aria-label="Quem ajudou a construir os estudos sobre Libras? A homenagem a Lucinda Ferreira">
+          <a href="/blog/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras-480.webp" srcset="/assets/img/blog/thumbs/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras-480.webp 480w, /assets/img/blog/thumbs/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -845,7 +852,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras/" class="bl-card__link-cover" aria-label="Ler artigo: O Brasil tem outras línguas de sinais além da Libras"></a>
-          <a href="/blog/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras/" class="bl-card__thumb" aria-label="O Brasil tem outras línguas de sinais além da Libras">
+          <a href="/blog/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras-480.webp" srcset="/assets/img/blog/thumbs/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras-480.webp 480w, /assets/img/blog/thumbs/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -871,7 +878,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/casal-surdo-se-casa-em-cerimonia-toda-em-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Casal surdo se casa em cerimônia toda em Libras no Paraná"></a>
-          <a href="/blog/casal-surdo-se-casa-em-cerimonia-toda-em-libras/" class="bl-card__thumb" aria-label="Casal surdo se casa em cerimônia toda em Libras no Paraná">
+          <a href="/blog/casal-surdo-se-casa-em-cerimonia-toda-em-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/casal-surdo-se-casa-em-cerimonia-toda-em-libras-480.webp" srcset="/assets/img/blog/thumbs/casal-surdo-se-casa-em-cerimonia-toda-em-libras-480.webp 480w, /assets/img/blog/thumbs/casal-surdo-se-casa-em-cerimonia-toda-em-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/casal-surdo-se-casa-em-cerimonia-toda-em-libras/casal-surdo-se-casa-em-cerimonia-toda-em-libras.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -897,7 +904,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/o-que-e-libras/" class="bl-card__link-cover" aria-label="Ler artigo: O que é Libras? Entenda a Língua Brasileira de Sinais"></a>
-          <a href="/blog/o-que-e-libras/" class="bl-card__thumb" aria-label="O que é Libras? Entenda a Língua Brasileira de Sinais">
+          <a href="/blog/o-que-e-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/o-que-e-libras-480.webp" srcset="/assets/img/blog/thumbs/o-que-e-libras-480.webp 480w, /assets/img/blog/thumbs/o-que-e-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/o-que-e-libras/o-que-e-libras-og.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -923,7 +930,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2025"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/gestuante-entra-para-a-lingua-portuguesa/" class="bl-card__link-cover" aria-label="Ler artigo: Gestuante entra para a língua portuguesa: entenda o significado e o uso"></a>
-          <a href="/blog/gestuante-entra-para-a-lingua-portuguesa/" class="bl-card__thumb" aria-label="Gestuante entra para a língua portuguesa: entenda o significado e o uso">
+          <a href="/blog/gestuante-entra-para-a-lingua-portuguesa/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/gestuante-entra-para-a-lingua-portuguesa-480.webp" srcset="/assets/img/blog/thumbs/gestuante-entra-para-a-lingua-portuguesa-480.webp 480w, /assets/img/blog/thumbs/gestuante-entra-para-a-lingua-portuguesa-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/gestuante-entra-para-a-lingua-portuguesa/gestuante-entra-para-a-lingua-portuguesa-og.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -949,7 +956,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/dia-nacional-dos-surdos-conquistas-e-reflexoes/" class="bl-card__link-cover" aria-label="Ler artigo: Dia Nacional dos Surdos: conquistas e reflexões"></a>
-          <a href="/blog/dia-nacional-dos-surdos-conquistas-e-reflexoes/" class="bl-card__thumb" aria-label="Dia Nacional dos Surdos: conquistas e reflexões">
+          <a href="/blog/dia-nacional-dos-surdos-conquistas-e-reflexoes/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/dia-nacional-dos-surdos-conquistas-e-reflexoes-480.webp" srcset="/assets/img/blog/thumbs/dia-nacional-dos-surdos-conquistas-e-reflexoes-480.webp 480w, /assets/img/blog/thumbs/dia-nacional-dos-surdos-conquistas-e-reflexoes-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/dia-nacional-dos-surdos-conquistas-e-reflexoes/dia-nacional-dos-surdos-conquistas-e-reflexoes.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -975,7 +982,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/entrevista-libras-nao-e-portugues-com-as-maos/" class="bl-card__link-cover" aria-label="Ler artigo: Entrevista: &quot;Libras não é português com as mãos&quot;"></a>
-          <a href="/blog/entrevista-libras-nao-e-portugues-com-as-maos/" class="bl-card__thumb" aria-label="Entrevista: &quot;Libras não é português com as mãos&quot;">
+          <a href="/blog/entrevista-libras-nao-e-portugues-com-as-maos/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/entrevista-libras-nao-e-portugues-com-as-maos-480.webp" srcset="/assets/img/blog/thumbs/entrevista-libras-nao-e-portugues-com-as-maos-480.webp 480w, /assets/img/blog/thumbs/entrevista-libras-nao-e-portugues-com-as-maos-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/entrevista-libras-nao-e-portugues-com-as-maos/entrevista-libras-nao-e-portugues-com-as-maos.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -1001,7 +1008,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/o-papel-da-libras-na-inclusao-do-surdo/" class="bl-card__link-cover" aria-label="Ler artigo: O papel da Libras na inclusão do surdo"></a>
-          <a href="/blog/o-papel-da-libras-na-inclusao-do-surdo/" class="bl-card__thumb" aria-label="O papel da Libras na inclusão do surdo">
+          <a href="/blog/o-papel-da-libras-na-inclusao-do-surdo/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/o-papel-da-libras-na-inclusao-do-surdo-480.webp" srcset="/assets/img/blog/thumbs/o-papel-da-libras-na-inclusao-do-surdo-480.webp 480w, /assets/img/blog/thumbs/o-papel-da-libras-na-inclusao-do-surdo-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/o-papel-da-libras-na-inclusao-do-surdo/o-papel-da-libras-na-inclusao-do-surdo.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -1027,7 +1034,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/dia-internacional-das-linguas-de-sinais/" class="bl-card__link-cover" aria-label="Ler artigo: Dia Internacional das Línguas de Sinais"></a>
-          <a href="/blog/dia-internacional-das-linguas-de-sinais/" class="bl-card__thumb" aria-label="Dia Internacional das Línguas de Sinais">
+          <a href="/blog/dia-internacional-das-linguas-de-sinais/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/dia-internacional-das-linguas-de-sinais-480.webp" srcset="/assets/img/blog/thumbs/dia-internacional-das-linguas-de-sinais-480.webp 480w, /assets/img/blog/thumbs/dia-internacional-das-linguas-de-sinais-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/dia-internacional-das-linguas-de-sinais/dia-internacional-das-linguas-de-sinais.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -1053,7 +1060,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/como-sao-criados-sinais-de-pessoas-na-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Como são criados os sinais de pessoas na Libras?"></a>
-          <a href="/blog/como-sao-criados-sinais-de-pessoas-na-libras/" class="bl-card__thumb" aria-label="Como são criados os sinais de pessoas na Libras?">
+          <a href="/blog/como-sao-criados-sinais-de-pessoas-na-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/como-sao-criados-sinais-de-pessoas-na-libras-480.webp" srcset="/assets/img/blog/thumbs/como-sao-criados-sinais-de-pessoas-na-libras-480.webp 480w, /assets/img/blog/thumbs/como-sao-criados-sinais-de-pessoas-na-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/como-sao-criados-sinais-de-pessoas-na-libras/como-sao-criados-sinais-de-pessoas-na-libras.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -1079,7 +1086,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/voce-sabe-o-que-e-datilologia/" class="bl-card__link-cover" aria-label="Ler artigo: Datilologia: o alfabeto manual da Libras explicado"></a>
-          <a href="/blog/voce-sabe-o-que-e-datilologia/" class="bl-card__thumb" aria-label="Datilologia: o alfabeto manual da Libras explicado">
+          <a href="/blog/voce-sabe-o-que-e-datilologia/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/voce-sabe-o-que-e-datilologia-480.webp" srcset="/assets/img/blog/thumbs/voce-sabe-o-que-e-datilologia-480.webp 480w, /assets/img/blog/thumbs/voce-sabe-o-que-e-datilologia-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/voce-sabe-o-que-e-datilologia/voce-sabe-o-que-e-datilologia-og.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -1105,7 +1112,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/entenda-porque-e-errado-o-termo-surdo-mudo/" class="bl-card__link-cover" aria-label="Ler artigo: Entenda por que é errado o termo surdo-mudo"></a>
-          <a href="/blog/entenda-porque-e-errado-o-termo-surdo-mudo/" class="bl-card__thumb" aria-label="Entenda por que é errado o termo surdo-mudo">
+          <a href="/blog/entenda-porque-e-errado-o-termo-surdo-mudo/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/entenda-porque-e-errado-o-termo-surdo-mudo-480.webp" srcset="/assets/img/blog/thumbs/entenda-porque-e-errado-o-termo-surdo-mudo-480.webp 480w, /assets/img/blog/thumbs/entenda-porque-e-errado-o-termo-surdo-mudo-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/entenda-porque-e-errado-o-termo-surdo-mudo/entenda-porque-e-errado-o-termo-surdo-mudo.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -1131,7 +1138,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="lingua" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/libras-tem-sotaque-e-giria/" class="bl-card__link-cover" aria-label="Ler artigo: Libras tem sotaque e gíria? Entenda as variações regionais"></a>
-          <a href="/blog/libras-tem-sotaque-e-giria/" class="bl-card__thumb" aria-label="Libras tem sotaque e gíria? Entenda as variações regionais">
+          <a href="/blog/libras-tem-sotaque-e-giria/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/libras-tem-sotaque-e-giria-480.webp" srcset="/assets/img/blog/thumbs/libras-tem-sotaque-e-giria-480.webp 480w, /assets/img/blog/thumbs/libras-tem-sotaque-e-giria-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/libras-tem-sotaque-e-giria/libras-tem-sotaque-e-giria.jpg"></picture>
             <span class="bl-card__badge">Língua &amp; Cultura</span>
           </a>
@@ -1232,6 +1239,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><a href="https://libras.se/tecnologia/">Nossa Tecnologia</a></li>
           <li><a href="/sejatils/">Seja TILs no LIBRAS.SE</a></li>
           <li><a href="https://libras.se/politica/">Nossa Política</a></li>
+          <li><a href="/acessibilidade/">Acessibilidade</a></li>
           <li><a href="/blog/">Blog</a></li>
         </ul>
       </div>

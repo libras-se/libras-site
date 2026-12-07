@@ -473,7 +473,7 @@ def categorias():
           {esc(f["q"])}
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
         </button>
-        <div class="faq-a" role="region"><p>{f["a"]}</p></div>
+        <div class="faq-a"><p>{f["a"]}</p></div>
       </div>
 ''' for f in faqs)
         exemplos = ", ".join(s["palavra"].lower() for s in lista[:2])

@@ -309,7 +309,7 @@ CSS = """<!-- LSE:CSS (gerado por tools/seo/links.py) -->
 .lse-i{display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid rgba(10,34,37,.08);border-radius:16px;padding:14px 12px;text-decoration:none;color:#0e3538;transition:transform .25s,box-shadow .25s}
 .lse-i:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(10,34,37,.1)}
 .lse-i:first-child{background:linear-gradient(135deg,#0e3538,#2a6069);color:#fff;border-color:transparent}
-.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#1a9ca4;display:flex;align-items:center;justify-content:center}
+.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#14767c;display:flex;align-items:center;justify-content:center}
 .lse-i:first-child .lse-ii{color:#4fd1c5}
 .lse-ii svg{width:19px;height:19px}
 .lse-ii .lse-dat{font-family:'LseDat',monospace;font-size:22px;line-height:1}
@@ -725,6 +725,7 @@ def main():
     print(f"    banners no texto: {dict(banners)}; só o banner fixo (post curto): {so_fixo}; sem lugar para banner: {sem_banner}")
     print(f"    links de entrada por post (posts relacionados): mínimo {min(entrada.values())}, máximo {max(entrada.values())}")
     home.novidades.main()  # faixa de inscrição por e-mail nos posts novos (tools/seo/novidades.py)
+    home.novidades.a11y.main()  # barra de acessibilidade + VLibras em todas as páginas (tools/seo/acessibilidade.py)
 
 
 if __name__ == "__main__":

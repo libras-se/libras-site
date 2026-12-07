@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
+<!-- LSE:A11Y v2 (tools/seo/acessibilidade.py) -->
+<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=2">
+<script src="/assets/js/a11y.js?v=2" defer></script>
+<!-- /LSE:A11Y -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GD3C5XV1L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2GD3C5XV1L');gtag('config','AW-16996694944');</script>
 <!-- Google Tag Manager -->
@@ -284,11 +289,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --bg:#f0fafa;--bg2:#e8f6f5;--bg3:#dff2f0;
   --p1:#0e3538;--p2:#154245;--p3:#2a6069;
   --teal:#4fd1c5;--tl:#81e6d9;--txl:#b2f5ea;
-  --teal-d:#2eb8c0;--teal-dd:#1a9ca4;
-  --green:#22c55e;
+  --teal-d:#2eb8c0;--teal-dd:#14767c;
+  --green:#15803d;
   --card:rgba(255,255,255,.72);--card-s:rgba(255,255,255,.85);
   --border:rgba(79,209,197,.18);--border2:rgba(10,34,37,.07);
-  --txt:#12393d;--txs:#3d6063;--txm:#7aacad;
+  --txt:#12393d;--txs:#3d6063;--txm:#477273;
   --gb:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);
   --gb2:linear-gradient(135deg,#1aa8b0,#81e6d9);
   --gc:linear-gradient(135deg,#0e3538,#2a6069);
@@ -323,7 +328,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 .bw:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(34,197,94,.38)}
 @keyframes wppBeat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.02)}}
 .wppf{position:fixed;bottom:26px;right:26px;z-index:900;display:flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:var(--rpill);padding:12px 20px;font-size:.82rem;font-weight:700;animation:wppBeat 3s ease-in-out infinite;transition:var(--tr);box-shadow:0 4px 20px rgba(34,197,94,.4)}
-.wppf:hover{transform:translateY(-2px) scale(1.02);background:#16a34a}
+.wppf:hover{transform:translateY(-2px) scale(1.02);background:#166534}
 .wppf:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .wppf svg{width:16px;height:16px;fill:#fff;flex-shrink:0}
 @media(max-width:480px){.wppf span{display:none}.wppf{padding:13px;border-radius:50%;width:50px;height:50px;justify-content:center}}
@@ -449,7 +454,7 @@ main{padding-top:80px}
 .bl-card__body{padding:22px;display:flex;flex-direction:column;flex:1}
 .bl-card--lg{height:auto}
 .bl-card--lg .bl-card__body{padding:26px 28px}
-.bl-card__meta{display:flex;align-items:center;gap:8px;font-size:.72rem;color:var(--bk-s);opacity:.65;margin-bottom:10px}
+.bl-card__meta{display:flex;align-items:center;gap:8px;font-size:.72rem;color:var(--bk-s);margin-bottom:10px}
 .bl-card__dot{width:3px;height:3px;border-radius:50%;background:currentColor}
 .bl-card__title{font-size:1rem;font-weight:700;color:var(--bk);line-height:1.35;margin-bottom:10px;letter-spacing:-.015em}
 .bl-card--lg .bl-card__title{font-size:1.28rem;margin-bottom:12px}
@@ -635,7 +640,7 @@ main{padding-top:80px}
 .lse-news-p{margin:14px 0 0!important;font-size:16px!important;font-weight:300!important;line-height:1.6!important;color:rgba(255,255,255,.84)!important;max-width:560px}
 .lse-news-f{display:flex;gap:10px;margin:26px 0 0;max-width:540px}
 .lse-news-f input[type=email]{flex:1;min-width:0;height:54px;margin:0;padding:0 22px;border-radius:999px;border:2px solid transparent;background:#fff;color:#0e3538;font:700 15px/1 'LseM',system-ui,sans-serif;outline:none;box-shadow:none;transition:border-color .2s,box-shadow .2s}
-.lse-news-f input[type=email]::placeholder{color:#7aacad;font-weight:300;opacity:1}
+.lse-news-f input[type=email]::placeholder{color:#477273;font-weight:300;opacity:1}
 .lse-news-f input[type=email]:focus{border-color:#4fd1c5;box-shadow:0 0 0 4px rgba(79,209,197,.35)}
 .lse-news-f input[type=email][aria-invalid=true]{border-color:#fca5a5;box-shadow:0 0 0 4px rgba(252,165,165,.28)}
 .lse-news-b{flex:none;height:54px;margin:0;padding:0 28px;border:0;border-radius:999px;background:linear-gradient(130deg,#4fd1c5,#81e6d9);color:#0e3538;font:900 15px/1 'LseM',system-ui,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer;white-space:nowrap;box-shadow:0 6px 22px rgba(79,209,197,.35);transition:transform .2s,box-shadow .2s}
@@ -725,7 +730,7 @@ main{padding-top:80px}
 .lse-i{display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid rgba(10,34,37,.08);border-radius:16px;padding:14px 12px;text-decoration:none;color:#0e3538;transition:transform .25s,box-shadow .25s}
 .lse-i:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(10,34,37,.1)}
 .lse-i:first-child{background:linear-gradient(135deg,#0e3538,#2a6069);color:#fff;border-color:transparent}
-.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#1a9ca4;display:flex;align-items:center;justify-content:center}
+.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#14767c;display:flex;align-items:center;justify-content:center}
 .lse-i:first-child .lse-ii{color:#4fd1c5}
 .lse-ii svg{width:19px;height:19px}
 .lse-ii .lse-dat{font-family:'LseDat',monospace;font-size:22px;line-height:1}
@@ -803,10 +808,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
 <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
+<aside class="wppf-area" aria-label="Atendimento pelo WhatsApp">
 <a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+estava+no+blog+do+Libras.se+e+quero+saber+mais!" target="_blank" rel="noopener noreferrer" class="wppf" aria-label="Entrar em contato pelo WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
   <span>WhatsApp</span>
 </a>
+</aside>
 
 <div class="mob" id="mobm" role="dialog" aria-modal="true" aria-label="Menu de navegação">
   <button class="mob-x" id="mobx" aria-label="Fechar menu">&#x2715;</button>
@@ -821,7 +828,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav id="nav" aria-label="Navegação principal">
   <div class="w">
     <div class="navi">
-      <a href="/" class="nlogo" aria-label="LIBRAS.SE, Página inicial">
+      <a href="/" class="nlogo" aria-label="LIBRAS.SE Conteúdos, Página inicial">
         <span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>
         <span class="nsub" aria-hidden="true">Conteúdos</span>
       </a>
@@ -857,7 +864,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/black-friday-acessivel-para-clientes-surdos/" class="bl-card__link-cover" aria-label="Ler artigo: Black Friday acessível: 6 ajustes para não perder clientes surdos"></a>
-          <a href="/blog/black-friday-acessivel-para-clientes-surdos/" class="bl-card__thumb" aria-label="Black Friday acessível: 6 ajustes para não perder clientes surdos">
+          <a href="/blog/black-friday-acessivel-para-clientes-surdos/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/black-friday-acessivel-para-clientes-surdos-480.webp" srcset="/assets/img/blog/thumbs/black-friday-acessivel-para-clientes-surdos-480.webp 480w, /assets/img/blog/thumbs/black-friday-acessivel-para-clientes-surdos-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/black-friday-acessivel-para-clientes-surdos/black-friday-acessivel-para-clientes-surdos.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -883,7 +890,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/avatar-ia-ou-interprete-de-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Avatar, IA ou intérprete de Libras: o que a sua empresa deve usar em cada caso"></a>
-          <a href="/blog/avatar-ia-ou-interprete-de-libras/" class="bl-card__thumb" aria-label="Avatar, IA ou intérprete de Libras: o que a sua empresa deve usar em cada caso">
+          <a href="/blog/avatar-ia-ou-interprete-de-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/avatar-ia-ou-interprete-de-libras-480.webp" srcset="/assets/img/blog/thumbs/avatar-ia-ou-interprete-de-libras-480.webp 480w, /assets/img/blog/thumbs/avatar-ia-ou-interprete-de-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/avatar-ia-ou-interprete-de-libras/avatar-ia-ou-interprete-de-libras.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -909,7 +916,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/atendimento-em-libras-empresas-e-servicos/" class="bl-card__link-cover" aria-label="Ler artigo: Atendimento em Libras: empresas e serviços que já oferecem e como funciona"></a>
-          <a href="/blog/atendimento-em-libras-empresas-e-servicos/" class="bl-card__thumb" aria-label="Atendimento em Libras: empresas e serviços que já oferecem e como funciona">
+          <a href="/blog/atendimento-em-libras-empresas-e-servicos/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/atendimento-em-libras-empresas-e-servicos-480.webp" srcset="/assets/img/blog/thumbs/atendimento-em-libras-empresas-e-servicos-480.webp 480w, /assets/img/blog/thumbs/atendimento-em-libras-empresas-e-servicos-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/atendimento-em-libras-empresas-e-servicos/atendimento-em-libras-empresas-e-servicos.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -935,7 +942,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/como-atender-um-paciente-surdo/" class="bl-card__link-cover" aria-label="Ler artigo: Como atender um paciente surdo: Libras em hospitais, clínicas e consultórios"></a>
-          <a href="/blog/como-atender-um-paciente-surdo/" class="bl-card__thumb" aria-label="Como atender um paciente surdo: Libras em hospitais, clínicas e consultórios">
+          <a href="/blog/como-atender-um-paciente-surdo/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/como-atender-um-paciente-surdo-480.webp" srcset="/assets/img/blog/thumbs/como-atender-um-paciente-surdo-480.webp 480w, /assets/img/blog/thumbs/como-atender-um-paciente-surdo-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/como-atender-um-paciente-surdo/como-atender-um-paciente-surdo.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -961,7 +968,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/como-atender-um-cliente-surdo/" class="bl-card__link-cover" aria-label="Ler artigo: Como atender um cliente surdo: guia prático para lojas, SAC e recepção"></a>
-          <a href="/blog/como-atender-um-cliente-surdo/" class="bl-card__thumb" aria-label="Como atender um cliente surdo: guia prático para lojas, SAC e recepção">
+          <a href="/blog/como-atender-um-cliente-surdo/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/como-atender-um-cliente-surdo-480.webp" srcset="/assets/img/blog/thumbs/como-atender-um-cliente-surdo-480.webp 480w, /assets/img/blog/thumbs/como-atender-um-cliente-surdo-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/como-atender-um-cliente-surdo/como-atender-um-cliente-surdo.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -987,7 +994,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/treinamento-sobre-assedio-e-saude-mental-em-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Assédio e saúde mental: como levar os treinamentos da CIPA e da NR-1 a trabalhadores surdos"></a>
-          <a href="/blog/treinamento-sobre-assedio-e-saude-mental-em-libras/" class="bl-card__thumb" aria-label="Assédio e saúde mental: como levar os treinamentos da CIPA e da NR-1 a trabalhadores surdos">
+          <a href="/blog/treinamento-sobre-assedio-e-saude-mental-em-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/treinamento-sobre-assedio-e-saude-mental-em-libras-480.webp" srcset="/assets/img/blog/thumbs/treinamento-sobre-assedio-e-saude-mental-em-libras-480.webp 480w, /assets/img/blog/thumbs/treinamento-sobre-assedio-e-saude-mental-em-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/treinamento-sobre-assedio-e-saude-mental-em-libras/treinamento-sobre-assedio-e-saude-mental-em-libras.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1013,7 +1020,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/treinamento-de-seguranca-em-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Treinamento de segurança em Libras: como fazer NR, integração e plano de emergência com trabalhadores surdos"></a>
-          <a href="/blog/treinamento-de-seguranca-em-libras/" class="bl-card__thumb" aria-label="Treinamento de segurança em Libras: como fazer NR, integração e plano de emergência com trabalhadores surdos">
+          <a href="/blog/treinamento-de-seguranca-em-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/treinamento-de-seguranca-em-libras-480.webp" srcset="/assets/img/blog/thumbs/treinamento-de-seguranca-em-libras-480.webp 480w, /assets/img/blog/thumbs/treinamento-de-seguranca-em-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/treinamento-de-seguranca-em-libras/treinamento-de-seguranca-em-libras.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1039,7 +1046,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/acessibilidade-comunicacional-o-que-e-exemplos/" class="bl-card__link-cover" aria-label="Ler artigo: Acessibilidade comunicacional: o que é, exemplos e como aplicar na empresa"></a>
-          <a href="/blog/acessibilidade-comunicacional-o-que-e-exemplos/" class="bl-card__thumb" aria-label="Acessibilidade comunicacional: o que é, exemplos e como aplicar na empresa">
+          <a href="/blog/acessibilidade-comunicacional-o-que-e-exemplos/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/acessibilidade-comunicacional-o-que-e-exemplos-480.webp" srcset="/assets/img/blog/thumbs/acessibilidade-comunicacional-o-que-e-exemplos-480.webp 480w, /assets/img/blog/thumbs/acessibilidade-comunicacional-o-que-e-exemplos-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/acessibilidade-comunicacional-o-que-e-exemplos/acessibilidade-comunicacional-o-que-e-exemplos.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1065,7 +1072,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/funcionario-surdo-como-incluir-na-empresa/" class="bl-card__link-cover" aria-label="Ler artigo: Funcionário surdo: como incluir do recrutamento ao dia a dia na empresa"></a>
-          <a href="/blog/funcionario-surdo-como-incluir-na-empresa/" class="bl-card__thumb" aria-label="Funcionário surdo: como incluir do recrutamento ao dia a dia na empresa">
+          <a href="/blog/funcionario-surdo-como-incluir-na-empresa/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/funcionario-surdo-como-incluir-na-empresa-480.webp" srcset="/assets/img/blog/thumbs/funcionario-surdo-como-incluir-na-empresa-480.webp 480w, /assets/img/blog/thumbs/funcionario-surdo-como-incluir-na-empresa-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/funcionario-surdo-como-incluir-na-empresa/funcionario-surdo-como-incluir-na-empresa.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1091,7 +1098,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/lse-legenda-para-surdos-e-ensurdecidos/" class="bl-card__link-cover" aria-label="Ler artigo: LSE: o que é a legenda para surdos e ensurdecidos | LIBRAS.SE"></a>
-          <a href="/blog/lse-legenda-para-surdos-e-ensurdecidos/" class="bl-card__thumb" aria-label="LSE: o que é a legenda para surdos e ensurdecidos | LIBRAS.SE">
+          <a href="/blog/lse-legenda-para-surdos-e-ensurdecidos/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/lse-legenda-para-surdos-e-ensurdecidos-480.webp" srcset="/assets/img/blog/thumbs/lse-legenda-para-surdos-e-ensurdecidos-480.webp 480w, /assets/img/blog/thumbs/lse-legenda-para-surdos-e-ensurdecidos-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/lse-legenda-para-surdos-e-ensurdecidos/lse-legenda-para-surdos-e-ensurdecidos.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1117,7 +1124,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/oktoberfest-de-blumenau-tem-aplicativo-com-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Oktoberfest de Blumenau estreia aplicativo e totens com tradução em Libras"></a>
-          <a href="/blog/oktoberfest-de-blumenau-tem-aplicativo-com-libras/" class="bl-card__thumb" aria-label="Oktoberfest de Blumenau estreia aplicativo e totens com tradução em Libras">
+          <a href="/blog/oktoberfest-de-blumenau-tem-aplicativo-com-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/oktoberfest-de-blumenau-tem-aplicativo-com-libras-480.webp" srcset="/assets/img/blog/thumbs/oktoberfest-de-blumenau-tem-aplicativo-com-libras-480.webp 480w, /assets/img/blog/thumbs/oktoberfest-de-blumenau-tem-aplicativo-com-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/oktoberfest-de-blumenau-tem-aplicativo-com-libras/oktoberfest-de-blumenau-tem-aplicativo-com-libras.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1143,7 +1150,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/oculos-inteligentes-com-legenda-e-interprete-de-lingua-de-sinais/" class="bl-card__link-cover" aria-label="Ler artigo: Óculos inteligentes colocam legenda e intérprete de língua de sinais na frente dos olhos"></a>
-          <a href="/blog/oculos-inteligentes-com-legenda-e-interprete-de-lingua-de-sinais/" class="bl-card__thumb" aria-label="Óculos inteligentes colocam legenda e intérprete de língua de sinais na frente dos olhos">
+          <a href="/blog/oculos-inteligentes-com-legenda-e-interprete-de-lingua-de-sinais/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/oculos-inteligentes-com-legenda-e-interprete-de-lingua-de-sinais-480.webp" srcset="/assets/img/blog/thumbs/oculos-inteligentes-com-legenda-e-interprete-de-lingua-de-sinais-480.webp 480w, /assets/img/blog/thumbs/oculos-inteligentes-com-legenda-e-interprete-de-lingua-de-sinais-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/oculos-inteligentes-com-legenda-e-interprete-de-lingua-de-sinais/oculos-inteligentes-com-legenda-e-interprete-de-lingua-de-sinais.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1169,7 +1176,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/margem-da-janela-de-libras-no-video/" class="bl-card__link-cover" aria-label="Ler artigo: Margem da janela de Libras: o que se usa de verdade e que área deixar livre"></a>
-          <a href="/blog/margem-da-janela-de-libras-no-video/" class="bl-card__thumb" aria-label="Margem da janela de Libras: o que se usa de verdade e que área deixar livre">
+          <a href="/blog/margem-da-janela-de-libras-no-video/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/margem-da-janela-de-libras-no-video-480.webp" srcset="/assets/img/blog/thumbs/margem-da-janela-de-libras-no-video-480.webp 480w, /assets/img/blog/thumbs/margem-da-janela-de-libras-no-video-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/margem-da-janela-de-libras-no-video/margem-da-janela-de-libras-no-video-og.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1195,7 +1202,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/chatbots-nao-entendem-como-pessoas-surdas-escrevem/" class="bl-card__link-cover" aria-label="Ler artigo: Chatbots ainda não entendem como pessoas surdas escrevem, mostra estudo da UFLA"></a>
-          <a href="/blog/chatbots-nao-entendem-como-pessoas-surdas-escrevem/" class="bl-card__thumb" aria-label="Chatbots ainda não entendem como pessoas surdas escrevem, mostra estudo da UFLA">
+          <a href="/blog/chatbots-nao-entendem-como-pessoas-surdas-escrevem/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/chatbots-nao-entendem-como-pessoas-surdas-escrevem-480.webp" srcset="/assets/img/blog/thumbs/chatbots-nao-entendem-como-pessoas-surdas-escrevem-480.webp 480w, /assets/img/blog/thumbs/chatbots-nao-entendem-como-pessoas-surdas-escrevem-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/chatbots-nao-entendem-como-pessoas-surdas-escrevem/chatbots-nao-entendem-como-pessoas-surdas-escrevem.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1221,7 +1228,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/vaticano-tem-interpretacao-em-libras-das-audiencias-do-papa/" class="bl-card__link-cover" aria-label="Ler artigo: Vaticano passa a ter interpretação em Libras das audiências do Papa"></a>
-          <a href="/blog/vaticano-tem-interpretacao-em-libras-das-audiencias-do-papa/" class="bl-card__thumb" aria-label="Vaticano passa a ter interpretação em Libras das audiências do Papa">
+          <a href="/blog/vaticano-tem-interpretacao-em-libras-das-audiencias-do-papa/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/vaticano-tem-interpretacao-em-libras-das-audiencias-do-papa-480.webp" srcset="/assets/img/blog/thumbs/vaticano-tem-interpretacao-em-libras-das-audiencias-do-papa-480.webp 480w, /assets/img/blog/thumbs/vaticano-tem-interpretacao-em-libras-das-audiencias-do-papa-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/vaticano-tem-interpretacao-em-libras-das-audiencias-do-papa/vaticano-tem-interpretacao-em-libras-das-audiencias-do-papa.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1247,7 +1254,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2026"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/bastidores-da-libras-no-rock-in-rio-2026/" class="bl-card__link-cover" aria-label="Ler artigo: Bastidores da Libras no Rock in Rio 2026: chroma key, revezamento a cada 10 minutos e tradução do inglês em tempo real"></a>
-          <a href="/blog/bastidores-da-libras-no-rock-in-rio-2026/" class="bl-card__thumb" aria-label="Bastidores da Libras no Rock in Rio 2026: chroma key, revezamento a cada 10 minutos e tradução do inglês em tempo real">
+          <a href="/blog/bastidores-da-libras-no-rock-in-rio-2026/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/bastidores-da-libras-no-rock-in-rio-2026-480.webp" srcset="/assets/img/blog/thumbs/bastidores-da-libras-no-rock-in-rio-2026-480.webp 480w, /assets/img/blog/thumbs/bastidores-da-libras-no-rock-in-rio-2026-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/bastidores-da-libras-no-rock-in-rio-2026/bastidores-da-libras-no-rock-in-rio-2026.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1273,7 +1280,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2025"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/garantir-libras-sem-improviso/" class="bl-card__link-cover" aria-label="Ler artigo: Acessibilidade em eventos: como garantir interpretação em Libras sem improviso"></a>
-          <a href="/blog/garantir-libras-sem-improviso/" class="bl-card__thumb" aria-label="Acessibilidade em eventos: como garantir interpretação em Libras sem improviso">
+          <a href="/blog/garantir-libras-sem-improviso/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/garantir-libras-sem-improviso-480.webp" srcset="/assets/img/blog/thumbs/garantir-libras-sem-improviso-480.webp 480w, /assets/img/blog/thumbs/garantir-libras-sem-improviso-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/garantir-libras-sem-improviso/garantir-libras-sem-improviso-og.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1299,7 +1306,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2025"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado/" class="bl-card__link-cover" aria-label="Ler artigo: Libras ou legendas? Quando usar cada recurso de acessibilidade"></a>
-          <a href="/blog/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado/" class="bl-card__thumb" aria-label="Libras ou legendas? Quando usar cada recurso de acessibilidade">
+          <a href="/blog/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado-480.webp" srcset="/assets/img/blog/thumbs/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado-480.webp 480w, /assets/img/blog/thumbs/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado-og.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1325,7 +1332,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2025"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/acessibilidade-em-eventos-para-pessoas-surdas/" class="bl-card__link-cover" aria-label="Ler artigo: Acessibilidade em eventos: por que a inclusão de surdos é essencial"></a>
-          <a href="/blog/acessibilidade-em-eventos-para-pessoas-surdas/" class="bl-card__thumb" aria-label="Acessibilidade em eventos: por que a inclusão de surdos é essencial">
+          <a href="/blog/acessibilidade-em-eventos-para-pessoas-surdas/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/acessibilidade-em-eventos-para-pessoas-surdas-480.webp" srcset="/assets/img/blog/thumbs/acessibilidade-em-eventos-para-pessoas-surdas-480.webp 480w, /assets/img/blog/thumbs/acessibilidade-em-eventos-para-pessoas-surdas-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/acessibilidade-em-eventos-para-pessoas-surdas/acessibilidade-em-eventos-para-pessoas-surdas.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1351,7 +1358,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2025"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/lingua-de-sinais-e-autismo/" class="bl-card__link-cover" aria-label="Ler artigo: Língua de sinais e autismo: como a Libras tem ajudado crianças com TEA"></a>
-          <a href="/blog/lingua-de-sinais-e-autismo/" class="bl-card__thumb" aria-label="Língua de sinais e autismo: como a Libras tem ajudado crianças com TEA">
+          <a href="/blog/lingua-de-sinais-e-autismo/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/lingua-de-sinais-e-autismo-480.webp" srcset="/assets/img/blog/thumbs/lingua-de-sinais-e-autismo-480.webp 480w, /assets/img/blog/thumbs/lingua-de-sinais-e-autismo-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/lingua-de-sinais-e-autismo/lingua-de-sinais-e-autismo.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1377,7 +1384,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/crianca-surda-batizada-em-libras-em-caruaru/" class="bl-card__link-cover" aria-label="Ler artigo: Criança surda é batizada em Libras em Caruaru"></a>
-          <a href="/blog/crianca-surda-batizada-em-libras-em-caruaru/" class="bl-card__thumb" aria-label="Criança surda é batizada em Libras em Caruaru">
+          <a href="/blog/crianca-surda-batizada-em-libras-em-caruaru/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/crianca-surda-batizada-em-libras-em-caruaru-480.webp" srcset="/assets/img/blog/thumbs/crianca-surda-batizada-em-libras-em-caruaru-480.webp 480w, /assets/img/blog/thumbs/crianca-surda-batizada-em-libras-em-caruaru-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/crianca-surda-batizada-em-libras-em-caruaru/crianca-surda-batizada-em-libras-em-caruaru.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1403,7 +1410,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/passatempo-tera-biscoitos-com-libras/" class="bl-card__link-cover" aria-label="Ler artigo: Passatempo terá biscoitos com Libras"></a>
-          <a href="/blog/passatempo-tera-biscoitos-com-libras/" class="bl-card__thumb" aria-label="Passatempo terá biscoitos com Libras">
+          <a href="/blog/passatempo-tera-biscoitos-com-libras/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/passatempo-tera-biscoitos-com-libras-480.webp" srcset="/assets/img/blog/thumbs/passatempo-tera-biscoitos-com-libras-480.webp 480w, /assets/img/blog/thumbs/passatempo-tera-biscoitos-com-libras-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/passatempo-tera-biscoitos-com-libras/passatempo-tera-biscoitos-com-libras.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1429,7 +1436,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/libras-na-quebrada-como-a-lingua-de-sinais-chega-na-periferia/" class="bl-card__link-cover" aria-label="Ler artigo: Libras na quebrada: como a língua de sinais chega na periferia"></a>
-          <a href="/blog/libras-na-quebrada-como-a-lingua-de-sinais-chega-na-periferia/" class="bl-card__thumb" aria-label="Libras na quebrada: como a língua de sinais chega na periferia">
+          <a href="/blog/libras-na-quebrada-como-a-lingua-de-sinais-chega-na-periferia/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/libras-na-quebrada-como-a-lingua-de-sinais-chega-na-periferia-480.webp" srcset="/assets/img/blog/thumbs/libras-na-quebrada-como-a-lingua-de-sinais-chega-na-periferia-480.webp 480w, /assets/img/blog/thumbs/libras-na-quebrada-como-a-lingua-de-sinais-chega-na-periferia-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/libras-na-quebrada-como-a-lingua-de-sinais-chega-na-periferia/libras-na-quebrada-como-a-lingua-de-sinais-chega-na-periferia.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1455,7 +1462,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/deficiente-auditivo-adota-cao-abandonado-por-ser-surdo/" class="bl-card__link-cover" aria-label="Ler artigo: Deficiente auditivo adota cão abandonado por ser surdo"></a>
-          <a href="/blog/deficiente-auditivo-adota-cao-abandonado-por-ser-surdo/" class="bl-card__thumb" aria-label="Deficiente auditivo adota cão abandonado por ser surdo">
+          <a href="/blog/deficiente-auditivo-adota-cao-abandonado-por-ser-surdo/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/deficiente-auditivo-adota-cao-abandonado-por-ser-surdo-480.webp" srcset="/assets/img/blog/thumbs/deficiente-auditivo-adota-cao-abandonado-por-ser-surdo-480.webp 480w, /assets/img/blog/thumbs/deficiente-auditivo-adota-cao-abandonado-por-ser-surdo-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/deficiente-auditivo-adota-cao-abandonado-por-ser-surdo/deficiente-auditivo-adota-cao-abandonado-por-ser-surdo.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1481,7 +1488,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/inovacao-caminho-para-avancar-no-contexto-da-acessibilidade/" class="bl-card__link-cover" aria-label="Ler artigo: Inovação: o caminho para avançar em acessibilidade"></a>
-          <a href="/blog/inovacao-caminho-para-avancar-no-contexto-da-acessibilidade/" class="bl-card__thumb" aria-label="Inovação: o caminho para avançar em acessibilidade">
+          <a href="/blog/inovacao-caminho-para-avancar-no-contexto-da-acessibilidade/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/inovacao-caminho-para-avancar-no-contexto-da-acessibilidade-480.webp" srcset="/assets/img/blog/thumbs/inovacao-caminho-para-avancar-no-contexto-da-acessibilidade-480.webp 480w, /assets/img/blog/thumbs/inovacao-caminho-para-avancar-no-contexto-da-acessibilidade-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/inovacao-caminho-para-avancar-no-contexto-da-acessibilidade/inovacao-caminho-para-avancar-no-contexto-da-acessibilidade.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1507,7 +1514,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/surdos-voce-precisa-saber-se-comunicar-com-eles/" class="bl-card__link-cover" aria-label="Ler artigo: Surdos: você precisa saber se comunicar com eles"></a>
-          <a href="/blog/surdos-voce-precisa-saber-se-comunicar-com-eles/" class="bl-card__thumb" aria-label="Surdos: você precisa saber se comunicar com eles">
+          <a href="/blog/surdos-voce-precisa-saber-se-comunicar-com-eles/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/surdos-voce-precisa-saber-se-comunicar-com-eles-480.webp" srcset="/assets/img/blog/thumbs/surdos-voce-precisa-saber-se-comunicar-com-eles-480.webp 480w, /assets/img/blog/thumbs/surdos-voce-precisa-saber-se-comunicar-com-eles-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/surdos-voce-precisa-saber-se-comunicar-com-eles/surdos-voce-precisa-saber-se-comunicar-com-eles.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1533,7 +1540,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/o-papel-do-interprete-de-libras-na-sociedade/" class="bl-card__link-cover" aria-label="Ler artigo: O papel do intérprete de Libras na sociedade"></a>
-          <a href="/blog/o-papel-do-interprete-de-libras-na-sociedade/" class="bl-card__thumb" aria-label="O papel do intérprete de Libras na sociedade">
+          <a href="/blog/o-papel-do-interprete-de-libras-na-sociedade/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/o-papel-do-interprete-de-libras-na-sociedade-480.webp" srcset="/assets/img/blog/thumbs/o-papel-do-interprete-de-libras-na-sociedade-480.webp 480w, /assets/img/blog/thumbs/o-papel-do-interprete-de-libras-na-sociedade-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/o-papel-do-interprete-de-libras-na-sociedade/o-papel-do-interprete-de-libras-na-sociedade.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1559,7 +1566,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2022"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/o-que-e-capacitismo/" class="bl-card__link-cover" aria-label="Ler artigo: Você sabe o que é capacitismo?"></a>
-          <a href="/blog/o-que-e-capacitismo/" class="bl-card__thumb" aria-label="Você sabe o que é capacitismo?">
+          <a href="/blog/o-que-e-capacitismo/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/o-que-e-capacitismo-480.webp" srcset="/assets/img/blog/thumbs/o-que-e-capacitismo-480.webp 480w, /assets/img/blog/thumbs/o-que-e-capacitismo-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/o-que-e-capacitismo/o-que-e-capacitismo.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1585,7 +1592,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/por-que-incluir-janela-de-libras-em-videos/" class="bl-card__link-cover" aria-label="Ler artigo: Janela de Libras em vídeos: por que incluir e 4 erros a evitar"></a>
-          <a href="/blog/por-que-incluir-janela-de-libras-em-videos/" class="bl-card__thumb" aria-label="Janela de Libras em vídeos: por que incluir e 4 erros a evitar">
+          <a href="/blog/por-que-incluir-janela-de-libras-em-videos/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/por-que-incluir-janela-de-libras-em-videos-480.webp" srcset="/assets/img/blog/thumbs/por-que-incluir-janela-de-libras-em-videos-480.webp 480w, /assets/img/blog/thumbs/por-que-incluir-janela-de-libras-em-videos-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/por-que-incluir-janela-de-libras-em-videos/por-que-incluir-janela-de-libras-em-videos.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1611,7 +1618,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/responsavel-pelo-que-entendem/" class="bl-card__link-cover" aria-label="Ler artigo: Você é responsável pelo que entendem"></a>
-          <a href="/blog/responsavel-pelo-que-entendem/" class="bl-card__thumb" aria-label="Você é responsável pelo que entendem">
+          <a href="/blog/responsavel-pelo-que-entendem/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/responsavel-pelo-que-entendem-480.webp" srcset="/assets/img/blog/thumbs/responsavel-pelo-que-entendem-480.webp 480w, /assets/img/blog/thumbs/responsavel-pelo-que-entendem-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/responsavel-pelo-que-entendem/responsavel-pelo-que-entendem.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1637,7 +1644,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/4-marcas-que-investem-em-libras-nos-videos/" class="bl-card__link-cover" aria-label="Ler artigo: 4 marcas que investem em Libras nos vídeos"></a>
-          <a href="/blog/4-marcas-que-investem-em-libras-nos-videos/" class="bl-card__thumb" aria-label="4 marcas que investem em Libras nos vídeos">
+          <a href="/blog/4-marcas-que-investem-em-libras-nos-videos/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/4-marcas-que-investem-em-libras-nos-videos-480.webp" srcset="/assets/img/blog/thumbs/4-marcas-que-investem-em-libras-nos-videos-480.webp 480w, /assets/img/blog/thumbs/4-marcas-que-investem-em-libras-nos-videos-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/4-marcas-que-investem-em-libras-nos-videos/4-marcas-que-investem-em-libras-nos-videos.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1663,7 +1670,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/4-dicas-para-ser-mais-inclusivo-na-internet/" class="bl-card__link-cover" aria-label="Ler artigo: 4 dicas para ser mais inclusivo na internet"></a>
-          <a href="/blog/4-dicas-para-ser-mais-inclusivo-na-internet/" class="bl-card__thumb" aria-label="4 dicas para ser mais inclusivo na internet">
+          <a href="/blog/4-dicas-para-ser-mais-inclusivo-na-internet/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/4-dicas-para-ser-mais-inclusivo-na-internet-480.webp" srcset="/assets/img/blog/thumbs/4-dicas-para-ser-mais-inclusivo-na-internet-480.webp 480w, /assets/img/blog/thumbs/4-dicas-para-ser-mais-inclusivo-na-internet-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/4-dicas-para-ser-mais-inclusivo-na-internet/4-dicas-para-ser-mais-inclusivo-na-internet.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1689,7 +1696,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           data-tema="inclusao" data-ano="2021"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/manifesto-por-libras-em-videos/" class="bl-card__link-cover" aria-label="Ler artigo: Manifesto por Libras em vídeos"></a>
-          <a href="/blog/manifesto-por-libras-em-videos/" class="bl-card__thumb" aria-label="Manifesto por Libras em vídeos">
+          <a href="/blog/manifesto-por-libras-em-videos/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             <picture><img src="/assets/img/blog/thumbs/manifesto-por-libras-em-videos-480.webp" srcset="/assets/img/blog/thumbs/manifesto-por-libras-em-videos-480.webp 480w, /assets/img/blog/thumbs/manifesto-por-libras-em-videos-960.webp 960w" sizes="(max-width:560px) 92vw, (max-width:900px) 46vw, 344px" alt="" width="480" height="270" decoding="async" loading="lazy" itemprop="image" data-capa="/assets/img/blog/manifesto-por-libras-em-videos/manifesto-por-libras-em-videos.jpg"></picture>
             <span class="bl-card__badge">Acessibilidade</span>
           </a>
@@ -1790,6 +1797,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><a href="https://libras.se/tecnologia/">Nossa Tecnologia</a></li>
           <li><a href="/sejatils/">Seja TILs no LIBRAS.SE</a></li>
           <li><a href="https://libras.se/politica/">Nossa Política</a></li>
+          <li><a href="/acessibilidade/">Acessibilidade</a></li>
           <li><a href="/blog/">Blog</a></li>
         </ul>
       </div>

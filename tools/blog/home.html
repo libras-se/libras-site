@@ -51,7 +51,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 {{FONTS_CSS}}
 @font-face{font-family:'Libras2020';src:url('/assets/fonts/Libras2020-Regular.woff2') format('woff2');font-display:block}
 {{VARS_CSS}}
-:root{--pw:1240px;--line:rgba(10,34,37,.08);--ink:#0e3538;--muted:#5d8487;--paper:#ffffff}
+:root{--pw:1240px;--line:rgba(10,34,37,.08);--ink:#0e3538;--muted:#4e6f72;--paper:#ffffff}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'M',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -447,7 +447,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <span class="mast-date" id="hoje">Blog da LIBRAS.SE</span>
           <h1>Blog <em>LIBRAS.SE</em><small>Notícias, cultura surda e tudo para aprender Libras</small></h1>
         </div>
-        <form class="busca" role="search" action="#posts" onsubmit="return false">
+        <form class="busca" role="search" aria-label="Buscar no blog" action="#posts" onsubmit="return false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <label for="bl-search-input" class="sr">Buscar no blog</label>
           <input type="search" id="bl-search-input" placeholder="Buscar notícias, temas e termos…" autocomplete="off" spellcheck="false">
@@ -519,7 +519,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="learn-acts">
           <div class="sb">
-            <form class="busca" role="search" onsubmit="return false">
+            <form class="busca" role="search" aria-label="Procurar um sinal" onsubmit="return false">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-4 0v4"/><path d="M14 10V4a2 2 0 0 0-4 0v7"/><path d="M10 11V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-3a2 2 0 0 0-4 0"/></svg>
               <label for="sb-in" class="sr">Procurar um sinal</label>
               <input id="sb-in" type="search" placeholder="Procure um sinal: casa, obrigado…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sb-res" aria-autocomplete="list">
@@ -534,7 +534,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="learn-grid">
         <article class="lcard sdd rv">
           <span class="lk">Sinal do dia · <span id="sdd-data"></span></span>
-          <div class="sdd-v"><video id="sdd-v" role="img" muted loop playsinline preload="none" aria-label="Vídeo do sinal do dia"></video><span class="vtag">Que sinal é esse?</span></div>
+          <div class="sdd-v"><video id="sdd-v" muted loop playsinline preload="none" aria-label="Vídeo do sinal do dia"></video><span class="vtag">Que sinal é esse?</span></div>
           <div class="sdd-q" id="sdd-q" role="group" aria-label="Escolha a palavra"></div>
           <p class="sdd-fb" id="sdd-fb" aria-live="polite"></p>
           <div class="lbtns"><a href="/jogo/">Jogar o sinal do dia</a><a href="/jogos/quiz-de-libras/">Mais sinais no quiz</a></div>

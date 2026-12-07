@@ -4,6 +4,11 @@
 <meta charset="UTF-8"/>
 <meta http-equiv="X-UA-Compatible" content="IE=edge"/>
 <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<!-- LSE:A11Y v2 (tools/seo/acessibilidade.py) -->
+<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=2">
+<script src="/assets/js/a11y.js?v=2" defer></script>
+<!-- /LSE:A11Y -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GD3C5XV1L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2GD3C5XV1L');gtag('config','AW-16996694944');</script>
 <!-- Google Tag Manager -->
@@ -170,11 +175,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --bg:#f0fafa;--bg2:#e8f6f5;--bg3:#dff2f0;
   --p1:#0e3538;--p2:#154245;--p3:#2a6069;
   --teal:#4fd1c5;--tl:#81e6d9;--txl:#b2f5ea;
-  --teal-d:#2eb8c0;--teal-dd:#1a9ca4;
-  --green:#22c55e;
+  --teal-d:#2eb8c0;--teal-dd:#14767c;
+  --green:#15803d;
   --card:rgba(255,255,255,.72);--card-s:rgba(255,255,255,.85);
   --border:rgba(79,209,197,.18);--border2:rgba(10,34,37,.07);
-  --txt:#12393d;--txs:#3d6063;--txm:#7aacad;
+  --txt:#12393d;--txs:#3d6063;--txm:#477273;
   --gb:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);
   --gb2:linear-gradient(135deg,#1aa8b0,#81e6d9);
   --gc:linear-gradient(135deg,#0e3538,#2a6069);
@@ -207,7 +212,7 @@ button{font-family:inherit}
 .bw:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(34,197,94,.38)}
 @keyframes wppBeat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.02)}}
 .wppf{position:fixed;bottom:26px;right:26px;z-index:900;display:flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:var(--rpill);padding:12px 20px;font-size:.82rem;font-weight:700;animation:wppBeat 3s ease-in-out infinite;transition:var(--tr);box-shadow:0 4px 20px rgba(34,197,94,.4)}
-.wppf:hover{transform:translateY(-2px) scale(1.02);background:#16a34a}
+.wppf:hover{transform:translateY(-2px) scale(1.02);background:#166534}
 .wppf:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .wppf svg{width:16px;height:16px;fill:#fff;flex-shrink:0}
 @media(max-width:480px){.wppf span{display:none}.wppf{padding:13px;border-radius:50%;width:50px;height:50px;justify-content:center}}
@@ -506,7 +511,7 @@ section{position:relative}
 .pn-tabs button{font-family:inherit;font-size:.84rem;font-weight:700;color:var(--txs);padding:8px 16px;border-radius:99px;border:none;background:none;cursor:pointer;white-space:nowrap;transition:var(--tr)}
 .pn-tabs button[aria-selected="true"]{background:#159aa3;color:#fff}
 .pn-tabs button:focus-visible{outline:3px solid var(--teal);outline-offset:1px}
-.pn-top small{margin-left:auto;font-size:.8rem;color:#7a9a9c}
+.pn-top small{margin-left:auto;font-size:.8rem;color:#546f71}
 .pn-body{padding:22px 26px 26px;min-height:520px}
 .pv{display:none}
 .pv.on{display:block;animation:pvIn .5s cubic-bezier(.16,1,.3,1)}
@@ -518,7 +523,7 @@ section{position:relative}
 .esteira{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;margin-top:18px;position:relative}
 .et{border-radius:16px;border:1px solid rgba(10,34,37,.08);padding:14px 14px 16px;position:relative;background:#fff}
 .et::before{content:'';position:absolute;left:12px;right:12px;top:0;height:4px;border-radius:0 0 4px 4px;background:var(--c)}
-.et small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#7a9a9c}
+.et small{display:block;font-size:.66rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#546f71}
 .et b{display:block;font-size:1.6rem;font-weight:900;color:var(--p1);margin-top:6px;line-height:1}
 .et em{display:block;font-style:normal;font-size:.76rem;color:var(--txs);margin-top:2px}
 .et .mini{height:6px;border-radius:6px;background:#eef6f6;margin-top:12px;overflow:hidden}
@@ -527,7 +532,7 @@ section{position:relative}
 .et:not(:last-child)::after{content:'';position:absolute;right:-9px;top:50%;width:8px;height:8px;border-top:2px solid #b5d6d6;border-right:2px solid #b5d6d6;transform:translateY(-50%) rotate(45deg);z-index:1}
 .fc{margin-top:18px;border-radius:18px;border:1px solid rgba(10,34,37,.07);padding:16px 18px 8px}
 .fc h4,.wk h4,.gt-h h4{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--p3);display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
-.fc h4 small,.wk h4 small,.gt-h h4 small{letter-spacing:0;text-transform:none;font-weight:300;color:#7a9a9c;font-size:.8rem}
+.fc h4 small,.wk h4 small,.gt-h h4 small{letter-spacing:0;text-transform:none;font-weight:300;color:#546f71;font-size:.8rem}
 .fc svg{width:100%;height:auto;display:block;margin-top:6px}
 .fc .ln{stroke-dasharray:var(--len);stroke-dashoffset:var(--len)}
 .pv.on .fc .ln{animation:draw 1.6s .2s cubic-bezier(.16,1,.3,1) forwards}
@@ -538,7 +543,7 @@ section{position:relative}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch}
 .wk{border-radius:18px;border:1px solid rgba(10,34,37,.07);padding:16px 18px}
 .wk table{width:100%;min-width:640px;border-collapse:separate;border-spacing:4px;margin-top:10px}
-.wk th{font-size:.72rem;font-weight:700;color:#7a9a9c;text-align:center;padding:4px}
+.wk th{font-size:.72rem;font-weight:700;color:#546f71;text-align:center;padding:4px}
 .wk th:first-child{text-align:left}
 .wk td{text-align:center;font-size:.84rem;font-weight:700;color:var(--p1);border-radius:10px;padding:10px 6px;font-variant-numeric:tabular-nums}
 .wk td.nm{text-align:left;background:none;padding-left:0;white-space:nowrap}
@@ -552,12 +557,12 @@ section{position:relative}
 .pv.on .wk .bars .stk i{transform:scaleY(1)}
 .gt-h{border-radius:18px;border:1px solid rgba(10,34,37,.07);padding:16px 18px}
 .gantt{--gl:230px;--gr:110px;position:relative;min-width:760px;margin-top:12px}
-.g-ax{display:grid;grid-template-columns:var(--gl) 1fr var(--gr);font-size:.72rem;color:#7a9a9c;font-weight:700}
+.g-ax{display:grid;grid-template-columns:var(--gl) 1fr var(--gr);font-size:.72rem;color:#546f71;font-weight:700}
 .g-ax .ticks{position:relative;height:18px}
 .g-ax .ticks span{position:absolute;transform:translateX(-50%)}
 .g-row{display:grid;grid-template-columns:var(--gl) 1fr var(--gr);align-items:center;min-height:44px;border-top:1px solid rgba(10,34,37,.05)}
 .g-row .d{font-size:.84rem;font-weight:700;color:var(--p1);display:flex;align-items:center;line-height:1.2}
-.g-row .d small{display:block;font-size:.72rem;font-weight:300;color:#7a9a9c}
+.g-row .d small{display:block;font-size:.72rem;font-weight:300;color:#546f71}
 .g-row .tr{position:relative;height:44px}
 .g-row .bx{position:absolute;top:13px;height:18px;border-radius:9px;transform-origin:left;transform:scaleX(0);transition:transform 1s cubic-bezier(.16,1,.3,1)}
 .pv.on .g-row .bx{transform:scaleX(1)}
@@ -575,13 +580,13 @@ section{position:relative}
 .mc .im em.o{background:rgba(255,255,255,.92);color:#5f7f81}
 .mc .tx{padding:10px 12px 12px;display:flex;justify-content:space-between;align-items:center;gap:8px}
 .mc .tx b{font-size:.8rem;color:var(--p1);display:block;line-height:1.25}
-.mc .tx small{font-size:.7rem;color:#7a9a9c;display:block}
+.mc .tx small{font-size:.7rem;color:#546f71;display:block}
 .mc .tx .st{font-size:.68rem;font-weight:700;padding:4px 9px;border-radius:99px;white-space:nowrap}
 .mc.big{grid-column:span 2;grid-row:span 2}
 .mc.big .tx b{font-size:.92rem}
 .pn-foot{padding:0 26px 18px;font-size:.74rem;color:#9ab5b6;text-align:right}
 @media(max-width:900px){.kp{grid-template-columns:1fr 1fr}.esteira{grid-template-columns:1fr 1fr}.et:not(:last-child)::after{display:none}.mat{grid-template-columns:1fr 1fr}.pn-top small{margin-left:0}}
-.drag{display:none;font-size:.74rem;color:#7a9a9c;margin-top:6px}
+.drag{display:none;font-size:.74rem;color:#546f71;margin-top:6px}
 @media(max-width:700px){.gantt{--gl:150px;--gr:96px;min-width:640px}.g-row .d .av{display:none}.drag{display:block}}
 @media(max-width:520px){.pn-body{padding:16px 14px 18px}.pn-top{padding:16px 14px 0}.mc.big{grid-column:span 2;grid-row:auto}}
 
@@ -763,7 +768,7 @@ form.card .btn{width:100%;margin-top:20px;padding:15px}
 .lse-i{display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid rgba(10,34,37,.08);border-radius:16px;padding:14px 12px;text-decoration:none;color:#0e3538;transition:transform .25s,box-shadow .25s}
 .lse-i:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(10,34,37,.1)}
 .lse-i:first-child{background:linear-gradient(135deg,#0e3538,#2a6069);color:#fff;border-color:transparent}
-.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#1a9ca4;display:flex;align-items:center;justify-content:center}
+.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#14767c;display:flex;align-items:center;justify-content:center}
 .lse-i:first-child .lse-ii{color:#4fd1c5}
 .lse-ii svg{width:19px;height:19px}
 .lse-ii .lse-dat{font-family:'LseDat',monospace;font-size:22px;line-height:1}
@@ -833,15 +838,23 @@ mark.grifo.on{background-position:0 0}
 .body-list a{color:#12737a;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
 </style>
 <!-- /LSE:CSS -->
+<style id="lse-contraste">/* contraste WCAG AA (declaração em /acessibilidade/) */
+.pp-fl button span{opacity:1}
+.pp-fl button[aria-pressed="true"]{color:#2da395}
+.pn-tabs button[aria-selected="true"]{background:#10767d;color:#fff}
+.pn-foot{color:#5a7b7c}
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZ7MN3KX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
+<aside class="wppf-area" aria-label="Atendimento pelo WhatsApp">
 <a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+quero+conhecer+o+Libras.se+Est%C3%BAdio+para+a+minha+equipe!" target="_blank" rel="noopener noreferrer" class="wppf" aria-label="Entrar em contato pelo WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
   <span>WhatsApp</span>
 </a>
+</aside>
 
 <div class="mob" id="mobm" role="dialog" aria-modal="true" aria-label="Menu de navegação">
   <button class="mob-x" id="mobx" aria-label="Fechar menu">✕</button>
@@ -859,7 +872,7 @@ mark.grifo.on{background-position:0 0}
 <nav id="nav" aria-label="Navegação principal">
   <div class="w">
     <div class="navi">
-      <a href="/" class="nlogo" aria-label="Libras.se, Página inicial">
+      <a href="/" class="nlogo" aria-label="LIBRAS.SE, Página inicial">
         <span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>
       </a>
       <ul class="nlinks" role="list">
@@ -1154,7 +1167,7 @@ mark.grifo.on{background-position:0 0}
             <div><b style="color:#159aa3" data-count="48">48</b><span>Disciplinas</span></div>
             <div><b style="color:#0e3538" data-count="1152">1.152</b><span>Aulas no material</span></div>
             <div><b style="color:#16834f" data-count="684">684</b><span>Aprovadas</span></div>
-            <div><b style="color:#d9822b" data-count="142" data-suf=" h">142 h</b><span>De Libras entregues</span></div>
+            <div><b style="color:#b86a1f" data-count="142" data-suf=" h">142 h</b><span>De Libras entregues</span></div>
           </div>
           <div class="esteira">
             <div class="et" style="--c:#9aa8b5;--w:100%"><small>Material recebido</small><b>1.152</b><em>aulas originais</em><div class="mini"><s></s></div></div>
@@ -1451,6 +1464,7 @@ mark.grifo.on{background-position:0 0}
           <li><a href="https://libras.se/tecnologia/">Nossa Tecnologia</a></li>
           <li><a href="/sejatils/">Seja TILs no Libras.se</a></li>
           <li><a href="https://libras.se/politica/">Nossa Política</a></li>
+          <li><a href="/acessibilidade/">Acessibilidade</a></li>
           <li><a href="https://libras.se/blog/">Blog</a></li>
         </ul>
       </div>

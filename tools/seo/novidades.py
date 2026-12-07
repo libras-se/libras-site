@@ -19,11 +19,16 @@ Uso:  python3 tools/seo/novidades.py            # aplica em todas as páginas de
       python3 tools/seo/novidades.py --remover  # tira o bloco de todas elas
 """
 import html
+import importlib.util
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+
+_a11y = importlib.util.spec_from_file_location("acessibilidade", Path(__file__).with_name("acessibilidade.py"))
+a11y = importlib.util.module_from_spec(_a11y)
+_a11y.loader.exec_module(a11y)  # barra de acessibilidade + VLibras (LSE:A11Y)
 
 # Pastas que recebem o bloco (todas as index.html dentro delas, menos redirecionamentos e páginas sem rodapé).
 PASTAS = ("blog", "autor", "autora", "sinal", "glossario",
@@ -72,7 +77,7 @@ CSS = """<style id="lse-news-css">
 .lse-news-p{margin:14px 0 0!important;font-size:16px!important;font-weight:300!important;line-height:1.6!important;color:rgba(255,255,255,.84)!important;max-width:560px}
 .lse-news-f{display:flex;gap:10px;margin:26px 0 0;max-width:540px}
 .lse-news-f input[type=email]{flex:1;min-width:0;height:54px;margin:0;padding:0 22px;border-radius:999px;border:2px solid transparent;background:#fff;color:#0e3538;font:700 15px/1 'LseM',system-ui,sans-serif;outline:none;box-shadow:none;transition:border-color .2s,box-shadow .2s}
-.lse-news-f input[type=email]::placeholder{color:#7aacad;font-weight:300;opacity:1}
+.lse-news-f input[type=email]::placeholder{color:#477273;font-weight:300;opacity:1}
 .lse-news-f input[type=email]:focus{border-color:#4fd1c5;box-shadow:0 0 0 4px rgba(79,209,197,.35)}
 .lse-news-f input[type=email][aria-invalid=true]{border-color:#fca5a5;box-shadow:0 0 0 4px rgba(252,165,165,.28)}
 .lse-news-b{flex:none;height:54px;margin:0;padding:0 28px;border:0;border-radius:999px;background:linear-gradient(130deg,#4fd1c5,#81e6d9);color:#0e3538;font:900 15px/1 'LseM',system-ui,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer;white-space:nowrap;box-shadow:0 6px 22px rgba(79,209,197,.35);transition:transform .2s,box-shadow .2s}
@@ -178,6 +183,12 @@ def recebe(t):
 
 
 def aplica(t):
+    """Devolve o HTML com o bloco Novidades e, em seguida, o de acessibilidade (tools/seo/acessibilidade.py),
+    que vale para todas as páginas: assim os geradores, que já chamam aplica(), levam os dois."""
+    return a11y.aplica(_aplica_news(t))
+
+
+def _aplica_news(t):
     """Devolve o HTML com o bloco (CSS no <head>, faixa antes dos blocos finais ou do rodapé)."""
     t = remove(t)
     if not recebe(t):

@@ -64,7 +64,7 @@ button{font:inherit;color:inherit}
 strong,b{font-weight:700}
 .skip-link{position:absolute;top:-100%;left:16px;background:var(--p1);color:#fff;padding:8px 16px;border-radius:0 0 var(--rmd) var(--rmd);font-size:.82rem;font-weight:700;z-index:9999;transition:top .2s}
 .skip-link:focus{top:0}
-.w{width:100%;max-width:720px;margin:0 auto;padding:0 18px}
+.w{width:100%;max-width:720px;margin:0 auto;padding-inline:18px}
 
 /* topo */
 .top{position:sticky;top:0;z-index:50;background:rgba(240,250,250,.82);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border-bottom:1px solid var(--border2)}
@@ -73,7 +73,10 @@ strong,b{font-weight:700}
 .top small{font-size:.72rem;color:var(--txm);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
 
 /* blocos */
-.sec{padding:22px 0}
+.sec{padding-block:16px}
+.sec+.sec{border-top:0}
+.card details{margin-top:10px}
+.card .btns{margin-top:18px}
 .card{background:var(--card-s);border:1px solid var(--border);border-radius:var(--rlg);box-shadow:var(--sh);padding:20px}
 .eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dd)}
 h1{font-size:clamp(1.55rem,6.4vw,2.3rem);font-weight:900;line-height:1.15;letter-spacing:-.02em;color:var(--p1);margin:10px 0 10px}
@@ -116,6 +119,50 @@ input[type=range]{width:100%;accent-color:var(--teal-dd)}
 .prog{width:100%;border-collapse:collapse;margin-top:8px;font-size:.84rem}
 .prog td{padding:6px 0;border-bottom:1px solid var(--border2);color:var(--txs)}
 .prog td:last-child{text-align:right;font-weight:700;color:var(--p1)}
+
+/* recursos com checkbox */
+.oferta{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:var(--rlg);background:linear-gradient(135deg,rgba(34,197,94,.12),rgba(79,209,197,.16));border:1px solid rgba(34,197,94,.28);margin:4px 0 16px}
+.oferta .pct{flex:0 0 auto;width:74px;height:74px;border-radius:50%;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;box-shadow:0 6px 20px rgba(34,197,94,.35);transform:rotate(-6deg)}
+.oferta .pct b{font-size:1.65rem;font-weight:900;letter-spacing:-.03em}
+.oferta .pct small{font-size:.62rem;font-weight:700;letter-spacing:.08em}
+.oferta p{font-size:.9rem;color:var(--p1);line-height:1.35}
+.oferta p b{display:block;font-size:1.02rem}
+.servicos{display:grid;gap:10px;margin:8px 0 6px}
+.servico{display:grid;grid-template-columns:48px 1fr auto;gap:12px;align-items:start;background:#fff;border:2px solid var(--border2);border-radius:var(--rmd);padding:14px;cursor:pointer;transition:var(--tr);position:relative}
+.servico:has(input:checked){border-color:var(--teal-dd);box-shadow:var(--shg)}
+.servico:has(input:focus-visible){outline:3px solid var(--teal);outline-offset:2px}
+.servico input{position:absolute;opacity:0;width:1px;height:1px}
+.ico{width:48px;height:48px;border-radius:14px;background:var(--gb2);display:flex;align-items:center;justify-content:center;color:#fff}
+.ico svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.servico:not(:has(input:checked)) .ico{background:var(--bg3);color:var(--p3)}
+.servico h3{font-size:1rem;margin-bottom:2px}
+.servico .desc{font-size:.84rem;color:var(--txs);line-height:1.45}
+.servico ul{list-style:none;margin-top:6px;display:grid;gap:2px}
+.servico li{font-size:.8rem;color:var(--txs);padding-left:16px;position:relative}
+.servico li::before{content:'';position:absolute;left:2px;top:.55em;width:7px;height:7px;border-radius:50%;background:var(--gb2)}
+.marca{width:26px;height:26px;border-radius:8px;border:2px solid var(--border);display:flex;align-items:center;justify-content:center;background:#fff;transition:var(--tr)}
+.marca svg{width:16px;height:16px;fill:none;stroke:#fff;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;opacity:0}
+.servico:has(input:checked) .marca{background:var(--teal-dd);border-color:var(--teal-dd)}
+.servico:has(input:checked) .marca svg{opacity:1}
+.servico .pm{display:block;margin-top:8px;font-size:.78rem;font-weight:700;color:var(--teal-dd)}
+.servico.fixo{cursor:default;border-style:dashed}
+.servico.fixo .marca{background:var(--bg3);border-color:var(--bg3)}
+.incluso{font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--teal-dd);white-space:nowrap}
+.escolha{font-size:.82rem;font-weight:700;color:var(--p3);margin-top:4px}
+.prazo{position:relative}
+.selo-express{position:absolute;top:-12px;right:-6px;transform:rotate(9deg);display:inline-flex;align-items:center;gap:3px;padding:3px 9px;border:2px solid #ea580c;border-radius:6px;background:#fff7ed;color:#c2410c;font-size:.66rem;font-weight:900;letter-spacing:.12em;box-shadow:0 0 0 2px #fff7ed,0 0 0 3px rgba(234,88,12,.35)}
+.selo-express svg{width:11px;height:11px;fill:#ea580c}
+.economia{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 12px;border-radius:var(--rpill);background:var(--green);color:#fff;font-size:.86rem;font-weight:700}
+.total .itens{font-size:.8rem;opacity:.85;margin-bottom:6px}
+.total .express-tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:4px;background:#fff7ed;color:#c2410c;font-size:.62rem;font-weight:900;letter-spacing:.1em;vertical-align:middle}
+.vazio{padding:12px;border-radius:var(--rmd);background:var(--bg3);color:var(--p3);font-size:.86rem;font-weight:700;text-align:center;margin-top:12px}
+
+/* convite do Luis */
+.convite{display:flex;align-items:center;gap:14px;text-align:left;margin-bottom:6px}
+.convite img{flex:0 0 72px;width:72px;height:72px;border-radius:50%;box-shadow:var(--sh)}
+.convite p{font-size:.92rem;color:var(--txs);line-height:1.45}
+.convite b{color:var(--p1)}
+.btn .avatar{width:26px;height:26px;border-radius:50%;margin:-4px 2px -4px -6px;border:2px solid rgba(255,255,255,.85)}
 
 /* botões */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:var(--rpill);font-family:'M',sans-serif;font-size:.95rem;font-weight:700;cursor:pointer;border:none;outline:none;transition:var(--tr);text-align:center;position:relative;overflow:hidden;width:100%}
@@ -163,7 +210,8 @@ details>div{padding:0 0 14px;font-size:.9rem;color:var(--txs)}
 footer{padding:28px 0 10px;text-align:center;font-size:.75rem;color:var(--txm)}
 footer a{text-decoration:underline}
 @media(min-width:720px){
-  .w{padding:0 24px}
+  .w{padding-inline:24px}
+  .sec{padding-block:20px}
   .btns{grid-template-columns:1fr 1fr}
   .recursos{grid-template-columns:1fr 1fr}
   .barra .w{max-width:520px;margin:0 auto}
@@ -224,8 +272,43 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <!-- 3. Quanto custa -->
     <section class="sec w" aria-labelledby="t-preco">
       <div class="card calc">
-        <h2 id="t-preco">Quanto fica o Pacote Edital</h2>
-        <p>Libras, audiodescrição e legenda para surdos, com todos os formatos e o kit para a prestação de contas.</p>
+        <h2 id="t-preco">Monte a acessibilidade do projeto</h2>
+        <div class="oferta">
+          <span class="pct"><b>10%</b><small>OFF</small></span>
+          <p><b>10% de desconto no primeiro trabalho juntos</b>E desconto progressivo nas próximas obras: quanto mais minutos no ano, menor o preço.</p>
+        </div>
+
+        <p class="escolha" id="escolha-texto">Marque os recursos. Com os três, é o Pacote Edital completo.</p>
+        <div class="servicos" role="group" aria-labelledby="escolha-texto">
+          <label class="servico">
+            <input type="checkbox" name="recurso" value="libras" checked>
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 13V5.8a1.4 1.4 0 0 1 2.8 0V11"/><path d="M11.3 10.6V4.4a1.4 1.4 0 0 1 2.8 0v6.2"/><path d="M14.1 10.8V6.2a1.4 1.4 0 0 1 2.8 0V14a6 6 0 0 1-6 6h-.6a5.6 5.6 0 0 1-4.5-2.3L3.4 14a1.5 1.5 0 0 1 2.3-1.9L8.5 15"/><path d="M19.5 4.5c.9.8 1.4 1.9 1.4 3.1M2.6 7.6c0-1.2.5-2.3 1.4-3.1"/></svg></span>
+            <span><h3>Libras</h3><span class="desc">Intérprete de Libras de verdade, escolhido pelo perfil da obra (ou o intérprete do próprio projeto), com checagem humana antes da entrega.</span><ul><li>Janela gravada na tela (versão aberta)</li><li>Alpha, com fundo transparente, para o editor</li><li>Tela inteira em arquivo separado, para o canal que liga e desliga</li><li>Fundo verde, se precisarem</li></ul><span class="pm" data-pm="libras"></span></span>
+            <span class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </label>
+          <label class="servico">
+            <input type="checkbox" name="recurso" value="audiodescricao" checked>
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17l3-9.5h1L9.5 17M3.6 13.8h4.8"/><path d="M11.2 7.5V17h1.9a4.75 4.75 0 0 0 0-9.5z"/><path d="M19.2 9.3a4.2 4.2 0 0 1 0 5.4"/><path d="M21.4 7.2a7.3 7.3 0 0 1 0 9.6"/></svg></span>
+            <span><h3>Audiodescrição (AD)</h3><span class="desc">Narração que descreve o que aparece na tela para pessoas cegas e com baixa visão, nos intervalos das falas.</span><ul><li>Faixa de audiodescrição pronta para mixar (WAV)</li><li>Roteiro da audiodescrição</li><li>Audiodescritor e consultor com deficiência visual</li></ul><span class="pm" data-pm="audiodescricao"></span></span>
+            <span class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </label>
+          <label class="servico">
+            <input type="checkbox" name="recurso" value="lse" checked>
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="M6 12.5h4M12.5 12.5H18M6 16h7.5M15.5 16H18"/></svg></span>
+            <span><h3>Legenda para surdos (LSE)</h3><span class="desc">Legenda que traz as falas e também os sons, músicas e quem está falando, para surdos e ensurdecidos.</span><ul><li>Arquivo de legenda (.srt e .vtt)</li><li>Legenda gravada na imagem, se quiserem</li></ul><span class="pm" data-pm="lse"></span></span>
+            <span class="marca"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>
+          </label>
+          <div class="servico fixo">
+            <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4"/><path d="M9.2 14.2l2 2 3.8-4.2"/></svg></span>
+            <span><h3>Kit da prestação de contas</h3><span class="desc">Tudo que o relatório do edital pede, já organizado.</span><ul><li>Nota com a descrição que bate com a rubrica</li><li>Declaração técnica do que foi entregue</li><li>Ficha dos profissionais e links para o relatório</li></ul></span>
+            <span class="incluso">Incluso</span>
+          </div>
+        </div>
+        <details data-secao="intérprete">
+          <summary>Podemos usar o intérprete do projeto?</summary>
+          <div>Sim. O intérprete pode ser da nossa rede (escolhemos pelo perfil da obra ou vocês escolhem) ou o que já faz parte do projeto. Ele grava pelo nosso estúdio e nós cuidamos dos formatos, da audiodescrição, da legenda e do kit.</div>
+        </details>
+
         <div class="linha">
           <label for="minutos">Minutagem da obra</label>
           <div class="stepper">
@@ -237,59 +320,34 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <input type="range" id="minutos-faixa" min="1" max="180" value="15" aria-label="Minutagem da obra">
         <p class="nota" id="min-ajuda">Estimamos pela descrição pública do projeto. Ajuste para a duração real.</p>
 
-        <div class="prazos" role="group" aria-label="Prazo de entrega">
+        <div class="prazos" role="group" aria-label="Prazo de entrega" style="margin-top:18px">
           <button type="button" class="prazo" data-prazo="20" aria-pressed="true"><b>20 dias</b><span id="pm-20">R$ 70 por minuto</span></button>
-          <button type="button" class="prazo" data-prazo="7" aria-pressed="false"><b>7 dias</b><span id="pm-7">R$ 100 por minuto</span></button>
+          <button type="button" class="prazo" data-prazo="7" aria-pressed="false"><span class="selo-express"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2L4 14h7l-1.5 8L19 10h-7z"/></svg>EXPRESS</span><b>7 dias</b><span id="pm-7">R$ 100 por minuto</span></button>
         </div>
 
-        <div class="total" aria-live="polite">
+        <div class="total" id="total" aria-live="polite">
+          <div class="itens" id="total-itens"></div>
           <div class="de" id="total-cheio">R$ 0</div>
           <div class="por" id="total-final">R$ 0</div>
           <div class="obs" id="total-obs">com 10% no primeiro trabalho juntos</div>
+          <span class="economia" id="total-economia"></span>
         </div>
+        <div class="vazio" id="total-vazio" hidden>Marque pelo menos um recurso para ver o valor.</div>
 
         <details id="det-progressivo">
-          <summary>Nas próximas obras, desconto progressivo</summary>
+          <summary>Desconto progressivo nas próximas obras</summary>
           <div>
             <p>Somamos os minutos que vocês contratarem em 12 meses. O desconto do primeiro trabalho não soma com este: vale o maior.</p>
             <table class="prog" id="tabela-progressivo"></table>
           </div>
         </details>
-        <p class="nota">Recurso avulso (só Libras, só audiodescrição ou só legenda) sai na proporção do pacote. Valor final confirmado depois de ver a obra.</p>
+        <p class="nota">Recurso avulso sai na proporção do pacote. Valor final confirmado depois de ver a obra.</p>
 
         <div class="btns">
           <a class="btn bp" id="btn-pacote" data-evento="clique_pacote" href="#">Quero o pacote</a>
-          <a class="btn bo" id="btn-agendar-2" data-evento="clique_agendar" href="/agendar/">Conversar 15 minutos antes</a>
+          <a class="btn bo" id="btn-agendar-2" data-evento="clique_agendar" data-agendar href="/agendar/">Alinhar juntos em 15 minutos</a>
         </div>
       </div>
-    </section>
-
-    <!-- 4. O que vem -->
-    <section class="sec w" aria-labelledby="t-formatos">
-      <h2 id="t-formatos">Vocês recebem do jeito que o edital pede</h2>
-      <p style="margin-bottom:12px">Na plataforma, vocês escolhem os formatos no envio do filme. Todos entram no mesmo preço.</p>
-      <div class="recursos">
-        <div class="recurso"><h3>Libras</h3><ul>
-          <li>Gravada na tela (versão aberta)</li>
-          <li>Alpha, com fundo transparente, para o editor</li>
-          <li>Tela inteira, em arquivo separado, para o canal que liga e desliga</li>
-          <li>Fundo verde, se precisarem</li></ul></div>
-        <div class="recurso"><h3>Audiodescrição</h3><ul>
-          <li>Faixa de audiodescrição (WAV)</li>
-          <li>Roteiro da audiodescrição</li>
-          <li>Audiodescritor e consultor com deficiência visual</li></ul></div>
-        <div class="recurso"><h3>Legenda para surdos (LSE)</h3><ul>
-          <li>Arquivo de legenda (.srt e .vtt)</li>
-          <li>Legenda gravada na imagem, se quiserem</li></ul></div>
-        <div class="recurso"><h3>Kit da prestação de contas</h3><ul>
-          <li>Nota com a descrição que bate com a rubrica</li>
-          <li>Declaração técnica do que foi entregue</li>
-          <li>Ficha dos profissionais e links para o relatório</li></ul></div>
-      </div>
-      <details data-secao="intérprete">
-        <summary>Podemos usar o intérprete do projeto?</summary>
-        <div>Sim. O intérprete pode ser da nossa rede (escolhemos pelo perfil da obra ou vocês escolhem) ou o que já faz parte do projeto. Ele grava pelo nosso estúdio e nós cuidamos dos formatos, da audiodescrição, da legenda e do kit.</div>
-      </details>
     </section>
 
     <!-- 5. Como funciona -->
@@ -339,15 +397,17 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- 8. Fechamento -->
     <section class="sec w" id="fim" aria-labelledby="t-fim">
-      <div class="card" style="text-align:center">
-        <h2 id="t-fim">Vamos conversar 15 minutos?</h2>
-        <p>Mostramos um exemplo, ajustamos minutagem, prazo e formatos, e vocês saem com o orçamento para anexar.</p>
-        <div class="btns">
-          <a class="btn bp" id="btn-agendar" data-evento="clique_agendar" href="/agendar/">Escolher um horário</a>
-          <a class="btn bw" id="btn-wa" data-evento="clique_whatsapp" data-wa href="https://wa.me/5548996367511">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
-            Falar no WhatsApp</a>
+      <div class="card">
+        <h2 id="t-fim">Vamos alinhar juntos em 15 minutos?</h2>
+        <div class="convite">
+          <img src="/assets/img/equipe/luis-debiasi.webp" alt="Luis Debiasi" width="72" height="72" loading="lazy">
+          <p><b>Sou o Luis Debiasi, da LIBRAS.SE.</b> Em 15 minutos a gente alinha recursos, minutagem e prazo do projeto, e vocês saem com o orçamento pronto para anexar.</p>
         </div>
+        <div class="btns">
+          <a class="btn bp" id="btn-agendar" data-evento="clique_agendar" data-agendar href="/agendar/">Escolher um horário</a>
+          <a class="btn bw" id="btn-wa" data-evento="clique_whatsapp" data-wa href="https://wa.me/5548996367511"><img class="avatar" src="/assets/img/equipe/luis-debiasi.webp" alt="" width="26" height="26">Falar com o Luis no WhatsApp</a>
+        </div>
+        <p class="nota">Já levamos para a agenda o que vocês escolheram aqui: recursos, minutagem e prazo.</p>
       </div>
     </section>
 
@@ -359,8 +419,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <nav class="barra" id="barra" hidden aria-label="Ações rápidas">
   <div class="w">
-    <a class="btn bp" data-evento="clique_agendar" data-agendar href="/agendar/">Conversar 15 min</a>
-    <a class="btn bw" data-evento="clique_whatsapp" data-wa href="https://wa.me/5548996367511">WhatsApp</a>
+    <a class="btn bp" data-evento="clique_agendar" data-agendar href="/agendar/">Alinhar em 15 min</a>
+    <a class="btn bw" data-evento="clique_whatsapp" data-wa href="https://wa.me/5548996367511"><img class="avatar" src="/assets/img/equipe/luis-debiasi.webp" alt="" width="26" height="26">WhatsApp</a>
   </div>
 </nav>
 
@@ -396,24 +456,79 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var dataBr = function (s) { if (!s) return null; var d = new Date(s); return isNaN(d) ? null : d.toLocaleDateString('pt-BR', { month: 'short', year: 'numeric' }); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
 
+  var NOMES = { libras: 'Libras', audiodescricao: 'Audiodescrição', lse: 'LSE' };
+  function recursos() {
+    return Array.prototype.slice.call(document.querySelectorAll('input[name=recurso]:checked')).map(function (c) { return c.value; });
+  }
+  var r2 = function (v) { return Math.round(v * 100) / 100; };
+
   function calcular() {
+    if (!dados) return;
     var t = dados.pacote.tabela;
-    var porMin = prazo === 7 ? t.porMinuto.seteDias : t.porMinuto.vinteDias;
-    var minimo = prazo === 7 ? t.minimo.seteDias : t.minimo.vinteDias;
-    var cheio = Math.max(minimo, minutos * porMin);
-    var final = cheio * (1 - t.descontoPrimeiroTrabalho);
-    $('total-cheio').textContent = brl(cheio);
-    $('total-final').textContent = brl(Math.round(final * 100) / 100);
-    $('total-obs').textContent = minutos + ' min · ' + prazo + ' dias · com ' + Math.round(t.descontoPrimeiroTrabalho * 100) + '% no primeiro trabalho juntos';
-    var linhas = ['<tr><td>Até ' + (t.progressivo[0].aPartirDeMinutos - 1) + ' minutos</td><td>' + brl(porMin) + '/min</td></tr>'];
+    var base = prazo === 7 ? t.porMinuto.seteDias : t.porMinuto.vinteDias;
+    var minBase = prazo === 7 ? t.minimo.seteDias : t.minimo.vinteDias;
+    var sel = recursos();
+    var completo = sel.length === 3;
+    var peso = completo ? 1 : sel.reduce(function (a, k) { return a + (t.pesoDoRecurso[k] || 0); }, 0);
+    Object.keys(NOMES).forEach(function (k) {
+      var el = document.querySelector('[data-pm="' + k + '"]');
+      if (el) el.textContent = brl(r2(base * t.pesoDoRecurso[k])) + ' por minuto em ' + prazo + ' dias';
+    });
+    $('escolha-texto').textContent = completo
+      ? 'Pacote Edital completo: Libras, audiodescrição e legenda para surdos.'
+      : sel.length ? 'Recurso avulso, na proporção do pacote. Com os três, é o Pacote Edital completo.' : 'Marque os recursos. Com os três, é o Pacote Edital completo.';
+    var pesoTxt = peso || 1;
+    $('pm-20').textContent = brl(r2(t.porMinuto.vinteDias * pesoTxt)) + ' por minuto';
+    $('pm-7').textContent = brl(r2(t.porMinuto.seteDias * pesoTxt)) + ' por minuto';
+    var vazio = sel.length === 0;
+    $('total').hidden = vazio;
+    $('total-vazio').hidden = !vazio;
+    $('btn-pacote').setAttribute('aria-disabled', String(vazio));
+    $('btn-pacote').style.opacity = vazio ? '.5' : '';
+    $('btn-pacote').textContent = completo ? 'Quero o pacote' : 'Quero estes recursos';
+    if (vazio) return;
+    var porMin = r2(base * peso);
+    var cheio = r2(Math.max(minBase * peso, minutos * porMin));
+    var final = r2(cheio * (1 - t.descontoPrimeiroTrabalho));
+    var nomes = sel.map(function (k) { return NOMES[k]; }).join(' + ');
+    $('total-itens').innerHTML = esc(completo ? 'Pacote Edital completo' : nomes) + ' · ' + minutos + ' min · ' + prazo + ' dias' + (prazo === 7 ? '<span class="express-tag">EXPRESS</span>' : '');
+    $('total-cheio').textContent = 'De ' + brl(cheio);
+    $('total-final').textContent = 'Por ' + brl(final);
+    $('total-obs').textContent = 'no primeiro trabalho juntos (' + brl(porMin) + ' por minuto, menos ' + Math.round(t.descontoPrimeiroTrabalho * 100) + '%)';
+    $('total-economia').textContent = 'Vocês economizam ' + brl(r2(cheio - final));
+    var linhas = ['<tr><td>Até ' + (t.progressivo[0].aPartirDeMinutos - 1) + ' minutos no ano</td><td>' + brl(porMin) + '/min</td></tr>'];
     t.progressivo.forEach(function (f) {
-      linhas.push('<tr><td>A partir de ' + f.aPartirDeMinutos + ' minutos (−' + Math.round(f.desconto * 100) + '%)</td><td>' + brl(Math.round(porMin * (1 - f.desconto) * 100) / 100) + '/min</td></tr>');
+      linhas.push('<tr><td>A partir de ' + f.aPartirDeMinutos + ' minutos (−' + Math.round(f.desconto * 100) + '%)</td><td>' + brl(r2(porMin * (1 - f.desconto))) + '/min</td></tr>');
     });
     $('tabela-progressivo').innerHTML = linhas.join('');
     var texto = 'Oi! Vim pela página do projeto ' + dados.projeto.nome +
       (dados.projeto.pronac ? ' (PRONAC ' + dados.projeto.pronac + ')' : '') +
-      '. Quero o Pacote Edital: ' + minutos + ' min, ' + prazo + ' dias.';
+      '. Quero ' + (completo ? 'o Pacote Edital' : nomes) + ': ' + minutos + ' min, ' + prazo + ' dias' + (prazo === 7 ? ' (express)' : '') + '.';
     $('btn-pacote').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(texto);
+  }
+
+  function prefillDaAgenda() {
+    if (!dados) return;
+    var p = dados.projeto, t = dados.pacote.tabela, sel = recursos();
+    var completo = sel.length === 3;
+    var nomes = completo ? 'Pacote Edital completo (Libras + audiodescrição + LSE)' : sel.map(function (k) { return NOMES[k]; }).join(' + ');
+    var linhas = [
+      'Projeto: ' + p.nome + (p.pronac ? ' (PRONAC ' + p.pronac + ', Lei Rouanet)' : ''),
+      'Recursos: ' + (nomes || 'a definir'),
+      'Minutagem: ' + minutos + ' min · Prazo: ' + prazo + ' dias' + (prazo === 7 ? ' (express)' : ''),
+      'Valor visto na página: ' + $('total-final').textContent.replace(/^Por /, '') + ' com ' + Math.round(t.descontoPrimeiroTrabalho * 100) + '% no primeiro trabalho'
+    ];
+    var servico = completo || sel.length !== 1 ? '' : sel[0] === 'libras' ? 'traducao-videos' : sel[0];
+    try {
+      var atual = JSON.parse(sessionStorage.getItem('librasse_agendar_prefill') || '{}') || {};
+      sessionStorage.setItem('librasse_agendar_prefill', JSON.stringify(Object.assign(atual, {
+        name: atual.name || dados.nomeContato || '',
+        company: p.proponente || atual.company || '',
+        topic: linhas.join('\n'),
+        service: servico,
+        origem: 'edital'
+      })));
+    } catch (e) {}
   }
 
   var timerMin = null;
@@ -439,14 +554,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     if (p.pronac) chips.push('<span class="chip">PRONAC ' + esc(p.pronac) + '</span>');
     if (p.fonte === 'salic') chips.push('<span class="chip">Lei Rouanet</span>');
     if (p.municipio || p.uf) chips.push('<span class="chip">' + esc([p.municipio, p.uf].filter(Boolean).join('/')) + '</span>');
-    if (p.valorCaptado > 0) chips.push('<span class="chip ok">Já captou</span>');
     $('chips').innerHTML = chips.join('');
 
     var linhas = [
       ['Proponente', p.proponente, true],
       ['Segmento', p.segmento, true],
       ['Valor aprovado', p.valorAprovado ? brl(p.valorAprovado) : null],
-      ['Valor captado', p.valorCaptado ? brl(p.valorCaptado) : null],
       ['Início', dataBr(p.inicio)],
       ['Término', dataBr(p.termino)],
       ['Situação', p.situacao, true]
@@ -467,9 +580,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     $('pm-7').textContent = brl(t.porMinuto.seteDias) + ' por minuto';
     setMinutos(d.minutos);
 
-    var agenda = '/agendar/?origem=edital&p=' + encodeURIComponent(token);
-    ['btn-agendar', 'btn-agendar-2'].forEach(function (id) { $(id).href = agenda; });
-    document.querySelectorAll('[data-agendar]').forEach(function (a) { a.href = agenda; });
+    var agenda = '/agendar/?origem=edital';
+    document.querySelectorAll('[data-agendar]').forEach(function (a) {
+      a.href = agenda;
+      // A agenda (mesmo site) lê isto da sessão: a pessoa não preenche de novo o que já escolheu aqui.
+      a.addEventListener('click', prefillDaAgenda);
+    });
     var waTexto = 'Oi! Vim pela página do projeto ' + p.nome + (p.pronac ? ' (PRONAC ' + p.pronac + ')' : '') + '. Queria conversar sobre a acessibilidade.';
     document.querySelectorAll('[data-wa]').forEach(function (a) { if (!a.closest('#estado-erro')) a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(waTexto); });
 
@@ -496,6 +612,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   $('mais').addEventListener('click', function () { setMinutos(minutos + 1, true); });
   $('minutos').addEventListener('change', function (e) { setMinutos(e.target.value, true); });
   $('minutos-faixa').addEventListener('input', function (e) { setMinutos(e.target.value, true); });
+  document.querySelectorAll('input[name=recurso]').forEach(function (c) {
+    c.addEventListener('change', function () { calcular(); evento('abriu_formatos', { secao: 'recursos:' + recursos().join('+') }, false); });
+  });
   document.querySelectorAll('.prazo').forEach(function (b) {
     b.addEventListener('click', function () {
       prazo = Number(b.getAttribute('data-prazo'));
@@ -508,7 +627,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     var a = e.target.closest('[data-evento]');
     if (!a) return;
     var tipo = a.getAttribute('data-evento');
-    evento(tipo, tipo === 'clique_pacote' ? { prazo: prazo, minutos: minutos } : null, false);
+    if (tipo === 'clique_pacote' && a.getAttribute('aria-disabled') === 'true') { e.preventDefault(); return; }
+    evento(tipo, tipo === 'clique_pacote' ? { prazo: prazo, minutos: minutos, secao: 'recursos:' + recursos().join('+') } : null, false);
   });
   document.querySelectorAll('details').forEach(function (d) {
     d.addEventListener('toggle', function () {

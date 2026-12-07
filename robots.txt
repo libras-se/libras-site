@@ -24,6 +24,7 @@ Disallow: /tools/
 Disallow: /scripts/
 Disallow: /og/
 Disallow: /emails/
+Disallow: /edital/
 Disallow: /*.md$
 
 Sitemap: https://libras.se/sitemap.xml

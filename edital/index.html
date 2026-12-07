@@ -94,16 +94,11 @@ h2{font-size:clamp(1.3rem,5.2vw,1.65rem);font-weight:900;line-height:1.2;letter-
 .ficha dt{color:var(--txm);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding-top:3px}
 .ficha dd{color:var(--p1);font-weight:700}
 .ficha dd small{font-weight:300;color:var(--txm);margin-left:6px}
-.checklist{border-top:1px solid var(--linha);padding:16px 22px 18px}
-.checklist p{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--txm);margin-bottom:10px}
-.checklist ul{list-style:none;display:grid;gap:9px}
-.checklist li{display:flex;align-items:center;gap:12px;font-size:.95rem;color:var(--p1)}
-.caixa{flex:0 0 22px;height:22px;border-radius:7px;border:2px dashed rgba(26,156,164,.55);display:flex;align-items:center;justify-content:center;transition:var(--tr)}
-.caixa svg{width:14px;height:14px;fill:none;stroke:#fff;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;opacity:0;transition:var(--tr)}
-li.ok .caixa{background:var(--teal-dd);border:2px solid var(--teal-dd)}
-li.ok .caixa svg{opacity:1}
-.checklist em{font-style:normal;margin-left:auto;font-size:.72rem;color:var(--txm)}
-li.ok em{color:var(--teal-dd);font-weight:700}
+.checklist{border-top:1px solid var(--linha);padding:12px 22px 14px}
+.checklist ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+.checklist li{display:flex;align-items:center;gap:6px;font-size:.78rem;color:var(--p3)}
+.checklist li svg.r{width:16px;height:16px;fill:none;stroke:var(--teal-dd);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.caixa{flex:0 0 14px;width:14px;height:14px;border-radius:4px;border:1.5px dashed rgba(26,156,164,.6)}
 
 /* escolha */
 .lista{margin-top:18px;border-top:1px solid var(--linha)}
@@ -138,7 +133,8 @@ details.mais ul{list-style:none;display:grid;gap:4px;margin-top:4px}
 .stepper button{width:38px;height:38px;border-radius:50%;border:1px solid var(--linha);background:#fff;font-size:1.15rem;font-weight:700;color:var(--p1);cursor:pointer;touch-action:manipulation}
 .stepper input{width:70px;height:38px;text-align:center;border:1px solid var(--linha);border-radius:12px;font:inherit;font-weight:700;font-size:1.02rem;color:var(--p1);background:#fff}
 input[type=range]{width:100%;accent-color:var(--teal-dd)}
-.prazos{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:26px;padding:4px;background:rgba(14,53,56,.06);border-radius:18px}
+.rotulo{font-weight:700;color:var(--p1);margin-top:26px}
+.prazos{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:12px;padding:4px;background:rgba(14,53,56,.06);border-radius:18px}
 .prazo{position:relative;border:0;background:transparent;border-radius:14px;padding:12px 10px;cursor:pointer;transition:var(--tr);text-align:center}
 .prazo b{display:block;color:var(--p1);font-size:1rem}
 .prazo span{font-size:.76rem;color:var(--txs)}
@@ -167,18 +163,32 @@ input[type=range]{width:100%;accent-color:var(--teal-dd)}
 .avatar{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.85);margin-left:-6px}
 
 /* fotos e números */
-.foto-larga{border-radius:var(--rxl);overflow:hidden;box-shadow:var(--shm);margin:18px 0 0;aspect-ratio:4/5;max-height:520px}
-.foto-larga img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
+.foto-larga{border-radius:var(--rxl);overflow:hidden;box-shadow:var(--shm);margin:18px 0 0;aspect-ratio:16/9}
+.foto-larga img{width:100%;height:100%;object-fit:cover;object-position:center 4%}
 .numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px;text-align:center}
 .numeros b{display:block;font-size:1.6rem;font-weight:900;color:var(--p1);letter-spacing:-.02em;line-height:1.1}
 .numeros span{font-size:.74rem;color:var(--txs);line-height:1.3;display:block;margin-top:4px}
+.selos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:22px}
+.selos li{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:.8rem;font-weight:700;color:var(--p1);line-height:1.25}
+.selos span{width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:var(--sh);display:flex;align-items:center;justify-content:center;color:var(--teal-dd)}
+.selos svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hall{margin:28px calc(50% - 50vw) 0;display:grid;gap:6px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);overflow:hidden}
+.hall-fila{overflow:hidden}
+.hall-trilho{display:flex;gap:6px;width:max-content;animation:hall 110s linear infinite}
+.hall-fila.rev .hall-trilho{animation-direction:reverse;animation-duration:130s}
+.hall .tm-card{flex:0 0 auto;width:74px;height:92px;border-radius:14px;overflow:hidden;margin:0}
+.hall .tm-card picture{display:block;width:100%;height:100%;background:var(--c,var(--bg3))}
+.hall .tm-card img{width:100%;height:100%;object-fit:cover}
+.hall figcaption{display:none}
+@keyframes hall{from{transform:translateX(0)}to{transform:translateX(-50%)}}
 .passos{list-style:none;display:grid;gap:18px;margin-top:20px;counter-reset:p}
 .passos li{display:grid;grid-template-columns:34px 1fr;gap:14px;font-size:.92rem;color:var(--txs)}
 .passos li::before{counter-increment:p;content:counter(p);width:34px;height:34px;border-radius:50%;border:1.5px solid var(--teal-dd);color:var(--teal-dd);font-weight:900;display:flex;align-items:center;justify-content:center}
 .passos b{color:var(--p1)}
 .frase{font-size:1.15rem;font-weight:700;color:var(--p1);line-height:1.35;margin-top:6px}
 .conta{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);font-size:.88rem;color:var(--txs)}
-.conta a{flex:0 0 auto;font-weight:700;color:var(--teal-dd);white-space:nowrap}
+.conta .links{display:flex;gap:16px;flex:0 0 auto}
+.conta a{font-weight:700;color:var(--teal-dd);white-space:nowrap}
 .convite{display:flex;align-items:center;gap:16px;margin-top:14px}
 .convite img{flex:0 0 76px;width:76px;height:76px;border-radius:50%;box-shadow:var(--sh)}
 .convite p{font-size:.95rem;color:var(--txs);line-height:1.45}
@@ -194,7 +204,6 @@ footer a{text-decoration:underline}
 @media(min-width:720px){
   .hero-grid{grid-template-columns:1fr 220px;align-items:end}
   .btns{grid-template-columns:1fr 1fr}
-  .foto-larga{aspect-ratio:16/10}
   .barra .w{max-width:520px;margin:0 auto}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -237,14 +246,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <div class="ficha" aria-label="Ficha do projeto">
         <dl id="ficha-dados"></dl>
-        <div class="checklist">
-          <p>Acessibilidade</p>
-          <ul>
-            <li data-check="libras"><span class="caixa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Libras<em>a fazer</em></li>
-            <li data-check="audiodescricao"><span class="caixa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Audiodescrição<em>a fazer</em></li>
-            <li data-check="lse"><span class="caixa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span>Legenda para surdos<em>a fazer</em></li>
-          </ul>
-        </div>
+        <div class="checklist" aria-label="Acessibilidade a fazer"><ul><li><svg class="r" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 13V5.8a1.4 1.4 0 0 1 2.8 0V11"/><path d="M11.3 10.6V4.4a1.4 1.4 0 0 1 2.8 0v6.2"/><path d="M14.1 10.8V6.2a1.4 1.4 0 0 1 2.8 0V14a6 6 0 0 1-6 6h-.6a5.6 5.6 0 0 1-4.5-2.3L3.4 14a1.5 1.5 0 0 1 2.3-1.9L8.5 15"/></svg>Libras<span class="caixa" aria-label="a fazer"></span></li><li><svg class="r" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17l3-9.5h1L9.5 17M3.6 13.8h4.8"/><path d="M11.2 7.5V17h1.9a4.75 4.75 0 0 0 0-9.5z"/><path d="M19.2 9.3a4.2 4.2 0 0 1 0 5.4"/></svg>Audiodescrição<span class="caixa" aria-label="a fazer"></span></li><li><svg class="r" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="M6 12.5h4M12.5 12.5H18M6 16h7.5M15.5 16H18"/></svg>Legenda para surdos<span class="caixa" aria-label="a fazer"></span></li></ul></div>
       </div>
       <p class="nota" id="ja-lemos" hidden>Já lemos o plano de acessibilidade que vocês escreveram.</p>
     </section>
@@ -300,7 +302,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <input type="range" id="minutos-faixa" min="1" max="180" value="15" aria-label="Minutagem da obra">
       </div>
 
-      <div class="prazos" role="group" aria-label="Prazo de entrega">
+      <p class="rotulo" id="t-prazo">Prazo de entrega</p>
+      <div class="prazos" role="group" aria-labelledby="t-prazo">
         <button type="button" class="prazo" data-prazo="20" aria-pressed="true"><b>20 dias</b><span id="pm-20"></span></button>
         <button type="button" class="prazo" data-prazo="7" aria-pressed="false"><span class="selo-express"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2L4 14h7l-1.5 8L19 10h-7z"/></svg>EXPRESS</span><b>7 dias</b><span id="pm-7"></span></button>
       </div>
@@ -309,14 +312,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="itens" id="total-itens"></div>
         <div class="de" id="total-cheio"></div>
         <div class="por" id="total-final"></div>
-        <div class="obs" id="total-obs"></div>
       </div>
       <div class="vazio" id="total-vazio" hidden>Ligue pelo menos um recurso para ver o valor.</div>
       <div class="off" id="off">
         <span class="pct">10% OFF</span>
-        <p id="off-texto">no primeiro trabalho juntos. Nas próximas obras, desconto progressivo de até 15%.</p>
+        <p id="off-texto">no primeiro trabalho juntos.</p>
       </div>
-      <p class="nota">Recurso avulso sai na proporção do pacote. Valor final confirmado depois de ver a obra.</p>
 
       <div class="btns">
         <a class="btn bp" id="btn-pacote" data-evento="clique_pacote" href="#">Quero o pacote</a>
@@ -331,9 +332,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <p class="frase">Automatizamos o que dava. O principal continua sendo feito por pessoas.</p>
       <figure class="foto-larga"><img src="/assets/img/home/interpretes/tils-summit.webp" alt="Equipe de intérpretes de Libras da LIBRAS.SE em um evento" loading="lazy" width="640" height="800"></figure>
       <div class="numeros">
-        <div><b>+100</b><span>intérpretes de Libras pelo país</span></div>
-        <div><b>287</b><span>filmes do festival PlanetaDoc com Libras</span></div>
+        <div><b>+40</b><span>intérpretes de Libras pelo país</span></div>
+        <div><b>287</b><span>filmes já feitos com Libras</span></div>
         <div><b>7 ou 20</b><span>dias para entregar, com checagem humana</span></div>
+      </div>
+      <ul class="selos">
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M8.3 11l1.9 1.9 3.5-3.6"/></svg></span>Revisão humana</li>
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20.5a7 7 0 0 1 14 0"/></svg></span>Intérpretes de verdade</li>
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="11" rx="3"/><path d="M12 7V4.5M9.5 12h.01M14.5 12h.01"/><path d="M3.5 3.5l17 17"/></svg></span>Não é IA</li>
+      </ul>
+      <div class="hall" aria-label="Alguns intérpretes da rede">
+        <div class="hall-fila"><div class="hall-trilho"><figure class="tm-card" role="listitem" style="--c:#4d4a44"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/elaise-39db4bca.avif"/><img src="/assets/img/home/interpretes/rede/elaise-39db4bca.webp" alt="Elaise, intérprete de Libras (DF)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Elaise · DF</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#949698"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gabriel-b21c79e7.avif"/><img src="/assets/img/home/interpretes/rede/gabriel-b21c79e7.webp" alt="Gabriel, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Gabriel</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#346f3e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/alvaro-62a09849.avif"/><img src="/assets/img/home/interpretes/rede/alvaro-62a09849.webp" alt="Álvaro, intérprete de Libras (BA)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Álvaro · BA</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#23180d"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thiago-97712979.avif"/><img src="/assets/img/home/interpretes/rede/thiago-97712979.webp" alt="Thiago, intérprete de Libras (DF)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Thiago · DF</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#62822e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/abilene-e5b0d1de.avif"/><img src="/assets/img/home/interpretes/rede/abilene-e5b0d1de.webp" alt="Abilene, intérprete de Libras (SP)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Abilene · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#266545"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/jessika-4c03388d.avif"/><img src="/assets/img/home/interpretes/rede/jessika-4c03388d.webp" alt="Jessika, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Jessika</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#5b6f24"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gi-ae1856ee.avif"/><img src="/assets/img/home/interpretes/rede/gi-ae1856ee.webp" alt="Gi, intérprete de Libras (SP)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Gi · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#3e7950"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gabriel-b2cb2d12.avif"/><img src="/assets/img/home/interpretes/rede/gabriel-b2cb2d12.webp" alt="Gabriel, intérprete de Libras (SE)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Gabriel · SE</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#7e8965"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thulio-e493c482.avif"/><img src="/assets/img/home/interpretes/rede/thulio-e493c482.webp" alt="Thulio, intérprete de Libras (RR)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Thulio · RR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#2f2118"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/julia-ff4d4138.avif"/><img src="/assets/img/home/interpretes/rede/julia-ff4d4138.webp" alt="Julia, intérprete de Libras (PR)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Julia · PR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#576960"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/joab-ebe67d14.avif"/><img src="/assets/img/home/interpretes/rede/joab-ebe67d14.webp" alt="Joab, intérprete de Libras" width="128" height="160" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Joab</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#495e73"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-4baf3b08.avif"/><img src="/assets/img/home/interpretes/rede/equipe-4baf3b08.webp" alt="Equipe de intérpretes da LIBRAS.SE em evento" width="128" height="160" loading="lazy" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#444a35"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/bruna-c334a7b5.avif"/><img src="/assets/img/home/interpretes/rede/bruna-c334a7b5.webp" alt="Bruna, intérprete de Libras (PR)" width="128" height="160" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Bruna · PR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#557c66"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-9eac4164.avif"/><img src="/assets/img/home/interpretes/rede/equipe-9eac4164.webp" alt="Intérprete da LIBRAS.SE em gravação" width="128" height="160" loading="lazy" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#ab8e8a"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/dani-2312db68.avif"/><img src="/assets/img/home/interpretes/rede/dani-2312db68.webp" alt="Dani, intérprete de Libras" width="128" height="160" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Dani</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#6d6e70"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-471b3cd6.avif"/><img src="/assets/img/home/interpretes/rede/equipe-471b3cd6.webp" alt="Intérprete de Libras da LIBRAS.SE" width="128" height="160" loading="lazy" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#336e58"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/emilyn-0e498cfb.avif"/><img src="/assets/img/home/interpretes/rede/emilyn-0e498cfb.webp" alt="Emilyn, intérprete de Libras (PB)" width="128" height="160" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Emilyn · PB</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#506b91"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-e8a97cc9.avif"/><img src="/assets/img/home/interpretes/rede/equipe-e8a97cc9.webp" alt="Intérpretes da LIBRAS.SE conversando em Libras" width="128" height="160" loading="lazy" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#826d58"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/carine-a29018b1.avif"/><img src="/assets/img/home/interpretes/rede/carine-a29018b1.webp" alt="Carine, intérprete de Libras (SP)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Carine · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#353135"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/isah-0eacb94f.avif"/><img src="/assets/img/home/interpretes/rede/isah-0eacb94f.webp" alt="Isah, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Isah</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#696566"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/matheus-d0e370c4.avif"/><img src="/assets/img/home/interpretes/rede/matheus-d0e370c4.webp" alt="Matheus, intérprete de Libras (DF)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Matheus · DF</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#8c8a8f"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/jose-96166d6c.avif"/><img src="/assets/img/home/interpretes/rede/jose-96166d6c.webp" alt="José, intérprete de Libras (RN)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">José · RN</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#93736c"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/cris-ac531cd2.avif"/><img src="/assets/img/home/interpretes/rede/cris-ac531cd2.webp" alt="Cris, intérprete de Libras (MG)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Cris · MG</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#667640"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/luana-0ff3760d.avif"/><img src="/assets/img/home/interpretes/rede/luana-0ff3760d.webp" alt="Luana, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Luana</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#958982"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/lari-35d3e02b.avif"/><img src="/assets/img/home/interpretes/rede/lari-35d3e02b.webp" alt="Lari, intérprete de Libras (RS)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Lari · RS</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#3f6857"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/kathleen-4893d86f.avif"/><img src="/assets/img/home/interpretes/rede/kathleen-4893d86f.webp" alt="Kathleen, intérprete de Libras (GO)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Kathleen · GO</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#aba8a9"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thome-4493b159.avif"/><img src="/assets/img/home/interpretes/rede/thome-4493b159.webp" alt="Thomé, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Thomé</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#675f5e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/luna-583347d7.avif"/><img src="/assets/img/home/interpretes/rede/luna-583347d7.webp" alt="Luna, intérprete de Libras (SC)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Luna · SC</figcaption></figure></div></div>
+        <div class="hall-fila rev"><div class="hall-trilho"><figure class="tm-card" role="listitem" style="--c:#675f5e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/luna-583347d7.avif"/><img src="/assets/img/home/interpretes/rede/luna-583347d7.webp" alt="Luna, intérprete de Libras (SC)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Luna · SC</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#3f6857"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/kathleen-4893d86f.avif"/><img src="/assets/img/home/interpretes/rede/kathleen-4893d86f.webp" alt="Kathleen, intérprete de Libras (GO)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Kathleen · GO</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#667640"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/luana-0ff3760d.avif"/><img src="/assets/img/home/interpretes/rede/luana-0ff3760d.webp" alt="Luana, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Luana</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#8c8a8f"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/jose-96166d6c.avif"/><img src="/assets/img/home/interpretes/rede/jose-96166d6c.webp" alt="José, intérprete de Libras (RN)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">José · RN</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#353135"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/isah-0eacb94f.avif"/><img src="/assets/img/home/interpretes/rede/isah-0eacb94f.webp" alt="Isah, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Isah</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#506b91"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-e8a97cc9.avif"/><img src="/assets/img/home/interpretes/rede/equipe-e8a97cc9.webp" alt="Intérpretes da LIBRAS.SE conversando em Libras" width="128" height="160" loading="lazy" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#6d6e70"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-471b3cd6.avif"/><img src="/assets/img/home/interpretes/rede/equipe-471b3cd6.webp" alt="Intérprete de Libras da LIBRAS.SE" width="128" height="160" loading="lazy" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#557c66"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-9eac4164.avif"/><img src="/assets/img/home/interpretes/rede/equipe-9eac4164.webp" alt="Intérprete da LIBRAS.SE em gravação" width="128" height="160" loading="lazy" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#495e73"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-4baf3b08.avif"/><img src="/assets/img/home/interpretes/rede/equipe-4baf3b08.webp" alt="Equipe de intérpretes da LIBRAS.SE em evento" width="128" height="160" loading="lazy" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#2f2118"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/julia-ff4d4138.avif"/><img src="/assets/img/home/interpretes/rede/julia-ff4d4138.webp" alt="Julia, intérprete de Libras (PR)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Julia · PR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#3e7950"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gabriel-b2cb2d12.avif"/><img src="/assets/img/home/interpretes/rede/gabriel-b2cb2d12.webp" alt="Gabriel, intérprete de Libras (SE)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Gabriel · SE</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#266545"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/jessika-4c03388d.avif"/><img src="/assets/img/home/interpretes/rede/jessika-4c03388d.webp" alt="Jessika, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Jessika</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#23180d"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thiago-97712979.avif"/><img src="/assets/img/home/interpretes/rede/thiago-97712979.webp" alt="Thiago, intérprete de Libras (DF)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Thiago · DF</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#949698"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gabriel-b21c79e7.avif"/><img src="/assets/img/home/interpretes/rede/gabriel-b21c79e7.webp" alt="Gabriel, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Gabriel</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#aba8a9"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thome-4493b159.avif"/><img src="/assets/img/home/interpretes/rede/thome-4493b159.webp" alt="Thomé, intérprete de Libras" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Thomé</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#958982"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/lari-35d3e02b.avif"/><img src="/assets/img/home/interpretes/rede/lari-35d3e02b.webp" alt="Lari, intérprete de Libras (RS)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Lari · RS</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#93736c"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/cris-ac531cd2.avif"/><img src="/assets/img/home/interpretes/rede/cris-ac531cd2.webp" alt="Cris, intérprete de Libras (MG)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Cris · MG</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#696566"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/matheus-d0e370c4.avif"/><img src="/assets/img/home/interpretes/rede/matheus-d0e370c4.webp" alt="Matheus, intérprete de Libras (DF)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Matheus · DF</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#826d58"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/carine-a29018b1.avif"/><img src="/assets/img/home/interpretes/rede/carine-a29018b1.webp" alt="Carine, intérprete de Libras (SP)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Carine · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#336e58"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/emilyn-0e498cfb.avif"/><img src="/assets/img/home/interpretes/rede/emilyn-0e498cfb.webp" alt="Emilyn, intérprete de Libras (PB)" width="128" height="160" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Emilyn · PB</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#ab8e8a"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/dani-2312db68.avif"/><img src="/assets/img/home/interpretes/rede/dani-2312db68.webp" alt="Dani, intérprete de Libras" width="128" height="160" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Dani</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#444a35"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/bruna-c334a7b5.avif"/><img src="/assets/img/home/interpretes/rede/bruna-c334a7b5.webp" alt="Bruna, intérprete de Libras (PR)" width="128" height="160" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Bruna · PR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#576960"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/joab-ebe67d14.avif"/><img src="/assets/img/home/interpretes/rede/joab-ebe67d14.webp" alt="Joab, intérprete de Libras" width="128" height="160" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Joab</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#7e8965"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thulio-e493c482.avif"/><img src="/assets/img/home/interpretes/rede/thulio-e493c482.webp" alt="Thulio, intérprete de Libras (RR)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Thulio · RR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#5b6f24"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gi-ae1856ee.avif"/><img src="/assets/img/home/interpretes/rede/gi-ae1856ee.webp" alt="Gi, intérprete de Libras (SP)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Gi · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#62822e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/abilene-e5b0d1de.avif"/><img src="/assets/img/home/interpretes/rede/abilene-e5b0d1de.webp" alt="Abilene, intérprete de Libras (SP)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Abilene · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#346f3e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/alvaro-62a09849.avif"/><img src="/assets/img/home/interpretes/rede/alvaro-62a09849.webp" alt="Álvaro, intérprete de Libras (BA)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Álvaro · BA</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#4d4a44"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/elaise-39db4bca.avif"/><img src="/assets/img/home/interpretes/rede/elaise-39db4bca.webp" alt="Elaise, intérprete de Libras (DF)" width="96" height="96" loading="lazy" decoding="async"/></picture><figcaption aria-hidden="true">Elaise · DF</figcaption></figure></div></div>
       </div>
       <ol class="passos">
         <li><span><b>Vocês enviam o filme</b> pela plataforma e escolhem formatos e intérprete.</span></li>
@@ -344,7 +354,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <!-- 4. Conta + convite -->
     <section class="w sec" id="fim" aria-labelledby="t-fim" style="padding-top:12px">
-      <div class="conta" id="conta" hidden><span id="conta-texto">O acesso de vocês à plataforma já está pronto.</span><a id="btn-plataforma" data-evento="clique_plataforma" href="https://huet.libras.se/login" target="_blank" rel="noopener">Entrar</a></div>
+      <div class="conta"><span id="conta-texto">Quer ver mais do nosso trabalho?</span><span class="links"><a id="btn-plataforma" data-evento="clique_plataforma" href="https://huet.libras.se/login" target="_blank" rel="noopener" hidden>Entrar</a><a href="https://libras.se/" target="_blank" rel="noopener">Conhecer a LIBRAS.SE</a></span></div>
       <h2 id="t-fim" style="margin-top:34px">Vamos alinhar juntos em 15 minutos?</h2>
       <div class="convite">
         <img src="/assets/img/equipe/luis-debiasi.webp" alt="Luis Debiasi" width="76" height="76" loading="lazy">
@@ -418,7 +428,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     });
     $('escolha-texto').textContent = completo
       ? 'Com os três, é o Pacote Edital completo.'
-      : sel.length ? 'Recurso avulso, na proporção do pacote.' : 'Ligue os recursos que o projeto precisa.';
+      : sel.length ? 'Escolham o que o projeto precisa.' : 'Ligue os recursos que o projeto precisa.';
     var pesoTxt = peso || 1;
     $('pm-20').textContent = brl(r2(t.porMinuto.vinteDias * pesoTxt)) + ' por minuto';
     $('pm-7').textContent = brl(r2(t.porMinuto.seteDias * pesoTxt)) + ' por minuto';
@@ -434,13 +444,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     var cheio = r2(Math.max(minBase * peso, minutos * porMin));
     var final = r2(cheio * (1 - t.descontoPrimeiroTrabalho));
     var nomes = sel.map(function (k) { return NOMES[k]; }).join(' + ');
-    $('total-itens').innerHTML = esc(completo ? 'Pacote Edital completo' : nomes) + ' · ' + minutos + ' min · ' + prazo + ' dias' + (prazo === 7 ? '<span class="express-tag">EXPRESS</span>' : '');
+    $('total-itens').innerHTML = esc(completo ? 'Pacote Edital completo' : nomes) + ' · ' + minutos + ' min · entrega em ' + prazo + ' dias' + (prazo === 7 ? '<span class="express-tag">EXPRESS</span>' : '');
     $('total-cheio').textContent = 'De ' + brl(cheio);
     $('total-final').textContent = 'Por ' + brl(final);
-    $('total-obs').textContent = 'no primeiro trabalho juntos (' + brl(porMin) + ' por minuto, menos ' + Math.round(t.descontoPrimeiroTrabalho * 100) + '%)';
-    var maxProg = t.progressivo.reduce(function (a, f) { return Math.max(a, f.desconto); }, 0);
     $('off').hidden = false;
-    $('off-texto').innerHTML = '<b>Vocês economizam ' + brl(r2(cheio - final)) + '</b> no primeiro trabalho juntos. Nas próximas obras, desconto progressivo de até ' + Math.round(maxProg * 100) + '%.';
+    $('off-texto').innerHTML = '<b>Vocês economizam ' + brl(r2(cheio - final)) + '</b> no primeiro trabalho juntos.';
     var texto = 'Oi! Vim pela página do projeto ' + dados.projeto.nome +
       (dados.projeto.pronac ? ' (PRONAC ' + dados.projeto.pronac + ')' : '') +
       '. Quero ' + (completo ? 'o Pacote Edital' : nomes) + ': ' + minutos + ' min, ' + prazo + ' dias' + (prazo === 7 ? ' (express)' : '') + '.';
@@ -522,14 +530,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     document.querySelectorAll('[data-wa]').forEach(function (a) { if (!a.closest('#estado-erro')) a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(waTexto); });
 
     if (d.temContaNaPlataforma) {
-      $('conta').hidden = false;
+      $('btn-plataforma').hidden = false;
       if (d.acesso === 'whatsapp') {
         $('conta-texto').textContent = 'A conta do projeto na plataforma já está pronta. Entre com o WhatsApp da produtora.';
         $('btn-plataforma').href = 'https://huet.libras.se/auth/whatsapp';
       } else {
         $('conta-texto').textContent = 'A conta do projeto na plataforma já está pronta, no e-mail da produtora.';
         $('btn-plataforma').href = 'https://huet.libras.se/forgot-password';
-        $('btn-plataforma').textContent = 'Criar minha senha';
+        $('btn-plataforma').textContent = 'Criar senha';
       }
     }
 
@@ -538,6 +546,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     $('barra').hidden = false;
     evento('aberta', null, true);
   }
+
+  document.querySelectorAll('.hall-trilho').forEach(function (t) { var n = t.children.length; t.innerHTML += t.innerHTML; Array.prototype.slice.call(t.children, n).forEach(function (f) { f.setAttribute('aria-hidden', 'true'); }); });
 
   // Interações
   $('menos').addEventListener('click', function () { setMinutos(minutos - 1, true); });

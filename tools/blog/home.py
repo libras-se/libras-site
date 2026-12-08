@@ -345,6 +345,8 @@ def cabecalho():
     h = h.replace("estava+no+site+do+Libras.se", "estava+no+blog+do+Libras.se")
     h = h.replace('<span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>',
                   '<span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>\n        <span class="nsub" aria-hidden="true">Blog</span>')
+    # nome acessível começa pelo texto visível (WCAG 2.5.3)
+    h = h.replace('aria-label="LIBRAS.SE, Página inicial"', 'aria-label="LIBRAS.SE Blog, Página inicial"', 1)
     h = h.replace('<li><a href="https://libras.se/blog">Blog</a></li>', '<li><a href="/blog/" aria-current="page">Blog</a></li>')
     h = h.replace('<a href="https://libras.se/blog" onclick="cm()">Blog</a>', '<a href="/blog/" onclick="cm()" aria-current="page">Blog</a>')
     h = h.replace('<a href="/jogo/" onclick="cm()">Jogo</a>', '<a href="/aprender-libras/" onclick="cm()">Aprender Libras</a>\n  <a href="/jogos/" onclick="cm()">Jogos</a>')

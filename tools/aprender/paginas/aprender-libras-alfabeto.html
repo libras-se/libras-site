@@ -51,7 +51,7 @@ META-->
 .letra:hover{transform:translateY(-3px);box-shadow:var(--shm)}
 .letra:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
 .letra .dat::before{content:attr(data-l)}
-.letra .dat{display:block;font-size:clamp(2.6rem,6vw,4.2rem);color:var(--p1);padding:6px 0 4px}
+.letra .dat{display:block;font-size:clamp(2.6rem,calc(6vw * var(--fz,1)),4.2rem);color:var(--p1);padding:6px 0 4px}
 .letra b{display:block;font-size:1.1rem;font-weight:900;color:var(--teal-dd);transition:opacity .2s}
 .letra .mov{position:absolute;top:8px;right:8px;width:8px;height:8px;border-radius:50%;background:var(--teal-d)}
 .treino .letra b{opacity:0}
@@ -74,7 +74,7 @@ META-->
 .nome-box{background:var(--gc);border-radius:var(--rx);padding:30px 32px;color:#fff;position:relative;overflow:hidden}
 .nome-box::before{content:'';position:absolute;inset:0;background:radial-gradient(ellipse 70% 80% at 90% 20%,rgba(79,209,197,.18),transparent 65%);pointer-events:none}
 .nome-box>*{position:relative}
-.nome-box h2{font-size:clamp(1.4rem,3vw,1.9rem);font-weight:900;letter-spacing:-.03em;margin-bottom:6px}
+.nome-box h2{font-size:clamp(1.4rem,calc(3vw * var(--fz,1)),1.9rem);font-weight:900;letter-spacing:-.03em;margin-bottom:6px}
 .nome-box>p{font-size:.92rem;color:rgba(255,255,255,.65);font-weight:300;margin-bottom:18px}
 .nome-in{display:flex;gap:10px;flex-wrap:wrap}
 .nome-in input{flex:1;min-width:220px;font-family:'M',sans-serif;font-size:1.1rem;font-weight:700;color:var(--p1);border:none;border-radius:var(--rpill);padding:13px 22px;outline:none}
@@ -202,7 +202,7 @@ META-->
   <section class="sec" aria-labelledby="t-usos">
     <div class="wn">
       <span class="lbl">Quando usar</span>
-      <h2 id="t-usos" style="font-size:clamp(1.45rem,3vw,2rem);font-weight:900;letter-spacing:-.03em;color:var(--p1);margin:12px 0 10px">Datilologia é recurso, não é a língua inteira</h2>
+      <h2 id="t-usos" style="font-size:clamp(1.45rem,calc(3vw * var(--fz,1)),2rem);font-weight:900;letter-spacing:-.03em;color:var(--p1);margin:12px 0 10px">Datilologia é recurso, não é a língua inteira</h2>
       <div class="prose">
         <p>Imagine conversar soletrando cada palavra: seria lento e cansativo. Em Libras, a maior parte da comunicação acontece em sinais, e o alfabeto manual entra em situações específicas. Explicamos tudo, inclusive como algumas palavras soletradas viram sinais, no post <a href="/blog/voce-sabe-o-que-e-datilologia/">Datilologia: o alfabeto manual da Libras explicado</a>.</p>
       </div>

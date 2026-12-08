@@ -24,7 +24,53 @@
   try { estado = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { estado = {}; }
 
   function salva() { try { localStorage.setItem(KEY, JSON.stringify(estado)); } catch (e) {} }
+  /* Alto contraste: o CSS deixa tudo com fundo transparente e só pinta de preto o que tinha fundo na página
+     original. Aqui marcamos esses elementos (data-a11y-bg), medindo com o modo desligado. Assim camadas
+     sobrepostas sem fundo (pinos do mapa, véus de imagem) não viram blocos pretos por cima de imagens. */
+  var fundosMarcados = false;
+  function marcaFundos(raizes) {
+    if (!document.body) return;
+    var ligado = root.classList.contains('a11y-hc');
+    // Sem transições durante a medição: tirar e repor a classe não pode disparar animação de cor.
+    root.classList.add('a11y-medindo');
+    if (ligado) root.classList.remove('a11y-hc');
+    var els = [];
+    (raizes || [document.body]).forEach(function (r) {
+      if (r.nodeType !== 1) return;
+      els.push(r);
+      Array.prototype.push.apply(els, r.querySelectorAll('*'));
+    });
+    var marcar = [], apagar = [];
+    els.forEach(function (el) {
+      if (el === document.body || el.tagName === 'MARK' || el.closest('.a11y-root,.a11y-tip,[id^="vlibras"],svg')) return;
+      var cs = getComputedStyle(el);
+      var m = /rgba?\(([^)]+)\)/.exec(cs.backgroundColor);
+      var alfa = m ? (m[1].split(',')[3] === undefined ? 1 : parseFloat(m[1].split(',')[3])) : 0;
+      // Barras fixas (menu que ganha fundo ao rolar) precisam de fundo sempre, ou o texto passa por cima do conteúdo.
+      var fixo = (cs.position === 'fixed' || cs.position === 'sticky') && cs.pointerEvents !== 'none' &&
+        el.getAttribute('aria-hidden') !== 'true' && el.textContent.trim();
+      // Elemento com texto próprio leva fundo preto: o texto continua legível quando está sobre uma imagem.
+      var texto = false;
+      for (var k = 0; k < el.childNodes.length; k++) {
+        var cn = el.childNodes[k];
+        if (cn.nodeType === 3 && cn.nodeValue.trim()) { texto = true; break; }
+      }
+      if (texto || fixo || alfa >= 0.5 || (cs.backgroundImage !== 'none' && !/text/.test(cs.webkitBackgroundClip || cs.backgroundClip))) marcar.push(el);
+      // Texto decorativo quase invisível no original (marca d'água): no alto contraste viraria branco por cima de tudo.
+      var c = /rgba\(([^)]+)\)/.exec(cs.color);
+      if (c && parseFloat(c[1].split(',')[3]) < 0.2) apagar.push(el);
+    });
+    marcar.forEach(function (el) { el.setAttribute('data-a11y-bg', ''); });
+    apagar.forEach(function (el) { el.setAttribute('data-a11y-marca', ''); });
+    if (ligado) root.classList.add('a11y-hc');
+    getComputedStyle(document.body).color; // aplica o estilo final ainda sem transição
+    els.forEach(function (el) { getComputedStyle(el).color; });
+    root.classList.remove('a11y-medindo');
+    fundosMarcados = true;
+  }
+
   function aplica() {
+    if (estado.hc && !fundosMarcados) marcaFundos();
     MODOS.forEach(function (m) { root.classList.toggle('a11y-' + m, !!estado[m]); });
     for (var i = 1; i <= 3; i++) root.classList.toggle('a11y-fs' + i, estado.fs === i);
   }
@@ -37,6 +83,7 @@
     window.VLibrasWidget = Object.assign({ position: 'R' }, window.VLibrasWidget);
     var pronto = function () { return window.VLibrasWidget && typeof window.VLibrasWidget.open === 'function'; };
     if (!document.getElementById('vlibras-loader')) {
+      vigiaTraducao();
       var s = document.createElement('script');
       s.id = 'vlibras-loader';
       s.src = 'https://vlibras.gov.br/app/vlibras-plugin.js';
@@ -51,6 +98,39 @@
       setTimeout(espera, 100);
     })();
   }
+  // O VLibras traduz no servidor do governo (traducao2.vlibras.gov.br). Quando ele falha, o avatar só fica
+  // parado, sem aviso. Observamos a resposta e avisamos a pessoa.
+  var avisoEm = 0;
+  function avisoVLibras() {
+    if (Date.now() - avisoEm < 4000) return;
+    avisoEm = Date.now();
+    var el = document.querySelector('.a11y-toast');
+    if (!el) {
+      el = document.createElement('div');
+      el.className = 'a11y-toast';
+      el.setAttribute('role', 'status');
+      document.body.appendChild(el);
+    }
+    el.textContent = 'O servidor de tradução do VLibras, do governo federal, falhou neste trecho. O avatar pode ficar parado ou sinalizar palavra por palavra. Tente de novo em instantes.';
+    el.classList.add('on');
+    clearTimeout(el._t);
+    el._t = setTimeout(function () { el.classList.remove('on'); }, 8000);
+  }
+  function vigiaTraducao() {
+    if (!window.fetch || window.fetch.__lse) return;
+    var original = window.fetch;
+    var vigiado = function (entrada) {
+      var url = typeof entrada === 'string' ? entrada : (entrada && entrada.url) || '';
+      var p = original.apply(this, arguments);
+      if (url.indexOf('vlibras.gov.br/translate') >= 0) {
+        p.then(function (r) { if (!r.ok) avisoVLibras(); }, avisoVLibras);
+      }
+      return p;
+    };
+    vigiado.__lse = true;
+    window.fetch = vigiado;
+  }
+
   function abreVLibras(cb) {
     carregaVLibras(function (ok) { if (ok) window.VLibrasWidget.open(); cb(ok); });
   }
@@ -348,13 +428,15 @@
       new MutationObserver(function (lista) {
         lista.forEach(function (m) {
           m.addedNodes.forEach(function (n) {
-            if (n.nodeType === 1 && !n.closest('.a11y-panel,#vlibras-access-wrapper,[vw]')) fila.push(n);
+            if (n.nodeType === 1 && !n.closest('.a11y-panel,[id^="vlibras"],[vw]')) fila.push(n);
           });
         });
         if (fila.length && !agendado) {
           agendado = true;
           setTimeout(function () {
-            fila.splice(0).forEach(function (n) { if (n.isConnected) descreveSimbolos(n); });
+            var novos = fila.splice(0).filter(function (n) { return n.isConnected; });
+            novos.forEach(descreveSimbolos);
+            if (estado.hc && novos.length) marcaFundos(novos);
             agendado = false;
             if (estado.stop) pausaMidia(true);
           }, 120);

@@ -16,7 +16,7 @@ FONT = "data:font/woff2;base64," + base64.b64encode((ROOT / "assets/fonts/museo-
 HTML = f"""<!doctype html><html><head><style>
 @font-face{{font-family:'M';src:url('{FONT}') format('woff2');font-weight:1000}}
 html,body{{margin:0;background:transparent}}
-span{{display:inline-block;padding:20px 24px;font-family:'M';font-weight:1000;font-size:160px;line-height:1;letter-spacing:-.02em;
+span{{display:inline-block;padding:20px 24px;font-family:'M';font-weight:1000;font-size:10rem;line-height:1;letter-spacing:-.02em;
 background:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);-webkit-background-clip:text;background-clip:text;
 -webkit-text-fill-color:transparent;color:transparent}}
 </style></head><body><span id="t">LIBRAS.SE</span></body></html>"""

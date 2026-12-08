@@ -23,7 +23,7 @@ ROOT = Path(__file__).resolve().parent.parent.parent
 FORA = {"tools", "crm", "emails", "CLIENTES", "cogna 2026", "og", "node_modules", "scripts", ".worktrees",
         ".git", "assets", "blank", "assinatura"}
 
-VERSAO = "2"
+VERSAO = "3"
 CABECA = (
     f'<!-- LSE:A11Y v{VERSAO} (tools/seo/acessibilidade.py) -->\n'
     "<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;"

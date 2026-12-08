@@ -46,15 +46,24 @@ main p a:not([class]),main li a:not([class]),main td a:not([class]),main dd a:no
 .a11y-libras-btn small{display:block;font-size:.72rem;font-weight:700;opacity:.85;margin-top:2px}
 .a11y-libras-btn:hover{background:#154245}
 
+/* aviso quando o servidor do VLibras falha */
+.a11y-toast{position:fixed;left:20px;bottom:90px;z-index:952;max-width:min(340px,calc(100vw - 40px));background:#0e3538;color:#fff;font:700 .82rem/1.45 'M',system-ui,sans-serif;padding:12px 16px;border-radius:14px;box-shadow:0 10px 36px rgba(0,0,0,.3);display:none}
+.a11y-toast.on{display:block}
+html.a11y-hc body .a11y-toast:not(#a11y-x){background-color:#000!important;color:#fff!important;border:2px solid #ff0!important}
+
 /* ---------- tooltip da descrição de símbolos ---------- */
 .a11y-tip{position:fixed;z-index:10000;max-width:280px;background:#0e3538;color:#fff;font:700 .8rem/1.35 'M',system-ui,sans-serif;padding:8px 12px;border-radius:10px;box-shadow:0 8px 28px rgba(0,0,0,.3);pointer-events:none;display:none}
 .a11y-tip.on{display:block}
 html.a11y-desc [data-a11y-sym]{outline:1px dashed currentColor;outline-offset:2px;border-radius:3px}
 
+html.a11y-medindo *,html.a11y-medindo *::before,html.a11y-medindo *::after{transition:none!important}
+
 /* ---------- texto maior ---------- */
-html.a11y-fs1{font-size:112.5%!important}
-html.a11y-fs2{font-size:125%!important}
-html.a11y-fs3{font-size:150%!important}
+/* rem cresce pelo font-size do <html>; títulos fluidos (vw em clamp) multiplicam por --fz */
+html.a11y-fs1{font-size:112.5%!important;--fz:1.125}
+html.a11y-fs2{font-size:125%!important;--fz:1.25}
+html.a11y-fs3{font-size:150%!important;--fz:1.5}
+html.a11y-fs1 .a11y-panel,html.a11y-fs2 .a11y-panel,html.a11y-fs3 .a11y-panel{max-height:calc(100vh - 110px)}
 
 /* ---------- destacar links ---------- */
 html.a11y-links a:not(.a11y-btn){text-decoration:underline!important;text-underline-offset:3px!important;text-decoration-thickness:2px!important}
@@ -72,7 +81,7 @@ html.a11y-stop .rv,html.a11y-stop .rvx{opacity:1!important;transform:none!import
    Fundo preto, texto branco, links e botões em amarelo: o padrão de alto contraste usado no gov.br.
    Vale para todo elemento, porque cada página tem CSS próprio. Imagens e vídeos ficam como estão. */
 html.a11y-hc,html.a11y-hc body{background:#000!important;color:#fff!important}
-html.a11y-hc body *:not(svg):not(svg *):not(img):not(video):not(picture):not(source):not(iframe):not(canvas):not(.a11y-keep):not(.a11y-keep *){background-color:#000!important;background-image:none!important;color:#fff!important;border-color:#fff!important;box-shadow:none!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important}
+html.a11y-hc body *:not(svg):not(svg *):not(img):not(video):not(picture):not(source):not(iframe):not(canvas):not(.a11y-keep):not(.a11y-keep *):not([id^="vlibras"]){background-color:transparent!important;background-image:none!important;color:#fff!important;border-color:#fff!important;box-shadow:none!important;text-shadow:none!important;-webkit-text-fill-color:currentColor!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important;filter:none!important}
 html.a11y-hc body *::before,html.a11y-hc body *::after{background-image:none!important;box-shadow:none!important}
 html.a11y-hc a,html.a11y-hc a *,html.a11y-hc button:not(.a11y-opt):not(.a11y-close):not(.a11y-fs button),html.a11y-hc button:not(.a11y-opt) *{color:#ff0!important}
 html.a11y-hc a{text-decoration:underline!important}
@@ -84,6 +93,21 @@ html.a11y-hc .a11y-opt svg,html.a11y-hc .a11y-btn svg{fill:none}
 html.a11y-hc svg [fill]:not([fill="none"]){fill:currentColor!important}
 html.a11y-hc svg [stroke]:not([stroke="none"]){stroke:currentColor!important}
 html.a11y-hc img,html.a11y-hc video{filter:none!important}
+/* Fundo preto só onde a página tinha fundo (a11y.js marca com data-a11y-bg antes de ligar o modo).
+   Camadas sobrepostas sem fundo (pinos do mapa, véus, blobs) ficam transparentes e não cobrem imagens. */
+html.a11y-hc body [data-a11y-bg]:not(#a11y-x){background-color:#000!important}
+html.a11y-hc body [data-a11y-marca]{visibility:hidden!important}
+/* Logos de clientes e parceiros: escuros e esmaecidos no original, viram silhueta branca */
+html.a11y-hc img[src*="/clientes/"],html.a11y-hc img[src*="clientes-"],html.a11y-hc [class*="logo"] img,html.a11y-hc img[class*="logo"],html.a11y-hc .press-logo-link img{filter:brightness(0) invert(1)!important;opacity:1!important}
+/* Jogos: a cor é a resposta. No alto contraste, cores fortes e distintas sobre o preto */
+html.a11y-hc body .tile.correct:not(#a11y-x),html.a11y-hc body .key.correct:not(#a11y-x),html.a11y-hc body .ex-t.correct:not(#a11y-x){background-color:#00e676!important;color:#000!important;border-color:#00e676!important}
+html.a11y-hc body .tile.present:not(#a11y-x),html.a11y-hc body .key.present:not(#a11y-x),html.a11y-hc body .ex-t.present:not(#a11y-x){background-color:#ff0!important;color:#000!important;border-color:#ff0!important}
+html.a11y-hc body .tile.absent:not(#a11y-x),html.a11y-hc body .key.absent:not(#a11y-x),html.a11y-hc body .ex-t.absent:not(#a11y-x){background-color:#555!important;color:#fff!important;border-color:#555!important}
+html.a11y-hc body .opt.certa:not(#a11y-x){border:3px solid #00e676!important}
+html.a11y-hc body .opt.errada:not(#a11y-x){border:3px dashed #ff6b6b!important}
+/* Pontos do mapa da rede */
+html.a11y-hc .pdot::after{background:#ff0!important;box-shadow:0 0 0 2px #000!important}
+html.a11y-hc .pdot .pring{display:none}
 html.a11y-hc .a11y-btn{background:#000!important;color:#ff0!important;border:3px solid #ff0!important}
 html.a11y-hc .a11y-panel{background:#000!important;border:2px solid #fff!important}
 /* Destaques do alto contraste: :not(#a11y-x) dá peso de id ao seletor para vencer a regra geral acima */

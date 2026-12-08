@@ -13,10 +13,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<!-- LSE:A11Y v2 (tools/seo/acessibilidade.py) -->
+<!-- LSE:A11Y v3 (tools/seo/acessibilidade.py) -->
 <script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
-<link rel="stylesheet" href="/assets/css/a11y.css?v=2">
-<script src="/assets/js/a11y.js?v=2" defer></script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=3">
+<script src="/assets/js/a11y.js?v=3" defer></script>
 <!-- /LSE:A11Y -->
 <title>Agende uma conversa | LIBRAS.SE</title>
 <meta name="description" content="Escolha um horário livre na agenda da LIBRAS.SE e converse por vídeo com a equipe sobre Libras, legenda para surdos e audiodescrição. 30 minutos, sem compromisso.">
@@ -152,8 +152,8 @@ button,input,select,textarea{font:inherit;color:inherit}
 
 /* página */
 .hero{padding:132px 0 36px;text-align:center}
-.hero h1{font-weight:900;font-size:clamp(2rem,4.6vw,3.1rem);line-height:1.1;letter-spacing:-.02em;color:var(--p1);margin:18px auto 14px;max-width:760px}
-.hero p{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--txs);max-width:620px;margin:0 auto}
+.hero h1{font-weight:900;font-size:clamp(2rem,calc(4.6vw * var(--fz,1)),3.1rem);line-height:1.1;letter-spacing:-.02em;color:var(--p1);margin:18px auto 14px;max-width:760px}
+.hero p{font-size:clamp(1rem,calc(1.6vw * var(--fz,1)),1.12rem);color:var(--txs);max-width:620px;margin:0 auto}
 .facts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:22px}
 .facts span{display:inline-flex;align-items:center;gap:7px;font-size:.8rem;font-weight:700;color:var(--p3);background:var(--card-s);border:1px solid var(--border);border-radius:var(--rpill);padding:7px 14px}
 .facts svg{width:15px;height:15px;stroke:var(--teal-dd)}

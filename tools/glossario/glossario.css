@@ -19,7 +19,7 @@ main{display:block}
 .g-trail [aria-current]{color:rgba(255,255,255,.86);font-weight:700}
 .g-kicker{display:inline-flex;align-items:center;gap:8px;font-size:.68rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--txl);background:rgba(79,209,197,.12);border:1px solid rgba(79,209,197,.26);border-radius:var(--rpill);padding:6px 14px;margin-bottom:16px}
 .g-kicker i{width:7px;height:7px;border-radius:50%;background:var(--c,var(--teal));font-style:normal}
-.g-h1{font-family:'M',sans-serif;font-weight:900;font-size:clamp(2.3rem,5vw,3.9rem);line-height:1.04;letter-spacing:-.035em;margin-bottom:16px;max-width:860px}
+.g-h1{font-family:'M',sans-serif;font-weight:900;font-size:clamp(2.3rem,calc(5vw * var(--fz,1)),3.9rem);line-height:1.04;letter-spacing:-.035em;margin-bottom:16px;max-width:860px}
 .g-sub{font-size:1.05rem;font-weight:300;line-height:1.75;color:rgba(255,255,255,.72);max-width:640px;margin-bottom:24px}
 .g-meta{display:flex;align-items:center;flex-wrap:wrap;gap:10px 18px;font-size:.8rem;color:rgba(255,255,255,.72)}
 .g-meta>span{display:inline-flex;align-items:center;gap:7px}
@@ -35,7 +35,7 @@ main{display:block}
 .g-def p strong{font-weight:700;color:var(--p1)}
 .g-def small{display:block;font-size:.76rem;color:var(--txm);margin-top:10px}
 .g-sec{margin-bottom:44px;scroll-margin-top:110px}
-.g-sec h2{font-family:'M',sans-serif;font-weight:900;font-size:clamp(1.3rem,2.6vw,1.65rem);color:var(--p1);letter-spacing:-.03em;line-height:1.15;margin-bottom:14px}
+.g-sec h2{font-family:'M',sans-serif;font-weight:900;font-size:clamp(1.3rem,calc(2.6vw * var(--fz,1)),1.65rem);color:var(--p1);letter-spacing:-.03em;line-height:1.15;margin-bottom:14px}
 .g-sec h3{font-family:'M',sans-serif;font-weight:700;font-size:1.04rem;color:var(--p1);margin:20px 0 8px}
 .g-sec p{font-size:1rem;font-weight:300;color:var(--txt);line-height:1.85;margin-bottom:14px}
 .g-sec ul,.g-sec ol{padding-left:22px;margin-bottom:14px}
@@ -56,7 +56,7 @@ mark.grifo.on{background-position:0 0}
 
 /* perguntas frequentes (details: funciona sem JS) */
 .g-faq{margin:8px 0 44px}
-.g-faq h2{font-family:'M',sans-serif;font-weight:900;font-size:clamp(1.3rem,2.6vw,1.65rem);color:var(--p1);letter-spacing:-.03em;margin-bottom:18px}
+.g-faq h2{font-family:'M',sans-serif;font-weight:900;font-size:clamp(1.3rem,calc(2.6vw * var(--fz,1)),1.65rem);color:var(--p1);letter-spacing:-.03em;margin-bottom:18px}
 .g-faq details{background:#fff;border:1px solid rgba(79,209,197,.18);border-radius:var(--rmd);margin-bottom:10px;transition:border-color .2s}
 .g-faq details[open]{border-color:rgba(79,209,197,.45)}
 .g-faq summary{list-style:none;cursor:pointer;padding:16px 20px;font-weight:700;font-size:.96rem;color:var(--p1);display:flex;justify-content:space-between;gap:14px;align-items:center}
@@ -115,7 +115,7 @@ mark.grifo.on{background-position:0 0}
 .g-fim{padding:20px 0 80px}
 .g-fim-in{background:var(--gc);border-radius:32px;padding:52px 44px;text-align:center;position:relative;overflow:hidden}
 .g-fim-in::before{content:'';position:absolute;top:-60px;right:-60px;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(79,209,197,.12),transparent 70%)}
-.g-fim-in h2{font-weight:900;font-size:clamp(1.5rem,3vw,2.2rem);color:#fff;letter-spacing:-.035em;margin-bottom:10px;position:relative}
+.g-fim-in h2{font-weight:900;font-size:clamp(1.5rem,calc(3vw * var(--fz,1)),2.2rem);color:#fff;letter-spacing:-.035em;margin-bottom:10px;position:relative}
 .g-fim-in p{font-size:.95rem;font-weight:300;color:rgba(255,255,255,.7);max-width:480px;margin:0 auto 26px;line-height:1.75;position:relative}
 .g-fim-acts{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
 

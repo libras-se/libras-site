@@ -531,6 +531,14 @@ document.addEventListener('keydown', e => {
 
   var state = { slots: [], byDay: {}, day: null, slot: null, idem: null, idemFor: null };
 
+  // Vindo da página do projeto (libras.se/edital): conversa de 15 minutos para alinhar o pacote.
+  var DA_PAGINA_DO_PROJETO = params.get('origem') === 'edital';
+  if (DA_PAGINA_DO_PROJETO) {
+    $('ag-title').innerHTML = 'Vamos alinhar juntos <span class="gt">em 15 minutos</span>';
+    $('ag-sub').textContent = 'Escolha um horário e conversamos por vídeo sobre a acessibilidade do projeto. Já trouxemos o que vocês escolheram na página.';
+    $('ag-dur').textContent = '15 minutos';
+  }
+
   function track(name, data) {
     try { (window.dataLayer = window.dataLayer || []).push(Object.assign({ event: name }, data || {})); } catch (e) { /* ignore */ }
   }
@@ -576,7 +584,7 @@ document.addEventListener('keydown', e => {
       var r = await api('/availability?from=' + isoDate(0) + '&to=' + isoDate(DAYS_AHEAD));
       if (r.status !== 200 || !r.body.success) throw new Error('status ' + r.status);
       TZ = r.body.data.timezone || TZ;
-      if (r.body.data.durationMinutes) $('ag-dur').textContent = r.body.data.durationMinutes + ' minutos';
+      if (r.body.data.durationMinutes && !DA_PAGINA_DO_PROJETO) $('ag-dur').textContent = r.body.data.durationMinutes + ' minutos';
       state.slots = r.body.data.slots || [];
       state.byDay = {};
       state.slots.forEach(function (s) {
@@ -658,7 +666,7 @@ document.addEventListener('keydown', e => {
     set('ag-phone', data.phone);
     set('ag-company', data.company);
     set('ag-topic', params.get('topic') || data.topic);
-    var service = params.get('service');
+    var service = params.get('service') || data.service;
     if (service && $('ag-service').querySelector('option[value="' + service.replace(/[^a-z-]/g, '') + '"]')) $('ag-service').value = service;
   }
 

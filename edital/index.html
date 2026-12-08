@@ -60,117 +60,156 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --blur:blur(22px);--blur-l:blur(40px);
   --tr:.3s cubic-bezier(.4,0,.2,1);
   --rmd:16px;--rlg:24px;--rxl:32px;--rx2:44px;--rpill:999px;
+  --linha:rgba(14,53,56,.09);
 }
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
-body{font-family:'M',system-ui,sans-serif;font-weight:300;color:var(--txt);background:var(--gs);min-height:100vh;overflow-x:hidden;line-height:1.6;padding-bottom:96px}
+body{font-family:'M',system-ui,sans-serif;font-weight:300;color:var(--txt);background:var(--gs);min-height:100vh;overflow-x:hidden;line-height:1.6;padding-bottom:92px}
 a{color:inherit;text-decoration:none}
 button{font:inherit;color:inherit}
-strong,b{font-weight:700}
+b,strong{font-weight:700}
+img{display:block;max-width:100%}
+[hidden]{display:none!important}
 .skip-link{position:absolute;top:-100%;left:16px;background:var(--p1);color:#fff;padding:8px 16px;border-radius:0 0 var(--rmd) var(--rmd);font-size:.82rem;font-weight:700;z-index:9999;transition:top .2s}
 .skip-link:focus{top:0}
-.w{width:100%;max-width:720px;margin:0 auto;padding:0 18px}
-
-/* topo */
-.top{position:sticky;top:0;z-index:50;background:rgba(240,250,250,.82);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border-bottom:1px solid var(--border2)}
-.top .w{display:flex;align-items:center;justify-content:space-between;height:58px}
-.logo{font-family:'M',sans-serif;font-weight:1000;font-size:1.35rem;background:var(--gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-.02em;line-height:1}
-.top small{font-size:.72rem;color:var(--txm);font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-
-/* blocos */
-.sec{padding:22px 0}
-.card{background:var(--card-s);border:1px solid var(--border);border-radius:var(--rlg);box-shadow:var(--sh);padding:20px}
-.eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:.72rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--teal-dd)}
-h1{font-size:clamp(1.55rem,calc(6.4vw * var(--fz,1)),2.3rem);font-weight:900;line-height:1.15;letter-spacing:-.02em;color:var(--p1);margin:10px 0 10px}
-h2{font-size:clamp(1.2rem,calc(4.8vw * var(--fz,1)),1.55rem);font-weight:900;line-height:1.2;color:var(--p1);margin-bottom:10px;letter-spacing:-.01em}
-h3{font-size:1rem;font-weight:700;color:var(--p1);margin-bottom:4px}
-p{color:var(--txs)}
+.w{width:100%;max-width:680px;margin:0 auto;padding-inline:22px}
+.sec{padding-block:44px}
+.top{position:sticky;top:0;z-index:50;background:rgba(240,250,250,.8);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:56px}
+.logo{font-weight:1000;font-size:1.3rem;background:var(--gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-.02em;line-height:1}
+.top small{font-size:.68rem;color:var(--txm);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-dd)}
+h1{font-size:clamp(1.7rem,calc(7vw * var(--fz,1)),2.4rem);font-weight:900;line-height:1.12;letter-spacing:-.025em;color:var(--p1);margin:10px 0 12px}
+h2{font-size:clamp(1.3rem,calc(5.2vw * var(--fz,1)),1.65rem);font-weight:900;line-height:1.2;letter-spacing:-.02em;color:var(--p1);margin-bottom:8px}
+.lead{font-size:1.02rem;color:var(--txs);max-width:34em}
 .grad{background:var(--gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
-.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
-.chip{font-size:.74rem;font-weight:700;padding:5px 11px;border-radius:var(--rpill);background:var(--bg3);color:var(--p3)}
-.chip.ok{background:rgba(34,197,94,.12);color:#15803d}
+.sub{font-size:.92rem;color:var(--txs)}
+.nota{font-size:.76rem;color:var(--txm);margin-top:12px}
 
-/* dados do projeto */
-.dados{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px;margin-top:6px}
-.dados div{min-width:0}
-.dados dt{font-size:.7rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:var(--txm)}
-.dados dd{font-size:.95rem;font-weight:700;color:var(--p1);overflow-wrap:anywhere}
-.dados .full{grid-column:1/-1}
-.citacao{margin-top:16px;padding:14px 16px;border-left:3px solid var(--teal);background:rgba(79,209,197,.08);border-radius:0 var(--rmd) var(--rmd) 0;font-size:.9rem;color:var(--txs)}
-.citacao mark{background:rgba(79,209,197,.35);color:var(--p1);font-weight:700;padding:0 2px;border-radius:3px}
-.fonte{display:block;margin-top:10px;font-size:.74rem;color:var(--txm)}
-.fonte a{text-decoration:underline}
+/* abertura */
+.hero{padding-top:30px;padding-bottom:24px;position:relative}
+.hero-grid{display:grid;gap:18px}
+.hero-foto{position:relative;justify-self:center;width:min(240px,64vw);aspect-ratio:612/760;border-radius:200px 200px 28px 28px;overflow:hidden;background:linear-gradient(180deg,#fff 0%,var(--bg3) 100%)}
+.hero-foto img{width:100%;height:100%;object-fit:cover;object-position:top}
+.hero-foto span{position:absolute;left:50%;bottom:12px;transform:translateX(-50%);white-space:nowrap;background:rgba(255,255,255,.92);backdrop-filter:var(--blur);padding:5px 12px;border-radius:var(--rpill);font-size:.7rem;font-weight:700;color:var(--p1);box-shadow:var(--sh)}
 
-/* calculadora */
-.calc .linha{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:14px 0}
-.calc label{font-weight:700;color:var(--p1);font-size:.92rem}
+/* ficha */
+.ficha{margin-top:26px;background:#fff;border-radius:var(--rlg);box-shadow:var(--sh);overflow:hidden}
+.ficha dl{display:grid;grid-template-columns:auto 1fr;gap:9px 18px;padding:20px 22px;font-size:.92rem}
+.ficha dt{color:var(--txm);font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding-top:3px}
+.ficha dd{color:var(--p1);font-weight:700}
+.ficha dd small{font-weight:300;color:var(--txm);margin-left:6px}
+.checklist{border-top:1px solid var(--linha);padding:12px 22px 14px}
+.checklist ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;align-items:center}
+.checklist li{display:flex;align-items:center;gap:6px;font-size:.78rem;color:var(--p3)}
+.checklist li.rot{font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--txm)}
+.checklist li svg.r{width:16px;height:16px;fill:none;stroke:var(--teal-dd);stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.caixa{flex:0 0 14px;width:14px;height:14px;border-radius:4px;border:1.5px dashed rgba(26,156,164,.6)}
+
+/* escolha */
+.lista{margin-top:18px;border-top:1px solid var(--linha)}
+.item{display:grid;grid-template-columns:40px 1fr auto;gap:14px;align-items:center;padding:16px 2px;border-bottom:1px solid var(--linha);cursor:pointer;position:relative}
+.item input{position:absolute;opacity:0;width:1px;height:1px}
+.item:has(input:focus-visible){outline:3px solid var(--teal);outline-offset:3px;border-radius:12px}
+.ico{width:40px;height:40px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:var(--bg3);color:var(--p3);transition:var(--tr)}
+.ico svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.item:has(input:checked) .ico{background:var(--gb2);color:#fff}
+.item b{display:block;font-size:1rem;color:var(--p1)}
+.item span.d{display:block;font-size:.84rem;color:var(--txs);line-height:1.4}
+.item span.pm{display:block;font-size:.74rem;color:var(--teal-dd);font-weight:700;margin-top:3px}
+.toggle{width:46px;height:28px;border-radius:var(--rpill);background:rgba(14,53,56,.12);position:relative;transition:var(--tr)}
+.toggle::after{content:'';position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(0,0,0,.18);transition:var(--tr)}
+.item:has(input:checked) .toggle{background:var(--teal-dd)}
+.item:has(input:checked) .toggle::after{left:21px}
+.item.fixo{cursor:default}
+.item.fixo .ico{background:var(--bg2);color:var(--teal-dd)}
+.incluso{font-size:.66rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--teal-dd)}
+details.mais{margin-top:6px}
+details.mais summary{cursor:pointer;list-style:none;font-size:.84rem;font-weight:700;color:var(--teal-dd);padding:10px 0}
+details.mais summary::-webkit-details-marker{display:none}
+details.mais summary::after{content:' +'}
+details.mais[open] summary::after{content:' –'}
+details.mais div{font-size:.86rem;color:var(--txs);padding-bottom:8px}
+details.mais ul{list-style:none;display:grid;gap:4px;margin-top:4px}
+
+.minutos{margin-top:28px}
+.minutos .linha{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.minutos label{font-weight:700;color:var(--p1)}
 .stepper{display:flex;align-items:center;gap:6px}
-.stepper button{width:40px;height:40px;border-radius:50%;border:1px solid var(--border);background:#fff;font-size:1.2rem;font-weight:700;color:var(--p1);cursor:pointer;touch-action:manipulation}
-.stepper input{width:72px;height:40px;text-align:center;border:1px solid var(--border);border-radius:12px;font:inherit;font-weight:700;font-size:1.05rem;color:var(--p1);background:#fff}
+.stepper button{width:38px;height:38px;border-radius:50%;border:1px solid var(--linha);background:#fff;font-size:1.15rem;font-weight:700;color:var(--p1);cursor:pointer;touch-action:manipulation}
+.stepper input{width:70px;height:38px;text-align:center;border:1px solid var(--linha);border-radius:12px;font:inherit;font-weight:700;font-size:1.02rem;color:var(--p1);background:#fff}
 input[type=range]{width:100%;accent-color:var(--teal-dd)}
-.prazos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:6px}
-.prazo{border:2px solid var(--border);background:#fff;border-radius:var(--rmd);padding:12px;text-align:left;cursor:pointer;transition:var(--tr)}
+.rotulo{font-weight:700;color:var(--p1);margin-top:26px}
+.prazos{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:12px;padding:4px;background:rgba(14,53,56,.06);border-radius:18px}
+.prazo{position:relative;border:0;background:transparent;border-radius:14px;padding:12px 10px;cursor:pointer;transition:var(--tr);text-align:center}
 .prazo b{display:block;color:var(--p1);font-size:1rem}
-.prazo span{font-size:.78rem;color:var(--txs)}
-.prazo[aria-pressed=true]{border-color:var(--teal-dd);box-shadow:var(--shg)}
-.total{margin-top:16px;padding:16px;border-radius:var(--rmd);background:var(--gc);color:#fff}
-.total .de{font-size:.85rem;opacity:.75;text-decoration:line-through}
-.total .por{font-size:2rem;font-weight:900;line-height:1.1;letter-spacing:-.02em}
-.total .obs{font-size:.8rem;opacity:.85;margin-top:4px}
-.nota{font-size:.78rem;color:var(--txm);margin-top:10px}
-.prog{width:100%;border-collapse:collapse;margin-top:8px;font-size:.84rem}
-.prog td{padding:6px 0;border-bottom:1px solid var(--border2);color:var(--txs)}
-.prog td:last-child{text-align:right;font-weight:700;color:var(--p1)}
+.prazo span{font-size:.76rem;color:var(--txs)}
+.prazo[aria-pressed=true]{background:#fff;box-shadow:var(--sh)}
+.selo-express{position:absolute;top:-14px;right:2px;transform:rotate(8deg);display:inline-flex;align-items:center;gap:3px;padding:3px 9px;border:2px solid #ea580c;border-radius:6px;background:#fff7ed;color:#c2410c;font-size:.62rem;font-weight:900;letter-spacing:.14em;box-shadow:0 0 0 2px #fff7ed,0 0 0 3px rgba(234,88,12,.3)}
+.selo-express svg{width:10px;height:10px;fill:#ea580c}
+
+.total{margin-top:22px;padding:22px;border-radius:var(--rlg);background:var(--gc);color:#fff;box-shadow:var(--shm)}
+.total .itens{font-size:.78rem;opacity:.8}
+.total .express-tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:4px;background:#fff7ed;color:#c2410c;font-size:.6rem;font-weight:900;letter-spacing:.12em;vertical-align:middle}
+.total .de{font-size:.86rem;opacity:.6;text-decoration:line-through;margin-top:10px}
+.total .por{font-size:2.3rem;font-weight:900;line-height:1.05;letter-spacing:-.03em}
+.total .obs{font-size:.78rem;opacity:.75;margin-top:4px}
+.off{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px 14px;border-radius:var(--rmd);background:rgba(34,197,94,.1)}
+.off .pct{flex:0 0 auto;padding:6px 10px;border-radius:10px;background:var(--green);color:#fff;font-weight:900;font-size:.95rem;letter-spacing:-.01em;transform:rotate(-4deg)}
+.off p{font-size:.84rem;color:var(--p1);line-height:1.35}
+.vazio{margin-top:22px;padding:16px;border-radius:var(--rmd);background:rgba(14,53,56,.05);color:var(--p3);font-size:.88rem;text-align:center}
 
 /* botões */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:var(--rpill);font-family:'M',sans-serif;font-size:.95rem;font-weight:700;cursor:pointer;border:none;outline:none;transition:var(--tr);text-align:center;position:relative;overflow:hidden;width:100%}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:12px 22px;border-radius:var(--rpill);font-family:'M',sans-serif;font-size:.95rem;font-weight:700;cursor:pointer;border:none;transition:var(--tr);text-align:center;width:100%}
 .btn:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .bp{background:var(--gc);color:#fff;box-shadow:0 4px 18px rgba(10,34,37,.22)}
 .bw{background:var(--green);color:#fff;box-shadow:0 4px 16px rgba(34,197,94,.28)}
-.bo{background:#fff;color:var(--p1);border:1px solid var(--border)}
-.btns{display:grid;gap:10px;margin-top:16px}
-.btn svg{width:18px;height:18px;fill:currentColor;flex-shrink:0}
+.bo{background:transparent;color:var(--p1);border:1px solid rgba(14,53,56,.18)}
+.btns{display:grid;gap:10px;margin-top:20px}
+.avatar{width:26px;height:26px;border-radius:50%;border:2px solid rgba(255,255,255,.85);margin-left:-6px}
 
-/* listas */
-.recursos{display:grid;gap:10px}
-.recurso{background:#fff;border:1px solid var(--border2);border-radius:var(--rmd);padding:14px 16px}
-.recurso ul{list-style:none;margin-top:6px;display:grid;gap:4px}
-.recurso li{font-size:.88rem;color:var(--txs);padding-left:20px;position:relative}
-.recurso li::before{content:'';position:absolute;left:2px;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--gb2)}
-details{background:#fff;border:1px solid var(--border2);border-radius:var(--rmd);padding:0 16px;margin-top:8px}
-summary{cursor:pointer;list-style:none;padding:14px 0;font-weight:700;color:var(--p1);display:flex;justify-content:space-between;align-items:center;gap:10px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:'+';font-size:1.3rem;color:var(--teal-dd)}
-details[open] summary::after{content:'–'}
-details>div{padding:0 0 14px;font-size:.9rem;color:var(--txs)}
-.passos{counter-reset:p;display:grid;gap:10px}
-.passo{display:flex;gap:12px;align-items:flex-start}
-.passo::before{counter-increment:p;content:counter(p);flex:0 0 32px;height:32px;border-radius:50%;background:var(--gb2);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
-.destaque{font-size:1.05rem;font-weight:700;color:var(--p1);line-height:1.4}
-.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
-.numeros div{background:#fff;border:1px solid var(--border2);border-radius:var(--rmd);padding:12px 8px;text-align:center}
-.numeros b{display:block;font-size:1.25rem;font-weight:900;color:var(--p1);line-height:1.1}
-.numeros span{font-size:.72rem;color:var(--txs)}
-.logos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
-.logos img{height:44px;width:100%;object-fit:contain;background:#fff;border:1px solid var(--border2);border-radius:12px;padding:8px}
-@media(min-width:720px){.logos{grid-template-columns:repeat(6,1fr)}}
+/* fotos e números */
+.foto-larga{border-radius:var(--rxl);overflow:hidden;box-shadow:var(--shm);margin:18px 0 0;aspect-ratio:21/9}
+.foto-larga img{width:100%;height:100%;object-fit:cover;object-position:center 27%}
+.numeros{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:22px;text-align:center}
+.numeros b{display:block;font-size:1.6rem;font-weight:900;color:var(--p1);letter-spacing:-.02em;line-height:1.1}
+.numeros span{font-size:.74rem;color:var(--txs);line-height:1.3;display:block;margin-top:4px}
+.selos{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:18px 8px;margin-top:22px}
+.selos li{display:flex;flex-direction:column;align-items:center;gap:8px;text-align:center;font-size:.8rem;font-weight:700;color:var(--p1);line-height:1.25}
+.selos span{width:46px;height:46px;border-radius:50%;background:#fff;box-shadow:var(--sh);display:flex;align-items:center;justify-content:center;color:var(--teal-dd)}
+.selos svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.hall{margin:34px calc(50% - 50vw) 0;display:grid;gap:6px;-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);overflow:hidden}
+.hall-fila{overflow:hidden}
+.hall-trilho{display:flex;gap:6px;width:max-content;animation:hall 110s linear infinite}
+.hall-fila.rev .hall-trilho{animation-direction:reverse;animation-duration:130s}
+.hall .tm-card{flex:0 0 auto;width:74px;height:92px;border-radius:14px;overflow:hidden;margin:0}
+.hall .tm-card picture{display:block;width:100%;height:100%;background:var(--c,var(--bg3))}
+.hall .tm-card img{width:100%;height:100%;object-fit:cover}
+.hall figcaption{display:none}
+@keyframes hall{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.passos{list-style:none;display:grid;gap:18px;margin-top:30px;counter-reset:p}
+.passos li{display:grid;grid-template-columns:34px 1fr;gap:14px;font-size:.92rem;color:var(--txs)}
+.passos li::before{counter-increment:p;content:counter(p);width:34px;height:34px;border-radius:50%;border:1.5px solid var(--teal-dd);color:var(--teal-dd);font-weight:900;display:flex;align-items:center;justify-content:center}
+.passos b{color:var(--p1)}
+.frase{font-size:1.15rem;font-weight:700;color:var(--p1);line-height:1.35;margin-top:6px}
+.conta{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:16px 0;border-top:1px solid var(--linha);border-bottom:1px solid var(--linha);font-size:.88rem;color:var(--txs)}
+.conta .links{display:flex;gap:16px;flex:0 0 auto}
+.conta a{font-weight:700;color:var(--teal-dd);white-space:nowrap}
+.convite{display:flex;align-items:center;gap:16px;margin-top:14px}
+.convite img{flex:0 0 76px;width:76px;height:76px;border-radius:50%;box-shadow:var(--sh)}
+.convite p{font-size:.95rem;color:var(--txs);line-height:1.45}
+.convite b{color:var(--p1)}
 
 /* barra fixa */
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.92);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border-top:1px solid var(--border2);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
-.barra .w{display:grid;grid-template-columns:1.4fr 1fr;gap:8px;padding:0}
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.9);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border-top:1px solid var(--linha);padding:10px 14px calc(10px + env(safe-area-inset-bottom))}
+.barra .w{display:grid;grid-template-columns:1.3fr 1fr;gap:8px;padding:0}
 .barra .btn{min-height:46px;font-size:.88rem;padding:10px 12px}
-
-/* estados */
-.carregando{padding:80px 0;text-align:center;color:var(--txm)}
-.esqueleto{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--bg3),#fff,var(--bg3));background-size:200% 100%;animation:sk 1.2s infinite;margin:10px auto;max-width:280px}
-@keyframes sk{to{background-position:-200% 0}}
-[hidden]{display:none!important}
-footer{padding:28px 0 10px;text-align:center;font-size:.75rem;color:var(--txm)}
+.carregando{padding:120px 0;text-align:center;color:var(--txm)}
+footer{padding:10px 0 20px;text-align:center;font-size:.74rem;color:var(--txm)}
 footer a{text-decoration:underline}
 @media(min-width:720px){
-  .w{padding:0 24px}
+  .hero-grid{grid-template-columns:1fr 220px;align-items:end}
   .btns{grid-template-columns:1fr 1fr}
-  .recursos{grid-template-columns:1fr 1fr}
   .barra .w{max-width:520px;margin:0 auto}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
@@ -186,189 +225,164 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="top">
   <div class="w">
     <a href="https://libras.se/" class="logo" aria-label="LIBRAS.SE, página inicial">LIBRAS.SE</a>
-    <small>Página do projeto</small>
+    <small>Proposta do projeto</small>
   </div>
 </header>
 
 <main id="conteudo">
-  <div id="estado-carregando" class="w carregando" role="status" aria-live="polite">
-    <div class="esqueleto"></div><div class="esqueleto" style="max-width:200px"></div>
-    <p style="margin-top:16px">Carregando a página do seu projeto…</p>
-  </div>
+  <div id="estado-carregando" class="w carregando" role="status" aria-live="polite">Carregando a proposta do seu projeto…</div>
 
   <div id="estado-erro" class="w sec" hidden>
-    <div class="card">
-      <h1>Não achamos esta página</h1>
-      <p>O link pode estar incompleto. Fale com a gente pelo WhatsApp que mandamos de novo.</p>
-      <div class="btns"><a class="btn bw" data-wa href="https://wa.me/5548996367511?text=Oi!%20Recebi%20o%20link%20da%20p%C3%A1gina%20do%20meu%20projeto%20e%20n%C3%A3o%20abriu.">Falar no WhatsApp</a></div>
-    </div>
+    <h1>Não achamos esta página</h1>
+    <p class="lead">O link pode estar incompleto. Fale com a gente pelo WhatsApp que mandamos de novo.</p>
+    <div class="btns"><a class="btn bw" href="https://wa.me/5548996367511?text=Oi!%20Recebi%20o%20link%20da%20p%C3%A1gina%20do%20meu%20projeto%20e%20n%C3%A3o%20abriu.">Falar no WhatsApp</a></div>
   </div>
 
   <div id="pagina" hidden>
-    <!-- 1. Abertura -->
-    <section class="sec w" aria-labelledby="t-ola">
-      <span class="eyebrow">Acessibilidade do seu projeto</span>
-      <h1 id="t-ola"><span id="ola">Olá!</span> Esta página é do <span class="grad" id="nome-projeto">seu projeto</span>.</h1>
-      <p id="intro">Juntamos os dados públicos do projeto e calculamos quanto fica a acessibilidade completa: Libras, audiodescrição e legenda para surdos, numa entrega só.</p>
-      <div class="chips" id="chips"></div>
-    </section>
-
-    <!-- 2. Dados públicos -->
-    <section class="sec w" aria-labelledby="t-dados">
-      <div class="card">
-        <h2 id="t-dados">Os dados públicos do projeto</h2>
-        <dl class="dados" id="dados"></dl>
-        <div class="citacao" id="citacao" hidden>
-          <b style="display:block;color:var(--p1);margin-bottom:4px">O que vocês escreveram no plano de acessibilidade</b>
-          <span id="citacao-texto"></span>
+    <!-- 1. Abertura + ficha -->
+    <section class="w hero" aria-labelledby="t-ola">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">Acessibilidade do projeto</span>
+          <h1 id="t-ola"><span id="ola">Olá!</span><br>Vamos deixar o <span class="grad" id="nome-curto">projeto</span> acessível.</h1>
+          <p class="lead">Libras, audiodescrição e legenda para surdos numa entrega só, com o kit para a prestação de contas.</p>
         </div>
-        <span class="fonte" id="fonte"></span>
+        <div class="hero-foto"><img src="/assets/img/home/home-JOAB_hero.webp" alt="Joab, intérprete de Libras da LIBRAS.SE" width="612" height="917"><span>Joab, intérprete</span></div>
+      </div>
+
+      <div class="ficha" aria-label="Ficha do projeto">
+        <dl id="ficha-dados"></dl>
+        <div class="checklist"><ul><li class="rot">A fazer</li><li><svg class="r" viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 13V5.8a1.4 1.4 0 0 1 2.8 0V11"/><path d="M11.3 10.6V4.4a1.4 1.4 0 0 1 2.8 0v6.2"/><path d="M14.1 10.8V6.2a1.4 1.4 0 0 1 2.8 0V14a6 6 0 0 1-6 6h-.6a5.6 5.6 0 0 1-4.5-2.3L3.4 14a1.5 1.5 0 0 1 2.3-1.9L8.5 15"/></svg>Libras<span class="caixa" aria-label="a fazer"></span></li><li><svg class="r" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17l3-9.5h1L9.5 17M3.6 13.8h4.8"/><path d="M11.2 7.5V17h1.9a4.75 4.75 0 0 0 0-9.5z"/><path d="M19.2 9.3a4.2 4.2 0 0 1 0 5.4"/></svg>Audiodescrição<span class="caixa" aria-label="a fazer"></span></li><li><svg class="r" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="M6 12.5h4M12.5 12.5H18M6 16h7.5M15.5 16H18"/></svg>Legenda para surdos<span class="caixa" aria-label="a fazer"></span></li></ul></div>
       </div>
     </section>
 
-    <!-- 3. Quanto custa -->
-    <section class="sec w" aria-labelledby="t-preco">
-      <div class="card calc">
-        <h2 id="t-preco">Quanto fica o Pacote Edital</h2>
-        <p>Libras, audiodescrição e legenda para surdos, com todos os formatos e o kit para a prestação de contas.</p>
+    <!-- 2. Escolha -->
+    <section class="w sec" aria-labelledby="t-escolha" style="padding-top:20px">
+      <h2 id="t-escolha">Proposta</h2>
+      <p class="sub" id="escolha-texto">Com os três, é o Pacote Edital completo.</p>
+      <div class="lista" role="group" aria-labelledby="t-escolha">
+        <label class="item">
+          <input type="checkbox" name="recurso" value="libras" checked>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8.5 13V5.8a1.4 1.4 0 0 1 2.8 0V11"/><path d="M11.3 10.6V4.4a1.4 1.4 0 0 1 2.8 0v6.2"/><path d="M14.1 10.8V6.2a1.4 1.4 0 0 1 2.8 0V14a6 6 0 0 1-6 6h-.6a5.6 5.6 0 0 1-4.5-2.3L3.4 14a1.5 1.5 0 0 1 2.3-1.9L8.5 15"/><path d="M19.5 4.5c.9.8 1.4 1.9 1.4 3.1M2.6 7.6c0-1.2.5-2.3 1.4-3.1"/></svg></span>
+          <span><b>Libras</b><span class="d">Intérprete de verdade, na tela, em alpha ou tela inteira.</span><span class="pm" data-pm="libras"></span></span>
+          <span class="toggle" aria-hidden="true"></span>
+        </label>
+        <label class="item">
+          <input type="checkbox" name="recurso" value="audiodescricao" checked>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 17l3-9.5h1L9.5 17M3.6 13.8h4.8"/><path d="M11.2 7.5V17h1.9a4.75 4.75 0 0 0 0-9.5z"/><path d="M19.2 9.3a4.2 4.2 0 0 1 0 5.4"/><path d="M21.4 7.2a7.3 7.3 0 0 1 0 9.6"/></svg></span>
+          <span><b>Audiodescrição</b><span class="d">Narração das imagens, entregue como faixa de áudio.</span><span class="pm" data-pm="audiodescricao"></span></span>
+          <span class="toggle" aria-hidden="true"></span>
+        </label>
+        <label class="item">
+          <input type="checkbox" name="recurso" value="lse" checked>
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="M6 12.5h4M12.5 12.5H18M6 16h7.5M15.5 16H18"/></svg></span>
+          <span><b>Legenda para surdos</b><span class="d">Falas, sons e músicas, em arquivo ou na imagem.</span><span class="pm" data-pm="lse"></span></span>
+          <span class="toggle" aria-hidden="true"></span>
+        </label>
+        <div class="item fixo">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4"/><path d="M9.2 14.2l2 2 3.8-4.2"/></svg></span>
+          <span><b>Kit da prestação de contas</b><span class="d">Nota, declaração técnica e ficha dos profissionais.</span></span>
+          <span class="incluso">Incluso</span>
+        </div>
+      </div>
+      <details class="mais" data-secao="formatos">
+        <summary>Ver todos os formatos de entrega</summary>
+        <div><ul>
+          <li><b>Libras:</b> janela gravada na tela, alpha (fundo transparente), tela inteira em arquivo separado ou fundo verde.</li>
+          <li><b>Audiodescrição:</b> faixa WAV pronta para mixar e roteiro, com consultor com deficiência visual.</li>
+          <li><b>Legenda para surdos:</b> .srt e .vtt, ou gravada na imagem.</li>
+          <li><b>Intérprete:</b> da nossa rede, escolhido pelo perfil da obra, ou o que já faz parte do projeto.</li>
+        </ul></div>
+      </details>
+
+      <div class="minutos">
         <div class="linha">
           <label for="minutos">Minutagem da obra</label>
           <div class="stepper">
             <button type="button" id="menos" aria-label="Diminuir 1 minuto">−</button>
-            <input id="minutos" type="number" inputmode="numeric" min="1" max="600" value="15" aria-describedby="min-ajuda">
+            <input id="minutos" type="number" inputmode="numeric" min="1" max="600" value="15">
             <button type="button" id="mais" aria-label="Aumentar 1 minuto">+</button>
           </div>
         </div>
         <input type="range" id="minutos-faixa" min="1" max="180" value="15" aria-label="Minutagem da obra">
-        <p class="nota" id="min-ajuda">Estimamos pela descrição pública do projeto. Ajuste para a duração real.</p>
+      </div>
 
-        <div class="prazos" role="group" aria-label="Prazo de entrega">
-          <button type="button" class="prazo" data-prazo="20" aria-pressed="true"><b>20 dias</b><span id="pm-20">R$ 70 por minuto</span></button>
-          <button type="button" class="prazo" data-prazo="7" aria-pressed="false"><b>7 dias</b><span id="pm-7">R$ 100 por minuto</span></button>
-        </div>
+      <p class="rotulo" id="t-prazo">Prazo de entrega</p>
+      <div class="prazos" role="group" aria-labelledby="t-prazo">
+        <button type="button" class="prazo" data-prazo="20" aria-pressed="true"><b>20 dias</b><span id="pm-20"></span></button>
+        <button type="button" class="prazo" data-prazo="7" aria-pressed="false"><span class="selo-express"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 2L4 14h7l-1.5 8L19 10h-7z"/></svg>EXPRESS</span><b>7 dias</b><span id="pm-7"></span></button>
+      </div>
 
-        <div class="total" aria-live="polite">
-          <div class="de" id="total-cheio">R$ 0</div>
-          <div class="por" id="total-final">R$ 0</div>
-          <div class="obs" id="total-obs">com 10% no primeiro trabalho juntos</div>
-        </div>
+      <div class="total" id="total" aria-live="polite">
+        <div class="itens" id="total-itens"></div>
+        <div class="de" id="total-cheio"></div>
+        <div class="por" id="total-final"></div>
+      </div>
+      <div class="vazio" id="total-vazio" hidden>Ligue pelo menos um recurso para ver o valor.</div>
+      <div class="off" id="off">
+        <span class="pct">10% OFF</span>
+        <p id="off-texto">no primeiro trabalho juntos.</p>
+      </div>
 
-        <details id="det-progressivo">
-          <summary>Nas próximas obras, desconto progressivo</summary>
-          <div>
-            <p>Somamos os minutos que vocês contratarem em 12 meses. O desconto do primeiro trabalho não soma com este: vale o maior.</p>
-            <table class="prog" id="tabela-progressivo"></table>
-          </div>
-        </details>
-        <p class="nota">Recurso avulso (só Libras, só audiodescrição ou só legenda) sai na proporção do pacote. Valor final confirmado depois de ver a obra.</p>
-
-        <div class="btns">
-          <a class="btn bp" id="btn-pacote" data-evento="clique_pacote" href="#">Quero o pacote</a>
-          <a class="btn bo" id="btn-agendar-2" data-evento="clique_agendar" href="/agendar/">Conversar 15 minutos antes</a>
-        </div>
+      <div class="btns">
+        <a class="btn bp" id="btn-pacote" data-evento="clique_pacote" href="#">Quero o pacote</a>
+        <a class="btn bo" data-evento="clique_agendar" data-agendar href="/agendar/">Alinhar juntos em 15 minutos</a>
       </div>
     </section>
 
-    <!-- 4. O que vem -->
-    <section class="sec w" aria-labelledby="t-formatos">
-      <h2 id="t-formatos">Vocês recebem do jeito que o edital pede</h2>
-      <p style="margin-bottom:12px">Na plataforma, vocês escolhem os formatos no envio do filme. Todos entram no mesmo preço.</p>
-      <div class="recursos">
-        <div class="recurso"><h3>Libras</h3><ul>
-          <li>Gravada na tela (versão aberta)</li>
-          <li>Alpha, com fundo transparente, para o editor</li>
-          <li>Tela inteira, em arquivo separado, para o canal que liga e desliga</li>
-          <li>Fundo verde, se precisarem</li></ul></div>
-        <div class="recurso"><h3>Audiodescrição</h3><ul>
-          <li>Faixa de audiodescrição (WAV)</li>
-          <li>Roteiro da audiodescrição</li>
-          <li>Audiodescritor e consultor com deficiência visual</li></ul></div>
-        <div class="recurso"><h3>Legenda para surdos (LSE)</h3><ul>
-          <li>Arquivo de legenda (.srt e .vtt)</li>
-          <li>Legenda gravada na imagem, se quiserem</li></ul></div>
-        <div class="recurso"><h3>Kit da prestação de contas</h3><ul>
-          <li>Nota com a descrição que bate com a rubrica</li>
-          <li>Declaração técnica do que foi entregue</li>
-          <li>Ficha dos profissionais e links para o relatório</li></ul></div>
-      </div>
-      <details data-secao="intérprete">
-        <summary>Podemos usar o intérprete do projeto?</summary>
-        <div>Sim. O intérprete pode ser da nossa rede (escolhemos pelo perfil da obra ou vocês escolhem) ou o que já faz parte do projeto. Ele grava pelo nosso estúdio e nós cuidamos dos formatos, da audiodescrição, da legenda e do kit.</div>
-      </details>
-    </section>
-
-    <!-- 5. Como funciona -->
-    <section class="sec w" aria-labelledby="t-como">
-      <div class="card">
-        <h2 id="t-como">Como funciona</h2>
-        <p class="destaque" style="margin-bottom:14px">Automatizamos o que dava. O principal continua sendo feito por pessoas.</p>
-        <div class="passos">
-          <div class="passo"><p><b>Vocês enviam o filme</b> pela plataforma e escolhem os formatos e o intérprete.</p></div>
-          <div class="passo"><p><b>Intérprete, audiodescritor e consultor</b> fazem o trabalho. A tecnologia cuida de medir, organizar, gerar os formatos e entregar.</p></div>
-          <div class="passo"><p><b>Checagem humana</b> antes de cada entrega, em 7 ou 20 dias, com tudo pronto para o relatório.</p></div>
-        </div>
-        <details data-secao="volume">
-          <summary>E se forem muitos filmes ou uma série?</summary>
-          <div>Aguentamos volume: são mais de 50 intérpretes pelo país e audiodescrição em escala. Festival com dezenas de filmes ou série inteira entram no mesmo prazo, combinado com vocês.</div>
-        </details>
-      </div>
-    </section>
-
-    <!-- 6. Quem somos -->
-    <section class="sec w" aria-labelledby="t-quem">
-      <h2 id="t-quem">Quem é a LIBRAS.SE</h2>
-      <p>Somos de Florianópolis e fazemos acessibilidade em vídeo com intérpretes reais e tecnologia própria. Hoje traduzimos para Libras as videoaulas dos cursos digitais do Mackenzie, com a Cogna.</p>
+    <!-- 3. Quem somos -->
+    <section class="w sec" aria-labelledby="t-quem">
+      <span class="eyebrow">Quem faz</span>
+      <h2 id="t-quem">Pessoas de verdade, em todo o Brasil</h2>
+      <p class="frase">Automatizamos o que dava. O principal continua sendo feito por pessoas.</p>
+      <figure class="foto-larga"><img src="/assets/img/home/interpretes/tils-summit.webp" alt="Equipe de intérpretes de Libras da LIBRAS.SE em um evento" loading="lazy" width="640" height="800"></figure>
       <div class="numeros">
-        <div><b>+50</b><span>intérpretes pelo Brasil</span></div>
-        <div><b>~800 h</b><span>de aulas do Mackenzie aprovadas</span></div>
-        <div><b>7 ou 20</b><span>dias para entregar</span></div>
+        <div><b>+40</b><span>intérpretes de Libras pelo país</span></div>
+        <div><b>287</b><span>filmes já feitos com Libras</span></div>
+        <div><b>7 ou 20</b><span>dias para entregar, com checagem humana</span></div>
       </div>
-      <div class="logos" aria-label="Alguns clientes">
-        <img src="/assets/img/clientes/clientes-NuBank.webp" alt="Nubank" loading="lazy">
-        <img src="/assets/img/clientes/clientes-BRF.webp" alt="BRF" loading="lazy">
-        <img src="/assets/img/clientes/clientes-Cummins.webp" alt="Cummins" loading="lazy">
-        <img src="/assets/img/clientes/clientes-PNLD.webp" alt="PNLD" loading="lazy">
-        <img src="/assets/img/clientes/clientes-GovBr.webp" alt="Governo Federal" loading="lazy">
-        <img src="/assets/img/clientes/clientes-Anhanguera.webp" alt="Anhanguera" loading="lazy">
+      <ul class="selos">
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/><path d="M8.3 11l1.9 1.9 3.5-3.6"/></svg></span>Revisão humana</li>
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.6"/><path d="M5 20.5a7 7 0 0 1 14 0"/></svg></span>Intérpretes de verdade</li>
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="7" width="14" height="11" rx="3"/><path d="M12 7V4.5M9.5 12h.01M14.5 12h.01"/><path d="M3.5 3.5l17 17"/></svg></span>Não é IA</li>
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/><path d="M4 20L20 4"/></svg></span>Consultor com deficiência visual</li>
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v13a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1z"/><path d="M14 3v4h4"/><path d="M9.2 14.2l2 2 3.8-4.2"/></svg></span>Kit da prestação de contas</li>
+        <li><span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 9h18M3 13h18M7 5v14M11 5v14M15 5v14"/></svg></span>Alpha pronto para o editor</li>
+      </ul>
+      <ol class="passos">
+        <li><span><b>Vocês enviam o filme</b> pela plataforma e escolhem formatos e intérprete.</span></li>
+        <li><span><b>Intérprete, audiodescritor e consultor</b> fazem o trabalho; a tecnologia mede, organiza e gera os formatos.</span></li>
+        <li><span><b>Revisamos antes de entregar</b>, com tudo pronto para o relatório do edital.</span></li>
+      </ol>
+    </section>
+
+    <!-- 4. Conta + convite -->
+    <section class="w sec" id="fim" aria-labelledby="t-fim" style="padding-top:12px">
+      <div class="conta"><span id="conta-texto">Quer ver mais do nosso trabalho?</span><span class="links"><a id="btn-plataforma" data-evento="clique_plataforma" href="https://huet.libras.se/login" target="_blank" rel="noopener" hidden>Entrar</a><a href="https://libras.se/" target="_blank" rel="noopener">Conhecer a LIBRAS.SE</a></span></div>
+      <div class="hall" aria-label="Alguns intérpretes da rede">
+        <div class="hall-fila"><div class="hall-trilho"><figure class="tm-card" role="listitem" style="--c:#4d4a44"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/elaise-39db4bca.avif"/><img src="/assets/img/home/interpretes/rede/elaise-39db4bca.webp" alt="Elaise, intérprete de Libras (DF)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Elaise · DF</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#949698"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gabriel-b21c79e7.avif"/><img src="/assets/img/home/interpretes/rede/gabriel-b21c79e7.webp" alt="Gabriel, intérprete de Libras" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Gabriel</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#346f3e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/alvaro-62a09849.avif"/><img src="/assets/img/home/interpretes/rede/alvaro-62a09849.webp" alt="Álvaro, intérprete de Libras (BA)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Álvaro · BA</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#23180d"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thiago-97712979.avif"/><img src="/assets/img/home/interpretes/rede/thiago-97712979.webp" alt="Thiago, intérprete de Libras (DF)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Thiago · DF</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#62822e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/abilene-e5b0d1de.avif"/><img src="/assets/img/home/interpretes/rede/abilene-e5b0d1de.webp" alt="Abilene, intérprete de Libras (SP)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Abilene · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#266545"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/jessika-4c03388d.avif"/><img src="/assets/img/home/interpretes/rede/jessika-4c03388d.webp" alt="Jessika, intérprete de Libras" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Jessika</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#5b6f24"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gi-ae1856ee.avif"/><img src="/assets/img/home/interpretes/rede/gi-ae1856ee.webp" alt="Gi, intérprete de Libras (SP)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Gi · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#3e7950"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/gabriel-b2cb2d12.avif"/><img src="/assets/img/home/interpretes/rede/gabriel-b2cb2d12.webp" alt="Gabriel, intérprete de Libras (SE)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Gabriel · SE</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#7e8965"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thulio-e493c482.avif"/><img src="/assets/img/home/interpretes/rede/thulio-e493c482.webp" alt="Thulio, intérprete de Libras (RR)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Thulio · RR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#2f2118"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/julia-ff4d4138.avif"/><img src="/assets/img/home/interpretes/rede/julia-ff4d4138.webp" alt="Julia, intérprete de Libras (PR)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Julia · PR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#576960"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/joab-ebe67d14.avif"/><img src="/assets/img/home/interpretes/rede/joab-ebe67d14.webp" alt="Joab, intérprete de Libras" width="128" height="160" decoding="async"/></picture><figcaption aria-hidden="true">Joab</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#495e73"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-4baf3b08.avif"/><img src="/assets/img/home/interpretes/rede/equipe-4baf3b08.webp" alt="Equipe de intérpretes da LIBRAS.SE em evento" width="128" height="160" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#444a35"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/bruna-c334a7b5.avif"/><img src="/assets/img/home/interpretes/rede/bruna-c334a7b5.webp" alt="Bruna, intérprete de Libras (PR)" width="128" height="160" decoding="async"/></picture><figcaption aria-hidden="true">Bruna · PR</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#557c66"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-9eac4164.avif"/><img src="/assets/img/home/interpretes/rede/equipe-9eac4164.webp" alt="Intérprete da LIBRAS.SE em gravação" width="128" height="160" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#ab8e8a"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/dani-2312db68.avif"/><img src="/assets/img/home/interpretes/rede/dani-2312db68.webp" alt="Dani, intérprete de Libras" width="128" height="160" decoding="async"/></picture><figcaption aria-hidden="true">Dani</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#6d6e70"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-471b3cd6.avif"/><img src="/assets/img/home/interpretes/rede/equipe-471b3cd6.webp" alt="Intérprete de Libras da LIBRAS.SE" width="128" height="160" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#336e58"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/emilyn-0e498cfb.avif"/><img src="/assets/img/home/interpretes/rede/emilyn-0e498cfb.webp" alt="Emilyn, intérprete de Libras (PB)" width="128" height="160" decoding="async"/></picture><figcaption aria-hidden="true">Emilyn · PB</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#506b91"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/equipe-e8a97cc9.avif"/><img src="/assets/img/home/interpretes/rede/equipe-e8a97cc9.webp" alt="Intérpretes da LIBRAS.SE conversando em Libras" width="128" height="160" decoding="async"/></picture></figure><figure class="tm-card" role="listitem" style="--c:#826d58"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/carine-a29018b1.avif"/><img src="/assets/img/home/interpretes/rede/carine-a29018b1.webp" alt="Carine, intérprete de Libras (SP)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Carine · SP</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#353135"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/isah-0eacb94f.avif"/><img src="/assets/img/home/interpretes/rede/isah-0eacb94f.webp" alt="Isah, intérprete de Libras" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Isah</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#696566"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/matheus-d0e370c4.avif"/><img src="/assets/img/home/interpretes/rede/matheus-d0e370c4.webp" alt="Matheus, intérprete de Libras (DF)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Matheus · DF</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#8c8a8f"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/jose-96166d6c.avif"/><img src="/assets/img/home/interpretes/rede/jose-96166d6c.webp" alt="José, intérprete de Libras (RN)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">José · RN</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#93736c"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/cris-ac531cd2.avif"/><img src="/assets/img/home/interpretes/rede/cris-ac531cd2.webp" alt="Cris, intérprete de Libras (MG)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Cris · MG</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#667640"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/luana-0ff3760d.avif"/><img src="/assets/img/home/interpretes/rede/luana-0ff3760d.webp" alt="Luana, intérprete de Libras" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Luana</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#958982"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/lari-35d3e02b.avif"/><img src="/assets/img/home/interpretes/rede/lari-35d3e02b.webp" alt="Lari, intérprete de Libras (RS)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Lari · RS</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#3f6857"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/kathleen-4893d86f.avif"/><img src="/assets/img/home/interpretes/rede/kathleen-4893d86f.webp" alt="Kathleen, intérprete de Libras (GO)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Kathleen · GO</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#aba8a9"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/thome-4493b159.avif"/><img src="/assets/img/home/interpretes/rede/thome-4493b159.webp" alt="Thomé, intérprete de Libras" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Thomé</figcaption></figure><figure class="tm-card" role="listitem" style="--c:#675f5e"><picture><source type="image/avif" srcset="/assets/img/home/interpretes/rede/luna-583347d7.avif"/><img src="/assets/img/home/interpretes/rede/luna-583347d7.webp" alt="Luna, intérprete de Libras (SC)" width="96" height="96" decoding="async"/></picture><figcaption aria-hidden="true">Luna · SC</figcaption></figure></div></div>
+      </div>
+      <h2 id="t-fim" style="margin-top:30px">Vamos alinhar juntos em 15 minutos?</h2>
+      <div class="convite">
+        <img src="/assets/img/equipe/luis-debiasi.webp" alt="Luis Debiasi" width="76" height="76" loading="lazy">
+        <p><b>Sou o Luis Debiasi, da LIBRAS.SE.</b> Em 15 minutos a gente alinha recursos, minutagem e prazo, e vocês saem com o orçamento pronto para anexar.</p>
+      </div>
+      <div class="btns">
+        <a class="btn bp" id="btn-agendar" data-evento="clique_agendar" data-agendar href="/agendar/">Escolher um horário</a>
+        <a class="btn bw" data-evento="clique_whatsapp" data-wa href="https://wa.me/5548996367511"><img class="avatar" src="/assets/img/equipe/luis-debiasi.webp" alt="" width="26" height="26">Falar com o Luis</a>
       </div>
     </section>
 
-    <!-- 7. Conta na plataforma -->
-    <section class="sec w" id="conta" hidden aria-labelledby="t-conta">
-      <div class="card">
-        <h2 id="t-conta">O acesso de vocês já está pronto</h2>
-        <p id="conta-texto">Deixamos uma conta criada na nossa plataforma para o projeto. Quando quiserem enviar o filme, é só entrar.</p>
-        <div class="btns"><a class="btn bo" id="btn-plataforma" data-evento="clique_plataforma" href="https://huet.libras.se/login" target="_blank" rel="noopener">Entrar na plataforma</a></div>
-      </div>
-    </section>
-
-    <!-- 8. Fechamento -->
-    <section class="sec w" id="fim" aria-labelledby="t-fim">
-      <div class="card" style="text-align:center">
-        <h2 id="t-fim">Vamos conversar 15 minutos?</h2>
-        <p>Mostramos um exemplo, ajustamos minutagem, prazo e formatos, e vocês saem com o orçamento para anexar.</p>
-        <div class="btns">
-          <a class="btn bp" id="btn-agendar" data-evento="clique_agendar" href="/agendar/">Escolher um horário</a>
-          <a class="btn bw" id="btn-wa" data-evento="clique_whatsapp" data-wa href="https://wa.me/5548996367511">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.7-.8-2-.9-.3-.1-.5-.1-.7.1-.2.3-.8.9-.9 1.1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.9-.8-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6l.4-.5c.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.7-.7 1.9-1.4.2-.7.2-1.2.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>
-            Falar no WhatsApp</a>
-        </div>
-      </div>
-    </section>
-
-    <footer class="w">
-      <p>Dados públicos do projeto (Salic / Ministério da Cultura) e do CNPJ. <a href="/privacidade/">Privacidade</a>. Não quer receber contato? Responda "sair" no WhatsApp.</p>
-    </footer>
+    <footer class="w"><p><a href="/privacidade/">Privacidade</a> · Não quer receber contato? Responda "sair" no WhatsApp.</p></footer>
   </div>
 </main>
 
 <nav class="barra" id="barra" hidden aria-label="Ações rápidas">
   <div class="w">
-    <a class="btn bp" data-evento="clique_agendar" data-agendar href="/agendar/">Conversar 15 min</a>
-    <a class="btn bw" data-evento="clique_whatsapp" data-wa href="https://wa.me/5548996367511">WhatsApp</a>
+    <a class="btn bp" data-evento="clique_agendar" data-agendar href="/agendar/">Alinhar em 15 min</a>
+    <a class="btn bw" data-evento="clique_whatsapp" data-wa href="https://wa.me/5548996367511"><img class="avatar" src="/assets/img/equipe/luis-debiasi.webp" alt="" width="26" height="26">WhatsApp</a>
   </div>
 </nav>
-
 <script>
 (function () {
   'use strict';
@@ -401,24 +415,75 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   var dataBr = function (s) { if (!s) return null; var d = new Date(s); return isNaN(d) ? null : d.toLocaleDateString('pt-BR', { month: 'short', year: 'numeric' }); };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
 
+  var NOMES = { libras: 'Libras', audiodescricao: 'Audiodescrição', lse: 'LSE' };
+  function recursos() {
+    return Array.prototype.slice.call(document.querySelectorAll('input[name=recurso]:checked')).map(function (c) { return c.value; });
+  }
+  var r2 = function (v) { return Math.round(v * 100) / 100; };
+
   function calcular() {
+    if (!dados) return;
     var t = dados.pacote.tabela;
-    var porMin = prazo === 7 ? t.porMinuto.seteDias : t.porMinuto.vinteDias;
-    var minimo = prazo === 7 ? t.minimo.seteDias : t.minimo.vinteDias;
-    var cheio = Math.max(minimo, minutos * porMin);
-    var final = cheio * (1 - t.descontoPrimeiroTrabalho);
-    $('total-cheio').textContent = brl(cheio);
-    $('total-final').textContent = brl(Math.round(final * 100) / 100);
-    $('total-obs').textContent = minutos + ' min · ' + prazo + ' dias · com ' + Math.round(t.descontoPrimeiroTrabalho * 100) + '% no primeiro trabalho juntos';
-    var linhas = ['<tr><td>Até ' + (t.progressivo[0].aPartirDeMinutos - 1) + ' minutos</td><td>' + brl(porMin) + '/min</td></tr>'];
-    t.progressivo.forEach(function (f) {
-      linhas.push('<tr><td>A partir de ' + f.aPartirDeMinutos + ' minutos (−' + Math.round(f.desconto * 100) + '%)</td><td>' + brl(Math.round(porMin * (1 - f.desconto) * 100) / 100) + '/min</td></tr>');
+    var base = prazo === 7 ? t.porMinuto.seteDias : t.porMinuto.vinteDias;
+    var minBase = prazo === 7 ? t.minimo.seteDias : t.minimo.vinteDias;
+    var sel = recursos();
+    var completo = sel.length === 3;
+    var peso = completo ? 1 : sel.reduce(function (a, k) { return a + (t.pesoDoRecurso[k] || 0); }, 0);
+    Object.keys(NOMES).forEach(function (k) {
+      var el = document.querySelector('[data-pm="' + k + '"]');
+      if (el) el.textContent = brl(r2(base * t.pesoDoRecurso[k])) + '/min em ' + prazo + ' dias';
     });
-    $('tabela-progressivo').innerHTML = linhas.join('');
+    $('escolha-texto').textContent = completo
+      ? 'Com os três, é o Pacote Edital completo.'
+      : sel.length ? 'Escolham o que o projeto precisa.' : 'Ligue os recursos que o projeto precisa.';
+    var pesoTxt = peso || 1;
+    $('pm-20').textContent = brl(r2(t.porMinuto.vinteDias * pesoTxt)) + ' por minuto';
+    $('pm-7').textContent = brl(r2(t.porMinuto.seteDias * pesoTxt)) + ' por minuto';
+    var vazio = sel.length === 0;
+    $('total').hidden = vazio;
+    $('total-vazio').hidden = !vazio;
+    $('off').hidden = vazio;
+    $('btn-pacote').setAttribute('aria-disabled', String(vazio));
+    $('btn-pacote').style.opacity = vazio ? '.5' : '';
+    $('btn-pacote').textContent = completo ? 'Quero o pacote' : 'Quero estes recursos';
+    if (vazio) return;
+    var porMin = r2(base * peso);
+    var cheio = r2(Math.max(minBase * peso, minutos * porMin));
+    var final = r2(cheio * (1 - t.descontoPrimeiroTrabalho));
+    var nomes = sel.map(function (k) { return NOMES[k]; }).join(' + ');
+    $('total-itens').innerHTML = esc(completo ? 'Pacote Edital completo' : nomes) + ' · ' + minutos + ' min · entrega em ' + prazo + ' dias' + (prazo === 7 ? '<span class="express-tag">EXPRESS</span>' : '');
+    $('total-cheio').textContent = 'De ' + brl(cheio);
+    $('total-final').textContent = 'Por ' + brl(final);
+    $('off').hidden = false;
+    $('off-texto').innerHTML = '<b>Vocês economizam ' + brl(r2(cheio - final)) + '</b> no primeiro trabalho juntos.';
     var texto = 'Oi! Vim pela página do projeto ' + dados.projeto.nome +
       (dados.projeto.pronac ? ' (PRONAC ' + dados.projeto.pronac + ')' : '') +
-      '. Quero o Pacote Edital: ' + minutos + ' min, ' + prazo + ' dias.';
+      '. Quero ' + (completo ? 'o Pacote Edital' : nomes) + ': ' + minutos + ' min, ' + prazo + ' dias' + (prazo === 7 ? ' (express)' : '') + '.';
     $('btn-pacote').href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(texto);
+  }
+
+  function prefillDaAgenda() {
+    if (!dados) return;
+    var p = dados.projeto, t = dados.pacote.tabela, sel = recursos();
+    var completo = sel.length === 3;
+    var nomes = completo ? 'Pacote Edital completo (Libras + audiodescrição + LSE)' : sel.map(function (k) { return NOMES[k]; }).join(' + ');
+    var linhas = [
+      'Projeto: ' + p.nome + (p.pronac ? ' (PRONAC ' + p.pronac + ', Lei Rouanet)' : ''),
+      'Recursos: ' + (nomes || 'a definir'),
+      'Minutagem: ' + minutos + ' min · Prazo: ' + prazo + ' dias' + (prazo === 7 ? ' (express)' : ''),
+      'Valor visto na página: ' + $('total-final').textContent.replace(/^Por /, '') + ' com ' + Math.round(t.descontoPrimeiroTrabalho * 100) + '% no primeiro trabalho'
+    ];
+    var servico = completo || sel.length !== 1 ? '' : sel[0] === 'libras' ? 'traducao-videos' : sel[0];
+    try {
+      var atual = JSON.parse(sessionStorage.getItem('librasse_agendar_prefill') || '{}') || {};
+      sessionStorage.setItem('librasse_agendar_prefill', JSON.stringify(Object.assign(atual, {
+        name: atual.name || dados.nomeContato || '',
+        company: p.proponente || atual.company || '',
+        topic: linhas.join('\n'),
+        service: servico,
+        origem: 'edital'
+      })));
+    } catch (e) {}
   }
 
   var timerMin = null;
@@ -437,56 +502,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function montar(d) {
     dados = d;
     var p = d.projeto;
-    document.title = 'Acessibilidade do ' + p.nome + ' | LIBRAS.SE';
+    document.title = 'Acessibilidade · ' + p.nome + ' | LIBRAS.SE';
     $('ola').textContent = d.nomeContato ? 'Olá, ' + d.nomeContato + '!' : 'Olá!';
-    $('nome-projeto').textContent = p.nome;
-    var chips = [];
-    if (p.pronac) chips.push('<span class="chip">PRONAC ' + esc(p.pronac) + '</span>');
-    if (p.fonte === 'salic') chips.push('<span class="chip">Lei Rouanet</span>');
-    if (p.municipio || p.uf) chips.push('<span class="chip">' + esc([p.municipio, p.uf].filter(Boolean).join('/')) + '</span>');
-    if (p.valorCaptado > 0) chips.push('<span class="chip ok">Já captou</span>');
-    $('chips').innerHTML = chips.join('');
-
-    var linhas = [
-      ['Proponente', p.proponente, true],
-      ['Segmento', p.segmento, true],
-      ['Valor aprovado', p.valorAprovado ? brl(p.valorAprovado) : null],
-      ['Valor captado', p.valorCaptado ? brl(p.valorCaptado) : null],
-      ['Início', dataBr(p.inicio)],
-      ['Término', dataBr(p.termino)],
-      ['Situação', p.situacao, true]
+    var tipo = null, nome = p.nome;
+    var m = /^(curta|m[ée]dia|longa)[\s-]*metragem\s+/i.exec(nome) || /^(document[áa]rio|s[ée]rie|webs[ée]rie|videoclipe|espet[áa]culo)\s+/i.exec(nome);
+    if (m) { tipo = m[0].trim(); tipo = tipo.charAt(0).toUpperCase() + tipo.slice(1).toLowerCase(); nome = nome.slice(m[0].length); }
+    nome = nome.replace(/^["“']|["”']$/g, '');
+    $('nome-curto').textContent = nome;
+    var produtora = (p.proponente || '').replace(/\s+(ltda|me|epp|eireli|s\/?a|mei)\.?$/i, '').replace(/\s+-\s*$/, '');
+    produtora = produtora.split(/\s+/).map(function (w) {
+      return w.length <= 3 && w === w.toUpperCase() ? w : w.charAt(0).toUpperCase() + w.slice(1).toLowerCase();
+    }).join(' ');
+    var ficha = [
+      ['Projeto', esc(nome)],
+      ['Tipo', esc(tipo || (p.segmento || '').replace(/^Prod\.?\s*/i, ''))],
+      ['Produtora', esc(produtora)],
+      ['Edital', p.fonte === 'salic' ? 'Lei Rouanet' + (p.pronac ? '<small>PRONAC ' + esc(p.pronac) + '</small>' : '') : null]
     ].filter(function (l) { return l[1]; });
-    $('dados').innerHTML = linhas.map(function (l) {
-      return '<div' + (l[2] ? ' class="full"' : '') + '><dt>' + esc(l[0]) + '</dt><dd>' + esc(l[1]) + '</dd></div>';
-    }).join('');
-    if (p.acessibilidade) {
-      $('citacao-texto').innerHTML = esc(p.acessibilidade).replace(/(libras|audiodescri[çc][ãa]o|audiodescritiv\w*|legendas?)/gi, '<mark>$1</mark>');
-      $('citacao').hidden = false;
-    }
-    $('fonte').innerHTML = p.fonte === 'salic'
-      ? 'Fonte: Salic, Ministério da Cultura' + (p.linkPublico ? ' · <a href="' + esc(p.linkPublico) + '" target="_blank" rel="noopener">ver os dados</a>' : '')
-      : 'Fonte: resultado público do edital';
+    $('ficha-dados').innerHTML = ficha.map(function (l) { return '<dt>' + l[0] + '</dt><dd>' + l[1] + '</dd>'; }).join('');
 
     var t = d.pacote.tabela;
     $('pm-20').textContent = brl(t.porMinuto.vinteDias) + ' por minuto';
     $('pm-7').textContent = brl(t.porMinuto.seteDias) + ' por minuto';
     setMinutos(d.minutos);
 
-    var agenda = '/agendar/?origem=edital&p=' + encodeURIComponent(token);
-    ['btn-agendar', 'btn-agendar-2'].forEach(function (id) { $(id).href = agenda; });
-    document.querySelectorAll('[data-agendar]').forEach(function (a) { a.href = agenda; });
+    var agenda = '/agendar/?origem=edital';
+    document.querySelectorAll('[data-agendar]').forEach(function (a) {
+      a.href = agenda;
+      // A agenda (mesmo site) lê isto da sessão: a pessoa não preenche de novo o que já escolheu aqui.
+      a.addEventListener('click', prefillDaAgenda);
+    });
     var waTexto = 'Oi! Vim pela página do projeto ' + p.nome + (p.pronac ? ' (PRONAC ' + p.pronac + ')' : '') + '. Queria conversar sobre a acessibilidade.';
     document.querySelectorAll('[data-wa]').forEach(function (a) { if (!a.closest('#estado-erro')) a.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(waTexto); });
 
     if (d.temContaNaPlataforma) {
-      $('conta').hidden = false;
+      $('btn-plataforma').hidden = false;
       if (d.acesso === 'whatsapp') {
-        $('conta-texto').textContent = 'Deixamos uma conta criada na nossa plataforma para o projeto, ligada ao WhatsApp da produtora. Para entrar, é só colocar o número e digitar o código que chega no WhatsApp.';
+        $('conta-texto').textContent = 'A conta do projeto na plataforma já está pronta. Entre com o WhatsApp da produtora.';
         $('btn-plataforma').href = 'https://huet.libras.se/auth/whatsapp';
       } else {
-        $('conta-texto').textContent = 'Deixamos uma conta criada na nossa plataforma para o projeto, no e-mail da produtora. No primeiro acesso, peça uma senha nova pelo e-mail.';
+        $('conta-texto').textContent = 'A conta do projeto na plataforma já está pronta, no e-mail da produtora.';
         $('btn-plataforma').href = 'https://huet.libras.se/forgot-password';
-        $('btn-plataforma').textContent = 'Criar minha senha';
+        $('btn-plataforma').textContent = 'Criar senha';
       }
     }
 
@@ -496,11 +553,16 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     evento('aberta', null, true);
   }
 
+  document.querySelectorAll('.hall-trilho').forEach(function (t) { var n = t.children.length; t.innerHTML += t.innerHTML; Array.prototype.slice.call(t.children, n).forEach(function (f) { f.setAttribute('aria-hidden', 'true'); }); });
+
   // Interações
   $('menos').addEventListener('click', function () { setMinutos(minutos - 1, true); });
   $('mais').addEventListener('click', function () { setMinutos(minutos + 1, true); });
   $('minutos').addEventListener('change', function (e) { setMinutos(e.target.value, true); });
   $('minutos-faixa').addEventListener('input', function (e) { setMinutos(e.target.value, true); });
+  document.querySelectorAll('input[name=recurso]').forEach(function (c) {
+    c.addEventListener('change', function () { calcular(); evento('abriu_formatos', { secao: 'recursos:' + recursos().join('+') }, false); });
+  });
   document.querySelectorAll('.prazo').forEach(function (b) {
     b.addEventListener('click', function () {
       prazo = Number(b.getAttribute('data-prazo'));
@@ -513,12 +575,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     var a = e.target.closest('[data-evento]');
     if (!a) return;
     var tipo = a.getAttribute('data-evento');
-    evento(tipo, tipo === 'clique_pacote' ? { prazo: prazo, minutos: minutos } : null, false);
+    if (tipo === 'clique_pacote' && a.getAttribute('aria-disabled') === 'true') { e.preventDefault(); return; }
+    evento(tipo, tipo === 'clique_pacote' ? { prazo: prazo, minutos: minutos, secao: 'recursos:' + recursos().join('+') } : null, false);
   });
   document.querySelectorAll('details').forEach(function (d) {
     d.addEventListener('toggle', function () {
       if (!d.open) return;
-      var secao = d.getAttribute('data-secao') || (d.id === 'det-progressivo' ? 'progressivo' : 'outro');
+      var secao = d.getAttribute('data-secao') || 'outro';
       evento(secao === 'volume' || secao === 'intérprete' ? 'abriu_como_funciona' : 'abriu_formatos', { secao: secao.slice(0, 40) }, false);
     });
   });

@@ -5,10 +5,21 @@
   <link rel="self" type="application/atom+xml" href="https://libras.se/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://libras.se/blog/"/>
   <id>https://libras.se/blog/</id>
-  <updated>2026-12-08T02:19:00Z</updated>
+  <updated>2026-12-08T12:00:00Z</updated>
   <icon>https://libras.se/assets/img/favicon/cropped-FAVICONpng-1-32x32.png</icon>
   <logo>https://libras.se/assets/img/favicon/cropped-FAVICONpng-1-512x512.png</logo>
   <rights>© LIBRAS.SE</rights>
+  <entry>
+    <title>Avatar de Libras é para texto, não para vídeo</title>
+    <link rel="alternate" type="text/html" href="https://libras.se/blog/avatar-de-libras-e-para-texto/"/>
+    <id>https://libras.se/blog/avatar-de-libras-e-para-texto/</id>
+    <published>2026-12-08T12:00:00Z</published>
+    <updated>2026-12-08T12:00:00Z</updated>
+    <author><name>Luis Debiasi</name><uri>https://libras.se/autor/luis-debiasi/</uri></author>
+    <category term="inclusao" label="Inclusão &amp; Acessibilidade" scheme="https://libras.se/blog/tema/"/>
+    <summary>Avatar de Libras é feito para texto de sites e aplicativos. Veja onde o boneco ajuda, onde falha e por que vídeo e ao vivo pedem intérprete.</summary>
+    <media:thumbnail url="https://libras.se/assets/img/blog/avatar-de-libras-e-para-texto/avatar-de-libras-e-para-texto.jpg" width="1200" height="675"/>
+  </entry>
   <entry>
     <title>Avatar pode substituir intérprete de Libras?</title>
     <link rel="alternate" type="text/html" href="https://libras.se/blog/avatar-pode-substituir-interprete-de-libras/"/>
@@ -217,16 +228,5 @@
     <category term="educacao" label="Educação" scheme="https://libras.se/blog/tema/"/>
     <summary>Enem 2026 em Libras: a plataforma do Inep reúne as videoprovas de 2017 a 2025, cadernos, gabaritos e a cartilha de redação. Veja como funciona e treine.</summary>
     <media:thumbnail url="https://libras.se/assets/img/blog/enem-2026-em-libras-videoprovas-para-treinar/enem-2026-em-libras-videoprovas-para-treinar.jpg" width="1200" height="675"/>
-  </entry>
-  <entry>
-    <title>Quem ajudou a construir os estudos sobre Libras? A homenagem a Lucinda Ferreira</title>
-    <link rel="alternate" type="text/html" href="https://libras.se/blog/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras/"/>
-    <id>https://libras.se/blog/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras/</id>
-    <published>2026-10-09T17:30:00Z</published>
-    <updated>2026-10-09T17:30:00Z</updated>
-    <author><name>Luis Debiasi</name><uri>https://libras.se/autor/luis-debiasi/</uri></author>
-    <category term="lingua" label="Língua &amp; Cultura Surda" scheme="https://libras.se/blog/tema/"/>
-    <summary>Lucinda Ferreira, pioneira dos estudos sobre Libras, ganhou homenagem da Abralin. Veja a trajetória dela, o livro de 1995 e os surdos que pesquisaram junto.</summary>
-    <media:thumbnail url="https://libras.se/assets/img/blog/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras.jpg" width="1200" height="675"/>
   </entry>
 </feed>

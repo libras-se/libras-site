@@ -5,10 +5,21 @@
   <link rel="self" type="application/atom+xml" href="https://libras.se/blog/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://libras.se/blog/"/>
   <id>https://libras.se/blog/</id>
-  <updated>2026-11-22T17:00:00Z</updated>
+  <updated>2026-12-08T02:19:00Z</updated>
   <icon>https://libras.se/assets/img/favicon/cropped-FAVICONpng-1-32x32.png</icon>
   <logo>https://libras.se/assets/img/favicon/cropped-FAVICONpng-1-512x512.png</logo>
   <rights>© LIBRAS.SE</rights>
+  <entry>
+    <title>Avatar pode substituir intérprete de Libras?</title>
+    <link rel="alternate" type="text/html" href="https://libras.se/blog/avatar-pode-substituir-interprete-de-libras/"/>
+    <id>https://libras.se/blog/avatar-pode-substituir-interprete-de-libras/</id>
+    <published>2026-12-08T02:19:00Z</published>
+    <updated>2026-12-08T02:19:00Z</updated>
+    <author><name>Luis Debiasi</name><uri>https://libras.se/autor/luis-debiasi/</uri></author>
+    <category term="direitos" label="Direitos &amp; Cidadania" scheme="https://libras.se/blog/tema/"/>
+    <summary>Avatar não substitui intérprete de Libras em vídeo, evento ou atendimento. Veja o que a lei exige e um modelo de texto para briefing e edital.</summary>
+    <media:thumbnail url="https://libras.se/assets/img/blog/avatar-pode-substituir-interprete-de-libras/avatar-pode-substituir-interprete-de-libras.jpg" width="1200" height="675"/>
+  </entry>
   <entry>
     <title>Surdocegueira: o que é, como a pessoa se comunica e o papel do guia-intérprete</title>
     <link rel="alternate" type="text/html" href="https://libras.se/blog/surdocegueira-o-que-e-e-guia-interprete/"/>
@@ -217,16 +228,5 @@
     <category term="lingua" label="Língua &amp; Cultura Surda" scheme="https://libras.se/blog/tema/"/>
     <summary>Lucinda Ferreira, pioneira dos estudos sobre Libras, ganhou homenagem da Abralin. Veja a trajetória dela, o livro de 1995 e os surdos que pesquisaram junto.</summary>
     <media:thumbnail url="https://libras.se/assets/img/blog/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras/lucinda-ferreira-e-a-construcao-dos-estudos-sobre-libras.jpg" width="1200" height="675"/>
-  </entry>
-  <entry>
-    <title>O Brasil tem outras línguas de sinais além da Libras</title>
-    <link rel="alternate" type="text/html" href="https://libras.se/blog/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras/"/>
-    <id>https://libras.se/blog/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras/</id>
-    <published>2026-10-09T17:00:00Z</published>
-    <updated>2026-10-09T17:00:00Z</updated>
-    <author><name>Luis Debiasi</name><uri>https://libras.se/autor/luis-debiasi/</uri></author>
-    <category term="lingua" label="Língua &amp; Cultura Surda" scheme="https://libras.se/blog/tema/"/>
-    <summary>Línguas indígenas de sinais: conheça as LIS de povos como Terena, Pataxó e Ka'apor, por que não são dialetos da Libras e a especialização grátis do IFBA.</summary>
-    <media:thumbnail url="https://libras.se/assets/img/blog/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras/o-brasil-tem-outras-linguas-de-sinais-alem-da-libras.jpg" width="1200" height="675"/>
   </entry>
 </feed>

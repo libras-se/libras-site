@@ -51,7 +51,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 {{FONTS_CSS}}
 @font-face{font-family:'Libras2020';src:url('/assets/fonts/Libras2020-Regular.woff2') format('woff2');font-display:block}
 {{VARS_CSS}}
-:root{--pw:1240px;--line:rgba(10,34,37,.08);--ink:#0e3538;--muted:#5d8487;--paper:#ffffff}
+:root{--pw:1240px;--line:rgba(10,34,37,.08);--ink:#0e3538;--muted:#4e6f72;--paper:#ffffff}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{font-family:'M',system-ui,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased}
@@ -72,7 +72,7 @@ img{max-width:100%}
 .kick{display:inline-block;font-size:.66rem;font-weight:900;letter-spacing:.08em;text-transform:uppercase}
 i[class^="d-"]{display:inline-block;width:8px;height:8px;border-radius:50%;flex-shrink:0}
 .sec-h{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-bottom:20px}
-.sec-h h2{font-size:clamp(1.3rem,2.4vw,1.75rem);font-weight:900;letter-spacing:-.03em;color:var(--ink);line-height:1.1;display:flex;align-items:center;gap:10px}
+.sec-h h2{font-size:clamp(1.3rem,calc(2.4vw * var(--fz,1)),1.75rem);font-weight:900;letter-spacing:-.03em;color:var(--ink);line-height:1.1;display:flex;align-items:center;gap:10px}
 .sec-h h2::before{content:'';width:6px;height:1.1em;border-radius:3px;background:var(--gb)}
 .sec-h>a{font-size:.8rem;font-weight:700;color:var(--teal-dd)}
 .sec-h>a:hover{color:var(--ink)}
@@ -82,7 +82,7 @@ i[class^="d-"]{display:inline-block;width:8px;height:8px;border-radius:50%;flex-
 .mast{background:var(--paper);border-bottom:1px solid var(--line)}
 .mast-row{display:grid;grid-template-columns:1fr minmax(280px,460px);align-items:center;gap:24px;padding:18px 0 14px}
 .mast-date{font-size:.68rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
-.mast h1{font-size:clamp(1.4rem,2.6vw,2rem);font-weight:900;letter-spacing:-.035em;color:var(--ink);line-height:1.05;margin-top:4px}
+.mast h1{font-size:clamp(1.4rem,calc(2.6vw * var(--fz,1)),2rem);font-weight:900;letter-spacing:-.035em;color:var(--ink);line-height:1.05;margin-top:4px}
 .mast h1 em{font-style:normal;background:var(--gb);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .mast h1 small{display:block;font-size:.82rem;font-weight:300;letter-spacing:0;color:var(--txs);margin-top:4px}
 .busca{display:flex;align-items:center;gap:10px;background:var(--bg);border:1.5px solid rgba(46,184,192,.22);border-radius:var(--rpill);padding:4px 6px 4px 18px;transition:border-color .2s,box-shadow .2s}
@@ -113,7 +113,7 @@ i[class^="d-"]{display:inline-block;width:8px;height:8px;border-radius:50%;flex-
 .slide-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,53,56,0) 30%,rgba(14,53,56,.55) 58%,rgba(8,30,32,.94) 100%)}
 .slide-txt{position:absolute;left:0;right:0;bottom:0;padding:30px 34px 34px;display:flex;flex-direction:column;gap:9px}
 .slide-txt .kick{background:rgba(255,255,255,.95);border-radius:6px;padding:4px 9px;width:fit-content}
-.slide-t{font-size:clamp(1.35rem,2.6vw,2.35rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;max-width:820px;text-wrap:balance}
+.slide-t{font-size:clamp(1.35rem,calc(2.6vw * var(--fz,1)),2.35rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;max-width:820px;text-wrap:balance}
 .slide-r{font-size:.95rem;font-weight:300;color:rgba(255,255,255,.82);max-width:680px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .slide-m{font-size:.72rem;color:rgba(255,255,255,.6);font-weight:700;letter-spacing:.04em}
 .slide.on .slide-txt>*{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}
@@ -192,7 +192,7 @@ i[class^="d-"]{display:inline-block;width:8px;height:8px;border-radius:50%;flex-
 .ad-win{width:104px;aspect-ratio:3/4;border-radius:14px;overflow:hidden;background:#f0fafa;border:2px solid rgba(255,255,255,.85);position:relative}
 .ad-win video{width:100%;height:100%;object-fit:cover;object-position:50% 18%;display:block}
 .ad-win span{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);text-transform:uppercase;white-space:nowrap;font-size:.5rem;font-weight:900;letter-spacing:.12em;background:var(--p1);color:#fff;border-radius:4px;padding:2px 5px}
-.ad-txt b{display:block;font-size:clamp(1.15rem,2.2vw,1.55rem);font-weight:900;letter-spacing:-.03em;line-height:1.1}
+.ad-txt b{display:block;font-size:clamp(1.15rem,calc(2.2vw * var(--fz,1)),1.55rem);font-weight:900;letter-spacing:-.03em;line-height:1.1}
 .ad-txt b em{font-style:normal;background:var(--gb);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .ad-txt ul{list-style:none;display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px}
 .ad-txt li{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;color:rgba(255,255,255,.7)}
@@ -230,7 +230,7 @@ i[class^="d-"]{display:inline-block;width:8px;height:8px;border-radius:50%;flex-
 .learn-acts .sb{width:320px}
 .learn-cta{padding:13px 22px}
 .learn-cta svg{width:16px;height:16px}
-.learn-top h2{font-size:clamp(1.6rem,3.2vw,2.5rem);font-weight:900;letter-spacing:-.04em;color:var(--ink);line-height:1.05}
+.learn-top h2{font-size:clamp(1.6rem,calc(3.2vw * var(--fz,1)),2.5rem);font-weight:900;letter-spacing:-.04em;color:var(--ink);line-height:1.05}
 .learn-top h2 em{font-style:normal;background:var(--gb);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .learn-top p{font-size:.95rem;color:var(--txs);font-weight:300;margin-top:8px;max-width:560px}
 .sb{position:relative}
@@ -447,7 +447,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <span class="mast-date" id="hoje">Blog da LIBRAS.SE</span>
           <h1>Blog <em>LIBRAS.SE</em><small>Notícias, cultura surda e tudo para aprender Libras</small></h1>
         </div>
-        <form class="busca" role="search" action="#posts" onsubmit="return false">
+        <form class="busca" role="search" aria-label="Buscar no blog" action="#posts" onsubmit="return false">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
           <label for="bl-search-input" class="sr">Buscar no blog</label>
           <input type="search" id="bl-search-input" placeholder="Buscar notícias, temas e termos…" autocomplete="off" spellcheck="false">
@@ -519,7 +519,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <div class="learn-acts">
           <div class="sb">
-            <form class="busca" role="search" onsubmit="return false">
+            <form class="busca" role="search" aria-label="Procurar um sinal" onsubmit="return false">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M18 11V6a2 2 0 0 0-4 0v4"/><path d="M14 10V4a2 2 0 0 0-4 0v7"/><path d="M10 11V6a2 2 0 0 0-4 0v8a8 8 0 0 0 16 0v-3a2 2 0 0 0-4 0"/></svg>
               <label for="sb-in" class="sr">Procurar um sinal</label>
               <input id="sb-in" type="search" placeholder="Procure um sinal: casa, obrigado…" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sb-res" aria-autocomplete="list">
@@ -534,7 +534,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="learn-grid">
         <article class="lcard sdd rv">
           <span class="lk">Sinal do dia · <span id="sdd-data"></span></span>
-          <div class="sdd-v"><video id="sdd-v" role="img" muted loop playsinline preload="none" aria-label="Vídeo do sinal do dia"></video><span class="vtag">Que sinal é esse?</span></div>
+          <div class="sdd-v"><video id="sdd-v" muted loop playsinline preload="none" aria-label="Vídeo do sinal do dia"></video><span class="vtag">Que sinal é esse?</span></div>
           <div class="sdd-q" id="sdd-q" role="group" aria-label="Escolha a palavra"></div>
           <p class="sdd-fb" id="sdd-fb" aria-live="polite"></p>
           <div class="lbtns"><a href="/jogo/">Jogar o sinal do dia</a><a href="/jogos/quiz-de-libras/">Mais sinais no quiz</a></div>

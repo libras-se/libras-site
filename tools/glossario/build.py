@@ -119,6 +119,8 @@ def cabecalho():
     h = PARTIALS["header_html"].replace(SKIP, SKIP + "\n\n" + PARTIALS["promo-body_html"], 1)
     h = h.replace('<span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>',
                   '<span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>\n        <span class="nsub" aria-hidden="true">Glossário</span>')
+    # nome acessível começa pelo texto visível (WCAG 2.5.3)
+    h = h.replace('aria-label="LIBRAS.SE, Página inicial"', 'aria-label="LIBRAS.SE Glossário, Página inicial"', 1)
     h = h.replace('<a href="/glossario/" onclick="cm()">Glossário</a>', '<a href="/glossario/" onclick="cm()" aria-current="page">Glossário</a>')
     return h
 

@@ -19,11 +19,16 @@ Uso:  python3 tools/seo/novidades.py            # aplica em todas as páginas de
       python3 tools/seo/novidades.py --remover  # tira o bloco de todas elas
 """
 import html
+import importlib.util
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent.parent
+
+_a11y = importlib.util.spec_from_file_location("acessibilidade", Path(__file__).with_name("acessibilidade.py"))
+a11y = importlib.util.module_from_spec(_a11y)
+_a11y.loader.exec_module(a11y)  # barra de acessibilidade + VLibras (LSE:A11Y)
 
 # Pastas que recebem o bloco (todas as index.html dentro delas, menos redirecionamentos e páginas sem rodapé).
 PASTAS = ("blog", "autor", "autora", "sinal", "glossario",
@@ -63,16 +68,16 @@ CSS = """<style id="lse-news-css">
 .lse-news-card::before{right:-120px;top:-120px;width:380px;height:380px}
 .lse-news-card::after{right:-50px;top:-50px;width:230px;height:230px;border-color:rgba(129,230,217,.1)}
 .lse-news-t{position:relative;z-index:1;min-width:0}
-.lse-news-l{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;color:#81e6d9;background:rgba(79,209,197,.12);border:1px solid rgba(79,209,197,.3);border-radius:999px;padding:6px 14px}
+.lse-news-l{display:inline-flex;align-items:center;gap:8px;font-size:.6875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.2;color:#81e6d9;background:rgba(79,209,197,.12);border:1px solid rgba(79,209,197,.3);border-radius:999px;padding:6px 14px}
 .lse-news-l i{flex:none;width:8px;height:8px;border-radius:50%;background:#4fd1c5;animation:lseNewsP 2s ease-out infinite}
 @keyframes lseNewsP{0%{box-shadow:0 0 0 0 rgba(79,209,197,.6)}70%{box-shadow:0 0 0 9px rgba(79,209,197,0)}100%{box-shadow:0 0 0 0 rgba(79,209,197,0)}}
-.lse-news h2{font-family:'LseM',system-ui,sans-serif!important;font-size:clamp(1.6rem,3vw,2.25rem)!important;font-weight:900!important;letter-spacing:-.03em!important;line-height:1.1!important;color:#fff!important;margin:18px 0 0!important;padding:0!important;border:0!important;text-transform:none!important;text-align:left!important;max-width:620px}
+.lse-news h2{font-family:'LseM',system-ui,sans-serif!important;font-size:clamp(1.6rem,calc(3vw * var(--fz,1)),2.25rem)!important;font-weight:900!important;letter-spacing:-.03em!important;line-height:1.1!important;color:#fff!important;margin:18px 0 0!important;padding:0!important;border:0!important;text-transform:none!important;text-align:left!important;max-width:620px}
 .lse-news h2::before,.lse-news h2::after{content:none!important;display:none!important}
 .lse-news-gt{background:linear-gradient(130deg,#4fd1c5,#b2f5ea);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-.lse-news-p{margin:14px 0 0!important;font-size:16px!important;font-weight:300!important;line-height:1.6!important;color:rgba(255,255,255,.84)!important;max-width:560px}
+.lse-news-p{margin:14px 0 0!important;font-size:1rem!important;font-weight:300!important;line-height:1.6!important;color:rgba(255,255,255,.84)!important;max-width:560px}
 .lse-news-f{display:flex;gap:10px;margin:26px 0 0;max-width:540px}
 .lse-news-f input[type=email]{flex:1;min-width:0;height:54px;margin:0;padding:0 22px;border-radius:999px;border:2px solid transparent;background:#fff;color:#0e3538;font:700 15px/1 'LseM',system-ui,sans-serif;outline:none;box-shadow:none;transition:border-color .2s,box-shadow .2s}
-.lse-news-f input[type=email]::placeholder{color:#7aacad;font-weight:300;opacity:1}
+.lse-news-f input[type=email]::placeholder{color:#477273;font-weight:300;opacity:1}
 .lse-news-f input[type=email]:focus{border-color:#4fd1c5;box-shadow:0 0 0 4px rgba(79,209,197,.35)}
 .lse-news-f input[type=email][aria-invalid=true]{border-color:#fca5a5;box-shadow:0 0 0 4px rgba(252,165,165,.28)}
 .lse-news-b{flex:none;height:54px;margin:0;padding:0 28px;border:0;border-radius:999px;background:linear-gradient(130deg,#4fd1c5,#81e6d9);color:#0e3538;font:900 15px/1 'LseM',system-ui,sans-serif;letter-spacing:0;text-transform:none;cursor:pointer;white-space:nowrap;box-shadow:0 6px 22px rgba(79,209,197,.35);transition:transform .2s,box-shadow .2s}
@@ -81,19 +86,19 @@ CSS = """<style id="lse-news-css">
 .lse-news-b[disabled]{opacity:.75;cursor:progress;transform:none}
 .lse-news-hp{position:absolute!important;left:-9999px!important;top:auto;width:1px;height:1px;overflow:hidden;opacity:0}
 .lse-news-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.lse-news-err{margin:10px 0 0!important;font-size:14px!important;font-weight:700!important;line-height:1.4!important;color:#fecaca!important}
-.lse-news-ok{display:flex;align-items:flex-start;gap:12px;margin:26px 0 0!important;padding:16px 20px;max-width:540px;border-radius:18px;background:rgba(79,209,197,.14);border:1px solid rgba(79,209,197,.38);font-size:16px!important;font-weight:700!important;line-height:1.5!important;color:#fff!important}
+.lse-news-err{margin:10px 0 0!important;font-size:.875rem!important;font-weight:700!important;line-height:1.4!important;color:#fecaca!important}
+.lse-news-ok{display:flex;align-items:flex-start;gap:12px;margin:26px 0 0!important;padding:16px 20px;max-width:540px;border-radius:18px;background:rgba(79,209,197,.14);border:1px solid rgba(79,209,197,.38);font-size:1rem!important;font-weight:700!important;line-height:1.5!important;color:#fff!important}
 .lse-news-ok svg{flex:none;width:22px;height:22px;margin-top:1px;color:#4fd1c5}
 .lse-news-ok[hidden],.lse-news-err[hidden]{display:none!important}
 .lse-news.is-ok .lse-news-f,.lse-news.is-ok .lse-news-legal{display:none}
-.lse-news-legal{margin:12px 0 0!important;font-size:12.5px!important;font-weight:300!important;line-height:1.55!important;color:rgba(255,255,255,.64)!important;max-width:540px}
+.lse-news-legal{margin:12px 0 0!important;font-size:.7812rem!important;font-weight:300!important;line-height:1.55!important;color:rgba(255,255,255,.64)!important;max-width:540px}
 .lse-news-legal a{color:#b2f5ea!important;font-weight:700;text-decoration:underline!important;text-underline-offset:2px}
 .lse-news-v{position:relative;z-index:1;justify-self:center;width:100%;max-width:290px}
 .lse-news-fr{position:relative;display:block;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:#fff;box-shadow:0 0 0 3px rgba(255,255,255,.92),0 24px 60px rgba(0,0,0,.28);transform:rotate(2.5deg)}
 .lse-news-fr video,.lse-news-fr img{width:100%;height:100%;object-fit:cover;display:block;margin:0;border-radius:0}
-.lse-news-w2{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);background:#0e3538;color:#fff;border-radius:7px;padding:3px 10px;font-size:11px;font-weight:900;letter-spacing:.12em;line-height:1.35;text-transform:uppercase;white-space:nowrap;pointer-events:none}
-.lse-news-q{position:absolute;z-index:2;top:-16px;left:-16px;width:50px;height:50px;border-radius:50%;background:linear-gradient(130deg,#4fd1c5,#81e6d9);color:#0e3538;font-size:26px;font-weight:900;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(79,209,197,.4);transform:rotate(-10deg)}
-.lse-news-cap{display:block;margin-top:18px;text-align:center;font-size:12.5px;font-weight:700;color:rgba(255,255,255,.72)!important;text-decoration:none!important}
+.lse-news-w2{position:absolute;left:50%;bottom:10px;transform:translateX(-50%);background:#0e3538;color:#fff;border-radius:7px;padding:3px 10px;font-size:.6875rem;font-weight:900;letter-spacing:.12em;line-height:1.35;text-transform:uppercase;white-space:nowrap;pointer-events:none}
+.lse-news-q{position:absolute;z-index:2;top:-16px;left:-16px;width:50px;height:50px;border-radius:50%;background:linear-gradient(130deg,#4fd1c5,#81e6d9);color:#0e3538;font-size:1.625rem;font-weight:900;line-height:1;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(79,209,197,.4);transform:rotate(-10deg)}
+.lse-news-cap{display:block;margin-top:18px;text-align:center;font-size:.7812rem;font-weight:700;color:rgba(255,255,255,.72)!important;text-decoration:none!important}
 .lse-news-cap:hover{color:#fff!important;text-decoration:underline!important}
 .lse-news a:focus-visible{outline:3px solid #4fd1c5;outline-offset:2px;border-radius:4px}
 @media(max-width:860px){
@@ -101,7 +106,7 @@ CSS = """<style id="lse-news-css">
   .lse-news-w{padding:0 18px}
   .lse-news-card{grid-template-columns:1fr;gap:28px;padding:32px 24px 30px;border-radius:26px}
   .lse-news-v{order:-1;justify-self:start;max-width:176px;margin:8px 0 0 10px}
-  .lse-news-q{width:40px;height:40px;font-size:21px;top:-12px;left:-12px}
+  .lse-news-q{width:40px;height:40px;font-size:1.3125rem;top:-12px;left:-12px}
   .lse-news-cap{display:none}
 }
 @media(max-width:520px){
@@ -178,6 +183,12 @@ def recebe(t):
 
 
 def aplica(t):
+    """Devolve o HTML com o bloco Novidades e, em seguida, o de acessibilidade (tools/seo/acessibilidade.py),
+    que vale para todas as páginas: assim os geradores, que já chamam aplica(), levam os dois."""
+    return a11y.aplica(_aplica_news(t))
+
+
+def _aplica_news(t):
     """Devolve o HTML com o bloco (CSS no <head>, faixa antes dos blocos finais ou do rodapé)."""
     t = remove(t)
     if not recebe(t):

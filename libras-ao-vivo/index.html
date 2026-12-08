@@ -3,6 +3,11 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<!-- LSE:A11Y v3 (tools/seo/acessibilidade.py) -->
+<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=3">
+<script src="/assets/js/a11y.js?v=3" defer></script>
+<!-- /LSE:A11Y -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GD3C5XV1L"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2GD3C5XV1L');gtag('config','AW-16996694944');</script>
 <!-- Google Tag Manager -->
@@ -222,11 +227,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --bg:#f0fafa;--bg2:#e8f6f5;--bg3:#dff2f0;
   --p1:#0e3538;--p2:#154245;--p3:#2a6069;
   --teal:#4fd1c5;--tl:#81e6d9;--txl:#b2f5ea;
-  --teal-d:#2eb8c0;--teal-dd:#1a9ca4;
-  --green:#22c55e;
+  --teal-d:#2eb8c0;--teal-dd:#14767c;
+  --green:#15803d;
   --card:rgba(255,255,255,.72);--card-s:rgba(255,255,255,.85);
   --border:rgba(79,209,197,.18);--border2:rgba(10,34,37,.07);
-  --txt:#12393d;--txs:#3d6063;--txm:#7aacad;
+  --txt:#12393d;--txs:#3d6063;--txm:#477273;
   --gb:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);
   --gb2:linear-gradient(135deg,#1aa8b0,#81e6d9);
   --gc:linear-gradient(135deg,#0e3538,#2a6069);
@@ -265,7 +270,7 @@ img{max-width:100%;height:auto}
 /* WhatsApp float */
 @keyframes wppBeat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.02)}}
 .wppf{position:fixed;bottom:26px;right:26px;z-index:900;display:flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:var(--rpill);padding:12px 20px;font-size:.82rem;font-weight:700;animation:wppBeat 3s ease-in-out infinite;transition:var(--tr);box-shadow:0 4px 20px rgba(34,197,94,.4)}
-.wppf:hover{transform:translateY(-2px) scale(1.02);background:#16a34a}
+.wppf:hover{transform:translateY(-2px) scale(1.02);background:#166534}
 .wppf:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .wppf svg{width:16px;height:16px;fill:#fff;flex-shrink:0}
 @media(max-width:480px){.wppf span{display:none}.wppf{padding:13px;border-radius:50%;width:50px;height:50px;justify-content:center}}
@@ -325,7 +330,7 @@ img{max-width:100%;height:auto}
 .hero-orb-2{width:340px;height:340px;background:radial-gradient(circle,rgba(34,197,94,.1),transparent 70%);bottom:-60px;left:5%}
 .hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .hero-kicker{margin-bottom:18px;display:flex;gap:8px;flex-wrap:wrap}
-.hero h1{font-size:clamp(2rem,4.5vw,3rem);font-weight:900;line-height:1.15;color:var(--p1);margin-bottom:20px}
+.hero h1{font-size:clamp(2rem,calc(4.5vw * var(--fz,1)),3rem);font-weight:900;line-height:1.15;color:var(--p1);margin-bottom:20px}
 .hero-sub{font-size:1.05rem;color:var(--txs);line-height:1.7;margin-bottom:28px;max-width:520px}
 .hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:32px}
 .hero-pill{display:inline-flex;align-items:center;gap:6px;font-size:.74rem;font-weight:700;color:var(--p3);background:rgba(79,209,197,.1);border:1px solid rgba(79,209,197,.22);border-radius:var(--rpill);padding:5px 13px}
@@ -351,7 +356,7 @@ img{max-width:100%;height:auto}
 /* ── SECTION BASE ── */
 section{padding:80px 0}
 .sec-label{margin-bottom:16px}
-.sec-title{font-size:clamp(1.6rem,3vw,2.2rem);font-weight:900;color:var(--p1);line-height:1.2;margin-bottom:16px}
+.sec-title{font-size:clamp(1.6rem,calc(3vw * var(--fz,1)),2.2rem);font-weight:900;color:var(--p1);line-height:1.2;margin-bottom:16px}
 .sec-sub{font-size:1rem;color:var(--txs);max-width:620px;line-height:1.7}
 .sec-head{margin-bottom:48px}
 .sec-head.center{text-align:center}
@@ -440,7 +445,7 @@ section{padding:80px 0}
 .cta-final-orb-1{width:400px;height:400px;background:radial-gradient(circle,rgba(79,209,197,.2),transparent 70%);top:-100px;right:5%}
 .cta-final-orb-2{width:300px;height:300px;background:radial-gradient(circle,rgba(129,230,217,.15),transparent 70%);bottom:-80px;left:5%}
 .cta-final-inner{position:relative;z-index:1}
-.cta-final h2{font-size:clamp(1.7rem,3.5vw,2.5rem);font-weight:900;color:#fff;margin-bottom:16px}
+.cta-final h2{font-size:clamp(1.7rem,calc(3.5vw * var(--fz,1)),2.5rem);font-weight:900;color:#fff;margin-bottom:16px}
 .cta-final p{font-size:1rem;color:rgba(255,255,255,.75);max-width:540px;margin:0 auto 36px;line-height:1.7}
 .cta-final-btns{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;margin-bottom:20px}
 .btn-white{background:#fff;color:var(--p1);box-shadow:0 4px 20px rgba(0,0,0,.15)}
@@ -520,19 +525,19 @@ section{padding:80px 0}
 .lse-ad,.lse-mais{font-family:'LseM',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 .lse-ad{position:relative;display:grid;grid-template-columns:118px minmax(0,1fr) auto;gap:18px;align-items:center;margin:34px 0;padding:16px 20px 16px 16px;border-radius:20px;background:#e8f6f5;border:1px solid rgba(46,184,192,.25);color:#0e3538;text-align:left}
 .lse-ad--escuro{background:radial-gradient(ellipse 45% 110% at 88% 50%,rgba(79,209,197,.22),transparent 70%),linear-gradient(135deg,#0e3538,#2a6069);border-color:transparent;color:#fff;box-shadow:0 8px 32px rgba(10,34,37,.16)}
-.lse-ad-l{display:block;margin-bottom:6px;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;color:#12737a}
+.lse-ad-l{display:block;margin-bottom:6px;font-size:.6875rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.2;color:#12737a}
 .lse-ad--escuro .lse-ad-l{color:#81e6d9}
 .lse-ad-v{position:relative;display:flex;align-items:center;justify-content:center;width:118px;aspect-ratio:4/3;border-radius:14px;overflow:hidden;background:#fff;text-decoration:none}
-.lse-ad-w{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);background:#0e3538;color:#fff;border-radius:5px;padding:2px 7px;font-size:10px;font-weight:900;letter-spacing:.1em;line-height:1.35;text-transform:uppercase;white-space:nowrap;pointer-events:none}
+.lse-ad-w{position:absolute;left:50%;bottom:5px;transform:translateX(-50%);background:#0e3538;color:#fff;border-radius:5px;padding:2px 7px;font-size:.625rem;font-weight:900;letter-spacing:.1em;line-height:1.35;text-transform:uppercase;white-space:nowrap;pointer-events:none}
 .lse-ad-v video,.lse-ad-v img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
 .lse-ad-v video{object-position:20% 50%}
 .lse-ad--escuro .lse-ad-v{box-shadow:0 0 0 2px rgba(255,255,255,.85)}
 .lse-ad-v img.lse-capa{object-fit:contain;padding:6px;background:#f0fafa}
-.lse-ad-v .lse-dat{font-family:'LseDat',monospace;font-size:30px;line-height:1;color:#0e3538;letter-spacing:1px}
-.lse-ad-t b{display:block;font-size:19px;font-weight:900;letter-spacing:-.02em;line-height:1.15}
-.lse-ad-t p{margin:6px 0 0!important;font-size:14px!important;font-weight:300;line-height:1.5!important;opacity:.82;color:inherit!important}
+.lse-ad-v .lse-dat{font-family:'LseDat',monospace;font-size:1.875rem;line-height:1;color:#0e3538;letter-spacing:1px}
+.lse-ad-t b{display:block;font-size:1.1875rem;font-weight:900;letter-spacing:-.02em;line-height:1.15}
+.lse-ad-t p{margin:6px 0 0!important;font-size:.875rem!important;font-weight:300;line-height:1.5!important;opacity:.82;color:inherit!important}
 .lse-ad-b{display:flex;flex-direction:column;gap:6px;align-items:stretch}
-.lse-btn,.lse-btn2{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:13px;font-weight:700;border-radius:999px;padding:10px 18px;text-decoration:none!important;transition:transform .2s}
+.lse-btn,.lse-btn2{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;font-size:.8125rem;font-weight:700;border-radius:999px;padding:10px 18px;text-decoration:none!important;transition:transform .2s}
 .lse-btn{background:#0e3538;color:#fff!important}
 .lse-ad--escuro .lse-btn{background:#81e6d9;color:#0e3538!important}
 .lse-btn2{border:1.5px solid rgba(255,255,255,.35);color:#fff!important}
@@ -540,9 +545,9 @@ section{padding:80px 0}
 .lse-mais{background:#f0fafa;border-top:1px solid rgba(10,34,37,.08);padding:48px 0 54px;color:#12393d}
 .lse-w{max-width:1140px;margin:0 auto;padding:0 40px}
 .lse-hd{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:18px}
-.lse-hd h2{font-family:'LseM',system-ui,sans-serif!important;font-size:24px!important;font-weight:900!important;letter-spacing:-.03em;color:#0e3538!important;margin:0!important;display:flex;align-items:center;gap:10px;line-height:1.1}
+.lse-hd h2{font-family:'LseM',system-ui,sans-serif!important;font-size:1.5rem!important;font-weight:900!important;letter-spacing:-.03em;color:#0e3538!important;margin:0!important;display:flex;align-items:center;gap:10px;line-height:1.1}
 .lse-hd h2::before{content:'';width:6px;height:22px;border-radius:3px;background:linear-gradient(130deg,#1aa8b0,#81e6d9)}
-.lse-hd a{font-size:13px;font-weight:700;color:#12737a;text-decoration:none}
+.lse-hd a{font-size:.8125rem;font-weight:700;color:#12737a;text-decoration:none}
 .lse-hd2{margin-top:34px}
 .lse-rel{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
 .lse-rel3{grid-template-columns:repeat(3,1fr)}
@@ -550,10 +555,10 @@ section{padding:80px 0}
 .lse-c:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(10,34,37,.1)}
 .lse-ci{display:block;aspect-ratio:16/9;border-radius:12px;overflow:hidden;background:#dff2f0}
 .lse-ci img{width:100%;height:100%;object-fit:cover;display:block}
-.lse-ck{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:0 4px;color:#3d6063}
+.lse-ck{display:flex;align-items:center;gap:6px;font-size:.75rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;padding:0 4px;color:#3d6063}
 .lse-ck::before{content:'';flex:none;width:8px;height:8px;border-radius:50%;background:var(--c,#2eb8c0)}
-.lse-c b{font-size:15px;font-weight:900;line-height:1.28;letter-spacing:-.01em;padding:0 4px}
-.lse-sol{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:#fff;border:1px solid rgba(46,184,192,.25);border-left:4px solid #2eb8c0;border-radius:14px;padding:14px 18px;font-size:14px}
+.lse-c b{font-size:.9375rem;font-weight:900;line-height:1.28;letter-spacing:-.01em;padding:0 4px}
+.lse-sol{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:#fff;border:1px solid rgba(46,184,192,.25);border-left:4px solid #2eb8c0;border-radius:14px;padding:14px 18px;font-size:.875rem}
 .lse-sol strong{color:#0e3538;font-weight:900}
 .lse-sol a{color:#12737a;font-weight:700;text-decoration:none}
 .lse-sol a:hover{text-decoration:underline}
@@ -561,30 +566,30 @@ section{padding:80px 0}
 .lse-i{display:flex;flex-direction:column;gap:5px;background:#fff;border:1px solid rgba(10,34,37,.08);border-radius:16px;padding:14px 12px;text-decoration:none;color:#0e3538;transition:transform .25s,box-shadow .25s}
 .lse-i:hover{transform:translateY(-3px);box-shadow:0 8px 30px rgba(10,34,37,.1)}
 .lse-i:first-child{background:linear-gradient(135deg,#0e3538,#2a6069);color:#fff;border-color:transparent}
-.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#1a9ca4;display:flex;align-items:center;justify-content:center}
+.lse-ii{width:36px;height:36px;border-radius:11px;background:rgba(79,209,197,.15);color:#14767c;display:flex;align-items:center;justify-content:center}
 .lse-i:first-child .lse-ii{color:#4fd1c5}
 .lse-ii svg{width:19px;height:19px}
-.lse-ii .lse-dat{font-family:'LseDat',monospace;font-size:22px;line-height:1}
-.lse-i b{font-size:14px;font-weight:900;line-height:1.2}
-.lse-i small{font-size:12px;color:#3d6063}
+.lse-ii .lse-dat{font-family:'LseDat',monospace;font-size:1.375rem;line-height:1}
+.lse-i b{font-size:.875rem;font-weight:900;line-height:1.2}
+.lse-i small{font-size:.75rem;color:#3d6063}
 .lse-i:first-child small{color:rgba(255,255,255,.85)}
-.lse-sobre{margin:26px 0 0!important;font-size:13px!important;color:#3d6063!important;text-align:center}
+.lse-sobre{margin:26px 0 0!important;font-size:.8125rem!important;color:#3d6063!important;text-align:center}
 .lse-sobre a{color:#12737a;font-weight:700;text-decoration:none}
-.lse-chips{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:13px;color:#3d6063}
+.lse-chips{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.8125rem;color:#3d6063}
 .lse-chips a{background:#fff;border:1px solid rgba(46,184,192,.3);border-radius:999px;padding:7px 13px;color:#0e3538;font-weight:700;text-decoration:none}
 .lse-chips a:hover{border-color:#2eb8c0}
 .lse-ad a:focus-visible,.lse-mais a:focus-visible,.lse-leia a:focus-visible{outline:3px solid #4fd1c5;outline-offset:2px}
 .lse-leia{font-family:'LseM',system-ui,sans-serif;-webkit-font-smoothing:antialiased;margin:30px 0;padding:14px 16px 16px;background:#fff;border:1px solid rgba(10,34,37,.08);border-left:4px solid #2eb8c0;border-radius:16px;color:#0e3538;text-align:left}
-.lse-leia-l{display:block;margin:0 0 10px;font-size:11px;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#12737a}
+.lse-leia-l{display:block;margin:0 0 10px;font-size:.6875rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;color:#12737a}
 .lse-leia-g{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .lse-leia-i{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;text-decoration:none!important;color:#0e3538!important;border-radius:12px;padding:4px;transition:background .2s}
 .lse-leia-i:hover{background:#f0fafa}
 .lse-leia-i:hover b{text-decoration:underline;text-decoration-color:rgba(46,184,192,.5);text-underline-offset:3px}
 .lse-leia-img{display:block;aspect-ratio:16/9;border-radius:10px;overflow:hidden;background:#dff2f0}
 .lse-leia-img img{width:100%;height:100%;object-fit:cover;display:block;margin:0!important;border-radius:0!important;box-shadow:none!important}
-.lse-leia-i small{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#3d6063;margin-bottom:3px}
+.lse-leia-i small{display:flex;align-items:center;gap:6px;font-size:.6875rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase;color:#3d6063;margin-bottom:3px}
 .lse-leia-i small::before{content:'';flex:none;width:7px;height:7px;border-radius:50%;background:var(--c,#2eb8c0)}
-.lse-leia-i b{display:block;font-size:15px;font-weight:900;line-height:1.3;letter-spacing:-.01em}
+.lse-leia-i b{display:block;font-size:.9375rem;font-weight:900;line-height:1.3;letter-spacing:-.01em}
 @media(max-width:640px){.lse-leia-g{grid-template-columns:1fr}.lse-leia-i{grid-template-columns:84px minmax(0,1fr)}}
 /* grifo animado (marca-texto): /assets/js/grifo.js adiciona .on quando o trecho entra na tela */
 mark.grifo{color:inherit;background:linear-gradient(90deg,rgba(72,191,178,.3) 50%,transparent 50%) 100% 0/200% 100% no-repeat;padding:1px 0;border-radius:0;transition:background-position var(--grifo-d,.9s) cubic-bezier(.5,.1,.35,1)}
@@ -596,8 +601,8 @@ mark.grifo.on{background-position:0 0}
   .lse-w{padding:0 18px}
   .lse-ad{grid-template-columns:84px minmax(0,1fr);gap:12px;padding:14px}
   .lse-ad-v{width:84px}
-  .lse-ad-v .lse-dat{font-size:21px}
-  .lse-ad-w{font-size:10px;padding:1px 5px;bottom:4px}
+  .lse-ad-v .lse-dat{font-size:1.3125rem}
+  .lse-ad-w{font-size:.625rem;padding:1px 5px;bottom:4px}
   .lse-ad-b{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}
   .lse-rel,.lse-rel3{grid-template-columns:1fr}
   .lse-c{display:grid;grid-template-columns:minmax(0,1fr) 104px;grid-template-rows:auto 1fr;column-gap:12px;padding:10px}
@@ -625,7 +630,7 @@ mark.grifo.on{background-position:0 0}
 .pa-link-card a{display:flex;align-items:center;gap:12px;padding:14px 18px;border:1px solid rgba(79,209,197,.35);border-radius:14px;background:#f6fcfb;color:#0e3538!important;font-weight:700;text-decoration:none!important;transition:border-color .2s,background .2s}
 .pa-link-card a:hover{border-color:#1a9ca4;background:#ecf8f6}
 .pa-link-card a:focus-visible{outline:3px solid #4fd1c5;outline-offset:2px}
-.pa-link-card span{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:#12737a;border-right:1px solid rgba(79,209,197,.35);padding-right:12px}
+.pa-link-card span{font-size:.6875rem;letter-spacing:.12em;text-transform:uppercase;color:#12737a;border-right:1px solid rgba(79,209,197,.35);padding-right:12px}
 .pa-link-card a::after{content:"↗";margin-left:auto;color:#12737a}
 /* links dentro de listas do template editorial (.body-list não tinha estilo de link) */
 .body-list a{color:#12737a;font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
@@ -653,10 +658,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 {"@context":"https://schema.org","@type":"Offer","name":"10% de desconto na primeira compra para novos parceiros","description":"Novos parceiros da LIBRAS.SE ganham 10% de desconto na primeira compra de tradu\u00e7\u00e3o de v\u00eddeos em Libras. Acesse a plataforma Huet para come\u00e7ar.","url":"https://huet.libras.se/","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"Tradu\u00e7\u00e3o de v\u00eddeos em Libras","serviceType":"Tradu\u00e7\u00e3o e interpreta\u00e7\u00e3o de v\u00eddeos em Libras","provider":{"@type":"Organization","@id":"https://libras.se/#organization","name":"LIBRAS.SE","url":"https://libras.se/"}},"offeredBy":{"@type":"Organization","@id":"https://libras.se/#organization","name":"LIBRAS.SE","url":"https://libras.se/","sameAs":["https://instagram.com/libras.se","https://youtube.com/@librasse","https://linkedin.com/company/librasse","https://facebook.com/librasse","https://tiktok.com/@libras.se"]}}
 </script>
 
+<aside class="wppf-area" aria-label="Atendimento pelo WhatsApp">
 <a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+quero+organizar+Libras+ao+vivo+remota+para+uma+transmiss%C3%A3o+ou+evento!" target="_blank" rel="noopener noreferrer" class="wppf" aria-label="Entrar em contato pelo WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
   <span>WhatsApp</span>
 </a>
+</aside>
 
 <div class="mob" id="mobm" role="dialog" aria-modal="true" aria-label="Menu de navegação">
   <button class="mob-x" id="mobx" aria-label="Fechar menu"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="width:1.2rem;height:1.2rem;display:block"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg></button>
@@ -1123,84 +1130,84 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="lbl sec-label">Dúvidas frequentes</span>
         <h2 class="sec-title" id="faq-title">Perguntas sobre Libras ao vivo remota</h2>
       </div>
-      <div class="faq-list" role="list">
+      <div class="faq-list">
 
-        <div class="faq-item rv" role="listitem">
+        <div class="faq-item rv">
           <button class="faq-q" aria-expanded="false" aria-controls="faq-a1" id="faq-q1">
             A Libras ao vivo é presencial ou remota?
             <span class="faq-chevron" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1">
+          <div class="faq-a" id="faq-a1" aria-labelledby="faq-q1">
             É remota. Os intérpretes participam de qualquer lugar do Brasil e o sinal de Libras é enviado ao vivo para a sua transmissão ou evento, com latência mínima. Em casos específicos, o atendimento presencial também pode ser avaliado.
           </div>
         </div>
 
-        <div class="faq-item rv d1" role="listitem">
+        <div class="faq-item rv d1">
           <button class="faq-q" aria-expanded="false" aria-controls="faq-a2" id="faq-q2">
             Como o sinal de Libras chega na minha transmissão?
             <span class="faq-chevron" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2">
+          <div class="faq-a" id="faq-a2" aria-labelledby="faq-q2">
             O sinal é disponibilizado ao vivo em parceria com o Zoom, já com chroma key, fundo verde padronizado entre os intérpretes. Sua equipe técnica recorta o fundo e posiciona a janela de Libras na transmissão de TV, no evento ou na live.
           </div>
         </div>
 
-        <div class="faq-item rv d2" role="listitem">
+        <div class="faq-item rv d2">
           <button class="faq-q" aria-expanded="false" aria-controls="faq-a3" id="faq-q3">
             O fundo verde e a iluminação são padronizados?
             <span class="faq-chevron" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3">
+          <div class="faq-a" id="faq-a3" aria-labelledby="faq-q3">
             Sim. Todos os intérpretes entram com fundo verde (chroma key) padronizado e iluminação profissional, garantindo uma janela de Libras consistente do começo ao fim da transmissão, mesmo com troca de intérpretes.
           </div>
         </div>
 
-        <div class="faq-item rv d3" role="listitem">
+        <div class="faq-item rv d3">
           <button class="faq-q" aria-expanded="false" aria-controls="faq-a4" id="faq-q4">
             Existe limite de duração para eventos longos?
             <span class="faq-chevron" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" id="faq-a4" role="region" aria-labelledby="faq-q4">
+          <div class="faq-a" id="faq-a4" aria-labelledby="faq-q4">
             Não. A duração é ilimitada. A LIBRAS.SE mantém uma rede de intérpretes em todo o Brasil e organiza a escala com revezamento, atendendo transmissões e eventos de qualquer duração sem queda de qualidade.
           </div>
         </div>
 
-        <div class="faq-item rv d4" role="listitem">
+        <div class="faq-item rv d4">
           <button class="faq-q" aria-expanded="false" aria-controls="faq-a5" id="faq-q5">
             Quem cuida da escala e da gestão dos intérpretes?
             <span class="faq-chevron" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" id="faq-a5" role="region" aria-labelledby="faq-q5">
+          <div class="faq-a" id="faq-a5" aria-labelledby="faq-q5">
             Toda a gestão de pessoas é feita pela LIBRAS.SE: seleção, escala, revezamento e coordenação dos intérpretes. Você não precisa montar nem gerenciar equipe de interpretação.
           </div>
         </div>
 
-        <div class="faq-item rv" role="listitem">
+        <div class="faq-item rv">
           <button class="faq-q" aria-expanded="false" aria-controls="faq-a6" id="faq-q6">
             Funciona com Zoom, Meet, YouTube e transmissão de TV?
             <span class="faq-chevron" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" id="faq-a6" role="region" aria-labelledby="faq-q6">
+          <div class="faq-a" id="faq-a6" aria-labelledby="faq-q6">
             Sim. Damos suporte para integração com as principais plataformas, Zoom, Google Meet, YouTube, Teams, e com a estrutura técnica de transmissões de TV e eventos, incluindo eventos com várias salas.
           </div>
         </div>
 
-        <div class="faq-item rv d1" role="listitem">
+        <div class="faq-item rv d1">
           <button class="faq-q" aria-expanded="false" aria-controls="faq-a7" id="faq-q7">
             Os intérpretes são reais?
             <span class="faq-chevron" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7">
+          <div class="faq-a" id="faq-a7" aria-labelledby="faq-q7">
             Sim. A LIBRAS.SE trabalha com intérpretes humanos qualificados, sem avatar e sem IA substituindo pessoas, com revezamento para garantir qualidade ao longo de toda a transmissão.
           </div>
         </div>
 
-        <div class="faq-item rv d2" role="listitem">
+        <div class="faq-item rv d2">
           <button class="faq-q" aria-expanded="false" aria-controls="faq-a8" id="faq-q8">
             Como contrato Libras ao vivo para o meu evento ou transmissão?
             <span class="faq-chevron" aria-hidden="true">▼</span>
           </button>
-          <div class="faq-a" id="faq-a8" role="region" aria-labelledby="faq-q8">
+          <div class="faq-a" id="faq-a8" aria-labelledby="faq-q8">
             Fale com a LIBRAS.SE pelo WhatsApp informando data, horário, duração estimada, plataforma e se é TV, evento ou live. Organizamos a escala, a orientação técnica de integração e deixamos a janela de Libras pronta para o ao vivo.
           </div>
         </div>
@@ -1302,6 +1309,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><a href="https://libras.se/tecnologia/">Nossa Tecnologia</a></li>
           <li><a href="/sejatils/">Seja TILs no LIBRAS.SE</a></li>
           <li><a href="https://libras.se/politica/">Nossa Política</a></li>
+          <li><a href="/acessibilidade/">Acessibilidade</a></li>
           <li><a href="https://libras.se/blog/">Blog</a></li>
         </ul>
       </div>

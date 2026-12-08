@@ -3,6 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- LSE:A11Y v3 (tools/seo/acessibilidade.py) -->
+<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=3">
+<script src="/assets/js/a11y.js?v=3" defer></script>
+<!-- /LSE:A11Y -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-2GD3C5XV1L"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-2GD3C5XV1L');gtag('config','AW-16996694944');</script>
 <!-- Google Tag Manager -->
@@ -262,7 +267,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     /* ─── 404 ─── */
     .num {
-      font-size: clamp(5rem, 18vw, 8.5rem);
+      font-size: clamp(5rem,calc(18vw * var(--fz,1)),8.5rem);
       font-weight: 900;
       line-height: 1;
       letter-spacing: -.04em;
@@ -283,7 +288,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     /* ─── COPY ─── */
     h1 {
-      font-size: clamp(1.7rem, 4vw, 2.4rem);
+      font-size: clamp(1.7rem,calc(4vw * var(--fz,1)),2.4rem);
       font-weight: 900;
       line-height: 1.06;
       letter-spacing: -.04em;

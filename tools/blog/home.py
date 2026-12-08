@@ -122,7 +122,7 @@ def cartao(slug, art, tema, antigo=None):
           data-cat="{attrs.get("data-cat", "acessibilidade")}"
           itemscope itemtype="https://schema.org/BlogPosting">
           <a href="/blog/{slug}/" class="bl-card__link-cover" aria-label="Ler artigo: {esc(titulo)}"></a>
-          <a href="/blog/{slug}/" class="bl-card__thumb" aria-label="{esc(titulo)}">
+          <a href="/blog/{slug}/" class="bl-card__thumb" aria-hidden="true" tabindex="-1">
             {miniatura_html(slug, capa_do_post(art))}
             <span class="bl-card__badge">{esc(CFG["temas"][tema]["curto"])}</span>
           </a>
@@ -273,7 +273,7 @@ def render(posts, cards_feed, total, jsonld):
             </span>
           </a>
         </article>''')
-        thumbs.append(f'<button type="button" class="cth{" on" if i == 0 else ""}" data-i="{i}" aria-label="Ir para a notícia {i + 1}: {esc(p["titulo"])}"><span class="cth-bar"><i></i></span>{tema_tag(p["tema"])}<b>{esc(p["titulo"])}</b></button>')
+        thumbs.append(f'<button type="button" class="cth{" on" if i == 0 else ""}" data-i="{i}"><span class="cth-bar"><i></i></span>{tema_tag(p["tema"])}<b>{esc(p["titulo"])}</b></button>')
 
     # Mais lidas
     mais_html = "".join(f'''<li{' class="extra"' if i >= 5 else ''}><a href="/blog/{p['slug']}/"><span class="n">{i + 1}</span><span class="mt">{tema_tag(p['tema'])}<b>{esc(p['titulo'])}</b></span></a></li>'''
@@ -345,6 +345,8 @@ def cabecalho():
     h = h.replace("estava+no+site+do+Libras.se", "estava+no+blog+do+Libras.se")
     h = h.replace('<span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>',
                   '<span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>\n        <span class="nsub" aria-hidden="true">Blog</span>')
+    # nome acessível começa pelo texto visível (WCAG 2.5.3)
+    h = h.replace('aria-label="LIBRAS.SE, Página inicial"', 'aria-label="LIBRAS.SE Blog, Página inicial"', 1)
     h = h.replace('<li><a href="https://libras.se/blog">Blog</a></li>', '<li><a href="/blog/" aria-current="page">Blog</a></li>')
     h = h.replace('<a href="https://libras.se/blog" onclick="cm()">Blog</a>', '<a href="/blog/" onclick="cm()" aria-current="page">Blog</a>')
     h = h.replace('<a href="/jogo/" onclick="cm()">Jogo</a>', '<a href="/aprender-libras/" onclick="cm()">Aprender Libras</a>\n  <a href="/jogos/" onclick="cm()">Jogos</a>')

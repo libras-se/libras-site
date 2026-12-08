@@ -26,11 +26,11 @@ Arquivo absoluto (subpastas): `/assets/fonts/museo-sans-rounded-*.woff2`
   --bg:#f0fafa;--bg2:#e8f6f5;--bg3:#dff2f0;
   --p1:#0e3538;--p2:#154245;--p3:#2a6069;
   --teal:#4fd1c5;--tl:#81e6d9;--txl:#b2f5ea;
-  --teal-d:#2eb8c0;--teal-dd:#1a9ca4;
-  --green:#22c55e;
+  --teal-d:#2eb8c0;--teal-dd:#14767c;
+  --green:#15803d;
   --card:rgba(255,255,255,.72);--card-s:rgba(255,255,255,.85);
   --border:rgba(79,209,197,.18);--border2:rgba(10,34,37,.07);
-  --txt:#12393d;--txs:#3d6063;--txm:#7aacad;
+  --txt:#12393d;--txs:#3d6063;--txm:#477273;
   --gb:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);
   --gb2:linear-gradient(135deg,#1aa8b0,#81e6d9);
   --gc:linear-gradient(135deg,#0e3538,#2a6069);
@@ -51,6 +51,11 @@ Arquivo absoluto (subpastas): `/assets/fonts/museo-sans-rounded-*.woff2`
 - Marca sempre em caixa alta, **LIBRAS.SE**, em texto, títulos, `aria-label`, metadados e JSON-LD. O domínio continua minúsculo (`libras.se`, `huet.libras.se`) e o texto pré-preenchido dos links `wa.me` não muda.
 - Medição: toda página leva no `<head>` o gtag.js (`G-2GD3C5XV1L` + `AW-16996694944`) seguido do snippet do GTM (`GTM-WZ7MN3KX`), e o `<noscript>` do GTM logo após `<body>`. Só com o GTM, os `gtag('event', …)` da página não chegam ao GA4. Copie o bloco do `<head>` de `index.html`.
 - JSON-LD: a `Organization` da LIBRAS.SE usa `"name": "LIBRAS.SE"` e leva `sameAs` com as cinco redes do rodapé.
+- Acessibilidade: toda página leva no `<head>`, logo após o `<meta viewport>`, o bloco `<!-- LSE:A11Y -->` (barra de acessibilidade com alto contraste, tamanho do texto, links, espaçamento, pausar animações, descrição dos símbolos e o VLibras dentro dela). Não copie à mão: rode `python3 tools/seo/acessibilidade.py` (os geradores já chamam). Declaração em `/acessibilidade/`. Posicionamento: VLibras para os textos do site; vídeos e eventos ao vivo sempre com intérpretes humanos.
+- Contraste (WCAG AA, 4,5:1): `--txm`, `--teal-dd` e `--green` já são os tons acessíveis. Para texto colorido sobre fundo claro use `var(--teal-dd)`, nunca `var(--teal-d)`, `#2eb8c0` ou `#1a9ca4`. Rode a auditoria axe antes de publicar página nova.
+- Tamanho de fonte (botão "Tamanho do texto"): use `rem`, nunca `px`. Em título fluido, a parte em `vw` do `clamp()` vai multiplicada por `var(--fz,1)`: `font-size:clamp(2rem,calc(4vw * var(--fz,1)),3.2rem)`. Sem isso o texto não cresce.
+- Alto contraste: o modo pinta de preto só o que tinha fundo e põe fundo preto atrás de todo texto. Camada decorativa precisa de `pointer-events:none` ou `aria-hidden="true"`; texto decorativo quase transparente (marca d'água) some sozinho. Estado que depende de cor (jogos) precisa de regra própria em `assets/css/a11y.css`.
+- Ícones e símbolos: SVG decorativo leva `aria-hidden="true" focusable="false"`; link ou botão só com ícone leva `aria-label`. Se o elemento tem texto visível, o `aria-label` (se houver) começa por esse texto.
 - Toda página com link do WhatsApp ou formulário carrega `<script src="/assets/js/libras-lead.js" defer></script>` no `<head>` (antes do `</head>`, uma vez só). Ele põe o `(ref …)` do CRM no texto do wa.me e manda os formulários ao CRM (`LibrasLead.send`). Para abrir o WhatsApp por script, use `LibrasLead.openWhatsApp(url)`.
 
 ---
@@ -71,7 +76,7 @@ Arquivo absoluto (subpastas): `/assets/fonts/museo-sans-rounded-*.woff2`
 .bw:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(34,197,94,.38)}
 @keyframes wppBeat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-2px) scale(1.02)}}
 .wppf{position:fixed;bottom:26px;right:26px;z-index:900;display:flex;align-items:center;gap:8px;background:var(--green);color:#fff;border-radius:var(--rpill);padding:12px 20px;font-size:.82rem;font-weight:700;animation:wppBeat 3s ease-in-out infinite;transition:var(--tr);box-shadow:0 4px 20px rgba(34,197,94,.4)}
-.wppf:hover{transform:translateY(-2px) scale(1.02);background:#16a34a}
+.wppf:hover{transform:translateY(-2px) scale(1.02);background:#166534}
 .wppf:focus-visible{outline:3px solid #fff;outline-offset:2px}
 .wppf svg{width:16px;height:16px;fill:#fff;flex-shrink:0}
 @media(max-width:480px){.wppf span{display:none}.wppf{padding:13px;border-radius:50%;width:50px;height:50px;justify-content:center}}
@@ -108,10 +113,12 @@ Cole este bloco logo após `<body>`, antes do `<main>`:
 ```html
 <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
 
+<aside class="wppf-area" aria-label="Atendimento pelo WhatsApp">
 <a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+estava+no+site+do+Libras.se+e+quero+saber+mais!" target="_blank" rel="noopener noreferrer" class="wppf" aria-label="Entrar em contato pelo WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
   <span>WhatsApp</span>
 </a>
+</aside>
 
 <div class="mob" id="mobm" role="dialog" aria-modal="true" aria-label="Menu de navegação">
   <button class="mob-x" id="mobx" aria-label="Fechar menu">✕</button>
@@ -218,6 +225,7 @@ Cole este bloco após `</main>`, antes de `</body>`:
           <li><a href="https://libras.se/tecnologia/">Nossa Tecnologia</a></li>
           <li><a href="/sejatils/">Seja TILs no LIBRAS.SE</a></li>
           <li><a href="https://libras.se/politica/">Nossa Política</a></li>
+          <li><a href="/acessibilidade/">Acessibilidade</a></li>
           <li><a href="https://libras.se/blog/">Blog</a></li>
         </ul>
       </div>
@@ -334,6 +342,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 | Atividades       | `/atividades/index.html` + `bingo-de-libras/` + `caca-palavras-em-libras/` (geradas) |
 | Materiais (PDF)  | `/materiais/index.html` (gerada) e `assets/materiais/*.pdf` (`tools/aprender/pdf.py`) |
 | Portfólio        | `/portfolio/index.html`       |
+| Acessibilidade   | `/acessibilidade/index.html` (declaração; barra em `assets/js/a11y.js` + `assets/css/a11y.css`) |
 | Soluções         | `/solucoes/index.html`        |
 | Tecnologia       | `/tecnologia/index.html`      |
 | Propósito        | `/proposito/index.html`       |

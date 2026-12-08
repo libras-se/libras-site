@@ -38,6 +38,7 @@ A LIBRAS.SE cria acessibilidade para videos, filmes, documentarios, series, curt
 - [Portfolio](https://libras.se/portfolio/): mais de 340 videos interpretados em Libras para marcas como Itau, Nubank, Salesforce, Natura e Ministerio da Saude.
 - [Proposito](https://libras.se/proposito/): razao de existir, valores e visao da empresa sobre comunicacao em Libras.
 - [Seja TIL](https://libras.se/sejatils/): cadastro de interpretes parceiros, com horario flexivel, software proprio de gravacao e pagamento semanal.
+- [Acessibilidade](https://libras.se/acessibilidade/): declaracao de acessibilidade, recursos do site (alto contraste, texto maior, descricao de simbolos) e VLibras nos textos; videos e eventos ao vivo sempre com interpretes humanos.
 - [Politica](https://libras.se/politica/): termos de uso, privacidade, cookies, creditos, saldo e atendimento.
 
 ## Verticais e paginas de solucao

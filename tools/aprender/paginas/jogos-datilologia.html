@@ -43,7 +43,7 @@ META-->
 .bar{height:6px;border-radius:6px;background:rgba(79,209,197,.14);overflow:hidden}
 .bar i{display:block;height:100%;width:0;background:var(--gb);transition:width .4s}
 .palco{margin-top:20px;background:#fff;border:1.5px solid rgba(46,184,192,.2);border-radius:24px;min-height:190px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:4px 10px;padding:22px}
-.palco .dat{font-size:clamp(3.2rem,9vw,6rem);color:var(--p1)}
+.palco .dat{font-size:clamp(3.2rem,calc(9vw * var(--fz,1)),6rem);color:var(--p1)}
 .palco .dat.pisca{animation:pisca .25s ease}
 @keyframes pisca{from{opacity:.2;transform:scale(.94)}to{opacity:1;transform:none}}
 .palco .dica-l{display:flex;flex-direction:column;align-items:center}
@@ -106,7 +106,7 @@ META-->
         <div id="jogo">
           <div class="prog"><span>Rodada <b id="n">1</b> de <b>10</b></span><span>Tema: <b id="tema">-</b></span><span>Acertos <b id="pts">0</b></span></div>
           <div class="bar"><i id="bar"></i></div>
-          <div class="palco" id="palco" aria-live="off" aria-label="Palavra soletrada no alfabeto manual"></div>
+          <div class="palco" id="palco" role="group" aria-live="off" aria-label="Palavra soletrada no alfabeto manual"></div>
           <div class="ctl">
             <button type="button" id="rever">Ver de novo</button>
             <button type="button" id="dica">Revelar uma letra</button>

@@ -173,6 +173,12 @@
       "badge": false
     },
     {
+      "slug": "acessibilidade", "page": "acessibilidade/index.html", "theme": "light",
+      "eyebrow": "Declaração de acessibilidade",
+      "lead": "Um site", "accent": "para todos", "tail": "",
+      "badge": "Alto contraste, VLibras e descrição de símbolos"
+    },
+    {
       "slug": "aprender-libras", "page": "aprender-libras/index.html", "theme": "deep",
       "eyebrow": "Grátis e sem cadastro",
       "lead": "Aprender", "accent": "Libras", "tail": "do jeito certo",

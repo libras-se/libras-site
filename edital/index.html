@@ -13,6 +13,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cut">
+<!-- LSE:A11Y v3 (tools/seo/acessibilidade.py) -->
+<script>try{var a=JSON.parse(localStorage.getItem('lse-a11y')||'{}')||{},c=document.documentElement.classList;['hc','links','esp','stop','desc'].forEach(function(k){a[k]&&c.add('a11y-'+k)});a.fs&&c.add('a11y-fs'+a.fs)}catch(e){}</script>
+<link rel="stylesheet" href="/assets/css/a11y.css?v=3">
+<script src="/assets/js/a11y.js?v=3" defer></script>
+<!-- /LSE:A11Y -->
 <title>Acessibilidade do seu projeto | LIBRAS.SE</title>
 <meta name="description" content="Libras, audiodescrição e legenda para surdos do seu projeto de edital, numa entrega só, com o kit para a prestação de contas.">
 <meta name="robots" content="noindex, nofollow">
@@ -41,11 +46,11 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   --bg:#f0fafa;--bg2:#e8f6f5;--bg3:#dff2f0;
   --p1:#0e3538;--p2:#154245;--p3:#2a6069;
   --teal:#4fd1c5;--tl:#81e6d9;--txl:#b2f5ea;
-  --teal-d:#2eb8c0;--teal-dd:#1a9ca4;
-  --green:#22c55e;
+  --teal-d:#2eb8c0;--teal-dd:#14767c;
+  --green:#15803d;
   --card:rgba(255,255,255,.72);--card-s:rgba(255,255,255,.85);
   --border:rgba(79,209,197,.18);--border2:rgba(10,34,37,.07);
-  --txt:#12393d;--txs:#3d6063;--txm:#7aacad;
+  --txt:#12393d;--txs:#3d6063;--txm:#477273;
   --gb:linear-gradient(130deg,#1aa8b0 0%,#4fd1c5 50%,#81e6d9 100%);
   --gb2:linear-gradient(135deg,#1aa8b0,#81e6d9);
   --gc:linear-gradient(135deg,#0e3538,#2a6069);
@@ -74,8 +79,8 @@ img{display:block;max-width:100%}
 .logo{font-weight:1000;font-size:1.3rem;background:var(--gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;letter-spacing:-.02em;line-height:1}
 .top small{font-size:.68rem;color:var(--txm);font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--teal-dd)}
-h1{font-size:clamp(1.7rem,7vw,2.4rem);font-weight:900;line-height:1.12;letter-spacing:-.025em;color:var(--p1);margin:10px 0 12px}
-h2{font-size:clamp(1.3rem,5.2vw,1.65rem);font-weight:900;line-height:1.2;letter-spacing:-.02em;color:var(--p1);margin-bottom:8px}
+h1{font-size:clamp(1.7rem,calc(7vw * var(--fz,1)),2.4rem);font-weight:900;line-height:1.12;letter-spacing:-.025em;color:var(--p1);margin:10px 0 12px}
+h2{font-size:clamp(1.3rem,calc(5.2vw * var(--fz,1)),1.65rem);font-weight:900;line-height:1.2;letter-spacing:-.02em;color:var(--p1);margin-bottom:8px}
 .lead{font-size:1.02rem;color:var(--txs);max-width:34em}
 .grad{background:var(--gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
 .sub{font-size:.92rem;color:var(--txs)}

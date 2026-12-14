@@ -18,6 +18,9 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent.parent
+_spec = importlib.util.spec_from_file_location("icones", ROOT / "tools/jogos/icones.py")
+ICONES = importlib.util.module_from_spec(_spec)
+_spec.loader.exec_module(ICONES)  # ícones dos joguinhos: {{ICONE_JOGO:nome}}
 SITE = "https://libras.se"
 PARTIALS = {p.stem + "_" + p.suffix[1:]: p.read_text() for p in (ROOT / "tools/sinais/partials").iterdir() if p.is_file()}
 BASE_CSS = (HERE / "base.css").read_text()
@@ -69,7 +72,8 @@ def sinais_jogos():
         if not (ROOT / f"assets/videos/sinais/{s['slug']}.mp4").exists():
             continue
         out.append({"s": s["slug"], "p": s["palavra"], "c": s["categoria"],
-                    "i": (ROOT / f"assets/img/sinais/{s['slug']}.webp").exists()})
+                    "i": (ROOT / f"assets/img/sinais/{s['slug']}.webp").exists(),
+                    "f": (ROOT / f"assets/img/sinais/figurinhas/{s['slug']}.webp").exists()})
     return out
 
 
@@ -79,12 +83,98 @@ AREAS = [("Aprender Libras", "/aprender-libras/"), ("Vocabulário em vídeo", "/
          ("Cultura surda", "/cultura-surda/"), ("Glossário", "/glossario/")]
 
 
-def areas_nav(url):
-    """Faixa de navegação entre as áreas educativas, logo abaixo do hero."""
+# Cabeçalho das páginas de jogo ("header": "jogo" no META): o mesmo do Sinal do dia (/jogo/).
+JOGOS = [("sinal-do-dia", "Sinal do dia", "/jogo/", "Descubra a palavra do dia em até seis tentativas."),
+         ("jogo-da-memoria", "Jogo da memória", "/jogos/jogo-da-memoria-libras/", "Forme pares entre o sinal em vídeo e a palavra."),
+         ("quiz-de-libras", "Que sinal é esse?", "/jogos/quiz-de-libras/", "Assista ao sinal e escolha a palavra certa."),
+         ("desafio-da-datilologia", "Desafio da datilologia", "/jogos/desafio-da-datilologia/", "Leia a palavra soletrada com as mãos."),
+         ("jogo-do-oi", "Jogo do Oi", "/jogo/oi/", "Faça o sinal para a câmera e a IA reconhece.")]
+
+
+def header_jogo():
+    grade = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false">'
+             '<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>')
+    return (SKIP + '\n<header class="jhdr" role="banner"><div class="w jhdr-in"><div class="logo-wrap">'
+            f'<a href="/jogos/" class="logo-ico" aria-label="Todos os joguinhos">{ICONES.svg("joguinhos")}</a>'
+            '<a href="https://libras.se/" class="logo" aria-label="LIBRAS.SE, Página inicial">LIBRAS.SE</a><span class="logo-tag">Joguinhos</span></div>'
+            f'<div class="hdr-right"><a class="icon-btn" href="/jogos/" aria-label="Todos os jogos">{grade}</a>'
+            '<a class="icon-btn" href="#como" aria-label="Como jogar">?</a></div></div></header>')
+
+
+JOGO_CSS = """
+.jhdr{background:rgba(14,53,56,.93);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border-bottom:1px solid rgba(79,209,197,.15);position:sticky;top:0;z-index:100}
+.jhdr-in{height:58px;display:flex;align-items:center;justify-content:space-between}
+.jhdr .logo-wrap{display:flex;align-items:center;gap:10px}
+.jhdr .logo-ico{width:34px;height:34px;border-radius:50%;flex-shrink:0;display:block;transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+.jhdr .logo-ico:hover{transform:scale(1.12) rotate(-8deg)}
+.jhdr .logo{font-weight:1000;font-size:1.38rem;letter-spacing:-.03em;background:var(--gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.jhdr .logo-tag{font-weight:300;font-size:.95rem;color:#9eadaf;line-height:1}
+.jhdr .hdr-right{display:flex;align-items:center;gap:8px}
+.jhdr .icon-btn{width:36px;height:36px;border-radius:50%;border:1px solid rgba(79,209,197,.22);background:rgba(79,209,197,.08);color:var(--tl);display:flex;align-items:center;justify-content:center;font-size:.95rem;font-weight:700;transition:var(--tr)}
+.jhdr .icon-btn svg{width:16px;height:16px}
+.jhdr .icon-btn:hover{background:rgba(79,209,197,.18);transform:scale(1.06)}
+.jhdr a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+@media(max-width:520px){.jhdr .logo-tag{display:none}}
+/* título do jogo, claro, com o ícone ao lado do nome */
+.jt{padding:24px 0 6px}
+.jt .bc{color:var(--txm);margin-bottom:14px}.jt .bc a{color:var(--txs)}.jt .bc a:hover{color:var(--p1)}
+.jt h1{font-size:clamp(1.9rem,calc(4.2vw * var(--fz,1)),3rem);font-weight:900;letter-spacing:-.035em;color:var(--p1);line-height:1.08}
+.jt h1 em{font-style:normal;background:linear-gradient(130deg,#14767c 0%,#1aa8b0 60%,#2eb8c0 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.jt .hero-jogo{filter:drop-shadow(0 10px 22px rgba(20,118,124,.28))}
+.game-wrap{padding-top:18px}
+/* como jogar: uma caixa só, dividida em 1º, 2º e 3º */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:#fff;border:1px solid var(--border2);border-radius:26px;box-shadow:var(--sh);overflow:hidden}
+.how>div{background:none;border:none;box-shadow:none;border-radius:0;padding:24px 26px}
+.how>div+div{border-left:1px dashed rgba(14,53,56,.16)}
+.how b{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:46px;padding:0 10px;border-radius:14px;background:rgba(79,209,197,.14);font-size:1.15rem;font-weight:900;color:var(--teal-dd);line-height:1;margin-bottom:12px}
+.how-lado .how-t{display:flex;align-items:center;gap:12px;margin-bottom:8px;background:none;border:none;box-shadow:none;border-radius:0;padding:0}
+.how-lado .how-t b{margin-bottom:0;flex-shrink:0}
+.how-lado .how-t h3{margin:0;font-size:1.02rem;font-weight:900;color:var(--p1);line-height:1.25}
+.how-lado p{font-size:.85rem;font-weight:300;color:var(--txm);line-height:1.55;margin:0}
+@media(max-width:760px){.how{grid-template-columns:1fr}.how>div+div{border-left:none;border-top:1px dashed rgba(14,53,56,.16)}}
+/* outros joguinhos */
+.oj-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.oj{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--border2);border-radius:22px;padding:14px 16px;box-shadow:var(--sh);transition:transform .4s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.oj:hover{transform:translateY(-5px);box-shadow:var(--shm)}
+.oj:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.oj-ico{width:58px;flex-shrink:0;transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+.oj:hover .oj-ico{transform:scale(1.1) rotate(-6deg)}
+.oj b{display:block;font-size:.95rem;font-weight:900;color:var(--p1);line-height:1.2;margin-bottom:3px}
+.oj small{display:block;font-size:.78rem;font-weight:300;color:var(--txs);line-height:1.4}
+@media(max-width:980px){.oj-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.oj-grid{grid-template-columns:1fr}}
+"""
+
+JOGO_JS = """
+const rvO = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); rvO.unobserve(e.target); } });
+}, { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
+document.querySelectorAll('.rv').forEach(el => rvO.observe(el));
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', function (e) {
+  const t = document.querySelector(this.getAttribute('href'));
+  if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+}));
+"""
+
+
+def outros_jogos(atual):
+    """{{OUTROS_JOGOS:slug-do-icone}}: cartões dos outros joguinhos, com o ícone de cada um."""
+    cards = "".join(
+        f'<a class="oj" href="{u}"><span class="oj-ico">{ICONES.svg(ic)}</span><span><b>{esc(n)}</b><small>{esc(d)}</small></span></a>'
+        for ic, n, u, d in JOGOS if ic != atual)
+    return ('<section class="sec" aria-labelledby="outros"><div class="w"><div class="sec-head"><span class="lbl">Mais joguinhos</span>'
+            '<h2 id="outros">Jogue também</h2></div><div class="oj-grid">' + cards + '</div></div></section>')
+
+
+def areas_nav(url, fim=False):
+    """Faixa de navegação entre as áreas educativas, logo abaixo do hero (ou no fim da página, nos jogos)."""
     links = []
     for n, u in AREAS:
         atual = url == u or (u != "/aprender-libras/" and url.startswith(u))
         links.append(f'<a href="{u}"' + (' aria-current="page"' if atual else "") + f">{esc(n)}</a>")
+    if fim:
+        return ('<nav class="areas-strip fim no-print" aria-label="Continue aprendendo Libras"><div class="w">'
+                '<span class="areas-ttl">Continue aprendendo</span><div class="areas-nav">' + "".join(links) + "</div></div></nav>")
     return ('<nav class="areas-strip no-print" aria-label="Áreas para aprender Libras"><div class="w"><div class="areas-nav">'
             + "".join(links) + "</div></div></nav>")
 
@@ -163,6 +253,8 @@ def build(src):
 
     body = body.replace("{{BREADCRUMB}}", breadcrumb_html(meta["breadcrumb"]))
     body = re.sub(r"\{\{SINAIS:([a-z0-9,\-]+)\}\}", lambda m: cards_sinais(m.group(1)), body)
+    body = re.sub(r"\{\{ICONE_JOGO:([a-z\-]+)(?:\|([a-z\- ]+))?\}\}", lambda m: ICONES.svg(m.group(1), m.group(2) or ""), body)
+    body = re.sub(r"\{\{OUTROS_JOGOS:([a-z\-]+)\}\}", lambda m: outros_jogos(m.group(1)), body)
     body = re.sub(r"\{\{LEIA_NO_BLOG:([a-z0-9,\-]+)\}\}", lambda m: leia_no_blog(m.group(1)), body)
     if "{{PALAVRAS_JSON}}" in body:
         pal = json.loads((HERE / "palavras.json").read_text())
@@ -178,10 +270,18 @@ def build(src):
     for s in scripts:
         body = body.replace(s, "")
     main = body.strip()
-    if meta.get("areas_nav", True):
+    if meta.get("areas_nav", True) == "fim":  # jogos: a faixa de áreas vai para o fim da página
+        i = main.rindex("</main>")
+        main = main[:i] + areas_nav(meta["url"], fim=True) + "\n" + main[i:]
+    elif meta.get("areas_nav", True):
         main = main.replace('<main id="main-content">', '<main id="main-content">\n' + areas_nav(meta["url"]), 1)
 
-    header = PARTIALS["header_html"].replace(SKIP, SKIP + "\n\n" + PARTIALS["promo-body_html"], 1)
+    jogo = meta.get("header") == "jogo"
+    if jogo:
+        header = header_jogo()
+        page_css = page_css + JOGO_CSS
+    else:
+        header = PARTIALS["header_html"].replace(SKIP, SKIP + "\n\n" + PARTIALS["promo-body_html"], 1)
     out = f"""<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -241,10 +341,10 @@ a{{text-decoration:none;color:inherit}}
 {PARTIALS["footer_html"]}
 
 <script>
-{PARTIALS["base_js"]}
+{JOGO_JS if jogo else PARTIALS["base_js"]}
 </script>
 {"".join(scripts)}
-{PARTIALS["promo-js_html"]}</body>
+{"" if jogo else PARTIALS["promo-js_html"]}</body>
 </html>
 """
     sobra = re.findall(r"\{\{[A-Z_]+\}\}", out)

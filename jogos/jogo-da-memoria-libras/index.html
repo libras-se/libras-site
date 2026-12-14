@@ -306,6 +306,9 @@ a{text-decoration:none;color:inherit}
 .areas-strip{background:#fff;border-bottom:1px solid var(--border);padding:12px 0;overflow-x:auto}
 .areas-strip .areas-nav{flex-wrap:nowrap}
 .areas-strip .areas-nav a{white-space:nowrap}
+.areas-strip.fim{border-top:1px solid var(--border);border-bottom:none;padding:22px 0 26px;margin-top:20px}
+.areas-strip.fim .areas-nav{flex-wrap:wrap}
+.areas-ttl{display:block;font-size:.66rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--txm);margin-bottom:10px}
 
 /* Fonte de datilologia (Libras 2020, autorizada pelo autor) */
 @font-face{font-family:'Libras2020';src:url('/assets/fonts/Libras2020-Regular.woff2') format('woff2');font-display:block}
@@ -397,6 +400,88 @@ a{text-decoration:none;color:inherit}
 .how p{font-size:.85rem;color:var(--txs);font-weight:300;line-height:1.6}
 @media(max-width:760px){.board.g20{grid-template-columns:repeat(4,1fr)}.how{grid-template-columns:1fr}}
 @media(max-width:520px){.board,.board.g12,.board.g16,.board.g20{grid-template-columns:repeat(3,1fr);gap:8px}.panel{padding:18px 14px}}
+/* cabeçalho só com o nome */
+.hero{padding-bottom:44px}
+.hero h1{margin-bottom:0}
+/* cartas viradas: brilho, reflexo e um balanço leve, cada uma no seu tempo */
+.card .in{animation:cartaBalanca 5s ease-in-out infinite;animation-delay:var(--d,0s)}
+.card.up .in,.card.ok .in{animation:none}
+@keyframes cartaBalanca{0%,100%{translate:0 0}50%{translate:0 -3px}}
+.card:not(.up):not(.ok):hover .in{translate:0 -6px;animation-play-state:paused}
+.back::after{content:'';position:absolute;inset:-40%;background:linear-gradient(115deg,transparent 42%,rgba(255,255,255,.22) 50%,transparent 58%);transform:translateX(-70%);animation:cartaReflexo 6s ease-in-out infinite;animation-delay:var(--d,0s);pointer-events:none}
+@keyframes cartaReflexo{0%,62%{transform:translateX(-70%)}82%,100%{transform:translateX(70%)}}
+.back span{font-size:.95rem}
+.card:not(.up):not(.ok):hover .back{box-shadow:0 0 0 2px rgba(129,230,217,.55),0 12px 30px rgba(20,118,124,.35)}
+/* par encontrado */
+.card.ok .in{animation:cartaPar .6s cubic-bezier(.34,1.56,.64,1)}
+@keyframes cartaPar{0%{scale:1}40%{scale:1.08}100%{scale:1}}
+/* figurinha no cartão da palavra */
+.front.txt{flex-direction:column;gap:2px;background:radial-gradient(circle at 50% 30%,#fff 0%,#f0fafa 100%)}
+.stk{font-size:clamp(1.5rem,calc(4vw * var(--fz,1)),2.4rem);line-height:1;filter:drop-shadow(0 0 0 #fff) drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff) drop-shadow(0 4px 6px rgba(14,53,56,.25));transform:rotate(-8deg)}
+.card.up .stk,.card.ok .stk{animation:stkPop .5s cubic-bezier(.34,1.56,.64,1) .15s both}
+@keyframes stkPop{from{transform:scale(.2) rotate(-40deg);opacity:0}to{transform:rotate(-8deg);opacity:1}}
+.front.txt .word{padding-top:0}
+.front .stk-img{width:auto;height:52%;max-width:72%;object-fit:contain;background:none;filter:drop-shadow(0 4px 8px rgba(14,53,56,.22));transform:rotate(-6deg)}
+.card.up .front .stk-img,.card.ok .front .stk-img{animation:stkPopImg .5s cubic-bezier(.34,1.56,.64,1) .15s both}
+@keyframes stkPopImg{from{transform:scale(.2) rotate(-40deg);opacity:0}to{transform:rotate(-6deg);opacity:1}}
+/* ícone dos joguinhos aparece de leve quando a carta é revelada */
+.front .marca{position:absolute;right:8px;bottom:8px;width:13%;min-width:22px;max-width:34px;opacity:0;transform:scale(.4) rotate(-30deg);transition:opacity .5s ease .35s,transform .6s cubic-bezier(.34,1.56,.64,1) .35s;pointer-events:none;z-index:1}
+.card.up .front .marca,.card.ok .front .marca{opacity:.45;transform:none}
+/* nome ao lado do símbolo */
+.hero-nome{display:flex;align-items:center;gap:18px}
+.hero-nome .hero-jogo{margin-bottom:0;flex-shrink:0}
+@media(max-width:520px){.hero-nome{gap:12px}.hero-nome .hero-jogo{width:56px}}
+/* tema e nível embaixo, discretos */
+.cfg-baixo{margin-top:22px;padding-top:16px;border-top:1px dashed rgba(14,53,56,.12)}
+.cfg-baixo .cfg-lbl{font-size:.58rem}
+.cfg-baixo .seg button{font-size:.7rem;padding:5px 11px;background:transparent;border-color:rgba(46,184,192,.18);color:var(--txs)}
+.cfg-baixo .seg button:hover{background:rgba(79,209,197,.08)}
+.cfg-baixo .seg button[aria-pressed="true"]{background:rgba(79,209,197,.16);border-color:rgba(46,184,192,.45);color:var(--teal-dd)}
+/* ícone do jogo no topo (tools/jogos/icones.py) */
+.hero-jogo{width:76px;margin-bottom:14px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.25));animation:heroJogo .7s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes heroJogo{from{transform:scale(.4) rotate(-20deg);opacity:0}to{transform:none;opacity:1}}
+
+.jhdr{background:rgba(14,53,56,.93);backdrop-filter:var(--blur);-webkit-backdrop-filter:var(--blur);border-bottom:1px solid rgba(79,209,197,.15);position:sticky;top:0;z-index:100}
+.jhdr-in{height:58px;display:flex;align-items:center;justify-content:space-between}
+.jhdr .logo-wrap{display:flex;align-items:center;gap:10px}
+.jhdr .logo-ico{width:34px;height:34px;border-radius:50%;flex-shrink:0;display:block;transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+.jhdr .logo-ico:hover{transform:scale(1.12) rotate(-8deg)}
+.jhdr .logo{font-weight:1000;font-size:1.38rem;letter-spacing:-.03em;background:var(--gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1}
+.jhdr .logo-tag{font-weight:300;font-size:.95rem;color:#9eadaf;line-height:1}
+.jhdr .hdr-right{display:flex;align-items:center;gap:8px}
+.jhdr .icon-btn{width:36px;height:36px;border-radius:50%;border:1px solid rgba(79,209,197,.22);background:rgba(79,209,197,.08);color:var(--tl);display:flex;align-items:center;justify-content:center;font-size:.95rem;font-weight:700;transition:var(--tr)}
+.jhdr .icon-btn svg{width:16px;height:16px}
+.jhdr .icon-btn:hover{background:rgba(79,209,197,.18);transform:scale(1.06)}
+.jhdr a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+@media(max-width:520px){.jhdr .logo-tag{display:none}}
+/* título do jogo, claro, com o ícone ao lado do nome */
+.jt{padding:24px 0 6px}
+.jt .bc{color:var(--txm);margin-bottom:14px}.jt .bc a{color:var(--txs)}.jt .bc a:hover{color:var(--p1)}
+.jt h1{font-size:clamp(1.9rem,calc(4.2vw * var(--fz,1)),3rem);font-weight:900;letter-spacing:-.035em;color:var(--p1);line-height:1.08}
+.jt h1 em{font-style:normal;background:linear-gradient(130deg,#14767c 0%,#1aa8b0 60%,#2eb8c0 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.jt .hero-jogo{filter:drop-shadow(0 10px 22px rgba(20,118,124,.28))}
+.game-wrap{padding-top:18px}
+/* como jogar: uma caixa só, dividida em 1º, 2º e 3º */
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:0;background:#fff;border:1px solid var(--border2);border-radius:26px;box-shadow:var(--sh);overflow:hidden}
+.how>div{background:none;border:none;box-shadow:none;border-radius:0;padding:24px 26px}
+.how>div+div{border-left:1px dashed rgba(14,53,56,.16)}
+.how b{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:46px;padding:0 10px;border-radius:14px;background:rgba(79,209,197,.14);font-size:1.15rem;font-weight:900;color:var(--teal-dd);line-height:1;margin-bottom:12px}
+.how-lado .how-t{display:flex;align-items:center;gap:12px;margin-bottom:8px;background:none;border:none;box-shadow:none;border-radius:0;padding:0}
+.how-lado .how-t b{margin-bottom:0;flex-shrink:0}
+.how-lado .how-t h3{margin:0;font-size:1.02rem;font-weight:900;color:var(--p1);line-height:1.25}
+.how-lado p{font-size:.85rem;font-weight:300;color:var(--txm);line-height:1.55;margin:0}
+@media(max-width:760px){.how{grid-template-columns:1fr}.how>div+div{border-left:none;border-top:1px dashed rgba(14,53,56,.16)}}
+/* outros joguinhos */
+.oj-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.oj{display:flex;align-items:center;gap:14px;background:#fff;border:1px solid var(--border2);border-radius:22px;padding:14px 16px;box-shadow:var(--sh);transition:transform .4s cubic-bezier(.34,1.56,.64,1),box-shadow .3s}
+.oj:hover{transform:translateY(-5px);box-shadow:var(--shm)}
+.oj:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.oj-ico{width:58px;flex-shrink:0;transition:transform .4s cubic-bezier(.34,1.56,.64,1)}
+.oj:hover .oj-ico{transform:scale(1.1) rotate(-6deg)}
+.oj b{display:block;font-size:.95rem;font-weight:900;color:var(--p1);line-height:1.2;margin-bottom:3px}
+.oj small{display:block;font-size:.78rem;font-weight:300;color:var(--txs);line-height:1.4}
+@media(max-width:980px){.oj-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.oj-grid{grid-template-columns:1fr}}
 #foot{background:var(--p1);padding:52px 0 24px;border-top:1px solid rgba(255,255,255,.04);position:relative;z-index:1}
 .ft-top{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr 1fr;gap:40px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.06);margin-bottom:22px}
 .ft-logo{font-family:'M',sans-serif;font-weight:1000;font-size:1.6rem;background:var(--gb);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;display:block;margin-bottom:12px;letter-spacing:-.02em}
@@ -516,78 +601,40 @@ a{text-decoration:none;color:inherit}
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WZ7MN3KX" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+<header class="jhdr" role="banner"><div class="w jhdr-in"><div class="logo-wrap"><a href="/jogos/" class="logo-ico" aria-label="Todos os joguinhos"><svg class="ji ji--joguinhos" viewBox="-14 -14 148 148" aria-hidden="true" focusable="false"><defs><linearGradient id="jg-joguinhos" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f798c"/><stop offset="1" stop-color="#69b1a9"/></linearGradient></defs><circle cx="60" cy="60" r="74" fill="url(#jg-joguinhos)"/><g fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><image class="ji-be" href="/assets/img/jogos/brincar-esq.webp" width="120" height="120" style="transform-origin:38px 84px"/><image class="ji-bd" href="/assets/img/jogos/brincar-dir.webp" width="120" height="120" style="transform-origin:82px 84px"/></g></svg></a><a href="https://libras.se/" class="logo" aria-label="LIBRAS.SE, Página inicial">LIBRAS.SE</a><span class="logo-tag">Joguinhos</span></div><div class="hdr-right"><a class="icon-btn" href="/jogos/" aria-label="Todos os jogos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true" focusable="false"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg></a><a class="icon-btn" href="#como" aria-label="Como jogar">?</a></div></div></header>
 
-<aside id="promo" role="region" aria-label="Oferta para novos parceiros">
-  <div class="promo-w">
-    <span class="promo-badge"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 7h-1.17A3 3 0 0 0 19 5.5 3.5 3.5 0 0 0 15.5 2c-1.4 0-2.58.85-3.5 2.09C11.08 2.85 9.9 2 8.5 2A3.5 3.5 0 0 0 5 5.5c0 .54.12 1.05.34 1.5H4a2 2 0 0 0-2 2v2a1 1 0 0 0 1 1h8V7h2v5h8a1 1 0 0 0 1-1V9a2 2 0 0 0-2-2zM8.5 7A1.5 1.5 0 0 1 7 5.5 1.5 1.5 0 0 1 8.5 4c.9 0 1.77.87 2.4 2.06.1.2.2.52.28.94H8.5zm8.5-1.5A1.5 1.5 0 0 1 15.5 7h-2.68c.08-.42.18-.74.28-.94C13.73 4.87 14.6 4 15.5 4A1.5 1.5 0 0 1 17 5.5zM3 14v6a2 2 0 0 0 2 2h6v-8H3zm10 8h6a2 2 0 0 0 2-2v-6h-8v8z"/></svg>Novos parceiros</span>
-    <p class="promo-txt" id="promo-txt"><span class="pm-l"><strong>10% de desconto</strong>&nbsp;na sua primeira compra no LIBRAS.SE</span><span class="pm-s"><strong>10% de desconto</strong>&nbsp;na primeira compra</span></p>
-    <a class="promo-cta" href="https://huet.libras.se/" target="_blank" rel="noopener noreferrer"><span>Acessar a plataforma</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-  </div>
-  <button class="promo-x" id="promo-x" aria-label="Fechar aviso de oferta">&#10005;</button>
-</aside>
-<script>(function(){try{var d=document.documentElement;if(sessionStorage.getItem('lbPromoOff')){d.classList.add('promo-off')}else if(!sessionStorage.getItem('lbPromoSeen')){d.classList.add('promo-first')}}catch(e){}})();</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Offer","name":"10% de desconto na primeira compra para novos parceiros","description":"Novos parceiros da LIBRAS.SE ganham 10% de desconto na primeira compra de tradu\u00e7\u00e3o de v\u00eddeos em Libras. Acesse a plataforma Huet para come\u00e7ar.","url":"https://huet.libras.se/","availability":"https://schema.org/InStock","itemOffered":{"@type":"Service","name":"Tradu\u00e7\u00e3o de v\u00eddeos em Libras","serviceType":"Tradu\u00e7\u00e3o e interpreta\u00e7\u00e3o de v\u00eddeos em Libras","provider":{"@type":"Organization","@id":"https://libras.se/#organization","name":"LIBRAS.SE","url":"https://libras.se/"}},"offeredBy":{"@type":"Organization","@id":"https://libras.se/#organization","name":"LIBRAS.SE","url":"https://libras.se/","sameAs":["https://instagram.com/libras.se","https://youtube.com/@librasse","https://linkedin.com/company/librasse","https://facebook.com/librasse","https://tiktok.com/@libras.se"]}}
-</script>
+<link rel="stylesheet" href="/assets/css/jogos-icones.css">
 
-
-<aside class="wppf-area" aria-label="Atendimento pelo WhatsApp">
-<a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+estava+no+site+do+Libras.se+e+quero+saber+mais!" target="_blank" rel="noopener noreferrer" class="wppf" aria-label="Entrar em contato pelo WhatsApp">
-  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
-  <span>WhatsApp</span>
-</a>
-</aside>
-
-<div class="mob" id="mobm" role="dialog" aria-modal="true" aria-label="Menu de navegação">
-  <button class="mob-x" id="mobx" aria-label="Fechar menu">✕</button>
-  <a href="https://libras.se/proposito/" onclick="cm()">Propósito</a>
-  <a href="https://libras.se/tecnologia/" onclick="cm()">Nossa tecnologia</a>
-  <a href="https://libras.se/solucoes/" onclick="cm()">Soluções</a>
-  <a href="https://libras.se/portfolio/" onclick="cm()">Portfólio</a>
-  <a href="https://libras.se/blog/" onclick="cm()">Blog</a>
-  <a href="/jogo/" onclick="cm()">Jogo</a>
-  <a href="/sinal/" onclick="cm()">Vocabulário</a>
-  <a href="/glossario/" onclick="cm()">Glossário</a>
-  <a href="https://huet.libras.se/" class="btn bw" onclick="cm()">Enviar seu vídeo</a>
-</div>
-
-<nav id="nav" aria-label="Navegação principal">
-  <div class="w">
-    <div class="navi">
-      <a href="/" class="nlogo" aria-label="LIBRAS.SE, Página inicial">
-        <span class="nlogo-txt" aria-hidden="true">LIBRAS.SE</span>
-      </a>
-      <ul class="nlinks" role="list">
-        <li><a href="https://libras.se/proposito/">Propósito</a></li>
-        <li><a href="https://libras.se/tecnologia/">Nossa tecnologia</a></li>
-        <li><a href="https://libras.se/solucoes/">Soluções</a></li>
-        <li><a href="https://libras.se/portfolio/">Portfólio</a></li>
-        <li><a href="https://libras.se/blog/">Blog</a></li>
-      </ul>
-      <a href="https://huet.libras.se/" class="btn bp nd" style="font-size:.8rem;padding:10px 20px">Enviar seu vídeo</a>
-      <button class="ham" id="hamb" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobm">
-        <span></span><span></span><span></span>
-      </button>
-    </div>
-  </div>
-</nav>
-
-
-<section class="hero" aria-labelledby="titulo">
+<section class="jt" aria-labelledby="titulo">
   <div class="w">
     <nav class="bc" aria-label="Você está em"><a href="/">Início</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg><a href="/jogos/">Jogos de Libras</a><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg><span aria-current="page">Jogo da memória</span></nav>
-    <span class="hlbl">Jogo grátis · sem cadastro</span>
-    <h1 id="titulo">Jogo da memória <em>de Libras</em></h1>
-    <p class="hero-sub">Vire as cartas e encontre o par: de um lado, o sinal em vídeo, feito por intérprete da LIBRAS.SE. Do outro, a palavra em português. Funciona no celular, no computador e no projetor da sala de aula.</p>
+<div class="hero-nome">
+      <div class="hero-jogo"><svg class="ji ji--jogo-da-memoria" viewBox="-14 -14 148 148" aria-hidden="true" focusable="false"><defs><linearGradient id="jg-jogo-da-memoria" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f798c"/><stop offset="1" stop-color="#69b1a9"/></linearGradient></defs><circle cx="60" cy="60" r="74" fill="url(#jg-jogo-da-memoria)"/><g fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><g class="ji-ca" style="transform-origin:42px 62px"><rect x="25" y="38" width="34" height="46" rx="7" transform="rotate(-12 42 61)"/><path d="M37 55a5.5 5.5 0 1 1 7.6 5.1c-1.4.6-2.1 1.8-2.1 3.2v1.2M42.4 71.5h.1" transform="rotate(-12 42 61)"/></g><g class="ji-cb" style="transform-origin:78px 61px"><rect x="61" y="38" width="34" height="46" rx="7" transform="rotate(10 78 61)"/><path d="M18 11V6a2 2 0 0 0-4 0v4M14 10V4a2 2 0 0 0-4 0v7M10 10.5V6a2 2 0 0 0-4 0v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" transform="rotate(10 78 61) translate(66.5 50) scale(.98)" stroke-width="3.6"/></g></g></svg></div>
+      <h1 id="titulo">Jogo da memória <em>de Libras</em></h1>
+    </div>
   </div>
 </section>
 
 <main id="main-content">
-<nav class="areas-strip no-print" aria-label="Áreas para aprender Libras"><div class="w"><div class="areas-nav"><a href="/aprender-libras/">Aprender Libras</a><a href="/sinal/">Vocabulário em vídeo</a><a href="/aprender-libras/sinais-basicos/">Sinais básicos</a><a href="/aprender-libras/alfabeto-em-libras/">Alfabeto</a><a href="/jogos/" aria-current="page">Jogos</a><a href="/atividades/">Atividades</a><a href="/materiais/">Materiais</a><a href="/cultura-surda/">Cultura surda</a><a href="/glossario/">Glossário</a></div></div></nav>
   <section class="game-wrap" aria-label="Jogo">
     <div class="w">
       <div class="panel">
-        <div class="cfg">
+        <div class="hud" aria-label="Placar">
+          <div>Pares<b id="h-pares">0/6</b></div>
+          <div>Jogadas<b id="h-jog">0</b></div>
+          <div>Tempo<b id="h-tempo">0:00</b></div>
+          <div>Recorde<b id="h-rec">—</b></div>
+        </div>
+        <template id="marca-jogo"><svg class="ji ji--joguinhos" viewBox="-14 -14 148 148" aria-hidden="true" focusable="false"><defs><linearGradient id="jg-joguinhos" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f798c"/><stop offset="1" stop-color="#69b1a9"/></linearGradient></defs><circle cx="60" cy="60" r="74" fill="url(#jg-joguinhos)"/><g fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><image class="ji-be" href="/assets/img/jogos/brincar-esq.webp" width="120" height="120" style="transform-origin:38px 84px"/><image class="ji-bd" href="/assets/img/jogos/brincar-dir.webp" width="120" height="120" style="transform-origin:82px 84px"/></g></svg></template>
+        <div class="board" id="board" aria-label="Cartas do jogo da memória"></div>
+        <div class="live" aria-live="polite" id="live"></div>
+        <div class="game-actions">
+          <button type="button" class="btn bp" id="novo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
+            Nova partida
+          </button>
+        </div>
+        <div class="cfg cfg-baixo">
           <div class="cfg-grp">
             <span class="cfg-lbl" id="lbl-tema">Tema</span>
             <div class="seg" id="temas" role="group" aria-labelledby="lbl-tema"></div>
@@ -600,20 +647,6 @@ a{text-decoration:none;color:inherit}
               <button type="button" data-n="10" aria-pressed="false">Difícil · 10 pares</button>
             </div>
           </div>
-        </div>
-        <div class="hud" aria-label="Placar">
-          <div>Pares<b id="h-pares">0/6</b></div>
-          <div>Jogadas<b id="h-jog">0</b></div>
-          <div>Tempo<b id="h-tempo">0:00</b></div>
-          <div>Recorde<b id="h-rec">—</b></div>
-        </div>
-        <div class="board" id="board" aria-label="Cartas do jogo da memória"></div>
-        <div class="live" aria-live="polite" id="live"></div>
-        <div class="game-actions">
-          <button type="button" class="btn bp" id="novo">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>
-            Nova partida
-          </button>
         </div>
         <div class="end" id="end" tabindex="-1">
           <h2 id="end-t">Você conseguiu!</h2>
@@ -635,31 +668,16 @@ a{text-decoration:none;color:inherit}
 
   <section class="sec" aria-labelledby="como">
     <div class="w">
-      <div class="sec-head">
-        <span class="lbl">Como jogar</span>
-        <h2 id="como">Três passos, nenhuma regra difícil</h2>
-      </div>
-      <div class="how">
-        <div><b>1</b><h3>Escolha o tema e o nível</h3><p>Sentimentos, comida, animais, cores, alfabeto, times de futebol e mais, ou todos misturados. Comece com 6 pares e vá aumentando.</p></div>
-        <div><b>2</b><h3>Vire duas cartas</h3><p>Uma mostra o sinal em vídeo, a outra a palavra. Observe a configuração de mão, o movimento e a expressão facial.</p></div>
-        <div><b>3</b><h3>Forme todos os pares</h3><p>Quanto menos jogadas, melhor. No fim, reveja cada sinal no nosso vocabulário em vídeo.</p></div>
+      <div class="sec-head"><h2 id="como">Como jogar</h2></div>
+      <div class="how how-lado">
+        <div><div class="how-t"><b>1º</b><h3>Vire duas cartas</h3></div><p>Uma mostra o sinal em vídeo, a outra a palavra.</p></div>
+        <div><div class="how-t"><b>2º</b><h3>Forme pares</h3></div><p>Achou o par? As duas cartas ficam abertas.</p></div>
+        <div><div class="how-t"><b>Extra</b><h3>Varie entre os temas</h3></div><p>Comida, animais, cores, futebol e muito mais.</p></div>
       </div>
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="sala">
-    <div class="wn">
-      <div class="sec-head">
-        <span class="lbl">Para professores</span>
-        <h2 id="sala">Na sala de aula</h2>
-      </div>
-      <div class="prose">
-        <p>Projete o jogo e divida a turma em duas equipes: cada equipe escolhe duas cartas por vez e, antes de virar a segunda, alguém da equipe precisa <strong>fazer o sinal</strong> que espera encontrar. Acertou o par e o sinal, ponto em dobro.</p>
-        <p>Quer levar para o papel? Em <a href="/atividades/">Atividades de Libras</a> você imprime as cartas do bingo e os flashcards com os mesmos sinais.</p>
-      </div>
-      <div class="note" style="margin-top:20px"><strong>Importante:</strong> os sinais deste jogo seguem a variante usada pela nossa equipe em Florianópolis (SC). A Libras tem variações regionais, então algumas palavras podem ter outro sinal na sua cidade. Isso não é erro, é <a href="/blog/libras-tem-sotaque-e-giria/" style="color:var(--teal-dd);font-weight:700">sotaque</a>.</div>
-    </div>
-  </section>
+  <section class="sec" aria-labelledby="outros"><div class="w"><div class="sec-head"><span class="lbl">Mais joguinhos</span><h2 id="outros">Jogue também</h2></div><div class="oj-grid"><a class="oj" href="/jogo/"><span class="oj-ico"><svg class="ji ji--sinal-do-dia" viewBox="-14 -14 148 148" aria-hidden="true" focusable="false"><defs><linearGradient id="jg-sinal-do-dia" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f798c"/><stop offset="1" stop-color="#69b1a9"/></linearGradient></defs><circle cx="60" cy="60" r="74" fill="url(#jg-sinal-do-dia)"/><g fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><g class="ji-cal"><rect x="22" y="30" width="42" height="40" rx="8"/><path d="M22 43h42M33 25v9M53 25v9"/><g class="ji-pisca" style="transform-origin:43px 56px"><path d="M0-6C.6-1.6 1.6-.6 6 0C1.6.6.6 1.6 0 6C-.6 1.6-1.6.6-6 0C-1.6-.6-.6-1.6 0-6Z" transform="translate(43 56) scale(1.05)" fill="#fff" stroke="none"/></g></g><g class="ji-acena" style="transform-origin:78px 88px"><path d="M18 11V6a2 2 0 0 0-4 0v4M14 10V4a2 2 0 0 0-4 0v7M10 10.5V6a2 2 0 0 0-4 0v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" transform="translate(54 44) scale(2.0)" stroke-width="2.2"/></g><path class="ji-tr" d="M100 39q4 -1 6 1M99 46h7M100 53q4 1 6 -1"/></g></svg></span><span><b>Sinal do dia</b><small>Descubra a palavra do dia em até seis tentativas.</small></span></a><a class="oj" href="/jogos/quiz-de-libras/"><span class="oj-ico"><svg class="ji ji--quiz-de-libras" viewBox="-14 -14 148 148" aria-hidden="true" focusable="false"><defs><linearGradient id="jg-quiz-de-libras" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f798c"/><stop offset="1" stop-color="#69b1a9"/></linearGradient></defs><circle cx="60" cy="60" r="74" fill="url(#jg-quiz-de-libras)"/><g fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><g class="ji-bal" style="transform-origin:46px 62px"><path d="M30 24h34a12 12 0 0 1 12 12v18a12 12 0 0 1-12 12H40l-11 9v-9.6A12 12 0 0 1 18 54V36a12 12 0 0 1 12-12Z"/><path class="ji-q" style="transform-origin:47px 45px" d="M40.5 40a7 7 0 1 1 9.6 6.5c-1.8.8-3 2.4-3 4.4v1.3M47.1 59.5h.1"/></g><g class="ji-ergue" style="transform-origin:88px 96px"><path d="M22 14a8 8 0 0 1-8 8M18 11v-1a2 2 0 0 0-4 0M14 10V9a2 2 0 0 0-4 0v1M10 9.5V4a2 2 0 0 0-4 0v10M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" transform="translate(66 56) scale(1.7)" stroke-width="2.588"/></g></g></svg></span><span><b>Que sinal é esse?</b><small>Assista ao sinal e escolha a palavra certa.</small></span></a><a class="oj" href="/jogos/desafio-da-datilologia/"><span class="oj-ico"><svg class="ji ji--desafio-da-datilologia" viewBox="-14 -14 148 148" aria-hidden="true" focusable="false"><defs><linearGradient id="jg-desafio-da-datilologia" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f798c"/><stop offset="1" stop-color="#69b1a9"/></linearGradient></defs><circle cx="60" cy="60" r="74" fill="url(#jg-desafio-da-datilologia)"/><g fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><g class="ji-letras" font-family="M,system-ui,sans-serif" font-weight="900" font-size="15" text-anchor="middle" stroke="none" fill="#fff"><g class="ji-l1"><rect x="20" y="24" width="22" height="22" rx="6" fill="none" stroke="#fff"/><text x="31" y="40.5">L</text></g><g class="ji-l2"><rect x="49" y="24" width="22" height="22" rx="6" fill="none" stroke="#fff"/><text x="60" y="40.5">I</text></g><g class="ji-l3"><rect x="78" y="24" width="22" height="22" rx="6" fill="none" stroke="#fff"/><text x="89" y="40.5">B</text></g></g><g class="ji-ergue" style="transform-origin:63px 96px"><path d="M22 14a8 8 0 0 1-8 8M18 11v-1a2 2 0 0 0-4 0M14 10V9a2 2 0 0 0-4 0v1M10 9.5V4a2 2 0 0 0-4 0v10M18 11a2 2 0 1 1 4 0v3a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" transform="translate(40 54) scale(1.75)" stroke-width="2.514"/></g></g></svg></span><span><b>Desafio da datilologia</b><small>Leia a palavra soletrada com as mãos.</small></span></a><a class="oj" href="/jogo/oi/"><span class="oj-ico"><svg class="ji ji--jogo-do-oi" viewBox="-14 -14 148 148" aria-hidden="true" focusable="false"><defs><linearGradient id="jg-jogo-do-oi" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f798c"/><stop offset="1" stop-color="#69b1a9"/></linearGradient></defs><circle cx="60" cy="60" r="74" fill="url(#jg-jogo-do-oi)"/><g fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><path class="ji-mira" d="M24 40v-8a8 8 0 0 1 8-8h8M80 24h8a8 8 0 0 1 8 8v8M96 80v8a8 8 0 0 1-8 8h-8M40 96h-8a8 8 0 0 1-8-8v-8"/><g class="ji-acena" style="transform-origin:60px 79px"><path d="M18 11V6a2 2 0 0 0-4 0v4M14 10V4a2 2 0 0 0-4 0v7M10 10.5V6a2 2 0 0 0-4 0v8M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.86-5.99-2.34l-3.6-3.6a2 2 0 0 1 2.83-2.82L7 15" transform="translate(36 35) scale(2.0)" stroke-width="2.2"/></g><g class="ji-pisca" style="transform-origin:88px 33px"><path d="M0-6C.6-1.6 1.6-.6 6 0C1.6.6.6 1.6 0 6C-.6 1.6-1.6.6-6 0C-1.6-.6-.6-1.6 0-6Z" transform="translate(88 33) scale(1.1)" fill="#fff" stroke="none"/></g></g></svg></span><span><b>Jogo do Oi</b><small>Faça o sinal para a câmera e a IA reconhece.</small></span></a></div></div></section>
 
   <section class="sec lb no-print" aria-labelledby="lb-t"><div class="w"><div class="sec-head"><span class="lbl">No blog</span><h2 id="lb-t">Leia também no blog da LIBRAS.SE</h2></div><div class="lb-grid"><a class="lb-card" href="/blog/personagens-da-disney-adotam-lingua-de-sinais-com-o-publico/"><span class="lb-img"><img src="/assets/img/blog/thumbs/personagens-da-disney-adotam-lingua-de-sinais-com-o-publico-480.webp" srcset="/assets/img/blog/thumbs/personagens-da-disney-adotam-lingua-de-sinais-com-o-publico-480.webp 480w, /assets/img/blog/thumbs/personagens-da-disney-adotam-lingua-de-sinais-com-o-publico-960.webp 960w" sizes="(max-width:640px) 92vw, 380px" alt="" width="480" height="270" decoding="async" loading="lazy"></span><span class="lb-txt"><b>Disney e língua de sinais: personagens nos parques e jogos com Libras</b><small>Pato Donald e a princesa Anna conversaram em língua de sinais com crianças surdas nos parques, e a Disney Brasil lançou…</small></span></a><a class="lb-card" href="/blog/librando-jogo-propoe-inclusao-e-aprendizado-ao-brincar/"><span class="lb-img"><img src="/assets/img/blog/thumbs/librando-jogo-propoe-inclusao-e-aprendizado-ao-brincar-480.webp" srcset="/assets/img/blog/thumbs/librando-jogo-propoe-inclusao-e-aprendizado-ao-brincar-480.webp 480w, /assets/img/blog/thumbs/librando-jogo-propoe-inclusao-e-aprendizado-ao-brincar-960.webp 960w" sizes="(max-width:640px) 92vw, 380px" alt="" width="480" height="270" decoding="async" loading="lazy"></span><span class="lb-txt"><b>‘Librando’: jogo propõe inclusão e aprendizado ao brincar</b><small>Librando, jogo de cartas para aprender Libras, nasceu em Caçador (SC) quando a intérprete de um aluno passou a ensinar…</small></span></a><a class="lb-card" href="/blog/como-sao-criados-sinais-de-pessoas-na-libras/"><span class="lb-img"><img src="/assets/img/blog/thumbs/como-sao-criados-sinais-de-pessoas-na-libras-480.webp" srcset="/assets/img/blog/thumbs/como-sao-criados-sinais-de-pessoas-na-libras-480.webp 480w, /assets/img/blog/thumbs/como-sao-criados-sinais-de-pessoas-na-libras-960.webp 960w" sizes="(max-width:640px) 92vw, 380px" alt="" width="480" height="270" decoding="async" loading="lazy"></span><span class="lb-txt"><b>Como são criados os sinais de pessoas na Libras?</b><small>Entenda como surgem os sinais de pessoas na Libras, por que eles não são apelidos comuns e qual o papel da comunidade…</small></span></a></div><p class="lb-more"><a href="/blog/">Ver todos os posts do blog</a></p></div></section>
 
@@ -675,7 +693,10 @@ a{text-decoration:none;color:inherit}
       </div>
     </div>
   </section>
+<nav class="areas-strip fim no-print" aria-label="Continue aprendendo Libras"><div class="w"><span class="areas-ttl">Continue aprendendo</span><div class="areas-nav"><a href="/aprender-libras/">Aprender Libras</a><a href="/sinal/">Vocabulário em vídeo</a><a href="/aprender-libras/sinais-basicos/">Sinais básicos</a><a href="/aprender-libras/alfabeto-em-libras/">Alfabeto</a><a href="/jogos/" aria-current="page">Jogos</a><a href="/atividades/">Atividades</a><a href="/materiais/">Materiais</a><a href="/cultura-surda/">Cultura surda</a><a href="/glossario/">Glossário</a></div></div></nav>
 </main>
+
+<script src="/assets/js/jogos-festa.js"></script>
 
 <!-- LSE:NEWS (gerado por tools/seo/novidades.py) -->
 <section class="lse-news" id="novidades" aria-labelledby="lse-news-t" data-ok="Pronto, você está na lista! Assim que a novidade sair, você fica sabendo primeiro." data-ja="Você já está na lista. Assim que a novidade sair, você fica sabendo primeiro." data-invalido="Confira o e-mail: parece que falta alguma coisa." data-falha="Não conseguimos registrar agora. Tente de novo em instantes." data-enviando="Enviando...">
@@ -775,54 +796,31 @@ a{text-decoration:none;color:inherit}
 
 
 <script>
-const nav = document.getElementById('nav');
-window.addEventListener('scroll', () => nav.classList.toggle('sc', scrollY > 60), { passive: true });
-
-const mob  = document.getElementById('mobm');
-const hamb = document.getElementById('hamb');
-const mobx = document.getElementById('mobx');
-
-function openMenu() {
-  mob.classList.add('open');
-  hamb.setAttribute('aria-expanded', 'true');
-  hamb.setAttribute('aria-label', 'Fechar menu');
-  mob.querySelector('a').focus();
-}
-function closeMenu() {
-  mob.classList.remove('open');
-  hamb.setAttribute('aria-expanded', 'false');
-  hamb.setAttribute('aria-label', 'Abrir menu');
-}
-function cm() { closeMenu(); }
-
-hamb.addEventListener('click', openMenu);
-mobx.addEventListener('click', closeMenu);
-document.addEventListener('keydown', e => {
-  if (e.key === 'Escape' && mob.classList.contains('open')) closeMenu();
-});
 
 const rvO = new IntersectionObserver(entries => {
-  entries.forEach(e => {
-    if (e.isIntersecting) { e.target.classList.add('on'); rvO.unobserve(e.target); }
-  });
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('on'); rvO.unobserve(e.target); } });
 }, { threshold: 0.1, rootMargin: '0px 0px -24px 0px' });
 document.querySelectorAll('.rv').forEach(el => rvO.observe(el));
-
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-  anchor.addEventListener('click', function (e) {
-    const target = document.querySelector(this.getAttribute('href'));
-    if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
-  });
-});
+document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', function (e) {
+  const t = document.querySelector(this.getAttribute('href'));
+  if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+}));
 
 </script>
 <script>
 (function(){
-  var SINAIS = [{"s":"desculpa","p":"Desculpa","c":"Expressões","i":true},{"s":"obrigado","p":"Obrigado","c":"Expressões","i":true},{"s":"eu-te-amo","p":"Eu te amo","c":"Sentimentos","i":true},{"s":"agua","p":"Água","c":"Cotidiano","i":true},{"s":"alegre","p":"Alegre","c":"Sentimentos","i":true},{"s":"amor","p":"Amor","c":"Sentimentos","i":true},{"s":"banana","p":"Banana","c":"Alimentos","i":true},{"s":"banheiro","p":"Banheiro","c":"Cotidiano","i":true},{"s":"calmo","p":"Calmo","c":"Sentimentos","i":true},{"s":"cama","p":"Cama","c":"Cotidiano","i":true},{"s":"carro","p":"Carro","c":"Cotidiano","i":true},{"s":"casa","p":"Casa","c":"Cotidiano","i":true},{"s":"comer","p":"Comer","c":"Verbos","i":true},{"s":"dinheiro","p":"Dinheiro","c":"Cotidiano","i":true},{"s":"familia","p":"Família","c":"Família e pessoas","i":true},{"s":"feliz","p":"Feliz","c":"Sentimentos","i":true},{"s":"janela","p":"Janela","c":"Cotidiano","i":true},{"s":"medo","p":"Medo","c":"Sentimentos","i":true},{"s":"onibus","p":"Ônibus","c":"Cotidiano","i":true},{"s":"porta","p":"Porta","c":"Cotidiano","i":true},{"s":"raiva","p":"Raiva","c":"Sentimentos","i":true},{"s":"roupa","p":"Roupa","c":"Cotidiano","i":true},{"s":"sapato","p":"Sapato","c":"Cotidiano","i":true},{"s":"saudade","p":"Saudade","c":"Sentimentos","i":true},{"s":"sonhar","p":"Sonhar","c":"Verbos","i":true},{"s":"surpresa","p":"Surpresa","c":"Sentimentos","i":true},{"s":"telefone","p":"Telefone","c":"Cotidiano","i":true},{"s":"trabalho","p":"Trabalho","c":"Cotidiano","i":true},{"s":"triste","p":"Triste","c":"Sentimentos","i":true},{"s":"vergonha","p":"Vergonha","c":"Sentimentos","i":true},{"s":"amigo","p":"Amigo","c":"Família e pessoas","i":true},{"s":"ansioso","p":"Ansioso","c":"Sentimentos","i":true},{"s":"aprender","p":"Aprender","c":"Verbos","i":true},{"s":"arroz","p":"Arroz","c":"Alimentos","i":true},{"s":"borboleta","p":"Borboleta","c":"Animais","i":true},{"s":"cachorro","p":"Cachorro","c":"Animais","i":true},{"s":"cafe","p":"Café","c":"Alimentos","i":true},{"s":"cansado","p":"Cansado","c":"Sentimentos","i":true},{"s":"cerveja","p":"Cerveja","c":"Alimentos","i":true},{"s":"cobra","p":"Cobra","c":"Animais","i":true},{"s":"correr","p":"Correr","c":"Verbos","i":true},{"s":"crianca","p":"Criança","c":"Família e pessoas","i":true},{"s":"ele-ela","p":"Ele / Ela","c":"Pronomes","i":true},{"s":"ensinar","p":"Ensinar","c":"Verbos","i":true},{"s":"escola","p":"Escola","c":"Educação","i":true},{"s":"estudar","p":"Estudar","c":"Verbos","i":true},{"s":"eu","p":"Eu","c":"Pronomes","i":true},{"s":"falar","p":"Falar","c":"Verbos","i":true},{"s":"feijao","p":"Feijão","c":"Alimentos","i":true},{"s":"feliz-aniversario","p":"Feliz aniversário","c":"Saudações","i":true},{"s":"frango","p":"Frango","c":"Alimentos","i":true},{"s":"fruta","p":"Fruta","c":"Alimentos","i":true},{"s":"gato","p":"Gato","c":"Animais","i":true},{"s":"gostar","p":"Gostar","c":"Verbos","i":true},{"s":"leite","p":"Leite","c":"Alimentos","i":true},{"s":"livro","p":"Livro","c":"Educação","i":true},{"s":"macaco","p":"Macaco","c":"Animais","i":true},{"s":"medico","p":"Médico","c":"Família e pessoas","i":true},{"s":"morar","p":"Morar","c":"Verbos","i":true},{"s":"musica","p":"Música","c":"Cultura","i":true},{"s":"nao","p":"Não","c":"Expressões","i":true},{"s":"olhar","p":"Olhar","c":"Verbos","i":true},{"s":"ouvinte","p":"Ouvinte","c":"Família e pessoas","i":true},{"s":"passaro","p":"Pássaro","c":"Animais","i":true},{"s":"peixe","p":"Peixe","c":"Alimentos","i":true},{"s":"professor","p":"Professor","c":"Família e pessoas","i":true},{"s":"queijo","p":"Queijo","c":"Alimentos","i":true},{"s":"sim","p":"Sim","c":"Expressões","i":true},{"s":"sorvete","p":"Sorvete","c":"Alimentos","i":true},{"s":"suco","p":"Suco","c":"Alimentos","i":true},{"s":"surdo","p":"Surdo","c":"Família e pessoas","i":true},{"s":"tchau","p":"Tchau","c":"Saudações","i":true},{"s":"viajar","p":"Viajar","c":"Verbos","i":true},{"s":"voce","p":"Você","c":"Pronomes","i":true},{"s":"abelha","p":"Abelha","c":"Animais","i":true},{"s":"elefante","p":"Elefante","c":"Animais","i":true},{"s":"leao","p":"Leão","c":"Animais","i":true},{"s":"tartaruga","p":"Tartaruga","c":"Animais","i":true},{"s":"amarelo","p":"Amarelo","c":"Cores","i":true},{"s":"azul","p":"Azul","c":"Cores","i":true},{"s":"marrom","p":"Marrom","c":"Cores","i":true},{"s":"preto","p":"Preto","c":"Cores","i":true},{"s":"roxo","p":"Roxo","c":"Cores","i":true},{"s":"verde","p":"Verde","c":"Cores","i":true},{"s":"vermelho","p":"Vermelho","c":"Cores","i":true},{"s":"bebe","p":"Bebê","c":"Família e pessoas","i":true},{"s":"filha","p":"Filha","c":"Família e pessoas","i":true},{"s":"filho","p":"Filho","c":"Família e pessoas","i":true},{"s":"pai","p":"Pai","c":"Família e pessoas","i":true},{"s":"cidade","p":"Cidade","c":"Lugares","i":true},{"s":"floresta","p":"Floresta","c":"Lugares","i":true},{"s":"hospital","p":"Hospital","c":"Lugares","i":true},{"s":"montanha","p":"Montanha","c":"Lugares","i":true},{"s":"museu","p":"Museu","c":"Lugares","i":true},{"s":"praia","p":"Praia","c":"Lugares","i":true},{"s":"teatro","p":"Teatro","c":"Lugares","i":true},{"s":"ajuda","p":"Ajuda","c":"Expressões","i":true},{"s":"boa-tarde","p":"Boa tarde","c":"Saudações","i":true},{"s":"feliz-ano-novo","p":"Feliz Ano Novo","c":"Saudações","i":true},{"s":"ola","p":"Olá","c":"Saudações","i":true},{"s":"parabens","p":"Parabéns","c":"Saudações","i":true},{"s":"alagoas","p":"Alagoas","c":"Estados","i":true},{"s":"amapa","p":"Amapá","c":"Estados","i":true},{"s":"bahia","p":"Bahia","c":"Estados","i":true},{"s":"ceara","p":"Ceará","c":"Estados","i":true},{"s":"goias","p":"Goiás","c":"Estados","i":true},{"s":"maranhao","p":"Maranhão","c":"Estados","i":true},{"s":"mato-grosso-do-sul","p":"Mato Grosso do Sul","c":"Estados","i":true},{"s":"para","p":"Pará","c":"Estados","i":true},{"s":"parana","p":"Paraná","c":"Estados","i":true},{"s":"piaui","p":"Piauí","c":"Estados","i":true},{"s":"rondonia","p":"Rondônia","c":"Estados","i":true},{"s":"distrito-federal","p":"Distrito Federal","c":"Estados","i":true},{"s":"athletico-paranaense","p":"Athletico Paranaense","c":"Times de futebol","i":true},{"s":"atletico-mineiro","p":"Atlético Mineiro","c":"Times de futebol","i":true},{"s":"avai","p":"Avaí","c":"Times de futebol","i":true},{"s":"ceara-sporting-club","p":"Ceará Sporting Club","c":"Times de futebol","i":true},{"s":"chapecoense","p":"Chapecoense","c":"Times de futebol","i":true},{"s":"corinthians","p":"Corinthians","c":"Times de futebol","i":true},{"s":"cruzeiro","p":"Cruzeiro","c":"Times de futebol","i":true},{"s":"esporte-clube-bahia","p":"Esporte Clube Bahia","c":"Times de futebol","i":true},{"s":"figueirense","p":"Figueirense","c":"Times de futebol","i":true},{"s":"flamengo","p":"Flamengo","c":"Times de futebol","i":true},{"s":"fluminense","p":"Fluminense","c":"Times de futebol","i":true},{"s":"fortaleza","p":"Fortaleza Esporte Clube","c":"Times de futebol","i":true},{"s":"internacional","p":"Internacional","c":"Times de futebol","i":true},{"s":"palmeiras","p":"Palmeiras","c":"Times de futebol","i":true},{"s":"santos","p":"Santos FC","c":"Times de futebol","i":true},{"s":"sao-paulo-futebol-clube","p":"São Paulo FC","c":"Times de futebol","i":true},{"s":"vasco","p":"Vasco da Gama","c":"Times de futebol","i":true},{"s":"letra-b","p":"Letra B","c":"Alfabeto","i":true},{"s":"letra-c","p":"Letra C","c":"Alfabeto","i":true},{"s":"letra-d","p":"Letra D","c":"Alfabeto","i":true},{"s":"letra-e","p":"Letra E","c":"Alfabeto","i":true},{"s":"letra-f","p":"Letra F","c":"Alfabeto","i":true},{"s":"letra-g","p":"Letra G","c":"Alfabeto","i":true},{"s":"letra-h","p":"Letra H","c":"Alfabeto","i":true},{"s":"letra-i","p":"Letra I","c":"Alfabeto","i":true},{"s":"letra-j","p":"Letra J","c":"Alfabeto","i":true},{"s":"letra-k","p":"Letra K","c":"Alfabeto","i":true},{"s":"letra-l","p":"Letra L","c":"Alfabeto","i":true},{"s":"letra-m","p":"Letra M","c":"Alfabeto","i":true},{"s":"letra-o","p":"Letra O","c":"Alfabeto","i":true},{"s":"letra-q","p":"Letra Q","c":"Alfabeto","i":true},{"s":"letra-r","p":"Letra R","c":"Alfabeto","i":true},{"s":"letra-t","p":"Letra T","c":"Alfabeto","i":true},{"s":"letra-u","p":"Letra U","c":"Alfabeto","i":true},{"s":"letra-v","p":"Letra V","c":"Alfabeto","i":true},{"s":"letra-w","p":"Letra W","c":"Alfabeto","i":true},{"s":"numero-0","p":"Número 0","c":"Números","i":false},{"s":"numero-1","p":"Número 1","c":"Números","i":false},{"s":"numero-2","p":"Número 2","c":"Números","i":false},{"s":"numero-3","p":"Número 3","c":"Números","i":false},{"s":"numero-4","p":"Número 4","c":"Números","i":false},{"s":"numero-5","p":"Número 5","c":"Números","i":false},{"s":"numero-6","p":"Número 6","c":"Números","i":false},{"s":"numero-7","p":"Número 7","c":"Números","i":false},{"s":"numero-8","p":"Número 8","c":"Números","i":false},{"s":"numero-9","p":"Número 9","c":"Números","i":false},{"s":"numero-10","p":"Número 10","c":"Números","i":false},{"s":"numero-11","p":"Número 11","c":"Números","i":false},{"s":"numero-12","p":"Número 12","c":"Números","i":false},{"s":"numero-13","p":"Número 13","c":"Números","i":false},{"s":"numero-14","p":"Número 14","c":"Números","i":false},{"s":"numero-15","p":"Número 15","c":"Números","i":false},{"s":"numero-16","p":"Número 16","c":"Números","i":false},{"s":"numero-17","p":"Número 17","c":"Números","i":false},{"s":"numero-18","p":"Número 18","c":"Números","i":false},{"s":"numero-19","p":"Número 19","c":"Números","i":false},{"s":"numero-20","p":"Número 20","c":"Números","i":false},{"s":"irma","p":"Irmã","c":"Família e pessoas","i":false},{"s":"irmao","p":"Irmão","c":"Família e pessoas","i":false},{"s":"mesa","p":"Mesa","c":"Cotidiano","i":false}];
+  var SINAIS = [{"s":"desculpa","p":"Desculpa","c":"Expressões","i":true,"f":true},{"s":"obrigado","p":"Obrigado","c":"Expressões","i":true,"f":true},{"s":"eu-te-amo","p":"Eu te amo","c":"Sentimentos","i":true,"f":true},{"s":"agua","p":"Água","c":"Cotidiano","i":true,"f":true},{"s":"alegre","p":"Alegre","c":"Sentimentos","i":true,"f":true},{"s":"amor","p":"Amor","c":"Sentimentos","i":true,"f":true},{"s":"banana","p":"Banana","c":"Alimentos","i":true,"f":true},{"s":"banheiro","p":"Banheiro","c":"Cotidiano","i":true,"f":true},{"s":"calmo","p":"Calmo","c":"Sentimentos","i":true,"f":true},{"s":"cama","p":"Cama","c":"Cotidiano","i":true,"f":true},{"s":"carro","p":"Carro","c":"Cotidiano","i":true,"f":true},{"s":"casa","p":"Casa","c":"Cotidiano","i":true,"f":true},{"s":"comer","p":"Comer","c":"Verbos","i":true,"f":true},{"s":"dinheiro","p":"Dinheiro","c":"Cotidiano","i":true,"f":true},{"s":"familia","p":"Família","c":"Família e pessoas","i":true,"f":true},{"s":"feliz","p":"Feliz","c":"Sentimentos","i":true,"f":true},{"s":"janela","p":"Janela","c":"Cotidiano","i":true,"f":true},{"s":"medo","p":"Medo","c":"Sentimentos","i":true,"f":true},{"s":"onibus","p":"Ônibus","c":"Cotidiano","i":true,"f":true},{"s":"porta","p":"Porta","c":"Cotidiano","i":true,"f":true},{"s":"raiva","p":"Raiva","c":"Sentimentos","i":true,"f":true},{"s":"roupa","p":"Roupa","c":"Cotidiano","i":true,"f":true},{"s":"sapato","p":"Sapato","c":"Cotidiano","i":true,"f":true},{"s":"saudade","p":"Saudade","c":"Sentimentos","i":true,"f":true},{"s":"sonhar","p":"Sonhar","c":"Verbos","i":true,"f":true},{"s":"surpresa","p":"Surpresa","c":"Sentimentos","i":true,"f":true},{"s":"telefone","p":"Telefone","c":"Cotidiano","i":true,"f":true},{"s":"trabalho","p":"Trabalho","c":"Cotidiano","i":true,"f":true},{"s":"triste","p":"Triste","c":"Sentimentos","i":true,"f":true},{"s":"vergonha","p":"Vergonha","c":"Sentimentos","i":true,"f":true},{"s":"amigo","p":"Amigo","c":"Família e pessoas","i":true,"f":true},{"s":"ansioso","p":"Ansioso","c":"Sentimentos","i":true,"f":true},{"s":"aprender","p":"Aprender","c":"Verbos","i":true,"f":true},{"s":"arroz","p":"Arroz","c":"Alimentos","i":true,"f":true},{"s":"borboleta","p":"Borboleta","c":"Animais","i":true,"f":true},{"s":"cachorro","p":"Cachorro","c":"Animais","i":true,"f":true},{"s":"cafe","p":"Café","c":"Alimentos","i":true,"f":true},{"s":"cansado","p":"Cansado","c":"Sentimentos","i":true,"f":true},{"s":"cerveja","p":"Cerveja","c":"Alimentos","i":true,"f":true},{"s":"cobra","p":"Cobra","c":"Animais","i":true,"f":true},{"s":"correr","p":"Correr","c":"Verbos","i":true,"f":true},{"s":"crianca","p":"Criança","c":"Família e pessoas","i":true,"f":true},{"s":"ele-ela","p":"Ele / Ela","c":"Pronomes","i":true,"f":false},{"s":"ensinar","p":"Ensinar","c":"Verbos","i":true,"f":true},{"s":"escola","p":"Escola","c":"Educação","i":true,"f":true},{"s":"estudar","p":"Estudar","c":"Verbos","i":true,"f":true},{"s":"eu","p":"Eu","c":"Pronomes","i":true,"f":false},{"s":"falar","p":"Falar","c":"Verbos","i":true,"f":true},{"s":"feijao","p":"Feijão","c":"Alimentos","i":true,"f":true},{"s":"feliz-aniversario","p":"Feliz aniversário","c":"Saudações","i":true,"f":true},{"s":"frango","p":"Frango","c":"Alimentos","i":true,"f":true},{"s":"fruta","p":"Fruta","c":"Alimentos","i":true,"f":true},{"s":"gato","p":"Gato","c":"Animais","i":true,"f":true},{"s":"gostar","p":"Gostar","c":"Verbos","i":true,"f":true},{"s":"leite","p":"Leite","c":"Alimentos","i":true,"f":true},{"s":"livro","p":"Livro","c":"Educação","i":true,"f":true},{"s":"macaco","p":"Macaco","c":"Animais","i":true,"f":true},{"s":"medico","p":"Médico","c":"Família e pessoas","i":true,"f":true},{"s":"morar","p":"Morar","c":"Verbos","i":true,"f":true},{"s":"musica","p":"Música","c":"Cultura","i":true,"f":true},{"s":"nao","p":"Não","c":"Expressões","i":true,"f":true},{"s":"olhar","p":"Olhar","c":"Verbos","i":true,"f":true},{"s":"ouvinte","p":"Ouvinte","c":"Família e pessoas","i":true,"f":false},{"s":"passaro","p":"Pássaro","c":"Animais","i":true,"f":true},{"s":"peixe","p":"Peixe","c":"Alimentos","i":true,"f":true},{"s":"professor","p":"Professor","c":"Família e pessoas","i":true,"f":true},{"s":"queijo","p":"Queijo","c":"Alimentos","i":true,"f":true},{"s":"sim","p":"Sim","c":"Expressões","i":true,"f":true},{"s":"sorvete","p":"Sorvete","c":"Alimentos","i":true,"f":true},{"s":"suco","p":"Suco","c":"Alimentos","i":true,"f":true},{"s":"surdo","p":"Surdo","c":"Família e pessoas","i":true,"f":false},{"s":"tchau","p":"Tchau","c":"Saudações","i":true,"f":true},{"s":"viajar","p":"Viajar","c":"Verbos","i":true,"f":true},{"s":"voce","p":"Você","c":"Pronomes","i":true,"f":false},{"s":"abelha","p":"Abelha","c":"Animais","i":true,"f":true},{"s":"elefante","p":"Elefante","c":"Animais","i":true,"f":true},{"s":"leao","p":"Leão","c":"Animais","i":true,"f":true},{"s":"tartaruga","p":"Tartaruga","c":"Animais","i":true,"f":true},{"s":"amarelo","p":"Amarelo","c":"Cores","i":true,"f":true},{"s":"azul","p":"Azul","c":"Cores","i":true,"f":true},{"s":"marrom","p":"Marrom","c":"Cores","i":true,"f":true},{"s":"preto","p":"Preto","c":"Cores","i":true,"f":true},{"s":"roxo","p":"Roxo","c":"Cores","i":true,"f":true},{"s":"verde","p":"Verde","c":"Cores","i":true,"f":true},{"s":"vermelho","p":"Vermelho","c":"Cores","i":true,"f":true},{"s":"bebe","p":"Bebê","c":"Família e pessoas","i":true,"f":true},{"s":"filha","p":"Filha","c":"Família e pessoas","i":true,"f":false},{"s":"filho","p":"Filho","c":"Família e pessoas","i":true,"f":false},{"s":"pai","p":"Pai","c":"Família e pessoas","i":true,"f":false},{"s":"cidade","p":"Cidade","c":"Lugares","i":true,"f":true},{"s":"floresta","p":"Floresta","c":"Lugares","i":true,"f":true},{"s":"hospital","p":"Hospital","c":"Lugares","i":true,"f":true},{"s":"montanha","p":"Montanha","c":"Lugares","i":true,"f":true},{"s":"museu","p":"Museu","c":"Lugares","i":true,"f":true},{"s":"praia","p":"Praia","c":"Lugares","i":true,"f":true},{"s":"teatro","p":"Teatro","c":"Lugares","i":true,"f":true},{"s":"ajuda","p":"Ajuda","c":"Expressões","i":true,"f":true},{"s":"boa-tarde","p":"Boa tarde","c":"Saudações","i":true,"f":true},{"s":"feliz-ano-novo","p":"Feliz Ano Novo","c":"Saudações","i":true,"f":true},{"s":"ola","p":"Olá","c":"Saudações","i":true,"f":true},{"s":"parabens","p":"Parabéns","c":"Saudações","i":true,"f":true},{"s":"alagoas","p":"Alagoas","c":"Estados","i":true,"f":true},{"s":"amapa","p":"Amapá","c":"Estados","i":true,"f":true},{"s":"bahia","p":"Bahia","c":"Estados","i":true,"f":true},{"s":"ceara","p":"Ceará","c":"Estados","i":true,"f":true},{"s":"goias","p":"Goiás","c":"Estados","i":true,"f":true},{"s":"maranhao","p":"Maranhão","c":"Estados","i":true,"f":true},{"s":"mato-grosso-do-sul","p":"Mato Grosso do Sul","c":"Estados","i":true,"f":true},{"s":"para","p":"Pará","c":"Estados","i":true,"f":true},{"s":"parana","p":"Paraná","c":"Estados","i":true,"f":true},{"s":"piaui","p":"Piauí","c":"Estados","i":true,"f":true},{"s":"rondonia","p":"Rondônia","c":"Estados","i":true,"f":true},{"s":"distrito-federal","p":"Distrito Federal","c":"Estados","i":true,"f":true},{"s":"athletico-paranaense","p":"Athletico Paranaense","c":"Times de futebol","i":true,"f":true},{"s":"atletico-mineiro","p":"Atlético Mineiro","c":"Times de futebol","i":true,"f":true},{"s":"avai","p":"Avaí","c":"Times de futebol","i":true,"f":true},{"s":"ceara-sporting-club","p":"Ceará Sporting Club","c":"Times de futebol","i":true,"f":true},{"s":"chapecoense","p":"Chapecoense","c":"Times de futebol","i":true,"f":true},{"s":"corinthians","p":"Corinthians","c":"Times de futebol","i":true,"f":true},{"s":"cruzeiro","p":"Cruzeiro","c":"Times de futebol","i":true,"f":true},{"s":"esporte-clube-bahia","p":"Esporte Clube Bahia","c":"Times de futebol","i":true,"f":true},{"s":"figueirense","p":"Figueirense","c":"Times de futebol","i":true,"f":true},{"s":"flamengo","p":"Flamengo","c":"Times de futebol","i":true,"f":true},{"s":"fluminense","p":"Fluminense","c":"Times de futebol","i":true,"f":true},{"s":"fortaleza","p":"Fortaleza Esporte Clube","c":"Times de futebol","i":true,"f":true},{"s":"internacional","p":"Internacional","c":"Times de futebol","i":true,"f":true},{"s":"palmeiras","p":"Palmeiras","c":"Times de futebol","i":true,"f":true},{"s":"santos","p":"Santos FC","c":"Times de futebol","i":true,"f":true},{"s":"sao-paulo-futebol-clube","p":"São Paulo FC","c":"Times de futebol","i":true,"f":true},{"s":"vasco","p":"Vasco da Gama","c":"Times de futebol","i":true,"f":true},{"s":"letra-b","p":"Letra B","c":"Alfabeto","i":true,"f":true},{"s":"letra-c","p":"Letra C","c":"Alfabeto","i":true,"f":true},{"s":"letra-d","p":"Letra D","c":"Alfabeto","i":true,"f":true},{"s":"letra-e","p":"Letra E","c":"Alfabeto","i":true,"f":true},{"s":"letra-f","p":"Letra F","c":"Alfabeto","i":true,"f":true},{"s":"letra-g","p":"Letra G","c":"Alfabeto","i":true,"f":true},{"s":"letra-h","p":"Letra H","c":"Alfabeto","i":true,"f":true},{"s":"letra-i","p":"Letra I","c":"Alfabeto","i":true,"f":true},{"s":"letra-j","p":"Letra J","c":"Alfabeto","i":true,"f":true},{"s":"letra-k","p":"Letra K","c":"Alfabeto","i":true,"f":true},{"s":"letra-l","p":"Letra L","c":"Alfabeto","i":true,"f":true},{"s":"letra-m","p":"Letra M","c":"Alfabeto","i":true,"f":true},{"s":"letra-o","p":"Letra O","c":"Alfabeto","i":true,"f":true},{"s":"letra-q","p":"Letra Q","c":"Alfabeto","i":true,"f":true},{"s":"letra-r","p":"Letra R","c":"Alfabeto","i":true,"f":true},{"s":"letra-t","p":"Letra T","c":"Alfabeto","i":true,"f":true},{"s":"letra-u","p":"Letra U","c":"Alfabeto","i":true,"f":true},{"s":"letra-v","p":"Letra V","c":"Alfabeto","i":true,"f":true},{"s":"letra-w","p":"Letra W","c":"Alfabeto","i":true,"f":true},{"s":"numero-0","p":"Número 0","c":"Números","i":false,"f":true},{"s":"numero-1","p":"Número 1","c":"Números","i":false,"f":true},{"s":"numero-2","p":"Número 2","c":"Números","i":false,"f":true},{"s":"numero-3","p":"Número 3","c":"Números","i":false,"f":true},{"s":"numero-4","p":"Número 4","c":"Números","i":false,"f":true},{"s":"numero-5","p":"Número 5","c":"Números","i":false,"f":true},{"s":"numero-6","p":"Número 6","c":"Números","i":false,"f":true},{"s":"numero-7","p":"Número 7","c":"Números","i":false,"f":true},{"s":"numero-8","p":"Número 8","c":"Números","i":false,"f":true},{"s":"numero-9","p":"Número 9","c":"Números","i":false,"f":true},{"s":"numero-10","p":"Número 10","c":"Números","i":false,"f":true},{"s":"numero-11","p":"Número 11","c":"Números","i":false,"f":true},{"s":"numero-12","p":"Número 12","c":"Números","i":false,"f":true},{"s":"numero-13","p":"Número 13","c":"Números","i":false,"f":true},{"s":"numero-14","p":"Número 14","c":"Números","i":false,"f":true},{"s":"numero-15","p":"Número 15","c":"Números","i":false,"f":true},{"s":"numero-16","p":"Número 16","c":"Números","i":false,"f":true},{"s":"numero-17","p":"Número 17","c":"Números","i":false,"f":true},{"s":"numero-18","p":"Número 18","c":"Números","i":false,"f":true},{"s":"numero-19","p":"Número 19","c":"Números","i":false,"f":true},{"s":"numero-20","p":"Número 20","c":"Números","i":false,"f":true},{"s":"irma","p":"Irmã","c":"Família e pessoas","i":false,"f":true},{"s":"irmao","p":"Irmão","c":"Família e pessoas","i":false,"f":true},{"s":"mesa","p":"Mesa","c":"Cotidiano","i":false,"f":true}];
   var VID = '/assets/videos/sinais/', ILU = '/assets/img/sinais/';
   var TEMAS = [['', 'Todos'], ['Sentimentos', 'Sentimentos'], ['Alimentos', 'Comida'], ['Animais', 'Animais'], ['Cotidiano', 'Rotina e casa'], ['Verbos', 'Verbos'], ['Família e pessoas', 'Pessoas'], ['Cores', 'Cores'], ['Lugares', 'Lugares'], ['Alfabeto', 'Alfabeto'], ['Times de futebol', 'Futebol'], ['Estados', 'Estados']];
   var $ = function(id){ return document.getElementById(id); };
   var board = $('board'), live = $('live');
+  var STICKER = {"desculpa":"🙏","obrigado":"💐","nao":"🙅","sim":"👍","ajuda":"🛟","eu-te-amo":"🤟","alegre":"😄","amor":"❤️","calmo":"😌","feliz":"😊","medo":"😱","raiva":"😠","saudade":"🥹","surpresa":"😮","triste":"😢","vergonha":"😳","ansioso":"😬","cansado":"🥱","agua":"💧","banheiro":"🚽","cama":"🛏️","carro":"🚗","casa":"🏠","dinheiro":"💰","janela":"🪟","onibus":"🚌","porta":"🚪","roupa":"👕","sapato":"👟","telefone":"📱","trabalho":"💼","mesa":"🪑","banana":"🍌","arroz":"🍚","cafe":"☕","cerveja":"🍺","feijao":"🫘","frango":"🍗","fruta":"🍎","leite":"🥛","peixe":"🐟","queijo":"🧀","sorvete":"🍦","suco":"🧃","comer":"🍽️","sonhar":"💭","aprender":"💡","correr":"🏃","ensinar":"🧑‍🏫","estudar":"📚","falar":"💬","gostar":"🥰","morar":"🏡","olhar":"👀","viajar":"✈️","familia":"👨‍👩‍👧","amigo":"🤝","crianca":"🧒","medico":"🩺","ouvinte":"👂","professor":"🧑‍🏫","surdo":"🤟","bebe":"👶","filha":"👧","filho":"👦","pai":"👨","irma":"👧","irmao":"👦","borboleta":"🦋","cachorro":"🐶","cobra":"🐍","gato":"🐱","macaco":"🐵","passaro":"🐦","abelha":"🐝","elefante":"🐘","leao":"🦁","tartaruga":"🐢","ele-ela":"🧑","eu":"🙋","voce":"👉","escola":"🏫","livro":"📖","feliz-aniversario":"🎂","tchau":"👋","boa-tarde":"🌤️","feliz-ano-novo":"🎆","ola":"👋","parabens":"🎉","musica":"🎵","amarelo":"🟡","azul":"🔵","marrom":"🟤","preto":"⚫","roxo":"🟣","verde":"🟢","vermelho":"🔴","cidade":"🏙️","floresta":"🌳","hospital":"🏥","montanha":"⛰️","museu":"🏛️","praia":"🏖️","teatro":"🎭"}, STICKER_TEMA = {"Estados":"📍","Times de futebol":"⚽","Alfabeto":"🔤","Números":"🔢"};
+  var FIG = '/assets/img/sinais/figurinhas/';
+  var MARCA = (document.getElementById('marca-jogo') || {}).innerHTML || '';
+  function sticker(x){
+    if (x.f) return '<img class="stk stk-img" src="' + FIG + x.s + '.webp" alt="" loading="lazy" decoding="async">';
+    return '<span class="stk" aria-hidden="true">' + (STICKER[x.s] || STICKER_TEMA[x.c] || '✨') + '</span>';
+  }
   var tema = '', pares = 6, deck = [], abertas = [], feitos = 0, jogadas = 0, t0 = 0, timer = null, travado = false;
 
   function ls(k, v){ try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
@@ -863,10 +861,12 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       b.type = 'button'; b.className = 'card'; b.dataset.i = i;
       b.setAttribute('aria-label', 'Carta ' + (i + 1) + ', virada para baixo');
       var frente = c.tipo === 'v'
-        ? '<div class="face front"><span class="kind">Sinal</span><video muted loop playsinline preload="none" poster="' + VID + c.s.s + '.webp" src="' + VID + c.s.s + '.mp4"></video></div>'
-        : '<div class="face front txt"><span class="kind">Palavra</span><span class="word">' + c.s.p + '</span></div>';
+        ? '<div class="face front"><span class="kind">Sinal</span><video muted loop playsinline preload="none" poster="' + VID + c.s.s + '.webp" src="' + VID + c.s.s + '.mp4"></video><span class="marca" aria-hidden="true">' + MARCA + '</span></div>'
+        : '<div class="face front txt"><span class="kind">Palavra</span>' + sticker(c.s) + '<span class="word">' + c.s.p + '</span><span class="marca" aria-hidden="true">' + MARCA + '</span></div>';
       b.innerHTML = '<div class="in"><div class="face back"><span aria-hidden="true"></span></div>' + frente + '</div>';
+      b.style.setProperty('--d', (-Math.random() * 6).toFixed(2) + 's');
       board.appendChild(b);
+      if (window.JogosFesta) JogosFesta.brilhos(b.querySelector('.back'), 6);
     });
     $('h-pares').textContent = '0/' + n; $('h-jog').textContent = '0'; $('h-tempo').textContent = '0:00';
     recorde();
@@ -891,6 +891,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
       [a, z].forEach(function(x){ x.classList.remove('up'); x.classList.add('ok'); x.setAttribute('aria-disabled', 'true'); });
       feitos++; abertas = [];
       setTimeout(function(){ [a, z].forEach(function(x){ var vv = x.querySelector('video'); if (vv) vv.pause(); }); }, 2600);
+      if (window.JogosFesta) { JogosFesta.estouro(a, 10); JogosFesta.estouro(z, 10); }
       $('h-pares').textContent = feitos + '/' + (deck.length / 2);
       live.textContent = 'Par encontrado: ' + ca.s.p + '.';
       if (feitos === deck.length / 2) fim();
@@ -922,52 +923,21 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     $('rev').innerHTML = rev;
     var txt = 'Fiz o jogo da memória de Libras em ' + jogadas + ' jogadas (' + n + ' pares). Consegue fazer melhor? https://libras.se/jogos/jogo-da-memoria-libras/';
     $('share').href = 'https://wa.me/?text=' + encodeURIComponent(txt);
-    $('end').classList.add('show'); $('end').focus();
+    $('end').classList.add('show');
+    if (window.JogosFesta) {
+      JogosFesta.parabens({
+        titulo: jogadas === n ? 'Memória perfeita!' : 'Parabéns!',
+        texto: 'Você formou os ' + n + ' pares em ' + jogadas + ' jogadas e ' + fmt(seg) + '.' + (novoRec ? ' Novo recorde neste nível!' : ''),
+        icone: MARCA, whatsapp: $('share').href,
+        jogar: function(){ novo(); board.scrollIntoView({ behavior: 'smooth', block: 'center' }); }
+      });
+    } else { $('end').focus(); }
     board.querySelectorAll('video').forEach(function(v){ v.pause(); });
   }
 
   $('novo').addEventListener('click', novo);
   $('denovo').addEventListener('click', function(){ novo(); board.scrollIntoView({ behavior: 'smooth', block: 'center' }); });
   novo();
-})();
-</script>
-<script id="promo-js">
-(function(){
-  var b=document.getElementById('promo'),n=document.getElementById('nav'),x=document.getElementById('promo-x'),t=document.getElementById('promo-txt');
-  if(!b||!n)return;
-  var M=[
-    ['<strong>10% de desconto</strong> no nosso primeiro trabalho juntos. E que venham muitos!','<strong>10% de desconto</strong> no primeiro trabalho'],
-    ['Novo por aqui? Toma <strong>10% de desconto</strong> na primeira compra.','Novo por aqui? <strong>10% de desconto</strong>'],
-    ['Bora trabalhar juntos? Voc\u00ea j\u00e1 tem <strong>10% de desconto</strong>.','Bora? Voc\u00ea j\u00e1 tem <strong>10% de desconto</strong>'],
-    ['<strong>10% de desconto</strong> pra come\u00e7ar. Tudo pronto, vamos?','<strong>10% de desconto</strong> pra come\u00e7ar. Vamos?'],
-    ['Primeira vez no LIBRAS.SE? Sua compra sai com <strong>10% de desconto</strong>.','Primeira compra com <strong>10% de desconto</strong>'],
-    ['Seu primeiro v\u00eddeo em Libras com <strong>10% de desconto</strong>. Partiu?','Primeiro v\u00eddeo com <strong>10% de desconto</strong>']
-  ];
-  try{
-    var k=sessionStorage.getItem('lbPromoMsg');
-    var i=(k===null?Math.floor(Math.random()*M.length):parseInt(k,10))%M.length;
-    if(i<0||isNaN(i))i=0;
-    if(t)t.innerHTML='<span class="pm-l">'+M[i][0]+'</span><span class="pm-s">'+M[i][1]+'</span>';
-    sessionStorage.setItem('lbPromoMsg',String((i+1)%M.length));
-  }catch(e){}
-  var raf=false;
-  function place(){n.style.top=Math.max(0,b.offsetHeight-(window.scrollY||window.pageYOffset||0))+'px';raf=false}
-  window.addEventListener('scroll',function(){if(!raf){raf=true;requestAnimationFrame(place)}},{passive:true});
-  window.addEventListener('resize',place);
-  place();
-  if(document.documentElement.classList.contains('promo-first')){
-    setTimeout(function(){
-      b.classList.add('show');
-      try{sessionStorage.setItem('lbPromoSeen','1')}catch(e){}
-    },2000);
-  }
-  if(x)x.addEventListener('click',function(){
-    try{sessionStorage.setItem('lbPromoOff','1')}catch(e){}
-    n.style.transition='top .45s cubic-bezier(.4,0,.2,1)';
-    b.classList.add('gone');
-    n.style.top='0px';
-    setTimeout(function(){n.style.transition='';document.documentElement.classList.add('promo-off');place()},500);
-  });
 })();
 </script>
 </body>

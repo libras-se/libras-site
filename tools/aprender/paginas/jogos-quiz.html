@@ -1,11 +1,13 @@
 <!--META
 {
+ "areas_nav": "fim",
+ "header": "jogo",
  "url": "/jogos/quiz-de-libras/",
  "title": "Quiz de Libras: que sinal é esse? Teste com vídeos",
  "og_title": "Quiz de Libras: que sinal é esse?",
  "desc": "Quiz de Libras online e grátis: assista ao sinal em vídeo e escolha a palavra certa. 10 perguntas por rodada, câmera lenta e temas do dia a dia.",
  "og_image": "/assets/img/og/jogo.webp",
- "breadcrumb": [["Início", "/"], ["Jogos de Libras", "/jogos/"], ["Quiz: que sinal é esse?", "/jogos/quiz-de-libras/"]],
+ "breadcrumb": [["Início", "/"], ["Jogos de Libras", "/jogos/"], ["Que sinal é esse?", "/jogos/quiz-de-libras/"]],
  "jsonld": [
   {
    "@type": ["VideoGame", "LearningResource"],
@@ -83,14 +85,52 @@ META-->
 .tips p{font-size:.85rem;color:var(--txs);font-weight:300;line-height:1.6}
 @media(max-width:860px){.qz{grid-template-columns:1fr}.tips{grid-template-columns:1fr}}
 @media(max-width:520px){.panel{padding:18px 14px}.rev{grid-template-columns:1fr}}
+/* cabeçalho só com o nome */
+.hero{padding-bottom:44px}
+.hero h1{margin-bottom:0}
+.how{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.how div{background:var(--card);border:1px solid rgba(255,255,255,.72);border-radius:22px;box-shadow:var(--sh);padding:22px}
+.how b{display:block;font-size:2rem;font-weight:900;color:var(--teal-dd);line-height:1;margin-bottom:8px}
+.how h3{font-size:.98rem;font-weight:900;color:var(--p1);margin-bottom:6px}
+.how p{font-size:.85rem;color:var(--txs);font-weight:300;line-height:1.6}
+@media(max-width:760px){.how{grid-template-columns:1fr}}
+/* brilho elegante: luz que contorna o vídeo, estrelinhas e reflexo nas opções */
+@property --ang{syntax:'<angle>';inherits:false;initial-value:0deg}
+.moldura{position:relative;border-radius:25px;padding:3px;background:conic-gradient(from var(--ang),rgba(79,209,197,.15) 0deg,rgba(79,209,197,.15) 250deg,#81e6d9 300deg,#fff 320deg,#4fd1c5 340deg,rgba(79,209,197,.15) 360deg);animation:moldura 5s linear infinite;box-shadow:0 14px 40px rgba(20,118,124,.16)}
+@keyframes moldura{to{--ang:360deg}}
+.moldura .stage{border:none;box-shadow:none}
+.opt{position:relative;overflow:hidden}
+.opt::after{content:'';position:absolute;inset:0;background:linear-gradient(110deg,transparent 35%,rgba(129,230,217,.28) 50%,transparent 65%);transform:translateX(-110%);pointer-events:none}
+.opts:not(.feito) .opt::after{animation:optReflexo 4.5s ease-in-out infinite}
+.opts .opt:nth-child(2)::after{animation-delay:.25s}.opts .opt:nth-child(3)::after{animation-delay:.5s}.opts .opt:nth-child(4)::after{animation-delay:.75s}
+@keyframes optReflexo{0%,70%{transform:translateX(-110%)}90%,100%{transform:translateX(110%)}}
+.opt.certa{box-shadow:0 0 0 4px rgba(34,197,94,.14),0 8px 24px rgba(34,197,94,.18);animation:optCerta .5s cubic-bezier(.34,1.56,.64,1)}
+@keyframes optCerta{40%{transform:scale(1.03)}}
+.score span{background:linear-gradient(110deg,#0e3538 30%,#4fd1c5 45%,#0e3538 60%);background-size:250% 100%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;animation:placar 3s ease-in-out infinite}
+@keyframes placar{0%{background-position:100% 0}60%,100%{background-position:0 0}}
+/* nome ao lado do símbolo */
+.hero-nome{display:flex;align-items:center;gap:18px}
+.hero-nome .hero-jogo{margin-bottom:0;flex-shrink:0}
+@media(max-width:520px){.hero-nome{gap:12px}.hero-nome .hero-jogo{width:56px}}
+/* tema e nível embaixo, discretos */
+.cfg-baixo{margin-top:22px;padding-top:16px;border-top:1px dashed rgba(14,53,56,.12)}
+.cfg-baixo .cfg-lbl{font-size:.58rem}
+.cfg-baixo .seg button{font-size:.7rem;padding:5px 11px;background:transparent;border-color:rgba(46,184,192,.18);color:var(--txs)}
+.cfg-baixo .seg button:hover{background:rgba(79,209,197,.08)}
+.cfg-baixo .seg button[aria-pressed="true"]{background:rgba(79,209,197,.16);border-color:rgba(46,184,192,.45);color:var(--teal-dd)}
+/* ícone do jogo no topo (tools/jogos/icones.py) */
+.hero-jogo{width:76px;margin-bottom:14px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.25));animation:heroJogo .7s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes heroJogo{from{transform:scale(.4) rotate(-20deg);opacity:0}to{transform:none;opacity:1}}
 </style>
+<link rel="stylesheet" href="/assets/css/jogos-icones.css">
 
-<section class="hero" aria-labelledby="titulo">
+<section class="jt" aria-labelledby="titulo">
   <div class="w">
     {{BREADCRUMB}}
-    <span class="hlbl">Quiz grátis · 10 perguntas</span>
-    <h1 id="titulo">Quiz de Libras: <em>que sinal é esse?</em></h1>
-    <p class="hero-sub">Assista ao sinal, observe as mãos, o movimento e o rosto, e escolha a palavra certa. Todos os vídeos foram gravados por intérprete da LIBRAS.SE.</p>
+<div class="hero-nome">
+      <div class="hero-jogo">{{ICONE_JOGO:quiz-de-libras}}</div>
+      <h1 id="titulo">Que sinal <em>é esse?</em></h1>
+    </div>
   </div>
 </section>
 
@@ -98,15 +138,15 @@ META-->
   <section class="game-wrap" aria-label="Quiz">
     <div class="w">
       <div class="panel">
-        <span class="cfg-lbl" id="lbl-tema">Tema</span>
-        <div class="seg" id="temas" role="group" aria-labelledby="lbl-tema"></div>
 
         <div id="jogo">
           <div class="qz">
             <div>
-              <div class="stage">
+              <div class="moldura">
+              <div class="stage" id="stage">
                 <span class="tag">Sinal em Libras</span>
                 <video id="vid" muted loop playsinline autoplay preload="auto" aria-label="Vídeo do sinal que você precisa reconhecer"></video>
+              </div>
               </div>
               <div class="vctl">
                 <button type="button" id="replay"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 3v5h5"/></svg>Ver de novo</button>
@@ -124,6 +164,11 @@ META-->
           </div>
         </div>
 
+        <div class="cfg-baixo">
+          <span class="cfg-lbl" id="lbl-tema">Tema</span>
+          <div class="seg" id="temas" role="group" aria-labelledby="lbl-tema"></div>
+        </div>
+        <template id="marca-jogo">{{ICONE_JOGO:joguinhos}}</template>
         <div class="end" id="end" tabindex="-1">
           <div class="score"><span id="sc">0</span><small>/10</small></div>
           <h2 id="end-t"></h2>
@@ -140,6 +185,21 @@ META-->
     </div>
   </section>
 
+  <section class="sec" aria-labelledby="como">
+    <div class="w">
+      <div class="sec-head">
+        <span class="lbl">Como jogar</span>
+        <h2 id="como">Assista, pense, escolha</h2>
+        <p>Assista ao sinal, observe as mãos, o movimento e o rosto, e escolha a palavra certa. Todos os vídeos foram gravados por intérprete da LIBRAS.SE.</p>
+      </div>
+      <div class="how">
+        <div><b>1º</b><h3>Escolha um tema</h3><p>Sentimentos, comida, animais, cores, futebol e mais, ou todos misturados. Cada rodada tem 10 sinais.</p></div>
+        <div><b>2º</b><h3>Assista ao vídeo</h3><p>O sinal se repete sozinho. Use "Ver de novo" ou a câmera lenta quantas vezes quiser.</p></div>
+        <div><b>3º</b><h3>Escolha a palavra</h3><p>Clique na opção certa ou aperte 1, 2, 3 ou 4 no teclado. No fim, reveja os sinais que errou.</p></div>
+      </div>
+    </div>
+  </section>
+
   <section class="sec" aria-labelledby="dicas">
     <div class="w">
       <div class="sec-head">
@@ -147,13 +207,15 @@ META-->
         <h2 id="dicas">Como reconhecer um sinal mais rápido</h2>
         <p>Todo sinal da Libras combina alguns elementos. Treinar o olhar para eles ajuda mais do que decorar.</p>
       </div>
-      <div class="tips">
+      <div class="how tips">
         <div><h3>Olhe primeiro para as mãos</h3><p>Qual é o formato da mão? Ele se chama <a href="/glossario/configuracao-de-mao/" style="color:var(--teal-dd);font-weight:700">configuração de mão</a> e muda completamente o sentido do sinal.</p></div>
         <div><h3>Depois, onde e como se move</h3><p>Perto do rosto, no peito ou no espaço à frente? O <a href="/glossario/ponto-de-articulacao/" style="color:var(--teal-dd);font-weight:700">ponto de articulação</a> e o <a href="/glossario/movimento/" style="color:var(--teal-dd);font-weight:700">movimento</a> completam a forma.</p></div>
         <div><h3>Não esqueça o rosto</h3><p>Em sentimentos como medo, raiva ou saudade, a <a href="/glossario/expressao-nao-manual/" style="color:var(--teal-dd);font-weight:700">expressão facial</a> faz parte do sinal, não é enfeite.</p></div>
       </div>
     </div>
   </section>
+
+  {{OUTROS_JOGOS:quiz-de-libras}}
 
   {{LEIA_NO_BLOG:o-que-e-libras,libras-tem-sotaque-e-giria,lingua-de-sinais-e-autismo}}
 
@@ -171,6 +233,7 @@ META-->
   </section>
 </main>
 
+<script src="/assets/js/jogos-festa.js"></script>
 <script>
 (function(){
   var SINAIS = {{SINAIS_JSON}};
@@ -219,7 +282,7 @@ META-->
     var p = vid.play(); if (p && p.catch) p.catch(function(){});
     var html = '';
     opcoes(s).forEach(function(o, n){ html += '<button type="button" class="opt" data-s="' + o.s + '"><kbd>' + (n + 1) + '</kbd>' + o.p + '</button>'; });
-    $('opts').innerHTML = html;
+    $('opts').innerHTML = html; $('opts').classList.remove('feito');
     $('fb').textContent = ''; $('next').hidden = true;
   }
 
@@ -231,7 +294,8 @@ META-->
       if (x.dataset.s === s.s) x.classList.add('certa');
     });
     if (!ok) b.classList.add('errada');
-    if (ok) { pts++; $('pts').textContent = pts; }
+    $('opts').classList.add('feito');
+    if (ok) { pts++; $('pts').textContent = pts; if (window.JogosFesta) JogosFesta.estouro(b, 12); }
     resp.push({ s: s, ok: ok });
     $('fb').innerHTML = (ok ? '<strong>Isso!</strong> ' : '<strong>Quase.</strong> Este é o sinal de <strong>' + s.p + '</strong>. ') +
       '<a href="/sinal/' + s.s + '/" target="_blank" rel="noopener">Ver o sinal de ' + s.p + ' no vocabulário</a>';
@@ -272,9 +336,15 @@ META-->
     $('share').href = 'https://wa.me/?text=' + encodeURIComponent('Acertei ' + pts + ' de ' + n + ' no quiz de Libras da LIBRAS.SE. Que sinal é esse? Tenta aí: https://libras.se/jogos/quiz-de-libras/');
     $('jogo').hidden = true;
     $('end').classList.add('show'); $('end').focus();
+    if (r >= .5 && window.JogosFesta) JogosFesta.parabens({
+      titulo: r === 1 ? 'Gabaritou!' : 'Parabéns!',
+      texto: 'Você reconheceu ' + pts + ' de ' + n + ' sinais.' + (pts > rec && rec ? ' Novo recorde neste tema!' : ''),
+      icone: (document.getElementById('marca-jogo') || {}).innerHTML, whatsapp: $('share').href, jogar: novo
+    });
   }
 
   $('denovo').addEventListener('click', novo);
+  if (window.JogosFesta) JogosFesta.brilhos($('stage'), 4);
   novo();
 })();
 </script>

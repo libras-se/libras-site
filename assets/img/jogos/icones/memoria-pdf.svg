@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" class="ji ji--memoria-pdf" viewBox="-14 -14 148 148" aria-hidden="true" focusable="false"><style>.ji{display:block;width:100%;height:auto;aspect-ratio:1;overflow:visible}
+.ji *{transform-box:view-box}
+@keyframes jiBalE{0%,100%{transform:rotate(0)}25%{transform:rotate(-9deg)}75%{transform:rotate(5deg)}}
+@keyframes jiBalD{0%,100%{transform:rotate(0)}25%{transform:rotate(9deg)}75%{transform:rotate(-5deg)}}
+@keyframes jiAcena{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(-14deg)}20%,40%{transform:rotate(10deg)}}
+@keyframes jiPisca{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(.55);opacity:.55}}
+@keyframes jiVira{0%,35%,100%{transform:scaleX(1)}45%{transform:scaleX(0)}55%{transform:scaleX(1)}}
+@keyframes jiFlut{0%,100%{transform:translateY(0)}50%{transform:translateY(-3px)}}
+@keyframes jiPulo{0%,55%,100%{transform:translateY(0) rotate(0)}65%{transform:translateY(-6px) rotate(-8deg)}75%{transform:translateY(0) rotate(4deg)}}
+@keyframes jiErgue{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes jiLetra{0%,100%{transform:translateY(0)}12%{transform:translateY(-5px)}24%{transform:translateY(0)}}
+@keyframes jiMira{0%,100%{transform:scale(1)}50%{transform:scale(.93)}}
+@keyframes jiVai{0%,100%{transform:translateX(0) rotate(0)}50%{transform:translateX(7px) rotate(8deg)}}
+@keyframes jiBate{0%,40%,100%{transform:scale(1)}15%{transform:scale(1.1)}28%{transform:scale(.97)}}
+@keyframes jiLupa{0%,100%{transform:translate(0,0)}33%{transform:translate(-8px,-6px)}66%{transform:translate(-4px,8px)}}
+@keyframes jiMarca{0%,100%{transform:scale(1)}50%{transform:scale(1.35)}}
+@keyframes jiBaixa{0%,100%{transform:translateY(-3px)}50%{transform:translateY(3px)}}
+@keyframes jiTr{0%,100%{opacity:1}50%{opacity:.35}}
+.ji-be{animation:jiBalE 1.6s ease-in-out infinite}
+.ji-bd{animation:jiBalD 1.6s ease-in-out infinite .2s}
+.ji-acena{animation:jiAcena 2.6s ease-in-out infinite}
+.ji-pisca{animation:jiPisca 1.8s ease-in-out infinite}
+.ji-tr{animation:jiTr 1.3s ease-in-out infinite}
+.ji-cal,.ji-ca,.ji-cartela,.ji-folha,.ji-rosto{animation:jiFlut 3.2s ease-in-out infinite}
+.ji-cb{animation:jiVira 3.4s ease-in-out infinite}
+.ji-q{animation:jiPulo 2.4s ease-in-out infinite}
+.ji-bal{animation:jiFlut 3s ease-in-out infinite}
+.ji-ergue{animation:jiErgue 1.6s ease-in-out infinite}
+.ji-l1,.ji-l2,.ji-l3{animation:jiLetra 2.4s ease-in-out infinite}
+.ji-l2{animation-delay:.25s}.ji-l3{animation-delay:.5s}
+.ji-mira{transform-origin:60px 60px;animation:jiMira 2.2s ease-in-out infinite}
+.ji-vai{animation:jiVai 1.8s ease-in-out infinite}
+.ji-seta{animation:jiTr 1.8s ease-in-out infinite}
+.ji-bate{animation:jiBate 1.6s ease-in-out infinite}
+.ji-lupa{animation:jiLupa 3.6s ease-in-out infinite}
+.ji-marca{animation:jiMarca 1.4s ease-in-out infinite}
+.ji-baixa{animation:jiBaixa 1.4s ease-in-out infinite}
+.ji-calmo *{animation-play-state:paused!important}
+@media (prefers-reduced-motion:reduce){.ji *{animation:none!important}}</style><defs><linearGradient id="jg-memoria-pdf" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#2f798c"/><stop offset="1" stop-color="#69b1a9"/></linearGradient></defs><circle cx="60" cy="60" r="74" fill="url(#jg-memoria-pdf)"/><g fill="none" stroke="#fff" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"><rect x="26" y="34" width="32" height="44" rx="7" transform="rotate(-10 42 56)"/><rect x="58" y="30" width="32" height="44" rx="7" transform="rotate(8 74 52)"/><g class="ji-baixa"><path d="M60 72v20M51 84l9 9 9-9"/></g></g></svg>

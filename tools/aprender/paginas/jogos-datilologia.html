@@ -1,5 +1,7 @@
 <!--META
 {
+ "areas_nav": "fim",
+ "header": "jogo",
  "url": "/jogos/desafio-da-datilologia/",
  "title": "Desafio da datilologia: jogo do alfabeto em Libras online",
  "og_title": "Desafio da datilologia, jogo do alfabeto em Libras",
@@ -75,14 +77,39 @@ META-->
 .how p{font-size:.85rem;color:var(--txs);font-weight:300;line-height:1.6}
 @media(max-width:820px){.how{grid-template-columns:1fr}}
 @media(max-width:520px){.panel{padding:18px 14px}}
+/* "Ver de novo" só aparece quando a sequência termina */
+.fim-seq{display:flex;align-items:center;gap:12px;font-size:.9rem;color:var(--txm)}
+.fim-seq .rever{font-family:'M',sans-serif;font-size:.82rem;font-weight:700;color:#fff;background:var(--gc);border:none;border-radius:var(--rpill);padding:9px 16px;cursor:pointer;animation:reverEntra .4s cubic-bezier(.34,1.56,.64,1)}
+.fim-seq .rever:hover{box-shadow:0 6px 18px rgba(10,34,37,.25)}
+.fim-seq .rever:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@keyframes reverEntra{from{transform:scale(.6);opacity:0}to{transform:none;opacity:1}}
+/* cabeçalho só com o nome */
+.hero{padding-bottom:44px}
+.hero h1{margin-bottom:0}
+.palco{position:relative}
+/* nome ao lado do símbolo */
+.hero-nome{display:flex;align-items:center;gap:18px}
+.hero-nome .hero-jogo{margin-bottom:0;flex-shrink:0}
+@media(max-width:520px){.hero-nome{gap:12px}.hero-nome .hero-jogo{width:56px}}
+/* tema e nível embaixo, discretos */
+.cfg-baixo{margin-top:22px;padding-top:16px;border-top:1px dashed rgba(14,53,56,.12)}
+.cfg-baixo .cfg-lbl{font-size:.58rem}
+.cfg-baixo .seg button{font-size:.7rem;padding:5px 11px;background:transparent;border-color:rgba(46,184,192,.18);color:var(--txs)}
+.cfg-baixo .seg button:hover{background:rgba(79,209,197,.08)}
+.cfg-baixo .seg button[aria-pressed="true"]{background:rgba(79,209,197,.16);border-color:rgba(46,184,192,.45);color:var(--teal-dd)}
+/* ícone do jogo no topo (tools/jogos/icones.py) */
+.hero-jogo{width:76px;margin-bottom:14px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.25));animation:heroJogo .7s cubic-bezier(.34,1.56,.64,1) both}
+@keyframes heroJogo{from{transform:scale(.4) rotate(-20deg);opacity:0}to{transform:none;opacity:1}}
 </style>
+<link rel="stylesheet" href="/assets/css/jogos-icones.css">
 
-<section class="hero" aria-labelledby="titulo">
+<section class="jt" aria-labelledby="titulo">
   <div class="w">
     {{BREADCRUMB}}
-    <span class="hlbl">Jogo grátis · 10 rodadas</span>
-    <h1 id="titulo">Desafio da <em>datilologia</em></h1>
-    <p class="hero-sub">A palavra aparece soletrada no alfabeto manual da Libras. Leia as mãos, digite a resposta e veja quantas você acerta. Nomes, animais, frutas, cores, escola e até números.</p>
+<div class="hero-nome">
+      <div class="hero-jogo">{{ICONE_JOGO:desafio-da-datilologia}}</div>
+      <h1 id="titulo">Desafio da <em>datilologia</em></h1>
+    </div>
   </div>
 </section>
 
@@ -90,25 +117,11 @@ META-->
   <section class="game-wrap" aria-label="Jogo">
     <div class="w">
       <div class="panel">
-        <div class="cfg">
-          <div class="cfg-grp"><span class="cfg-lbl" id="l-niv">Nível</span><div class="seg" id="niveis" role="group" aria-labelledby="l-niv">
-            <button type="button" data-n="facil" aria-pressed="true">Fácil</button>
-            <button type="button" data-n="medio" aria-pressed="false">Médio</button>
-            <button type="button" data-n="dificil" aria-pressed="false">Difícil</button>
-            <button type="button" data-n="numeros" aria-pressed="false">Números</button>
-          </div></div>
-          <div class="cfg-grp"><span class="cfg-lbl" id="l-modo">Como mostrar</span><div class="seg" id="modos" role="group" aria-labelledby="l-modo">
-            <button type="button" data-m="inteira" aria-pressed="true">Palavra inteira</button>
-            <button type="button" data-m="sequencia" aria-pressed="false">Uma letra por vez</button>
-          </div></div>
-        </div>
-
         <div id="jogo">
           <div class="prog"><span>Rodada <b id="n">1</b> de <b>10</b></span><span>Tema: <b id="tema">-</b></span><span>Acertos <b id="pts">0</b></span></div>
           <div class="bar"><i id="bar"></i></div>
           <div class="palco" id="palco" role="group" aria-live="off" aria-label="Palavra soletrada no alfabeto manual"></div>
           <div class="ctl">
-            <button type="button" id="rever">Ver de novo</button>
             <button type="button" id="dica">Revelar uma letra</button>
             <button type="button" id="pular">Pular</button>
           </div>
@@ -120,6 +133,19 @@ META-->
           <div class="fb" id="fb" aria-live="polite"></div>
         </div>
 
+        <div class="cfg cfg-baixo">
+          <div class="cfg-grp"><span class="cfg-lbl" id="l-niv">Nível</span><div class="seg" id="niveis" role="group" aria-labelledby="l-niv">
+            <button type="button" data-n="facil" aria-pressed="true">Fácil</button>
+            <button type="button" data-n="medio" aria-pressed="false">Médio</button>
+            <button type="button" data-n="dificil" aria-pressed="false">Difícil</button>
+            <button type="button" data-n="numeros" aria-pressed="false">Números</button>
+          </div></div>
+          <div class="cfg-grp"><span class="cfg-lbl" id="l-modo">Como mostrar</span><div class="seg" id="modos" role="group" aria-labelledby="l-modo">
+            <button type="button" data-m="inteira" aria-pressed="true">Palavra inteira</button>
+            <button type="button" data-m="sequencia" aria-pressed="false">Uma letra por vez</button>
+          </div></div>
+        </div>
+        <template id="marca-jogo">{{ICONE_JOGO:joguinhos}}</template>
         <div class="end" id="end" tabindex="-1">
           <div class="score"><span id="sc">0</span><small>/10</small></div>
           <h2 id="end-t"></h2>
@@ -135,16 +161,18 @@ META-->
     </div>
   </section>
 
-  <section class="sec" aria-labelledby="t-como">
+  <section class="sec" aria-labelledby="como">
     <div class="w">
-      <div class="sec-head"><span class="lbl">Como jogar</span><h2 id="t-como">Ler datilologia é um treino de olhar</h2></div>
+      <div class="sec-head"><span class="lbl">Como jogar</span><h2 id="como">Ler datilologia é um treino de olhar</h2><p>A palavra aparece soletrada no alfabeto manual da Libras. Leia as mãos, digite a resposta e veja quantas você acerta. Nomes, animais, frutas, cores, escola e até números.</p></div>
       <div class="how">
-        <div><h3>Comece pela palavra inteira</h3><p>Com todas as mãos na tela fica mais fácil. Se travar, use "revelar uma letra", mas cada dica tira o ponto da rodada.</p></div>
-        <div><h3>Depois, uma letra por vez</h3><p>Na conversa, as letras passam rápido, uma depois da outra. O modo sequência treina exatamente isso.</p></div>
-        <div><h3>Não sabe uma mão?</h3><p>Abra o <a href="/aprender-libras/alfabeto-em-libras/" style="color:var(--teal-dd);font-weight:700">alfabeto em Libras</a> em outra aba e consulte. Em poucas rodadas você para de precisar.</p></div>
+        <div><b>1º</b><h3>Comece pela palavra inteira</h3><p>Com todas as mãos na tela fica mais fácil. Se travar, use "revelar uma letra", mas cada dica tira o ponto da rodada.</p></div>
+        <div><b>2º</b><h3>Depois, uma letra por vez</h3><p>Na conversa, as letras passam rápido, uma depois da outra. O modo sequência treina exatamente isso.</p></div>
+        <div><b>3º</b><h3>Não sabe uma mão?</h3><p>Abra o <a href="/aprender-libras/alfabeto-em-libras/" style="color:var(--teal-dd);font-weight:700">alfabeto em Libras</a> em outra aba e consulte. Em poucas rodadas você para de precisar.</p></div>
       </div>
     </div>
   </section>
+
+  {{OUTROS_JOGOS:desafio-da-datilologia}}
 
   {{LEIA_NO_BLOG:voce-sabe-o-que-e-datilologia,personagens-da-disney-adotam-lingua-de-sinais-com-o-publico,librando-jogo-propoe-inclusao-e-aprendizado-ao-brincar}}
 
@@ -162,6 +190,7 @@ META-->
   </section>
 </main>
 
+<script src="/assets/js/jogos-festa.js"></script>
 <script>
 (function(){
   var DADOS = {{PALAVRAS_JSON}};
@@ -218,7 +247,7 @@ META-->
     palco.innerHTML = '<span class="dica-l"><span class="dat pisca" aria-hidden="true"></span><b></b></span>';
     var el = palco.querySelector('.dat'), lb = palco.querySelector('b');
     function passo(){
-      if (k >= s.length) { clearInterval(timer); el.textContent = ''; lb.textContent = ''; el.parentNode.insertAdjacentHTML('afterend', '<span style="font-size:.85rem;color:var(--txm)">Terminou. Toque em "ver de novo" para repetir.</span>'); return; }
+      if (k >= s.length) { clearInterval(timer); el.textContent = ''; lb.textContent = ''; el.parentNode.insertAdjacentHTML('afterend', '<span class="fim-seq">Terminou. <button type="button" class="rever">Ver de novo</button></span>'); return; }
       el.classList.remove('pisca'); void el.offsetWidth; el.classList.add('pisca');
       el.textContent = s[k]; lb.textContent = k < dicas ? s[k] : ''; k++;
     }
@@ -238,7 +267,7 @@ META-->
   function fecha(ok, pulou){
     travado = true; clearInterval(timer);
     var s = soletra(rodada[i].p);
-    if (ok && !dicas) pts++;
+    if (ok && !dicas) { pts++; if (window.JogosFesta) JogosFesta.estouro($('palco'), 14); }
     $('pts').textContent = pts;
     res.push({ p: rodada[i].p, ok: ok && !dicas });
     $('resp-in').className = ok ? 'certo' : 'errado'; $('resp-in').disabled = true;
@@ -254,7 +283,7 @@ META-->
     fecha(compara(v) === compara(rodada[i].p), false);
   });
   $('pular').addEventListener('click', function(){ if (!travado) fecha(false, true); });
-  $('rever').addEventListener('click', function(){ if (!travado) mostrar(); });
+  $('palco').addEventListener('click', function(e){ if (e.target.closest('.rever') && !travado) mostrar(); });
   $('dica').addEventListener('click', function(){
     if (travado) return;
     var s = soletra(rodada[i].p);
@@ -271,6 +300,11 @@ META-->
     $('rev').innerHTML = res.map(function(r){ return '<span class="' + (r.ok ? '' : 'x') + '">' + r.p + '</span>'; }).join('');
     $('share').href = 'https://wa.me/?text=' + encodeURIComponent('Li ' + pts + ' de 10 palavras soletradas em Libras no Desafio da datilologia da LIBRAS.SE. Tenta aí: https://libras.se/jogos/desafio-da-datilologia/');
     $('jogo').hidden = true; $('end').classList.add('show'); $('end').focus();
+    if (pts >= 5 && window.JogosFesta) JogosFesta.parabens({
+      titulo: pts === 10 ? 'Leitura perfeita!' : 'Parabéns!',
+      texto: 'Você leu ' + pts + ' de 10 palavras soletradas.' + (pts > rec && rec ? ' Novo recorde neste nível!' : ''),
+      icone: (document.getElementById('marca-jogo') || {}).innerHTML, whatsapp: $('share').href, jogar: novo
+    });
   }
 
   $('denovo').addEventListener('click', novo);

@@ -115,3 +115,8 @@ html.a11y-hc body .a11y-opt[aria-pressed="true"]:not(#a11y-x),html.a11y-hc body 
 html.a11y-hc body .a11y-opt[aria-pressed="true"]:not(#a11y-x) *{background-color:#ff0!important;color:#000!important}
 html.a11y-hc body .a11y-tip:not(#a11y-x){background-color:#ff0!important;color:#000!important}
 html.a11y-hc body mark:not(#a11y-x),html.a11y-hc body mark:not(#a11y-x) *{background-color:#ff0!important;color:#000!important}
+
+/* ícones dos joguinhos (tools/jogos/icones.py): círculo preto com traço branco no alto contraste */
+html.a11y-hc .ji circle[fill^="url"]{fill:#000!important;stroke:#fff!important;stroke-width:3px}
+html.a11y-hc .ji [stroke]:not([stroke="none"]){stroke:#fff!important}
+html.a11y-hc .ji [fill="#fff"]{fill:#fff!important}

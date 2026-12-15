@@ -60,7 +60,7 @@
   "libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado"
  ],
  "destaques": [
-  "avatar-de-libras-e-para-texto",
+  "libras-em-video-e-obrigatoria",
   "empresa-e-obrigada-a-ter-interprete-de-libras",
   "feliz-natal-em-libras",
   "como-atender-um-cliente-surdo",
@@ -200,7 +200,8 @@
   "feliz-natal-em-libras": "lingua",
   "surdocegueira-o-que-e-e-guia-interprete": "lingua",
   "avatar-pode-substituir-interprete-de-libras": "direitos",
-  "avatar-de-libras-e-para-texto": "inclusao"
+  "avatar-de-libras-e-para-texto": "inclusao",
+  "libras-em-video-e-obrigatoria": "direitos"
  },
  "capas_com_texto": [
   "4-dicas-para-ser-mais-inclusivo-na-internet",

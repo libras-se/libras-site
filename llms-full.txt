@@ -123,7 +123,7 @@ URLs de navegacao editorial:
 - https://libras.se/blog/todos/ - acervo navegavel de posts.
 - https://libras.se/blog/temas/ - posts agrupados por tema.
 
-Artigos publicados (104 paginas indexaveis; os pilares de cada tema vem primeiro):
+Artigos publicados (105 paginas indexaveis; os pilares de cada tema vem primeiro):
 
 - https://libras.se/blog/o-que-e-libras/ - Libras e a Lingua Brasileira de Sinais: uma lingua visual, completa e com gramatica propria. Entenda o que e, sua historia, reconhecimento legal e importancia para a comunidade surda.
 - https://libras.se/blog/voce-sabe-o-que-e-datilologia/ - Do abecedario da Xuxa as palavras que nascem dos sinais soletrados, entenda o que e datilologia e seu papel na Lingua Brasileira de Sinais.
@@ -140,6 +140,7 @@ Artigos publicados (104 paginas indexaveis; os pilares de cada tema vem primeiro
 - https://libras.se/blog/oscar-coda-melhor-filme-do-mundo-sobre-surdez/ - CODA, No Ritmo do Coracao levou tres Oscars em 2022, incluindo Melhor Filme. Entenda por que o filme sobre uma familia surda e um marco de representatividade.
 - https://libras.se/blog/o-que-o-filme-ganhador-do-oscar-ensina-sobre-libras/ - "O Som do Silencio" (Sound of Metal) ganhou o Oscar e ensina muito sobre Libras e identidade surda. Entenda como o filme retrata a comunidade surda e a lingua de sinais.
 - https://libras.se/blog/surdolimpiadas-as-olimpiadas-exclusivas-para-surdos/ - Como funcionam as Surdolimpiadas (Deaflympics), por que surdos nao disputam as Paralimpiadas e como foram as edicoes de Caxias do Sul (2022) e Toquio (2025).
+- https://libras.se/blog/libras-em-video-e-obrigatoria/ - Libras em video e obrigatoria na TV, em pronunciamentos, na eleicao e no cinema. Veja cada norma, o caso das empresas e por que a lei pede interprete.
 - https://libras.se/blog/avatar-de-libras-e-para-texto/ - Avatar de Libras e feito para texto de sites e aplicativos. Veja onde o boneco ajuda, onde falha e por que video e ao vivo pedem interprete.
 - https://libras.se/blog/avatar-pode-substituir-interprete-de-libras/ - Avatar nao substitui interprete de Libras em video, evento ou atendimento. Veja o que a lei exige e um modelo de texto para briefing e edital.
 - https://libras.se/blog/surdocegueira-o-que-e-e-guia-interprete/ - Surdocegueira e uma deficiencia unica. Veja os tipos, as formas de comunicacao pelo toque, o papel do guia-interprete e como receber uma pessoa surdocega.

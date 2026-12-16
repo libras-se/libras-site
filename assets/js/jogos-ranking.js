@@ -196,7 +196,7 @@
 			hp,
 			btn,
 			m,
-			el('p', { class: 'rk-mini', html: 'Seu e-mail não aparece no ranking: mostramos só o primeiro nome e a inicial do sobrenome. <a href="https://libras.se/politica/">Política de privacidade</a>.' }),
+			el('p', { class: 'rk-mini', html: 'Seu e-mail não aparece no ranking: mostramos só o primeiro nome e a inicial do sobrenome. <a href="https://libras.se/politica/#jogos">Política de privacidade</a>.' }),
 		]);
 		form.addEventListener('submit', function (e) {
 			e.preventDefault();

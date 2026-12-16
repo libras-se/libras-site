@@ -1,0 +1,66 @@
+/* Ranking dos Jogos em Libras (assets/js/jogos-ranking.js). Cores com contraste AA; tamanhos em rem. */
+.rk-sec{position:relative;z-index:1;padding:56px 0 24px}
+.rk-sec .rk-w{width:100%;max-width:1140px;margin:0 auto;padding:0 40px}
+.rk{background:#fff;border:1px solid rgba(79,209,197,.22);border-radius:32px;box-shadow:0 8px 40px rgba(10,34,37,.08);padding:36px 40px}
+.rk-cab{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 24px;margin-bottom:24px}
+.rk-lbl{display:inline-flex;align-items:center;gap:7px;font-size:.6875rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#2a6069;background:rgba(79,209,197,.1);border:1px solid rgba(79,209,197,.25);border-radius:999px;padding:5px 14px}
+.rk-cab h2{font-family:'M',system-ui,sans-serif;font-size:clamp(1.5rem,calc(2.6vw * var(--fz,1)),2.1rem);font-weight:900;letter-spacing:-.03em;line-height:1.15;color:#0e3538;margin:12px 0 0}
+.rk-cab p{font-size:.95rem;line-height:1.6;color:#3d6063;margin:8px 0 0;max-width:560px}
+.rk-corpo{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px;align-items:start}
+.rk-quadro{min-width:0}
+.rk-filtros{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:16px}
+.rk-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.rk-seg{display:inline-flex;flex-wrap:wrap;gap:4px;background:#e8f6f5;border-radius:999px;padding:4px}
+.rk-seg button{font:700 .8125rem/1 'M',system-ui,sans-serif;color:#2a6069;background:transparent;border:0;border-radius:999px;padding:9px 14px;cursor:pointer;transition:background .2s,color .2s}
+.rk-seg button[aria-pressed=true]{background:#0e3538;color:#fff}
+.rk-seg button:focus-visible,.rk-btn:focus-visible,.rk-link:focus-visible,.rk-form input:focus-visible{outline:3px solid #4fd1c5;outline-offset:2px}
+.rk-lista{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:6px;min-height:120px}
+.rk-lista[aria-busy=true]{opacity:.55}
+.rk-item{display:grid;grid-template-columns:2.6rem minmax(0,1fr) auto;align-items:center;gap:10px;padding:11px 16px;border-radius:16px;background:#f0fafa;font-size:.95rem;color:#12393d}
+.rk-pos{font-weight:900;color:#2a6069}
+.rk-nome{font-weight:700;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.rk-pts{font-weight:700;color:#14767c;white-space:nowrap}
+.rk-m1{background:linear-gradient(90deg,#fff5d6,#f0fafa)}
+.rk-m2{background:linear-gradient(90deg,#eef1f4,#f0fafa)}
+.rk-m3{background:linear-gradient(90deg,#fbe9dc,#f0fafa)}
+.rk-m1 .rk-pos,.rk-m2 .rk-pos,.rk-m3 .rk-pos{color:#0e3538}
+.rk-eu{outline:2px solid #4fd1c5;outline-offset:-2px}
+.rk-vazio{padding:18px 16px;border-radius:16px;background:#f0fafa;color:#3d6063;font-size:.95rem;line-height:1.5}
+.rk-eu-linha{margin:12px 0 0;font-size:.9rem;font-weight:700;color:#14767c;min-height:1.2em}
+.rk-conta{background:linear-gradient(135deg,#0e3538,#2a6069);color:#fff;border-radius:24px;padding:26px 26px 22px}
+.rk-h3{font-family:'M',system-ui,sans-serif;font-size:1.2rem;font-weight:900;letter-spacing:-.02em;margin:0 0 6px;color:#fff}
+.rk-p{font-size:.9rem;line-height:1.55;color:rgba(255,255,255,.86);margin:0 0 14px}
+.rk-p b{color:#b2f5ea}
+.rk-form{display:flex;flex-direction:column}
+.rk-form label{font-size:.8125rem;font-weight:700;color:#b2f5ea;margin:0 0 6px}
+.rk-form input[type=text],.rk-form input[type=email]{height:48px;margin:0 0 12px;padding:0 18px;border-radius:999px;border:2px solid transparent;background:#fff;color:#0e3538;font:700 1rem/1 'M',system-ui,sans-serif}
+.rk-form input::placeholder{color:#477273;font-weight:300}
+.rk-form .rk-cod{font-size:1.5rem;letter-spacing:.4em;text-align:center}
+.rk-form .rk-check{display:flex;gap:10px;align-items:flex-start;font-weight:300;color:rgba(255,255,255,.86);font-size:.8125rem;line-height:1.45;margin:2px 0 14px;cursor:pointer}
+.rk-check input{width:18px;height:18px;margin:1px 0 0;accent-color:#4fd1c5;flex:none}
+.rk-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.rk-btn{height:48px;border:0;border-radius:999px;background:#4fd1c5;color:#0e3538;font:700 .95rem/1 'M',system-ui,sans-serif;cursor:pointer;padding:0 24px;transition:transform .2s,background .2s}
+.rk-btn:hover{background:#81e6d9;transform:translateY(-1px)}
+.rk-btn[disabled]{opacity:.6;cursor:wait}
+.rk-perigo{background:#fecaca;color:#7f1d1d;margin:0 12px 8px 0}
+.rk-perigo:hover{background:#fca5a5}
+.rk-msg{min-height:1.2em;margin:10px 0 0;font-size:.85rem;color:rgba(255,255,255,.86)}
+.rk-msg.rk-erro{color:#fecaca;font-weight:700}
+.rk-msg.rk-ok{color:#b2f5ea;font-weight:700}
+.rk-mini{font-size:.78rem;line-height:1.5;color:rgba(255,255,255,.75);margin:12px 0 0}
+.rk-mini a,.rk-link{color:#b2f5ea;text-decoration:underline;text-underline-offset:2px}
+.rk-link{background:none;border:0;padding:0;font:inherit;cursor:pointer}
+.rk-regras{list-style:none;margin:0 0 6px;padding:0;display:flex;flex-direction:column;gap:6px}
+.rk-regras li{font-size:.84rem;color:rgba(255,255,255,.86);padding-left:18px;position:relative;line-height:1.45}
+.rk-regras li::before{content:'';position:absolute;left:0;top:.5em;width:7px;height:7px;border-radius:50%;background:#4fd1c5}
+.rk-confirma{margin-top:12px;padding-top:12px;border-top:1px solid rgba(255,255,255,.15)}
+.rk-confirma[hidden]{display:none}
+.rk-aviso{grid-column:1/-1;margin:0;font-size:.9rem;font-weight:700;color:#14767c;min-height:0}
+.rk-aviso:empty{display:none}
+.rk-nota{margin:10px 0 0;font-size:.95rem;color:#12393d}
+.rk-nota b{color:#14767c}
+.rk-nota a{color:#14767c;font-weight:700;text-decoration:underline}
+@media(max-width:768px){.rk-sec .rk-w{padding:0 22px}.rk{padding:26px 20px;border-radius:24px}}
+/* Sinal do dia (/jogo/): a coluna é estreita, o quadro já vem empilhado. */
+.wrap .rk-sec .rk-w{padding:0}
+.wrap .rk-sec{padding:28px 0 8px}

@@ -765,6 +765,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
   </section>
 
+  <link rel="stylesheet" href="/assets/css/jogos-ranking.css?v=2">
+  <section class="rk-sec" id="ranking" data-jogo="sinal-do-dia" aria-labelledby="rk-t"><div class="rk-w"><div class="rk"><div class="rk-cab"><div><span class="rk-lbl">Ranking</span><h2 id="rk-t">Quem mais pontua</h2><p>Entre com nome e e-mail. Depois de confirmar o e-mail, cada partida soma pontos no mural, aqui no site e no app Jogos em Libras.</p></div></div><div class="rk-corpo"><p class="rk-vazio">Carregando o ranking...</p></div></div></div></section>
+  <script src="/assets/js/jogos-ranking.js?v=2" defer></script>
+
   <footer class="sig">
     Uma iniciativa <a href="https://libras.se" target="_blank" rel="noopener">LIBRAS.SE</a>
     &nbsp;·&nbsp; Aprender Libras é ampliar o acesso à comunicação.
@@ -1245,6 +1249,9 @@ function markKey(letter, result) {
 // ============================================================
 function onKeydown(e) {
   if (over) return;
+  // Digitando no formulário do ranking (ou em qualquer campo), o teclado não vai para o jogo.
+  if (e.target && e.target.closest && e.target.closest('input, textarea, select, [contenteditable]')) return;
+  if (e.metaKey || e.ctrlKey || e.altKey) return;
   const k = e.key.toUpperCase();
   if (k === 'ENTER') { e.preventDefault(); onKey('ENTER'); }
   else if (k === 'BACKSPACE') onKey('⌫');
@@ -1273,6 +1280,9 @@ function submitGuess() {
     showMsg('Palavra incompleta.', 'err'); shakeRow(curRow); return;
   }
   const guess = curInput.join('');
+  // Ranking: a partida do dia abre no servidor na primeira tentativa desta visita
+  // (se o dia já tinha começado em outra visita, a api devolve a mesma partida).
+  if (!window.__rkDia && window.LseRanking) { window.__rkDia = true; window.LseRanking.start('sinal-do-dia'); }
 
   const results = evaluate(guess, ch.word);
   attempts.push(results);
@@ -1326,6 +1336,7 @@ function evaluate(guess, answer) {
 // ============================================================
 function handleWin() {
   over = true;
+  if (window.LseRanking) window.LseRanking.finish({ won: true, attempts: attempts.length });
   const msgs = [
     'Incrível! Você reconheceu o sinal!',
     'Muito bem! Seu vocabulário em Libras cresce!',
@@ -1349,6 +1360,7 @@ function handleWin() {
 
 function handleLose() {
   over = true;
+  if (window.LseRanking) window.LseRanking.finish({ won: false, attempts: MAX });
   // Reset streak on loss
   setStreak(0);
   toast(`A palavra era: ${ch.word}`);

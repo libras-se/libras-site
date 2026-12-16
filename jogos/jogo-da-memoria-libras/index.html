@@ -666,6 +666,8 @@ a{text-decoration:none;color:inherit}
     </div>
   </section>
 
+  <link rel="stylesheet" href="/assets/css/jogos-ranking.css?v=2"><section class="rk-sec" id="ranking" data-jogo="memoria" aria-labelledby="rk-t"><div class="rk-w"><div class="rk"><div class="rk-cab"><div><span class="rk-lbl">Ranking</span><h2 id="rk-t">Quem mais pontua</h2><p>Entre com nome e e-mail. Depois de confirmar o e-mail, cada partida soma pontos no mural, aqui no site e no app Jogos em Libras.</p></div></div><div class="rk-corpo"><p class="rk-vazio">Carregando o ranking...</p></div></div></div></section><script src="/assets/js/jogos-ranking.js?v=2" defer></script>
+
   <section class="sec" aria-labelledby="como">
     <div class="w">
       <div class="sec-head"><h2 id="como">Como jogar</h2></div>
@@ -845,12 +847,17 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
   seg('temas', function(b){ tema = b.dataset.t; });
   seg('niveis', function(b){ pares = +b.dataset.n; });
 
+  // Ranking (assets/js/jogos-ranking.js, carregado com defer depois deste script).
+  function rk(m, a){ var go = function(){ if (window.LseRanking) window.LseRanking[m].apply(null, a); }; if (window.LseRanking) go(); else document.addEventListener('DOMContentLoaded', go); }
+  rk('onLogin', [function(){ if (!$('end').classList.contains('show') && feitos === 0) window.LseRanking.start('memoria', String(deck.length / 2)); }]);
+
   function novo(){
     clearInterval(timer); timer = null; t0 = 0; jogadas = 0; feitos = 0; abertas = []; travado = false;
     $('end').classList.remove('show');
     var pool = SINAIS.filter(function(s){ return !tema || s.c === tema; });
     var n = Math.min(pares, pool.length);
     var escolhidos = shuffle(pool.slice()).slice(0, n);
+    rk('start', ['memoria', String(n)]);
     deck = [];
     escolhidos.forEach(function(s){ deck.push({ s: s, tipo: 'v' }); deck.push({ s: s, tipo: 't' }); });
     shuffle(deck);
@@ -912,6 +919,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
 
   function fim(){
     clearInterval(timer); timer = null;
+    rk('finish', [{ moves: jogadas }]);
     var seg = Math.round((Date.now() - t0) / 1000), n = deck.length / 2;
     var r = +ls(chave()) || 0, novoRec = !r || jogadas < r;
     if (novoRec) ls(chave(), String(jogadas));

@@ -187,6 +187,8 @@ META-->
     </div>
   </section>
 
+  {{RANKING:memoria}}
+
   <section class="sec" aria-labelledby="como">
     <div class="w">
       <div class="sec-head"><h2 id="como">Como jogar</h2></div>
@@ -255,12 +257,17 @@ META-->
   seg('temas', function(b){ tema = b.dataset.t; });
   seg('niveis', function(b){ pares = +b.dataset.n; });
 
+  // Ranking (assets/js/jogos-ranking.js, carregado com defer depois deste script).
+  function rk(m, a){ var go = function(){ if (window.LseRanking) window.LseRanking[m].apply(null, a); }; if (window.LseRanking) go(); else document.addEventListener('DOMContentLoaded', go); }
+  rk('onLogin', [function(){ if (!$('end').classList.contains('show') && feitos === 0) window.LseRanking.start('memoria', String(deck.length / 2)); }]);
+
   function novo(){
     clearInterval(timer); timer = null; t0 = 0; jogadas = 0; feitos = 0; abertas = []; travado = false;
     $('end').classList.remove('show');
     var pool = SINAIS.filter(function(s){ return !tema || s.c === tema; });
     var n = Math.min(pares, pool.length);
     var escolhidos = shuffle(pool.slice()).slice(0, n);
+    rk('start', ['memoria', String(n)]);
     deck = [];
     escolhidos.forEach(function(s){ deck.push({ s: s, tipo: 'v' }); deck.push({ s: s, tipo: 't' }); });
     shuffle(deck);
@@ -322,6 +329,7 @@ META-->
 
   function fim(){
     clearInterval(timer); timer = null;
+    rk('finish', [{ moves: jogadas }]);
     var seg = Math.round((Date.now() - t0) / 1000), n = deck.length / 2;
     var r = +ls(chave()) || 0, novoRec = !r || jogadas < r;
     if (novoRec) ls(chave(), String(jogadas));

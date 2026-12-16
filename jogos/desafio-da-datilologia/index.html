@@ -443,6 +443,10 @@ a{text-decoration:none;color:inherit}
 .how>div{background:none;border:none;box-shadow:none;border-radius:0;padding:24px 26px}
 .how>div+div{border-left:1px dashed rgba(14,53,56,.16)}
 .how b{display:inline-flex;align-items:center;justify-content:center;min-width:46px;height:46px;padding:0 10px;border-radius:14px;background:rgba(79,209,197,.14);font-size:1.15rem;font-weight:900;color:var(--teal-dd);line-height:1;margin-bottom:12px}
+.how-lado .how-t{display:flex;align-items:center;gap:12px;margin-bottom:8px;background:none;border:none;box-shadow:none;border-radius:0;padding:0}
+.how-lado .how-t b{margin-bottom:0;flex-shrink:0}
+.how-lado .how-t h3{margin:0;font-size:1.02rem;font-weight:900;color:var(--p1);line-height:1.25}
+.how-lado p{font-size:.85rem;font-weight:300;color:var(--txm);line-height:1.55;margin:0}
 @media(max-width:760px){.how{grid-template-columns:1fr}.how>div+div{border-left:none;border-top:1px dashed rgba(14,53,56,.16)}}
 /* outros joguinhos */
 .oj-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
@@ -636,6 +640,8 @@ a{text-decoration:none;color:inherit}
     </div>
   </section>
 
+  <link rel="stylesheet" href="/assets/css/jogos-ranking.css?v=2"><section class="rk-sec" id="ranking" data-jogo="datilologia" aria-labelledby="rk-t"><div class="rk-w"><div class="rk"><div class="rk-cab"><div><span class="rk-lbl">Ranking</span><h2 id="rk-t">Quem mais pontua</h2><p>Entre com nome e e-mail. Depois de confirmar o e-mail, cada partida soma pontos no mural, aqui no site e no app Jogos em Libras.</p></div></div><div class="rk-corpo"><p class="rk-vazio">Carregando o ranking...</p></div></div></div></section><script src="/assets/js/jogos-ranking.js?v=2" defer></script>
+
   <section class="sec" aria-labelledby="como">
     <div class="w">
       <div class="sec-head"><span class="lbl">Como jogar</span><h2 id="como">Ler datilologia é um treino de olhar</h2><p>A palavra aparece soletrada no alfabeto manual da Libras. Leia as mãos, digite a resposta e veja quantas você acerta. Nomes, animais, frutas, cores, escola e até números.</p></div>
@@ -815,9 +821,14 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
   seg('niveis', function(b){ nivel = b.dataset.n; });
   seg('modos', function(b){ modo = b.dataset.m; });
 
+  // Ranking (assets/js/jogos-ranking.js, carregado com defer depois deste script).
+  function rk(m, a){ var go = function(){ if (window.LseRanking) window.LseRanking[m].apply(null, a); }; if (window.LseRanking) go(); else document.addEventListener('DOMContentLoaded', go); }
+  rk('onLogin', [function(){ if (!$('end').classList.contains('show')) window.LseRanking.start('datilologia', nivel); }]);
+
   function novo(){
     rodada = shuffle(pool()).slice(0, TOTAL);
     i = 0; pts = 0; res = [];
+    rk('start', ['datilologia', nivel]);
     $('pts').textContent = '0'; $('end').classList.remove('show'); $('jogo').hidden = false;
     rodadaAtual();
   }
@@ -878,6 +889,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click
 
   function fim(){
     $('bar').style.width = '100%';
+    rk('finish', [{ correct: pts }]);
     var k = 'lbse_datilologia_' + nivel, rec = +ls(k) || 0;
     if (pts > rec) ls(k, String(pts));
     $('sc').textContent = pts;

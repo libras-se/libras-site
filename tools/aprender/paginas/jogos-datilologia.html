@@ -161,6 +161,8 @@ META-->
     </div>
   </section>
 
+  {{RANKING:datilologia}}
+
   <section class="sec" aria-labelledby="como">
     <div class="w">
       <div class="sec-head"><span class="lbl">Como jogar</span><h2 id="como">Ler datilologia é um treino de olhar</h2><p>A palavra aparece soletrada no alfabeto manual da Libras. Leia as mãos, digite a resposta e veja quantas você acerta. Nomes, animais, frutas, cores, escola e até números.</p></div>
@@ -229,9 +231,14 @@ META-->
   seg('niveis', function(b){ nivel = b.dataset.n; });
   seg('modos', function(b){ modo = b.dataset.m; });
 
+  // Ranking (assets/js/jogos-ranking.js, carregado com defer depois deste script).
+  function rk(m, a){ var go = function(){ if (window.LseRanking) window.LseRanking[m].apply(null, a); }; if (window.LseRanking) go(); else document.addEventListener('DOMContentLoaded', go); }
+  rk('onLogin', [function(){ if (!$('end').classList.contains('show')) window.LseRanking.start('datilologia', nivel); }]);
+
   function novo(){
     rodada = shuffle(pool()).slice(0, TOTAL);
     i = 0; pts = 0; res = [];
+    rk('start', ['datilologia', nivel]);
     $('pts').textContent = '0'; $('end').classList.remove('show'); $('jogo').hidden = false;
     rodadaAtual();
   }
@@ -292,6 +299,7 @@ META-->
 
   function fim(){
     $('bar').style.width = '100%';
+    rk('finish', [{ correct: pts }]);
     var k = 'lbse_datilologia_' + nivel, rec = +ls(k) || 0;
     if (pts > rec) ls(k, String(pts));
     $('sc').textContent = pts;

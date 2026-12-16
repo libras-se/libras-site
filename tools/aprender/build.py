@@ -166,6 +166,19 @@ def outros_jogos(atual):
             '<h2 id="outros">Jogue também</h2></div><div class="oj-grid">' + cards + '</div></div></section>')
 
 
+RANKING_V = "2"
+
+
+def ranking(jogo):
+    """{{RANKING:jogo}}: quadro do ranking (assets/js/jogos-ranking.js), logo abaixo do jogo."""
+    return (f'<link rel="stylesheet" href="/assets/css/jogos-ranking.css?v={RANKING_V}">'
+            f'<section class="rk-sec" id="ranking" data-jogo="{jogo}" aria-labelledby="rk-t"><div class="rk-w"><div class="rk">'
+            '<div class="rk-cab"><div><span class="rk-lbl">Ranking</span><h2 id="rk-t">Quem mais pontua</h2>'
+            '<p>Entre com nome e e-mail. Depois de confirmar o e-mail, cada partida soma pontos no mural, aqui no site e no app Jogos em Libras.</p></div></div>'
+            '<div class="rk-corpo"><p class="rk-vazio">Carregando o ranking...</p></div>'
+            f'</div></div></section><script src="/assets/js/jogos-ranking.js?v={RANKING_V}" defer></script>')
+
+
 def areas_nav(url, fim=False):
     """Faixa de navegação entre as áreas educativas, logo abaixo do hero (ou no fim da página, nos jogos)."""
     links = []
@@ -255,6 +268,7 @@ def build(src):
     body = re.sub(r"\{\{SINAIS:([a-z0-9,\-]+)\}\}", lambda m: cards_sinais(m.group(1)), body)
     body = re.sub(r"\{\{ICONE_JOGO:([a-z\-]+)(?:\|([a-z\- ]+))?\}\}", lambda m: ICONES.svg(m.group(1), m.group(2) or ""), body)
     body = re.sub(r"\{\{OUTROS_JOGOS:([a-z\-]+)\}\}", lambda m: outros_jogos(m.group(1)), body)
+    body = re.sub(r"\{\{RANKING:([a-z\-]+)\}\}", lambda m: ranking(m.group(1)), body)
     body = re.sub(r"\{\{LEIA_NO_BLOG:([a-z0-9,\-]+)\}\}", lambda m: leia_no_blog(m.group(1)), body)
     if "{{PALAVRAS_JSON}}" in body:
         pal = json.loads((HERE / "palavras.json").read_text())
@@ -380,8 +394,60 @@ def sitemap():
     return len(urls)
 
 
+def catalogo_jogos():
+    """assets/jogos/sinais.json: fonte única dos sinais para os jogos do site e do app Jogos em Libras.
+
+    Só entra sinal com vídeo publicado. `bytes` do vídeo serve de versão para o app saber o que baixar de novo.
+    O site segue com a lista embutida em cada página (abre sem esperar outro arquivo); o app lê este JSON.
+    """
+    from datetime import date
+    data = json.loads((ROOT / "sinal/sinais.json").read_text())
+    sinais = []
+    for s in data["sinais"]:
+        slug = s["slug"]
+        mp4 = ROOT / f"assets/videos/sinais/{slug}.mp4"
+        if not mp4.exists():
+            continue
+        ilus = ROOT / f"assets/img/sinais/{slug}.webp"
+        sinais.append({
+            "slug": slug,
+            "palavra": s["palavra"],
+            "categoria": s["categoria"],
+            "resumo": s.get("resumo", ""),
+            "exemplo": (s.get("exemplos") or [""])[0],
+            "video": f"/assets/videos/sinais/{slug}.mp4",
+            "poster": f"/assets/videos/sinais/{slug}.webp",
+            "ilustracao": f"/assets/img/sinais/{slug}.webp" if ilus.exists() else None,
+            "bytes": mp4.stat().st_size,
+            "pagina": f"/sinal/{slug}/",
+        })
+    pal = json.loads((HERE / "palavras.json").read_text())
+    pal.pop("_leia", None)
+    out = {
+        "_leia": "Gerado por tools/aprender/build.py (catalogo_jogos). Não edite à mão: edite sinal/sinais.json e tools/aprender/palavras.json.",
+        "versao": 1,
+        "atualizado_em": date.today().isoformat(),
+        "base": SITE,
+        "interprete": data.get("interprete"),
+        "categorias": sorted({x["categoria"] for x in sinais}),
+        "sinais": sinais,
+        "datilologia": pal,
+    }
+    dest = ROOT / "assets/jogos/sinais.json"
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    novo = json.dumps(out, ensure_ascii=False, indent=1)
+    # Não muda a data à toa: só regrava se o conteúdo (sem a data) mudou.
+    if dest.exists():
+        velho = json.loads(dest.read_text())
+        if {k: v for k, v in velho.items() if k != "atualizado_em"} == {k: v for k, v in out.items() if k != "atualizado_em"}:
+            return len(sinais)
+    dest.write_text(novo + "\n")
+    return len(sinais)
+
+
 if __name__ == "__main__":
     filtro = sys.argv[1] if len(sys.argv) > 1 else ""
     feitas = [build(p) for p in sorted((HERE / "paginas").glob("*.html")) if p.stem.startswith(filtro)]
     print("\n".join(f"ok  {u}" for u in feitas) or "nenhuma página encontrada")
     print(f"ok  sitemap.xml ({sitemap()} URLs no bloco APRENDER:SITEMAP)")
+    print(f"ok  assets/jogos/sinais.json ({catalogo_jogos()} sinais com vídeo)")

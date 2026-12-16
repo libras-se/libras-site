@@ -185,6 +185,8 @@ META-->
     </div>
   </section>
 
+  {{RANKING:quiz}}
+
   <section class="sec" aria-labelledby="como">
     <div class="w">
       <div class="sec-head">
@@ -264,10 +266,15 @@ META-->
     return shuffle([certo].concat(mesmos.concat(outros).slice(0, 3)));
   }
 
+  // Ranking (assets/js/jogos-ranking.js, carregado com defer depois deste script).
+  function rk(m, a){ var go = function(){ if (window.LseRanking) window.LseRanking[m].apply(null, a); }; if (window.LseRanking) go(); else document.addEventListener('DOMContentLoaded', go); }
+  rk('onLogin', [function(){ if (!$('end').classList.contains('show')) window.LseRanking.start('quiz', tema || 'todos'); }]);
+
   function novo(){
     var pool = SINAIS.filter(function(s){ return !tema || s.c === tema; });
     rodada = shuffle(pool.slice()).slice(0, Math.min(TOTAL, pool.length));
     i = 0; pts = 0; resp = [];
+    rk('start', ['quiz', tema || 'todos']);
     $('tot').textContent = rodada.length; $('pts').textContent = '0';
     $('end').classList.remove('show'); $('jogo').hidden = false;
     pergunta();
@@ -322,6 +329,7 @@ META-->
 
   function fim(){
     vid.pause();
+    rk('finish', [{ correct: pts }]);
     $('bar').style.width = '100%';
     var n = rodada.length, k = 'lbse_quiz_' + (tema || 'todos'), rec = +ls(k) || 0;
     if (pts > rec) ls(k, String(pts));

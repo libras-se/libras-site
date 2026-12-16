@@ -158,6 +158,7 @@ function blockTela(p) {
           ${toggles}
         </div>
         <p class="lp-tela-note">Cena ilustrativa criada para esta demonstração. A janela mostra uma intérprete real da rede LIBRAS.SE.</p>
+        ${hasAd ? '<p class="lp-tela-note"><a href="/audiodescricao/" style="color:#14767c;text-decoration:underline;font-weight:700">Ouça uma amostra real de audiodescrição</a>, feita no nosso estúdio, com entrega em até 7 dias.</p>' : ''}
       </div>
       <div class="lp-stage lp-rv lp-r">
         <div class="lp-screen" data-libras="on" data-lse="on" data-ad="${hasAd ? 'on' : 'off'}">

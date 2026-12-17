@@ -69,7 +69,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     "addressCountry": "BR"
   },
   "areaServed": {"@type": "Country", "name": "Brasil"},
-  "priceRange": "R$100–R$450 por minuto",
+  "priceRange": "R$40–R$350 por minuto",
   "openingHours": "Mo-Su 00:00-23:59",
   "sameAs": [
     "https://instagram.com/libras.se",
@@ -86,7 +86,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@type": "Offer",
         "name": "Entrega em 7 dias",
         "description": "Tradução em Libras para vídeos, filmes e produções audiovisuais com entrega em 7 dias",
-        "price": "100",
+        "price": "40",
         "priceCurrency": "BRL",
         "unitCode": "MIN"
       },
@@ -94,7 +94,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@type": "Offer",
         "name": "Entrega em 24 horas",
         "description": "Tradução em Libras para vídeos, filmes e produções audiovisuais com entrega em 24 horas",
-        "price": "150",
+        "price": "100",
         "priceCurrency": "BRL",
         "unitCode": "MIN"
       },
@@ -102,7 +102,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         "@type": "Offer",
         "name": "Entrega Expressa em 1 hora",
         "description": "Janela de Libras urgente para vídeos, filmes e campanhas com entrega expressa em 1 hora",
-        "price": "450",
+        "price": "350",
         "priceCurrency": "BRL",
         "unitCode": "MIN"
       }
@@ -162,7 +162,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "Quais são os prazos e preços disponíveis?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Três planos: 7 dias por R$100/min, 24 horas por R$150/min e Expresso em 1 hora por R$450/min. Há também pacotes com minutos bônus: 15 min + 5 grátis, 30 min + 10 grátis e 45 min + 15 grátis, quanto maior o pacote, mais você economiza."
+        "text": "Três prazos: 7 dias por R$40/min, 24 horas por R$100/min e Expresso em 1 hora por R$350/min. Para grandes volumes de vídeo, negociamos condições especiais: agende uma conversa em libras.se/agendar."
       }
     },
     {
@@ -218,7 +218,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "name": "Vocês atendem produtoras, agências e festivais de cinema?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Sim. Trabalhamos com produtoras, agências de publicidade, festivais e mostras, emissoras e plataformas de streaming. Oferecemos entrega por lote para programações inteiras e pacotes recorrentes para séries e temporadas. Peça um orçamento para o seu projeto."
+        "text": "Sim. Trabalhamos com produtoras, agências de publicidade, festivais e mostras, emissoras e plataformas de streaming. Oferecemos entrega por lote para programações inteiras e condições negociadas para grandes volumes, como séries e temporadas. Peça um orçamento para o seu projeto."
       }
     }
   ]
@@ -777,7 +777,45 @@ picture{display:block}.li picture,.press-logo-link picture{display:contents}.map
 @media(max-width:1024px){.pp-links{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:768px){#proposito{padding:52px 0 56px}.pp-top{grid-template-columns:1fr;gap:28px}.pp-links-t{margin-top:36px}.pp-links{grid-template-columns:1fr 1fr}.pp-links .pp-b:last-child{grid-column:1/-1}}
 @media(max-width:480px){.pp-links{grid-template-columns:1fr;gap:10px}.pp-links .pp-b:last-child{grid-column:auto}}
-#how,#notai,#works,#press,#pricing,#packages,#faq,#ctastrip,#wppform,#proposito{scroll-margin-top:90px}
+#how,#plataforma,#notai,#works,#press,#pricing,#packages,#faq,#ctastrip,#wppform,#proposito{scroll-margin-top:90px}
+/* ── plataforma (processo de tecnologia + demonstração) ── */
+#plataforma{padding:104px 0 96px;position:relative;z-index:1}
+.pf-hdr{text-align:center;max-width:720px;margin:0 auto 52px}
+.pf-hdr h2{font-family:'M',sans-serif;font-weight:900;font-size:clamp(2rem,calc(4vw * var(--fz,1)),3.1rem);color:var(--p1);letter-spacing:-.035em;line-height:1.08;margin-top:14px}
+.pf-hdr p{font-size:.94rem;font-weight:300;color:var(--txs);margin-top:12px}
+.pf-steps{list-style:none;display:grid;grid-template-columns:repeat(6,1fr);gap:18px;counter-reset:pf}
+.pf-st{grid-column:span 2;padding:0;border-radius:var(--rlg);display:flex;flex-direction:column}
+.pf-st:nth-child(n+4){grid-column:span 3}
+.pf-fig{margin:0;aspect-ratio:3/2;overflow:hidden;background:var(--bg2);border-bottom:1px solid var(--border)}
+.pf-fig img{width:100%;height:100%;object-fit:cover;display:block}
+.pf-b{padding:18px 22px 22px;display:flex;flex-direction:column;gap:6px;flex:1}
+.pf-n{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:var(--gc);color:#fff;font-size:.78rem;font-weight:900;flex-shrink:0}
+.pf-t{display:flex;align-items:center;gap:10px}
+.pf-st h3{font-family:'M',sans-serif;font-weight:900;font-size:1.02rem;color:var(--p1);letter-spacing:-.01em;line-height:1.25}
+.pf-st p{font-size:.84rem;font-weight:300;color:var(--txs);line-height:1.55}
+.pf-st a{color:var(--teal-dd);font-weight:700}
+.pf-st.pf-est{border:1.5px solid rgba(79,209,197,.45)!important}
+.pf-tag{align-self:flex-start;font-size:.62rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--teal-dd);background:rgba(79,209,197,.12);border:1px solid rgba(79,209,197,.3);border-radius:var(--rpill);padding:3px 10px;margin-top:4px}
+.pf-demo{margin-top:34px;padding:34px 38px;border-radius:var(--rxl);display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap;background:linear-gradient(120deg,rgba(255,255,255,.9),rgba(223,242,240,.9))!important;border:1.5px solid rgba(79,209,197,.35)!important}
+.pf-demo-t{flex:1 1 360px}
+.pf-demo h3{font-family:'M',sans-serif;font-weight:900;font-size:clamp(1.35rem,calc(2.4vw * var(--fz,1)),1.85rem);color:var(--p1);letter-spacing:-.03em;line-height:1.15;margin-top:10px}
+.pf-demo p{font-size:.9rem;font-weight:300;color:var(--txs);margin-top:8px;max-width:560px}
+.pf-demo-btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero-demo{display:inline-flex;align-items:center;gap:8px;margin:-4px 0 18px;font-size:.8rem;font-weight:700;color:var(--teal-dd);border:1px solid rgba(79,209,197,.35);background:rgba(255,255,255,.6);border-radius:var(--rpill);padding:7px 16px;transition:var(--tr)}
+.hero-demo:hover{background:rgba(79,209,197,.12);transform:translateY(-1px)}
+.hero-demo:focus-visible,.pf-st a:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.hero-demo svg{width:1em;height:1em;flex-shrink:0}
+/* grandes volumes (substitui a tabela de pacotes) */
+.vol-box{max-width:980px;margin:0 auto;padding:44px 48px;border-radius:var(--rx2);display:grid;grid-template-columns:1.3fr 1fr;gap:36px;align-items:center}
+.vol-box h2{font-family:'M',sans-serif;font-weight:900;font-size:clamp(1.8rem,calc(3.4vw * var(--fz,1)),2.6rem);color:var(--p1);letter-spacing:-.035em;line-height:1.08;margin-top:14px}
+.vol-box p{font-size:.92rem;font-weight:300;color:var(--txs);margin-top:12px}
+.vol-list{list-style:none;display:flex;flex-direction:column;gap:10px}
+.vol-list li{display:flex;gap:10px;align-items:flex-start;font-size:.86rem;color:var(--txt);background:rgba(255,255,255,.6);border:1px solid var(--border);border-radius:var(--rmd);padding:12px 14px}
+.vol-list li::before{content:'\2713';color:var(--teal-dd);font-weight:900}
+.vol-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:1024px){.pf-steps{grid-template-columns:1fr 1fr}.pf-st,.pf-st:nth-child(n+4){grid-column:span 1}.pf-st:last-child{grid-column:1/-1}}
+@media(max-width:768px){#plataforma{padding:64px 0 56px}.pf-hdr{margin-bottom:32px}.pf-steps{grid-template-columns:1fr}.pf-st:last-child{grid-column:auto}.pf-demo{padding:26px 22px}.pf-demo-btns .btn,.vol-btns .btn{width:100%;justify-content:center;white-space:normal}.vol-box{grid-template-columns:1fr;padding:30px 22px;gap:22px}}
+
 .av-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;max-width:960px;margin:0 auto}
 .av-link{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:11px 18px;border-radius:var(--rpill);background:rgba(255,255,255,.76);border:1px solid rgba(79,209,197,.26);box-shadow:var(--sh);color:var(--p1);font-size:.84rem;font-weight:900;line-height:1;text-decoration:none;white-space:nowrap;transition:var(--tr)}
 .av-link::after{content:'→';color:var(--teal-dd);font-weight:900;transition:transform .25s ease}
@@ -923,6 +961,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             Falar no WhatsApp
           </a>
         </div>
+        <a href="/agendar/?topic=Demonstra%C3%A7%C3%A3o+da+plataforma&amp;origem=home-hero" class="hero-demo rv d3"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>Agende uma demonstração da plataforma</a>
         <div class="hero-trust rv d4" aria-label="Diferenciais do serviço">
           <span>Intérpretes humanos</span>
           <span>Arquivo pronto para editar</span>
@@ -1020,6 +1059,35 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <span>Pagamento online</span>
       <div class="how-pay-sep" aria-hidden="true"></div>
       <span>Simples e direto</span>
+    </div>
+  </div>
+</section>
+
+<section id="plataforma" aria-labelledby="plataforma-title">
+  <div class="w">
+    <div class="pf-hdr rv">
+      <div class="lbl" style="margin:0 auto">Nossa tecnologia</div>
+      <h2 id="plataforma-title">Do upload à janela de Libras, <span class="gt2">tudo numa só plataforma</span></h2>
+      <p>Tecnologia própria em cada etapa, com intérpretes humanos no centro do processo.</p>
+    </div>
+    <ol class="pf-steps" aria-label="Como o seu vídeo é traduzido, passo a passo">
+      <li class="pf-st glass rv d1"><figure class="pf-fig"><picture><source type="image/webp" srcset="/assets/img/home/processo-huet-640.webp 640w, /assets/img/home/processo-huet.webp 1200w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"><img src="/assets/img/home/processo-huet-640.webp" alt="Ilustração: notebook com a plataforma HUET aberta, um vídeo sendo enviado e a barra de progresso pela metade" width="640" height="427" loading="lazy" decoding="async"></picture></figure><div class="pf-b"><div class="pf-t"><span class="pf-n" aria-hidden="true">1</span><h3>Você envia no HUET</h3></div><p>Sobe o vídeo, escolhe a posição da janela e o prazo. Pagamento online, sem burocracia.</p></div></li>
+      <li class="pf-st glass rv d2"><figure class="pf-fig"><picture><source type="image/webp" srcset="/assets/img/home/processo-rede-640.webp 640w, /assets/img/home/processo-rede.webp 1200w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"><img src="/assets/img/home/processo-rede-640.webp" alt="Ilustração: mapa do Brasil com intérpretes em várias regiões ligados a um vídeo no centro" width="640" height="427" loading="lazy" decoding="async"></picture></figure><div class="pf-b"><div class="pf-t"><span class="pf-n" aria-hidden="true">2</span><h3>A plataforma distribui</h3></div><p>O vídeo vai para a nossa rede de +50 intérpretes pelo Brasil, conforme o prazo e a experiência de cada um.</p></div></li>
+      <li class="pf-st pf-est glass rv d3"><figure class="pf-fig"><picture><source type="image/webp" srcset="/assets/img/home/processo-estudio-640.webp 640w, /assets/img/home/processo-estudio.webp 1200w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"><img src="/assets/img/home/processo-estudio-640.webp" alt="Ilustração: intérprete sentada diante de um fundo verde, com ring light e monitor mostrando o recorte da imagem" width="640" height="427" loading="lazy" decoding="async"></picture></figure><div class="pf-b"><div class="pf-t"><span class="pf-n" aria-hidden="true">3</span><h3>Gravação no Libras.se Estúdio</h3></div><p>Nosso app para Windows e Mac calibra a câmera, faz o recorte do chroma e envia tudo no mesmo padrão. <a href="/estudio/">Conheça o Libras.se Estúdio</a>.</p><span class="pf-tag">App próprio · Windows e Mac</span></div></li>
+      <li class="pf-st glass rv d4"><figure class="pf-fig"><picture><source type="image/webp" srcset="/assets/img/home/processo-revisao-640.webp 640w, /assets/img/home/processo-revisao.webp 1200w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"><img src="/assets/img/home/processo-revisao-640.webp" alt="Ilustração: monitor com a linha do tempo de um vídeo, lupa e selo de aprovado" width="640" height="427" loading="lazy" decoding="async"></picture></figure><div class="pf-b"><div class="pf-t"><span class="pf-n" aria-hidden="true">4</span><h3>Validação técnica e revisão</h3></div><p>Cada gravação passa por checagem automática de imagem e som e pela revisão da equipe antes de chegar até você.</p></div></li>
+      <li class="pf-st glass rv d5"><figure class="pf-fig"><picture><source type="image/webp" srcset="/assets/img/home/processo-entrega-640.webp 640w, /assets/img/home/processo-entrega.webp 1200w" sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 380px"><img src="/assets/img/home/processo-entrega-640.webp" alt="Ilustração: televisão exibindo um filme com a janela de Libras no canto inferior direito e um aviso de download concluído" width="640" height="427" loading="lazy" decoding="async"></picture></figure><div class="pf-b"><div class="pf-t"><span class="pf-n" aria-hidden="true">5</span><h3>Entrega com a janela no padrão</h3></div><p>Vídeo com a Libras inserida e arquivo ProRes 4444 com canal alpha, pronto para editar e publicar.</p></div></li>
+    </ol>
+    <p class="rv" style="font-size:.72rem;color:var(--txm);text-align:center;margin-top:14px">Imagens ilustrativas.</p>
+    <div class="pf-demo glass rv">
+      <div class="pf-demo-t">
+        <div class="lbl">Demonstração</div>
+        <h3>Agende uma demonstração</h3>
+        <p>Converse com a gente sobre a plataforma e como funcionamos. São 30 minutos por Google Meet, sem compromisso, no horário que for melhor para você.</p>
+      </div>
+      <div class="pf-demo-btns">
+        <a href="/agendar/?topic=Demonstra%C3%A7%C3%A3o+da+plataforma&amp;origem=home-plataforma" class="btn bp">Agendar demonstração</a>
+        <a href="/estudio/" class="btn bo">Conhecer o Libras.se Estúdio</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1195,7 +1263,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="prc-icon" aria-hidden="true"><svg class="svg-ico svg-ico-calendar" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>
         <div class="prc-period" aria-label="7 dias">7d</div>
         <div class="prc-name">Entrega Estendida</div>
-        <div class="prc-price">R$100<span>/min</span></div>
+        <div class="prc-price">R$40<span>/min</span></div>
         <p class="prc-desc">Ideal para projetos sem urgência.</p>
         <a href="https://huet.libras.se/" target="_blank" rel="noopener noreferrer" class="btn bo" style="width:100%;padding:12px;font-size:.84rem" aria-label="Traduzir, 7 dias: contratar a entrega em 7 dias">Traduzir, 7 dias</a>
       </div>
@@ -1204,7 +1272,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="prc-icon" aria-hidden="true"><svg class="svg-ico svg-ico-package" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M21 8l-9-5-9 5 9 5 9-5z"/><path d="M3 8v9l9 5 9-5V8"/><path d="M12 13v9"/></svg></span>
         <div class="prc-period" aria-label="24 horas">24h</div>
         <div class="prc-name">Entrega Padrão</div>
-        <div class="prc-price" style="color:var(--teal-dd)">R$150<span>/min</span></div>
+        <div class="prc-price" style="color:var(--teal-dd)">R$100<span>/min</span></div>
         <p class="prc-desc">Tradução profissional certificada.</p>
         <a href="https://huet.libras.se/" target="_blank" rel="noopener noreferrer" class="btn bt" style="width:100%;padding:12px;font-size:.84rem" aria-label="Traduzir, 24h: contratar a entrega em 24 horas">Traduzir, 24h</a>
       </div>
@@ -1212,7 +1280,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <span class="prc-icon" aria-hidden="true"><svg class="svg-ico svg-ico-zap" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>
         <div class="prc-period" aria-label="1 hora">1h</div>
         <div class="prc-name">Modo Expresso</div>
-        <div class="prc-price">R$450<span>/min</span></div>
+        <div class="prc-price">R$350<span>/min</span></div>
         <p class="prc-desc">Libras inserida + Alpha ProRes 4444.</p>
         <a href="https://huet.libras.se/" target="_blank" rel="noopener noreferrer" class="btn bp" style="width:100%;padding:12px;font-size:.84rem" aria-label="Traduzir agora, Expresso: entrega em 1 hora">Traduzir agora, Expresso</a>
       </div>
@@ -1227,73 +1295,22 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 <section id="packages" aria-labelledby="packages-title">
   <div class="w">
-    <div class="pkg-hdr rv">
-      <div class="lbl" style="margin:0 auto 14px">Pacotes, Compre menos, ganhe mais</div>
-      <h2 id="packages-title">Quanto mais minutos,<br/>mais você <span class="gt2">ganha</span></h2>
-      <p>Compre um pacote e receba minutos extras grátis. Funciona para qualquer plano de entrega.</p>
-    </div>
-    <div class="pkg-grid" role="list" aria-label="Pacotes disponíveis">
-      <div class="glass pkgc pkgc-avulso rv" style="position:relative" role="listitem">
-        <div class="pkg-vs-label">Preço avulso</div>
-        <div class="pkg-buy-line">Compre</div>
-        <div class="pkg-amount">1 <sub>min</sub></div>
-        <div class="pkg-buy-line">Receba</div>
-        <div class="pkg-receive-line" style="color:var(--txm)">1 <sub>min</sub></div>
-        <div class="pkg-rows">
-          <div class="pkg-row-header"><span>Tempo de entrega</span><span>Valor</span></div>
-          <div class="pkg-row"><span class="pkg-row-l">7 dias</span><div class="pkg-row-r"><div class="pkg-row-p">R$100</div></div></div>
-          <div class="pkg-row"><span class="pkg-row-l">24h</span><div class="pkg-row-r"><div class="pkg-row-p">R$150</div></div></div>
-          <div class="pkg-row"><span class="pkg-row-l">1h <svg class="svg-ico svg-ico-zap" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><div class="pkg-row-r"><div class="pkg-row-p">R$450</div></div></div>
+    <div class="vol-box glass rv">
+      <div>
+        <div class="lbl">Grandes volumes</div>
+        <h2 id="packages-title">Muitos vídeos? <span class="gt2">A gente negocia.</span></h2>
+        <p>Para produtoras, agências, escolas, empresas e órgãos públicos com volume grande ou recorrente, negociamos condições especiais.</p>
+        <div class="vol-btns">
+          <a href="/agendar/?topic=Grandes+volumes+de+v%C3%ADdeo&amp;origem=home-volumes" class="btn bp">Agendar uma conversa</a>
+          <a href="https://wa.me/5548996367511?text=Ol%C3%A1%2C+tenho+um+volume+grande+de+v%C3%ADdeos+e+quero+negociar+condi%C3%A7%C3%B5es!" target="_blank" rel="noopener noreferrer" class="btn bo">Falar no WhatsApp</a>
         </div>
-        <a href="https://huet.libras.se/" target="_blank" rel="noopener noreferrer" class="btn bo" style="width:100%;justify-content:center;font-size:.82rem" aria-label="Contratar avulso">Contratar avulso</a>
       </div>
-      <div class="glass pkgc pop rv d1" style="position:relative" role="listitem">
-        <div class="pkg-corner-badge">POPULAR</div>
-        <div class="pkg-free-tag">+5 min GRÁTIS <svg class="svg-ico svg-ico-gift" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H8a2.5 2.5 0 1 1 2.5-2.5C10.5 6 12 7 12 7z"/><path d="M12 7h4a2.5 2.5 0 1 0-2.5-2.5C13.5 6 12 7 12 7z"/></svg></div>
-        <div class="pkg-buy-line">Compre</div>
-        <div class="pkg-amount">15<sub>min</sub></div>
-        <div class="pkg-buy-line">Receba</div>
-        <div class="pkg-receive-line">20<sub>min</sub></div>
-        <div class="pkg-rows">
-          <div class="pkg-row-header"><span>Tempo de entrega</span><span>Valor</span></div>
-          <div class="pkg-row"><span class="pkg-row-l">7 dias</span><div class="pkg-row-r"><div class="pkg-row-p">R$1.500</div></div></div>
-          <div class="pkg-row hl"><span class="pkg-row-l">24h <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></span><div class="pkg-row-r"><div class="pkg-row-p">R$2.250</div></div></div>
-          <div class="pkg-row"><span class="pkg-row-l">1h <svg class="svg-ico svg-ico-zap" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><div class="pkg-row-r"><div class="pkg-row-p">R$6.750</div></div></div>
-        </div>
-        <a href="https://huet.libras.se/" target="_blank" rel="noopener noreferrer" class="btn bt" style="width:100%;justify-content:center" aria-label="Contratar pacote 20 minutos">Contratar</a>
-      </div>
-      <div class="glass pkgc rv d2" style="position:relative;border:1.5px solid rgba(79,209,197,.35)!important;background:rgba(255,255,255,.85)!important" role="listitem">
-        <div class="pkg-free-tag">+10 min GRÁTIS <svg class="svg-ico svg-ico-gift" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M20 12v10H4V12"/><path d="M2 7h20v5H2z"/><path d="M12 22V7"/><path d="M12 7H8a2.5 2.5 0 1 1 2.5-2.5C10.5 6 12 7 12 7z"/><path d="M12 7h4a2.5 2.5 0 1 0-2.5-2.5C13.5 6 12 7 12 7z"/></svg></div>
-        <div class="pkg-buy-line">Compre</div>
-        <div class="pkg-amount">30<sub>min</sub></div>
-        <div class="pkg-buy-line">Receba</div>
-        <div class="pkg-receive-line">40<sub>min</sub></div>
-        <div class="pkg-rows">
-          <div class="pkg-row-header"><span>Tempo de entrega</span><span>Valor</span></div>
-          <div class="pkg-row"><span class="pkg-row-l">7 dias</span><div class="pkg-row-r"><div class="pkg-row-p">R$3.000</div></div></div>
-          <div class="pkg-row hl"><span class="pkg-row-l">24h <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></span><div class="pkg-row-r"><div class="pkg-row-p">R$4.500</div></div></div>
-          <div class="pkg-row"><span class="pkg-row-l">1h <svg class="svg-ico svg-ico-zap" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><div class="pkg-row-r"><div class="pkg-row-p">R$13.500</div></div></div>
-        </div>
-        <a href="https://huet.libras.se/" target="_blank" rel="noopener noreferrer" class="btn bgl" style="width:100%;justify-content:center" aria-label="Contratar pacote 40 minutos">Contratar</a>
-      </div>
-      <div class="glass pkgc best rv d3" style="position:relative" role="listitem">
-        <div class="pkg-corner-badge">MELHOR VALOR</div>
-        <div class="pkg-free-tag" style="background:linear-gradient(130deg,#f59e0b,#ef4444)">+15 min GRÁTIS <svg class="svg-ico svg-ico-flame" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M8.5 14.5A4.5 4.5 0 0 0 12 22a4.5 4.5 0 0 0 4-7c-1.3-2-1.5-3.2-1-5-2 1-3.5 2.4-4 4-.8-2.5.1-5.2 2-8-4 2.2-7 6.2-4.5 8.5z"/></svg></div>
-        <div class="pkg-buy-line">Compre</div>
-        <div class="pkg-amount">45<sub>min</sub></div>
-        <div class="pkg-buy-line">Receba</div>
-        <div class="pkg-receive-line">60<sub>min</sub></div>
-        <div class="pkg-rows">
-          <div class="pkg-row-header"><span>Tempo de entrega</span><span>Valor</span></div>
-          <div class="pkg-row"><span class="pkg-row-l">7 dias</span><div class="pkg-row-r"><div class="pkg-row-p">R$4.500</div></div></div>
-          <div class="pkg-row hl"><span class="pkg-row-l">24h <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></span></span><div class="pkg-row-r"><div class="pkg-row-p">R$6.750</div></div></div>
-          <div class="pkg-row"><span class="pkg-row-l">1h <svg class="svg-ico svg-ico-zap" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></svg></span><div class="pkg-row-r"><div class="pkg-row-p">R$20.250</div></div></div>
-        </div>
-        <a href="https://huet.libras.se/" target="_blank" rel="noopener noreferrer" class="btn bp" style="width:100%;justify-content:center" aria-label="Contratar pacote 60 minutos, melhor valor">Contratar</a>
-      </div>
-    </div>
-    <div class="pkg-note rv d5">
-      <svg class="svg-ico svg-ico-bulb" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1em;height:1em;display:inline-block;vertical-align:-.125em;flex-shrink:0"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12c.7.6 1 1.4 1 2h6c0-.6.3-1.4 1-2a7 7 0 0 0-4-12z"/></svg> Os preços variam conforme o <strong>prazo de entrega</strong> escolhido. Os pacotes funcionam para todos os planos. Quanto maior o pacote, mais minutos grátis você recebe. <a href="#wppform">Fale conosco</a> para montar o melhor pacote para o seu projeto.
+      <ul class="vol-list" aria-label="O que entra na negociação">
+        <li>Valor por minuto conforme o volume total</li>
+        <li>Prazo e entregas por lote alinhados ao seu cronograma</li>
+        <li>Contrato, proposta ou orçamento para edital</li>
+        <li>Coordenação dedicada e o mesmo padrão em todos os vídeos</li>
+      </ul>
     </div>
   </div>
 </section>
@@ -1315,7 +1332,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </details>
       <details class="faq-item rv d3">
         <summary>Quais são os prazos e preços disponíveis? <span class="faq-icon" aria-hidden="true">+</span></summary>
-        <div class="faq-body"><p>Três planos: <strong>7 dias</strong> por R$100/min, <strong>24 horas</strong> por R$150/min e <strong>Expresso em 1 hora</strong> por R$450/min. Há também pacotes com minutos bônus: 15 min + 5 grátis, 30 min + 10 grátis e 45 min + 15 grátis, quanto maior o pacote, mais você economiza.</p></div>
+        <div class="faq-body"><p>Três prazos: <strong>7 dias</strong> por R$40/min, <strong>24 horas</strong> por R$100/min e <strong>Expresso em 1 hora</strong> por R$350/min. Para grandes volumes de vídeo, negociamos condições especiais: <a href="/agendar/?topic=Grandes+volumes+de+v%C3%ADdeo&amp;origem=home-faq">agende uma conversa</a>.</p></div>
       </details>
       <details class="faq-item rv d4">
         <summary>Que arquivo recebo após a tradução? <span class="faq-icon" aria-hidden="true">+</span></summary>
@@ -1343,7 +1360,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       </details>
       <details class="faq-item rv">
         <summary>Vocês atendem produtoras, agências e festivais de cinema? <span class="faq-icon" aria-hidden="true">+</span></summary>
-        <div class="faq-body"><p>Sim. Trabalhamos com produtoras, agências de publicidade, <a href="/acessibilidade-para-festival-de-cinema/">festivais e mostras</a>, emissoras e plataformas de streaming. Oferecemos entrega por lote para programações inteiras e pacotes recorrentes para séries e temporadas. <a href="/orcamento/">Peça um orçamento</a> para o seu projeto.</p></div>
+        <div class="faq-body"><p>Sim. Trabalhamos com produtoras, agências de publicidade, <a href="/acessibilidade-para-festival-de-cinema/">festivais e mostras</a>, emissoras e plataformas de streaming. Oferecemos entrega por lote para programações inteiras e condições negociadas para grandes volumes, como séries e temporadas. <a href="/orcamento/">Peça um orçamento</a> para o seu projeto.</p></div>
       </details>
     </div>
   </div>
@@ -1464,7 +1481,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <li><a href="/tradutor-de-libras/">Tradução de Vídeo</a></li>
           <li><a href="https://libras.se/solucoes/">Video Aulas</a></li>
           <li><a href="https://libras.se/solucoes/">Ao Vivo</a></li>
-          <li><a href="https://libras.se/solucoes/">Pacotes</a></li>
+          <li><a href="https://libras.se/solucoes/#packages">Grandes volumes</a></li>
         </ul>
       </div>
       <div class="ft-col">

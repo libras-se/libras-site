@@ -118,7 +118,7 @@ function faqFor(p) {
 	return [
 		{
 			q: 'Os valores são negociáveis?',
-			a: `Sim. Os valores desta página são referência para você planejar. Volume, recorrência, prazo, pacotes por lote e o orçamento aprovado no edital entram na conversa, e montamos uma proposta que caiba no seu projeto de ${p.label}. Fale com a gente pelo WhatsApp ou agende uma conversa.`,
+			a: `Sim. Os valores desta página são referência para você planejar. Volume, recorrência, prazo e o orçamento aprovado no edital entram na conversa: em grandes volumes, negociamos condições especiais, e montamos uma proposta que caiba no seu projeto de ${p.label}. Fale com a gente pelo WhatsApp ou agende uma conversa.`,
 		},
 		{
 			q: 'Vocês fornecem orçamento para inscrição em edital?',
@@ -315,7 +315,7 @@ function blockValores(p) {
         <span class="lp-lbl">Valores e orçamento</span>
         <h2 class="lp-h2" id="lp-valores-h">Valores de referência. <span class="lp-gt">Negociação de verdade.</span></h2>
         <p class="lp-sub">${esc(v.prices)}. Esses valores são uma base para você planejar, <strong>não uma tabela fechada</strong>: volume, recorrência, prazo e o valor aprovado no edital entram na conversa, e a gente ajusta a proposta para caber no seu projeto.</p>
-        <div class="lp-tags"><span>Desconto por volume</span><span>Pacotes por lote</span><span>Prazo que cabe no cronograma</span><span>Valor alinhado ao edital</span></div>
+        <div class="lp-tags"><span>Desconto por volume</span><span>Grandes volumes negociados</span><span>Prazo que cabe no cronograma</span><span>Valor alinhado ao edital</span></div>
         <ol class="lp-steps" aria-label="Como sai o orçamento prévio">
           <li><b>1</b><div><strong>Crie a sua conta grátis no HUET</strong><span>Leva um minuto, com Google, WhatsApp ou e-mail.</span></div></li>
           <li><b>2</b><div><strong>${s2}</strong><span>O cálculo é feito na hora, com os valores de referência.</span></div></li>

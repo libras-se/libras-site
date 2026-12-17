@@ -31,11 +31,12 @@ A LIBRAS.SE cria acessibilidade para videos, filmes, documentarios, series, curt
 ## Paginas comerciais principais
 
 - [Pagina inicial](https://libras.se/): traducao em Libras para videos e filmes com interpretes reais, entrega expressa em 1 hora (tambem 24h ou 7 dias) e arquivo ProRes pronto para edicao e publicacao.
-- [Solucoes](https://libras.se/solucoes/): traducao de video, interpretacao ao vivo, videoaulas acessiveis e pacotes de Libras para empresas, emissoras e plataformas.
+- [Solucoes](https://libras.se/solucoes/): traducao de video, interpretacao ao vivo, videoaulas acessiveis e condicoes negociadas para grandes volumes de empresas, emissoras e plataformas.
 - [Orcamento](https://libras.se/orcamento/): solicitacao de proposta para janela de Libras em filmes, longas, documentarios, series, campanhas e conteudos audiovisuais.
 - [Tecnologia](https://libras.se/tecnologia/): OBS Studio customizado, upload automatico via API, dashboard de revisao e plugin em desenvolvimento para Adobe Premiere e DaVinci Resolve.
 - [Audiodescricao](https://libras.se/audiodescricao/): audiodescricao para filmes, series, documentarios, videoaulas e projetos culturais, feita por audiodescritores no estudio proprio da LIBRAS.SE, com voz escolhida para cada obra, revisao so pelo ouvido e entrega em ate 7 dias (video mixado, faixa separada, roteiro com timecode e WebVTT). Tem amostra com e sem AD.
 - [Libras.se Estudio](https://libras.se/estudio/): software e servico para equipes de interpretes, feito por interpretes, com suporte 24/7 e reuniao mensal (legenda antecipada, resumo e glossario de cada video para o interprete, calibracao do chroma key com nota, gravacao Full HD, controle pelo celular, envio automatico, aviso no WhatsApp e painel de producao). Escala com a rede de mais de 50 interpretes da LIBRAS.SE pelo Brasil.
+- [Agendar uma demonstracao](https://libras.se/agendar/): conversa por video (Google Meet) com a equipe para conhecer a plataforma Huet, o Libras.se Estudio e como funcionamos; grandes volumes tem condicoes negociadas.
 - [Portfolio](https://libras.se/portfolio/): mais de 340 videos interpretados em Libras para marcas como Itau, Nubank, Salesforce, Natura e Ministerio da Saude.
 - [Proposito](https://libras.se/proposito/): razao de existir, valores e visao da empresa sobre comunicacao em Libras.
 - [Seja TIL](https://libras.se/sejatils/): cadastro de interpretes parceiros, com horario flexivel, software proprio de gravacao e pagamento semanal.
@@ -45,11 +46,11 @@ A LIBRAS.SE cria acessibilidade para videos, filmes, documentarios, series, curt
 ## Verticais e paginas de solucao
 
 - [Tradutor de Libras](https://libras.se/tradutor-de-libras/): traducao de videos do portugues para Libras e de Libras para portugues por interpretes reais, com entrega em 1 hora, 24 horas ou 7 dias; comparacao com VLibras e Hand Talk.
-- [Libras para Empresas](https://libras.se/libras-para-empresas/): acessibilidade para videos corporativos, treinamentos, endomarketing, comunicacao interna, reunioes remotas e pacotes mensais para RH, D&I e compliance.
+- [Libras para Empresas](https://libras.se/libras-para-empresas/): acessibilidade para videos corporativos, treinamentos, endomarketing, comunicacao interna, reunioes remotas e volume mensal negociado para RH, D&I e compliance.
 - [Libras para Publicidade](https://libras.se/libras-para-publicidade/): janela de Libras para campanhas publicitarias com entrega expressa em 1 hora e formatos para TV, reels, stories e midia paga.
 - [Libras para Videoaulas e EAD](https://libras.se/libras-para-videoaulas/): Libras, LSE e audiodescricao para cursos online, universidades, edtechs e LMS, com glossario por disciplina e entrega por lote.
 - [Acessibilidade para Curta-Metragem](https://libras.se/acessibilidade-para-curta-metragem/): Libras, LSE e audiodescricao para curtas, editais, festivais e projetos independentes.
-- [Acessibilidade para Longa-Metragem](https://libras.se/acessibilidade-para-longa-metragem/): pacotes para longas, distribuicao, streaming, editais e festivais.
+- [Acessibilidade para Longa-Metragem](https://libras.se/acessibilidade-para-longa-metragem/): Libras, LSE e audiodescricao para longas, distribuicao, streaming, editais e festivais.
 - [Acessibilidade para Documentario](https://libras.se/acessibilidade-para-documentario/): acessibilidade para documentarios com cuidado narrativo, tecnico e cultural.
 - [Acessibilidade para Serie e TV](https://libras.se/acessibilidade-para-serie/): Libras, LSE e audiodescricao para series, programas de TV e streaming, com entrega por lote e padrao recorrente.
 - [Acessibilidade para Festival de Cinema](https://libras.se/acessibilidade-para-festival-de-cinema/): acessibilidade em escala para mostras e festivais, com entregas por lote e interprete ao vivo para cerimonias.

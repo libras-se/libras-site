@@ -5,10 +5,12 @@
 // img      → assets/img/lp/<img>.{avif,webp} (cenas geradas com o Codex)
 // janela   → assets/videos/lp/janela-<janela>.mp4 (sinais reais da rede LIBRAS.SE)
 
-const CINEMA_PRICES = 'Libras a partir de R$ 100/min · LSE R$ 28/min · Audiodescrição R$ 75/min';
-const LOTE_PRICES = 'Libras a partir de R$ 100/min · LSE R$ 28/min · Audiodescrição R$ 75/min · desconto por lote';
-const PRAZO_PRICES = 'Libras R$ 100/min em 7 dias · R$ 150/min em 24h · R$ 450/min no expresso de 1 hora';
-const CORP_PRICES = 'Libras a partir de R$ 100/min · LSE R$ 28/min · Audiodescrição R$ 75/min · ao vivo sob consulta';
+const CINEMA_PRICES = 'Libras R$ 28/min com entrega em 20 dias para filmes a partir de 20 min (R$ 40/min em 7 dias) · LSE R$ 28/min · Audiodescrição R$ 75/min';
+const CURTA_PRICES = 'Libras R$ 40/min em 7 dias (R$ 28/min em 20 dias para filmes a partir de 20 min ou lotes de curtas) · LSE R$ 28/min · Audiodescrição R$ 75/min';
+const LOTE_PRICES = 'Libras R$ 28/min com entrega em 20 dias para filmes a partir de 20 min (R$ 40/min em 7 dias) · LSE R$ 28/min · Audiodescrição R$ 75/min · quanto mais vídeos, mais desconto';
+const PRAZO_PRICES = 'Libras R$ 40/min em 7 dias · R$ 100/min em 24h · R$ 350/min no expresso de 1 hora (mínimo de 1 min por vídeo)';
+const CORP_PRICES = 'Libras a partir de R$ 40/min · LSE R$ 28/min · Audiodescrição R$ 75/min · ao vivo sob consulta';
+const EAD_PRICES = 'Libras para videoaulas com valor por volume, sob consulta: negociamos condições especiais para disciplinas, cursos e grandes acervos · LSE e audiodescrição no mesmo fluxo';
 
 export const PAGES = [
 	{
@@ -32,7 +34,7 @@ export const PAGES = [
 			chips: ['human', 'cinema', 'edital'],
 		},
 		ouvirTopic: 'Acessibilidade para um longa-metragem',
-		valores: { prices: CINEMA_PRICES, doc: 'Longa · 60 min', total: 'R$ 12.180', uso: 'pronto para anexar na inscrição do edital' },
+		valores: { prices: CINEMA_PRICES, doc: 'Longa · 60 min · 20 dias', total: 'R$ 7.860', uso: 'pronto para anexar na inscrição do edital' },
 	},
 	{
 		dir: 'acessibilidade-para-curta-metragem',
@@ -43,7 +45,7 @@ export const PAGES = [
 		quote: 'traducao-videos',
 		img: 'curta',
 		janela: 'curta',
-		card: ['Curta-metragem', 'Pacotes por minutagem para festivais e editais.'],
+		card: ['Curta-metragem', 'Valores por minutagem para festivais e editais.'],
 		meta: 'Acessibilidade para curta-metragem: Libras, LSE e audiodescrição por minutagem. Orçamento prévio para edital na hora e valores negociáveis.',
 		tela: {
 			h2: 'Seu curta, <span class="lp-gt">acessível do primeiro ao último frame</span>',
@@ -55,7 +57,7 @@ export const PAGES = [
 			chips: ['human', 'edital', 'festival'],
 		},
 		ouvirTopic: 'Acessibilidade para um curta-metragem',
-		valores: { prices: CINEMA_PRICES, doc: 'Curta · 15 min', total: 'R$ 3.045', uso: 'pronto para anexar na inscrição do edital' },
+		valores: { prices: CURTA_PRICES, doc: 'Curta · 15 min · 7 dias', total: 'R$ 2.145', uso: 'pronto para anexar na inscrição do edital' },
 	},
 	{
 		dir: 'acessibilidade-para-documentario',
@@ -78,7 +80,7 @@ export const PAGES = [
 			chips: ['human', 'cultura', 'edital'],
 		},
 		ouvirTopic: 'Acessibilidade para um documentário',
-		valores: { prices: CINEMA_PRICES, doc: 'Documentário · 50 min', total: 'R$ 10.150', uso: 'pronto para anexar na inscrição do edital' },
+		valores: { prices: CINEMA_PRICES, doc: 'Documentário · 50 min · 20 dias', total: 'R$ 6.550', uso: 'pronto para anexar na inscrição do edital' },
 	},
 	{
 		dir: 'acessibilidade-para-festival-de-cinema',
@@ -147,7 +149,7 @@ export const PAGES = [
 			chips: ['human', 'lote', 'streaming'],
 		},
 		ouvirTopic: 'Acessibilidade para uma série',
-		valores: { prices: CINEMA_PRICES, doc: 'Temporada · 10 × 45 min', total: 'R$ 91.350', uso: 'pronto para o edital, a distribuidora ou o canal' },
+		valores: { prices: CINEMA_PRICES, doc: 'Temporada · 10 × 45 min · valor de tabela', total: 'R$ 58.950', uso: 'pronto para o edital, a distribuidora ou o canal' },
 	},
 	{
 		dir: 'libras-ao-vivo',
@@ -173,7 +175,7 @@ export const PAGES = [
 			lseLabel: ['Legenda para surdos', 'Na gravação do evento, entregamos a LSE com falas e sons identificados.'],
 		},
 		ouvirTopic: 'Libras ao vivo para um evento ou transmissão',
-		valores: { prices: 'Intérprete remoto a partir de R$ 300/h, com revezamento planejado pela LIBRAS.SE', doc: 'Evento · 4 horas', total: 'R$ 1.200', uso: 'pronto para o edital, o patrocinador ou a aprovação interna', quoteLabel: 'Gerar estimativa do evento no HUET' },
+		valores: { prices: 'Intérprete remoto a partir de R$ 300/h, mínimo de 1 hora. Em eventos mais longos, o revezamento entre intérpretes é planejado pela LIBRAS.SE e entra no orçamento', doc: 'Evento · 1 hora', total: 'R$ 300', uso: 'pronto para o edital, o patrocinador ou a aprovação interna', quoteLabel: 'Gerar estimativa do evento no HUET' },
 	},
 	{
 		dir: 'libras-para-campanhas-politicas',
@@ -197,7 +199,7 @@ export const PAGES = [
 			chips: ['human', 'rapido', 'tv'],
 		},
 		ouvirTopic: 'Libras para peças de campanha',
-		valores: { prices: PRAZO_PRICES, doc: 'Peça de 30 s · expresso 1h', total: 'R$ 225', uso: 'pronto para a coordenação e a prestação de contas' },
+		valores: { prices: PRAZO_PRICES, doc: 'Peça de até 1 min · expresso 1h', total: 'R$ 350', uso: 'pronto para a coordenação e a prestação de contas' },
 	},
 	{
 		dir: 'libras-para-empresas',
@@ -220,7 +222,7 @@ export const PAGES = [
 			chips: ['human', 'lbi', 'volume'],
 		},
 		ouvirTopic: 'Acessibilidade para vídeos da empresa',
-		valores: { prices: CORP_PRICES, doc: 'Treinamento · 20 min', total: 'R$ 2.000', uso: 'pronto para compras, aprovação interna ou edital' },
+		valores: { prices: CORP_PRICES, doc: 'Treinamento · 20 min · 7 dias', total: 'R$ 800', uso: 'pronto para compras, aprovação interna ou edital' },
 	},
 	{
 		dir: 'libras-para-publicidade',
@@ -243,7 +245,7 @@ export const PAGES = [
 			chips: ['human', 'rapido', 'formatos'],
 		},
 		ouvirTopic: 'Libras para uma campanha publicitária',
-		valores: { prices: PRAZO_PRICES, doc: 'Filme de 30 s · expresso 1h', total: 'R$ 225', uso: 'pronto para a aprovação do cliente ou o edital' },
+		valores: { prices: PRAZO_PRICES, doc: 'Filme de até 1 min · expresso 1h', total: 'R$ 350', uso: 'pronto para a aprovação do cliente ou o edital' },
 	},
 	{
 		dir: 'libras-para-videoaulas',
@@ -266,6 +268,6 @@ export const PAGES = [
 			chips: ['human', 'glossario', 'lote'],
 		},
 		ouvirTopic: 'Acessibilidade para videoaulas',
-		valores: { prices: CORP_PRICES, doc: 'Disciplina · 150 min', total: 'R$ 15.000', uso: 'pronto para o edital, o MEC ou a aprovação interna' },
+		valores: { prices: EAD_PRICES, doc: 'Disciplina · por volume', total: 'Sob consulta', uso: 'pronto para o edital, o MEC ou a aprovação interna' },
 	},
 ];

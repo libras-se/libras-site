@@ -16,7 +16,7 @@ const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
 const TODAY = new Date().toISOString().slice(0, 10);
 const HUET = 'https://huet.libras.se';
 const WA = '5548996367511';
-const ASSET_V = '20261020b';
+const ASSET_V = '20261217a';
 
 /* ── ícones (traço, currentColor) ─────────────────────────────────────── */
 const P = {
@@ -118,7 +118,7 @@ function faqFor(p) {
 	return [
 		{
 			q: 'Os valores são negociáveis?',
-			a: `Sim. Os valores desta página são referência para você planejar. Volume, recorrência, prazo, pacotes por lote e o orçamento aprovado no edital entram na conversa, e montamos uma proposta que caiba no seu projeto de ${p.label}. Fale com a gente pelo WhatsApp ou agende uma conversa.`,
+			a: `Sim. Os valores desta página são referência para você planejar. Volume, recorrência, prazo e o orçamento aprovado no edital entram na conversa: quanto mais vídeos, maior o desconto, e a nossa plataforma foi feita para lidar com muito conteúdo, e montamos uma proposta que caiba no seu projeto de ${p.label}. Fale com a gente pelo WhatsApp ou agende uma conversa.`,
 		},
 		{
 			q: 'Vocês fornecem orçamento para inscrição em edital?',
@@ -129,6 +129,18 @@ function faqFor(p) {
 			a: 'Pode, e é o que recomendamos. Escolha um horário livre na nossa agenda, aqui mesmo no site, para uma conversa por vídeo, ou chame no WhatsApp. Antes de propor qualquer coisa, queremos entender o seu cenário: prazo, minutagem, destino da obra e o que o edital ou o cliente exige.',
 		},
 	];
+}
+
+/* ── aviso de proposta sob medida ─────────────────────────────────────── */
+/** Acima deste valor (R$), todo orçamento mostrado leva o aviso de proposta sob medida. */
+export const LIMITE_PROPOSTA = 20000;
+const valorEmReais = (txt) => {
+	const m = String(txt || '').match(/R\$\s*([\d.]+)(?:,(\d{2}))?/);
+	return m ? Number(m[1].replace(/\./g, '')) + (m[2] ? Number(m[2]) / 100 : 0) : 0;
+};
+export function avisoVolume(origem) {
+	const href = `/agendar/?topic=${encodeURIComponent('Proposta para grande volume')}&origem=${encodeURIComponent(origem)}`;
+	return `<div class="aviso-vol" role="note"><span class="aviso-vol-i" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/></svg></span><p class="aviso-vol-t"><b>Projetos acima de R$ 20 mil têm proposta sob medida.</b>Quanto mais vídeos, maior o desconto: nossa plataforma foi feita para grandes volumes de conteúdo.</p><a class="btn bp" href="${esc(href)}" data-lp-cta="aviso-volume">Agendar uma conversa</a></div>`;
 }
 
 /* ── blocos ───────────────────────────────────────────────────────────── */
@@ -315,7 +327,7 @@ function blockValores(p) {
         <span class="lp-lbl">Valores e orçamento</span>
         <h2 class="lp-h2" id="lp-valores-h">Valores de referência. <span class="lp-gt">Negociação de verdade.</span></h2>
         <p class="lp-sub">${esc(v.prices)}. Esses valores são uma base para você planejar, <strong>não uma tabela fechada</strong>: volume, recorrência, prazo e o valor aprovado no edital entram na conversa, e a gente ajusta a proposta para caber no seu projeto.</p>
-        <div class="lp-tags"><span>Desconto por volume</span><span>Pacotes por lote</span><span>Prazo que cabe no cronograma</span><span>Valor alinhado ao edital</span></div>
+        <div class="lp-tags"><span>Quanto mais vídeos, mais desconto</span><span>Grandes volumes negociados</span><span>Prazo que cabe no cronograma</span><span>Valor alinhado ao edital</span></div>
         <ol class="lp-steps" aria-label="Como sai o orçamento prévio">
           <li><b>1</b><div><strong>Crie a sua conta grátis no HUET</strong><span>Leva um minuto, com Google, WhatsApp ou e-mail.</span></div></li>
           <li><b>2</b><div><strong>${s2}</strong><span>O cálculo é feito na hora, com os valores de referência.</span></div></li>
@@ -325,7 +337,7 @@ function blockValores(p) {
         <div class="lp-cta-row">
           <a class="btn bp" href="${esc(quoteUrl(p, 'valores-orcamento'))}" target="_blank" rel="noopener" data-lp-cta="valores-orcamento">${quoteCta}</a>
           <a class="btn lp-ghost" href="${esc(waUrl(p))}" target="_blank" rel="noopener noreferrer" data-lp-cta="valores-whatsapp">Prefiro negociar no WhatsApp</a>
-        </div>
+        </div>${valorEmReais(v.total) > LIMITE_PROPOSTA ? `\n        ${avisoVolume(`lp-${p.slug}`)}` : ''}
       </div>
       <div class="lp-docw">
         ${picture('edital', 'Ilustração de mesa de trabalho com notebook, orçamento impresso e claquete', { sizes: '(max-width: 1024px) 100vw, 520px' })}

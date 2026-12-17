@@ -157,6 +157,12 @@ input[type=range]{width:100%;accent-color:var(--teal-dd)}
 .off{display:flex;align-items:center;gap:12px;margin-top:12px;padding:12px 14px;border-radius:var(--rmd);background:rgba(34,197,94,.1)}
 .off .pct{flex:0 0 auto;padding:6px 10px;border-radius:10px;background:var(--green);color:#fff;font-weight:900;font-size:.95rem;letter-spacing:-.01em;transform:rotate(-4deg)}
 .off p{font-size:.84rem;color:var(--p1);line-height:1.35}
+.aviso-vol{display:flex;align-items:center;gap:12px 16px;flex-wrap:wrap;margin-top:12px;padding:14px 16px;border-radius:var(--rmd);background:linear-gradient(120deg,rgba(255,255,255,.92),rgba(223,242,240,.95));border:1.5px solid rgba(79,209,197,.5);color:var(--txt)}
+.aviso-vol[hidden]{display:none}
+.aviso-vol p{flex:1 1 220px;font-size:.84rem;line-height:1.5;margin:0}
+.aviso-vol p b{display:block;color:var(--p1);font-size:.92rem}
+.aviso-vol .btn{flex-shrink:0}
+@media(max-width:560px){.aviso-vol .btn{width:100%;justify-content:center;white-space:normal}}
 .vazio{margin-top:22px;padding:16px;border-radius:var(--rmd);background:rgba(14,53,56,.05);color:var(--p3);font-size:.88rem;text-align:center}
 
 /* botões */
@@ -324,6 +330,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <p id="off-texto">no primeiro trabalho juntos.</p>
       </div>
 
+      <div class="aviso-vol" id="aviso-vol" role="note" hidden>
+        <p><b>Projetos acima de R$ 20 mil têm proposta sob medida.</b>Quanto mais vídeos, maior o desconto: nossa plataforma foi feita para grandes volumes de conteúdo.</p>
+        <a class="btn bp" href="/agendar/?topic=Proposta%20para%20grande%20volume&amp;origem=edital" data-evento="clique_aviso_volume">Agendar uma conversa</a>
+      </div>
+
       <div class="btns">
         <a class="btn bp" id="btn-pacote" data-evento="clique_pacote" href="#">Quero o pacote</a>
         <a class="btn bo" data-evento="clique_agendar" data-agendar href="/agendar/">Alinhar juntos em 15 minutos</a>
@@ -396,6 +407,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   // O GA recebe a página sem a query (gtag config acima): o token não vai para relatórios.
   var dados = null, prazo = 20, minutos = 15, enviados = {};
+  // Acima deste valor (R$), o orçamento mostra o aviso de proposta sob medida.
+  var LIMITE_PROPOSTA = 20000;
 
   function evento(tipo, detalhe, unico) {
     if (!token || !dados) return;
@@ -443,6 +456,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     $('total').hidden = vazio;
     $('total-vazio').hidden = !vazio;
     $('off').hidden = vazio;
+    $('aviso-vol').hidden = true;
     $('btn-pacote').setAttribute('aria-disabled', String(vazio));
     $('btn-pacote').style.opacity = vazio ? '.5' : '';
     $('btn-pacote').textContent = completo ? 'Quero o pacote' : 'Quero estes recursos';
@@ -455,6 +469,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     $('total-cheio').textContent = 'De ' + brl(cheio);
     $('total-final').textContent = 'Por ' + brl(final);
     $('off').hidden = false;
+    $('aviso-vol').hidden = !(final > LIMITE_PROPOSTA);
     $('off-texto').innerHTML = '<b>Vocês economizam ' + brl(r2(cheio - final)) + '</b> no primeiro trabalho juntos.';
     var texto = 'Oi! Vim pela página do projeto ' + dados.projeto.nome +
       (dados.projeto.pronac ? ' (PRONAC ' + dados.projeto.pronac + ')' : '') +

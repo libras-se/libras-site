@@ -276,3 +276,13 @@ html.lp-dock-on .wppf{opacity:0;pointer-events:none;transform:translateY(20px)}
 	.lp-in-view .lp-doc-l i{animation:none;width:var(--w,80%)}
 	.lp-stamp{transform:rotate(-8deg) scale(1);transition:none}
 }
+
+/* Aviso de proposta sob medida (orçamento acima de LIMITE_PROPOSTA, R$ 20 mil) */
+.aviso-vol{display:flex;align-items:center;gap:14px 18px;flex-wrap:wrap;margin-top:18px;padding:16px 18px;border-radius:var(--rmd,16px);background:linear-gradient(120deg,rgba(255,255,255,.92),rgba(223,242,240,.95));border:1.5px solid rgba(79,209,197,.5);box-shadow:0 6px 24px rgba(10,34,37,.08);color:var(--txt,#12393d)}
+.aviso-vol[hidden]{display:none}
+.aviso-vol-i{flex-shrink:0;width:38px;height:38px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(79,209,197,.16);color:var(--teal-dd,#14767c)}
+.aviso-vol-i svg{width:20px;height:20px}
+.aviso-vol-t{flex:1 1 240px;font-size:.86rem;line-height:1.5}
+.aviso-vol-t b{display:block;color:var(--p1,#0e3538);font-size:.95rem;margin-bottom:2px}
+.aviso-vol .btn{flex-shrink:0}
+@media(max-width:560px){.aviso-vol .btn{width:100%;justify-content:center;white-space:normal}}

@@ -7,7 +7,7 @@
 
 const CINEMA_PRICES = 'Libras R$ 28/min com entrega em 20 dias para filmes a partir de 20 min (R$ 40/min em 7 dias) · LSE R$ 28/min · Audiodescrição R$ 75/min';
 const CURTA_PRICES = 'Libras R$ 40/min em 7 dias (R$ 28/min em 20 dias para filmes a partir de 20 min ou lotes de curtas) · LSE R$ 28/min · Audiodescrição R$ 75/min';
-const LOTE_PRICES = 'Libras R$ 28/min com entrega em 20 dias para filmes a partir de 20 min (R$ 40/min em 7 dias) · LSE R$ 28/min · Audiodescrição R$ 75/min · grandes volumes negociados';
+const LOTE_PRICES = 'Libras R$ 28/min com entrega em 20 dias para filmes a partir de 20 min (R$ 40/min em 7 dias) · LSE R$ 28/min · Audiodescrição R$ 75/min · quanto mais vídeos, mais desconto';
 const PRAZO_PRICES = 'Libras R$ 40/min em 7 dias · R$ 100/min em 24h · R$ 350/min no expresso de 1 hora (mínimo de 1 min por vídeo)';
 const CORP_PRICES = 'Libras a partir de R$ 40/min · LSE R$ 28/min · Audiodescrição R$ 75/min · ao vivo sob consulta';
 const EAD_PRICES = 'Libras para videoaulas com valor por volume, sob consulta: negociamos condições especiais para disciplinas, cursos e grandes acervos · LSE e audiodescrição no mesmo fluxo';
@@ -149,7 +149,7 @@ export const PAGES = [
 			chips: ['human', 'lote', 'streaming'],
 		},
 		ouvirTopic: 'Acessibilidade para uma série',
-		valores: { prices: CINEMA_PRICES, doc: 'Temporada · 10 × 45 min · 20 dias', total: 'R$ 58.950', uso: 'pronto para o edital, a distribuidora ou o canal' },
+		valores: { prices: CINEMA_PRICES, doc: 'Temporada · 10 × 45 min · valor de tabela', total: 'R$ 58.950', uso: 'pronto para o edital, a distribuidora ou o canal' },
 	},
 	{
 		dir: 'libras-ao-vivo',

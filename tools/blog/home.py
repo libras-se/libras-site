@@ -266,17 +266,16 @@ def render(posts, cards_feed, total, jsonld):
           <a href="/blog/{p['slug']}/" class="slide-a" tabindex="{0 if i == 0 else -1}">
             <span class="slide-img">{img(capa, larguras, "(max-width:1100px) 100vw, 860px", eager=i == 0, alt="", pos=pos)}</span>
             <span class="slide-txt">
-              {tema_tag(p['tema'])}
+              <span class="slide-k">{tema_tag(p['tema'])}<span class="slide-m"><time datetime="{p['data'].isoformat()}">{p['dataTxt']}</time>{f" · {p['leitura']} min de leitura" if p['leitura'] else ''}</span></span>
               <span class="slide-t">{esc(p['titulo'])}</span>
               <span class="slide-r">{esc(p['resumo'])}</span>
-              <span class="slide-m"><time datetime="{p['data'].isoformat()}">{p['dataTxt']}</time>{f" · {p['leitura']} min de leitura" if p['leitura'] else ''}</span>
             </span>
           </a>
         </article>''')
         thumbs.append(f'<button type="button" class="cth{" on" if i == 0 else ""}" data-i="{i}"><span class="cth-bar"><i></i></span>{tema_tag(p["tema"])}<b>{esc(p["titulo"])}</b></button>')
 
     # Mais lidas
-    mais_html = "".join(f'''<li{' class="extra"' if i >= 5 else ''}><a href="/blog/{p['slug']}/"><span class="n">{i + 1}</span><span class="mt">{tema_tag(p['tema'])}<b>{esc(p['titulo'])}</b></span></a></li>'''
+    mais_html = "".join(f'''<li{' class="extra"' if i >= 5 else ''}><a class="mais-a" href="/blog/{p['slug']}/"><span class="n">{i + 1}</span><span class="mt">{tema_tag(p['tema'])}<b>{esc(p['titulo'])}</b></span></a></li>'''
                         for i, p in enumerate(mais))
 
     # Materiais grátis em destaque

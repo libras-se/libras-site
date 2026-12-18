@@ -170,7 +170,7 @@
   </url>
   <url>
     <loc>https://libras.se/blog/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -236,13 +236,13 @@
   </url>
   <url>
     <loc>https://libras.se/blog/todos/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://libras.se/blog/temas/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -5845,7 +5845,7 @@
   </url>
   <url>
     <loc>https://libras.se/autor/luis-debiasi/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://libras.se/autor/joab-mariano/</loc>
@@ -5853,7 +5853,7 @@
   </url>
   <url>
     <loc>https://libras.se/blog/tema/inclusao/</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://libras.se/blog/tema/esporte/</loc>
@@ -5946,5 +5946,9 @@
   <url>
     <loc>https://libras.se/blog/avatar-de-libras-e-para-texto/</loc>
     <lastmod>2026-12-08</lastmod>
+  </url>
+  <url>
+    <loc>https://libras.se/blog/avatar-no-lugar-de-interprete-de-libras/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

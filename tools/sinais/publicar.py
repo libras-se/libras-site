@@ -5,7 +5,10 @@ Uso: python3 tools/sinais/publicar.py [--work <WORKDIR>] [--simular]
 1. Para cada sinal com status "aprovado", confere se o corte renderizado ainda tem a assinatura aprovada
    (se alguém ajustou depois, o sinal fica de fora até ser aprovado de novo).
 2. Copia <WORKDIR>/revisao/<slug>/t<n>.mp4|.webp para assets/videos/sinais/<slug>.mp4|.webp.
-3. Remove de assets/videos/sinais o que não está mais aprovado (a pasta é só do pipeline).
+3. Remove de assets/videos/sinais o que não está mais aprovado (a pasta é só do pipeline). Exceção: os sinais gravados
+   pelos intérpretes no Estúdio e aprovados lá (tools/sinais/estudio.json, escrito por
+   producao-conteudo/sinais-estudio/exportar_site.py). Ficam se o arquivo publicado tiver o sha1 registrado; se o
+   app de aprovação também aprovar um corte para o mesmo sinal, o do app vale.
 4. Ilustrações (assets/img/sinais/<slug>.webp): só a versão aprovada no app, e só se foi gerada a partir do
    corte de vídeo aprovado. Com --preview-ilustracoes, usa a última versão gerada mesmo sem aprovação
    (para avaliar no site local; não commitar nesse estado).
@@ -13,6 +16,7 @@ Uso: python3 tools/sinais/publicar.py [--work <WORKDIR>] [--simular]
 6. Regenera /sinal/ e sitemap.xml (build_pages.py).
 """
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -64,6 +68,17 @@ for slug, d in sorted(ap["itens"].items()):
     publicar[PAGINA.get(slug, slug)] = base
     corte_de[PAGINA.get(slug, slug)] = slug
 
+# sinais do Estúdio: já copiados por exportar_site.py; aqui só se confere que o arquivo é o aprovado
+ESTUDIO = json.loads((HERE / "estudio.json").read_text())["sinais"] if (HERE / "estudio.json").exists() else {}
+estudio, estudio_barrados = set(), []
+for slug, e in ESTUDIO.items():
+    if slug in publicar:
+        continue
+    ok = all((DEST / f"{slug}.{ext}").exists()
+             and hashlib.sha1((DEST / f"{slug}.{ext}").read_bytes()).hexdigest() == e[f"sha1_{ext}"]
+             for ext in ("mp4", "webp"))
+    (estudio.add if ok else estudio_barrados.append)(slug)
+
 mudou = []
 DEST.mkdir(parents=True, exist_ok=True)
 for slug, base in publicar.items():
@@ -74,7 +89,7 @@ for slug, base in publicar.items():
             if not args.simular:
                 shutil.copyfile(src, dst)
 for f in sorted(DEST.glob("*")):
-    if f.stem not in publicar and f.suffix in (".mp4", ".webp"):
+    if f.stem not in publicar and f.stem not in estudio and f.suffix in (".mp4", ".webp"):
         mudou.append(f"- {f.relative_to(ROOT)} (não aprovado)")
         if not args.simular:
             f.unlink()
@@ -127,14 +142,17 @@ texto = JOGO.read_text()
 novo = texto
 for m in re.finditer(r"    word: '([A-Z]+)',\n(    video: '[^']*',\n)?", texto):
     slug = fold(m.group(1))
-    linha = f"    video: '{slug}',\n" if slug in publicar else ""
+    linha = f"    video: '{slug}',\n" if slug in publicar or slug in estudio else ""
     novo = novo.replace(m.group(0), f"    word: '{m.group(1)}',\n{linha}", 1)
 if novo != texto:
     mudou.append("~ jogo/index.html (vídeos dos desafios)")
     if not args.simular:
         JOGO.write_text(novo)
 
-print(f"Aprovados e publicáveis: {len(publicar)}")
+print(f"Aprovados e publicáveis: {len(publicar)}" + (f" + {len(estudio)} do Estúdio" if estudio else ""))
+if estudio_barrados:
+    print(f"Do Estúdio, mas o arquivo publicado não confere com estudio.json (rode exportar_site.py): "
+          f"{', '.join(estudio_barrados)}")
 if barrados:
     print(f"Barrados (corte mudou depois da aprovação, aprove de novo): {', '.join(barrados)}")
 if ignorados:

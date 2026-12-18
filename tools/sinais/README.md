@@ -81,15 +81,33 @@ python3 tools/sinais/sincronizar.py enviar            # sobe as ilustrações no
 ## 3. Publicar
 
 ```bash
-python3 tools/sinais/publicar.py --simular   # mostra o que entraria/sairia
-python3 tools/sinais/publicar.py             # aplica
+python3 tools/sinais/publicar.py --simular   # relatório: o que entra, o que diverge, o que está no ar sem aprovação
+python3 tools/sinais/publicar.py             # aplica e regenera páginas, sitemap e jogos
 ```
 
-O script faz quatro coisas:
-- copia só os aprovados (com assinatura conferida) para `assets/videos/sinais/`;
-- remove o que deixou de estar aprovado;
-- liga o vídeo nos desafios do jogo;
-- regenera `/sinal/` e `sitemap.xml`.
+**O site é a referência.** O script só acrescenta: sinal aprovado que ainda não está no ar entra; o que já está no ar
+nunca é trocado nem tirado sem você pedir pelo nome.
+- **Divergente** (aprovado ≠ no ar): fica como está e aparece no relatório. Troca com `--atualizar slug,slug` (ou `todos`).
+- **No ar sem aprovação** (nem no app, nem no Estúdio): fica e aparece no relatório. Sai com `--remover slug,slug`.
+- **Sem o SSD**: os aprovados no app aparecem "sem fonte" e nada do que está no ar muda.
+- **Registro**: `tools/sinais/publicados.json` (versionado) guarda de onde veio cada vídeo e ilustração no ar, com o
+  sha1. Na primeira vez nasce do que já estava no ar, com origem `site`.
+- **Fontes**: o app de aprovação (`aprovacoes.json` + SSD) e os sinais gravados no Estúdio (`estudio.json`, ver abaixo).
+- **Ilustração trocada** apaga o cartão antigo; o comando para refazer sai no fim.
+
+No fim ele atualiza o campo `video` dos desafios em `jogo/index.html` e roda `build_pages.py` (/sinal/ e `sitemap.xml`)
+e `tools/aprender/build.py` (jogos, atividades e a contagem de sinais com vídeo).
+
+Para o commit, entram `assets/videos/sinais/`, `assets/img/sinais/`, `sinal/`, `sitemap.xml`, `jogo/index.html`,
+`tools/sinais/publicados.json`, `tools/sinais/aprovacoes.json` e as páginas geradas por `tools/aprender/build.py`.
+
+## Sinais gravados no Estúdio (`tools/sinais/estudio.json`)
+
+Os intérpretes gravam pelo LIBRAS.SE Estúdio (vídeo-guia em `producao-conteudo/sinais-estudio`). A entrega é aprovada
+no Estúdio e tratada lá (corte, fundo do site, marca d'água) por `tratar_entregas.py`. `exportar_site.py` copia vídeo e
+poster para `assets/videos/sinais/` e registra cada sinal em `estudio.json`: intérprete (o crédito da página), data do
+lote, sha1 e origem. Ilustração: `ilustrar.py --estudio` gera a partir do vídeo publicado;
+`exportar_site.py lote-NN --interprete x --ilustracoes` converte e registra; `figurinhas.py compor <slugs>` monta o cartão.
 
 Páginas de sinal vêm de `sinal/sinais.json` (textos). Sem vídeo publicado, a página sai como "vídeo em preparação".
 
@@ -100,16 +118,9 @@ Dois campos opcionais por sinal em `sinal/sinais.json`:
   de uma tomada da letra S em `/sinal/letra-r/`. Se o item `letra-r` do app for aprovado depois, o `publicar.py` avisa e
   mantém o corte indicado.
 
-Depois de publicar, rode `python3 tools/aprender/build.py`: os jogos (memória, quiz), o bingo, o caça-palavras e a página
-do alfabeto leem a lista de sinais com vídeo.
+O `publicar.py` já roda `tools/aprender/build.py`: os jogos (memória, quiz), o bingo, o caça-palavras e a página do
+alfabeto leem a lista de sinais com vídeo.
 
-Para o commit, entram:
-- `assets/videos/sinais/`
-- `sinal/`
-- `sitemap.xml`
-- `jogo/index.html`
-- `tools/sinais/aprovacoes.json`
-- as páginas geradas por `tools/aprender/build.py` (jogos, atividades, alfabeto)
 
 ## Vídeos provisórios do canal do YouTube (`sinal/canal.json`)
 

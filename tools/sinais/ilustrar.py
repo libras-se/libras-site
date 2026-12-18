@@ -4,6 +4,10 @@ Uso: uv run --python 3.12 --with numpy tools/sinais/ilustrar.py [slug ...] [--ap
      --aprovados  gera para todos os sinais com vídeo aprovado que ainda não têm ilustração
      --pendentes  idem + as pedidas de novo no app ("refazer", com a nota da revisora) + as desatualizadas
                   (o corte do vídeo mudou). Rode depois de `sincronizar.py baixar`.
+     --estudio    os sinais gravados no Estúdio (estudio.json) sem ilustração para o vídeo publicado. A fonte é o
+                  próprio assets/videos/sinais/<slug>.mp4 (mesmo quadro 1280x720 dos cortes do app) e a assinatura
+                  do vídeo é o sha1 dele. Com slugs na linha de comando, gera de novo só esses (nota opcional).
+                  A aprovação fica em estudio.json ("ilustracao": {"versao", "sha1_png"}), não no app.
 
 Para cada sinal, a partir da tomada aprovada (revisao/<slug>/t<n>.mp4):
 1. Acha o trecho ativo do sinal pela curva de movimento (motion/<arquivo>.npz) e extrai o quadro-chave (meio)
@@ -72,16 +76,29 @@ def quadros(video, meta, pasta):
     return chave, seq
 
 
-def gerar(slug, nota="", tentativas=2):
-    ap = json.loads((HERE / "aprovacoes.json").read_text())
-    d = ap["itens"][slug]
-    n = d.get("aprovado", {}).get("tomada") or d.get("tomada", 1)
-    meta = json.loads((WORK / "revisao" / slug / f"t{n}.json").read_text())
+def fonte_estudio(slug):
+    """Vídeo publicado de um sinal do Estúdio e o meta mínimo que quadros() precisa (sem curva do bruto)."""
+    e = json.loads((HERE / "estudio.json").read_text())["sinais"][slug]
+    video = HERE.parents[1] / "assets" / "videos" / "sinais" / f"{slug}.mp4"
+    dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0",
+                                str(video)], capture_output=True, text=True, check=True).stdout)
+    return video, {"arquivo": f"estudio:{slug}", "ini": 0.1, "fim": dur - 0.1, "assinatura": e["sha1_mp4"]}, "estudio"
+
+
+def gerar(slug, nota="", tentativas=2, estudio=False):
+    if estudio:
+        video, meta, n = fonte_estudio(slug)
+    else:
+        ap = json.loads((HERE / "aprovacoes.json").read_text())
+        d = ap["itens"][slug]
+        n = d.get("aprovado", {}).get("tomada") or d.get("tomada", 1)
+        meta = json.loads((WORK / "revisao" / slug / f"t{n}.json").read_text())
+        video = WORK / "revisao" / slug / f"t{n}.mp4"
     destino = WORK / "ilustracoes" / slug
     destino.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
-        chave, seq = quadros(WORK / "revisao" / slug / f"t{n}.mp4", meta, td)
+        chave, seq = quadros(video, meta, td)
         shutil.copy(ESTILO, td / "estilo.jpg")
         extra = f"- Corrections requested by the reviewer (follow them strictly): {nota}\n" if nota else ""
         prompt = PROMPT.read_text().replace("{{NOTA}}", extra).replace("{{SAIDA}}", "ilustracao.png")
@@ -109,8 +126,16 @@ def main():
     p.add_argument("--pendentes", action="store_true")
     p.add_argument("--nota", default="")
     p.add_argument("--jobs", type=int, default=3)
+    p.add_argument("--estudio", action="store_true")
     args = p.parse_args()
     slugs = list(args.slugs)
+    if args.estudio and not slugs:
+        est = json.loads((HERE / "estudio.json").read_text())["sinais"]
+        for s, e in est.items():
+            feitas = [json.loads(f.read_text()) for f in (WORK / "ilustracoes" / s).glob("v*.json") if f.stem[1:].isdigit()]
+            if not any(m["assinatura_video"] == e["sha1_mp4"] for m in feitas):
+                slugs.append(s)
+        print("do Estúdio sem ilustração:", len(slugs), flush=True)
     notas = {}
     if args.pendentes:
         ap = json.loads((HERE / "aprovacoes.json").read_text())
@@ -133,7 +158,7 @@ def main():
         slugs += [s for s, d in ap["itens"].items() if d.get("status") == "aprovado"
                   and not any((WORK / "ilustracoes" / s).glob("v[0-9]*.png"))]
     with ThreadPoolExecutor(args.jobs) as ex:
-        futs = [ex.submit(gerar, s, notas.get(s) or args.nota) for s in dict.fromkeys(slugs)]
+        futs = [ex.submit(gerar, s, notas.get(s) or args.nota, estudio=args.estudio) for s in dict.fromkeys(slugs)]
         for f in futs:
             try:
                 slug, k = f.result()

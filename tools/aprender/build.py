@@ -265,6 +265,8 @@ def build(src):
     og_image = SITE + meta.get("og_image", "/assets/img/og/blog.webp")
 
     body = body.replace("{{BREADCRUMB}}", breadcrumb_html(meta["breadcrumb"]))
+    # quantos sinais do sinalário têm vídeo de intérprete publicado (a Bruna e os gravados no Estúdio)
+    body = body.replace("{{N_SINAIS_VIDEO}}", str(len(sinais_jogos())))
     body = re.sub(r"\{\{SINAIS:([a-z0-9,\-]+)\}\}", lambda m: cards_sinais(m.group(1)), body)
     body = re.sub(r"\{\{ICONE_JOGO:([a-z\-]+)(?:\|([a-z\- ]+))?\}\}", lambda m: ICONES.svg(m.group(1), m.group(2) or ""), body)
     body = re.sub(r"\{\{OUTROS_JOGOS:([a-z\-]+)\}\}", lambda m: outros_jogos(m.group(1)), body)

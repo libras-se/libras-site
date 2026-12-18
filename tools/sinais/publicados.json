@@ -1,0 +1,2417 @@
+{
+ "_leia": "Gerado por tools/sinais/publicar.py: o que está no ar em assets/videos/sinais e assets/img/sinais, de onde veio e o sha1. Não edite à mão.",
+ "videos": {
+  "abelha": {
+   "origem": "app:abelha#t1",
+   "sha1": "32ce28804d7cfde15449de86be17f3d3bb930423",
+   "desde": "2026-12-18"
+  },
+  "academia": {
+   "origem": "estudio:sinais-estudio/lote-01/068 - ACADEMIA.mp4#t2",
+   "sha1": "88b6c2a9666662e01383143435642c52c0c8cf0c",
+   "desde": "2026-12-18"
+  },
+  "acessibilidade": {
+   "origem": "estudio:sinais-estudio/lote-01/031 - ACESSIBILIDADE.mp4#t2",
+   "sha1": "3ca6486771a66d211e447f15cea24cad03e3d333",
+   "desde": "2026-12-18"
+  },
+  "aeroporto": {
+   "origem": "estudio:sinais-estudio/lote-01/069 - AEROPORTO.mp4#t2",
+   "sha1": "509048af8f97c650d4357211c1f86d2fe32116bb",
+   "desde": "2026-12-18"
+  },
+  "agua": {
+   "origem": "app:agua#t1",
+   "sha1": "c6812073fe373b9efabb335bb249a4ddd7ce3d7f",
+   "desde": "2026-12-18"
+  },
+  "ajuda": {
+   "origem": "app:ajuda#t2",
+   "sha1": "ca34b32f9343ca45b5db833490fc883daed527a2",
+   "desde": "2026-12-18"
+  },
+  "alagoas": {
+   "origem": "app:alagoas#t1",
+   "sha1": "2e1afe338547c7e8da2a11b0e37c7c9fb4abb7ad",
+   "desde": "2026-12-18"
+  },
+  "alegre": {
+   "origem": "app:alegre#t1",
+   "sha1": "a73380f92a83fe6b2e89a3299891baed0718ee12",
+   "desde": "2026-12-18"
+  },
+  "amapa": {
+   "origem": "app:amapa#t1",
+   "sha1": "f56905a4d0ecabc53c7da376c5391d5ce168f2f3",
+   "desde": "2026-12-18"
+  },
+  "amarelo": {
+   "origem": "app:amarelo#t1",
+   "sha1": "dd20f5352ed5fada6f6be388911bf28eced9fe30",
+   "desde": "2026-12-18"
+  },
+  "amigo": {
+   "origem": "app:amigo#t1",
+   "sha1": "c0ac612b9141477af244959ff3d694e62ec4ca39",
+   "desde": "2026-12-18"
+  },
+  "amor": {
+   "origem": "app:amor#t1",
+   "sha1": "fa072606ac7b3172116202c2a110c632ad19389e",
+   "desde": "2026-12-18"
+  },
+  "ansioso": {
+   "origem": "app:ansioso#t2",
+   "sha1": "dbfab6dad448975c3154ca86899b4957cfe2a317",
+   "desde": "2026-12-18"
+  },
+  "aprender": {
+   "origem": "app:aprender#t1",
+   "sha1": "ec6de09264a8ec92aa535e1dcf3ecf69ca8e3510",
+   "desde": "2026-12-18"
+  },
+  "arroz": {
+   "origem": "app:arroz#t1",
+   "sha1": "62caa15f5738a5fb4645b5e47e3d63aabeca9c0b",
+   "desde": "2026-12-18"
+  },
+  "athletico-paranaense": {
+   "origem": "app:athletico-paranaense#t1",
+   "sha1": "b9793af57705a6915638c1a1039dc5f7bd67c688",
+   "desde": "2026-12-18"
+  },
+  "atletico-mineiro": {
+   "origem": "app:atletico-mineiro#t1",
+   "sha1": "c3a71fc0ee7ffb06d372f67e81e5c83c71cec678",
+   "desde": "2026-12-18"
+  },
+  "avai": {
+   "origem": "app:avai#t1",
+   "sha1": "c5466e22a85e4075a0749c6db24c319de7b8aa19",
+   "desde": "2026-12-18"
+  },
+  "azul": {
+   "origem": "app:azul#t1",
+   "sha1": "499f04e1cfe7c9a9d80460e5bf3293da866b6d7d",
+   "desde": "2026-12-18"
+  },
+  "bahia": {
+   "origem": "app:bahia#t1",
+   "sha1": "6f68c91f5f290dcea723e277564a0129d3e967e5",
+   "desde": "2026-12-18"
+  },
+  "balao": {
+   "origem": "estudio:sinais-estudio/lote-01/032 - BALÃO.mp4#t2",
+   "sha1": "110a5e97c3b80b8b838f3c9836284f116453bac6",
+   "desde": "2026-12-18"
+  },
+  "bale": {
+   "origem": "estudio:sinais-estudio/lote-01/033 - BALÉ.mp4#t2",
+   "sha1": "2108e317e72f3330752354a7dd29259beff1eb40",
+   "desde": "2026-12-18"
+  },
+  "banana": {
+   "origem": "app:banana#t1",
+   "sha1": "1faf262ab5375b11bda48fe3f1536b26bde51efc",
+   "desde": "2026-12-18"
+  },
+  "bandeirinha": {
+   "origem": "estudio:sinais-estudio/lote-01/034 - BANDEIRINHA.mp4#t2",
+   "sha1": "308b8e04c1bb84b1a29cbb3385f4c6f392bed131",
+   "desde": "2026-12-18"
+  },
+  "banheiro": {
+   "origem": "app:banheiro#t1",
+   "sha1": "1491186da0cfbe3c6c883af1a55d78b148f43645",
+   "desde": "2026-12-18"
+  },
+  "barco": {
+   "origem": "estudio:sinais-estudio/lote-01/009 - BARCO.mp4#t2",
+   "sha1": "52edbfeaf2df4fd6910c6e08e7330da835fe0dd2",
+   "desde": "2026-12-18"
+  },
+  "barraca": {
+   "origem": "estudio:sinais-estudio/lote-01/035 - BARRACA.mp4#t2",
+   "sha1": "5e6ef44a5dcd5c21c2c84abc10f2dbf6f85770a2",
+   "desde": "2026-12-18"
+  },
+  "bebe": {
+   "origem": "app:bebe#t1",
+   "sha1": "990605cf46b0c973309ce3555a4e3dc8b0cb9a5c",
+   "desde": "2026-12-18"
+  },
+  "bem-vindo": {
+   "origem": "estudio:sinais-estudio/lote-01/078 - BEM-VINDO.mp4#t2",
+   "sha1": "f1010e01f3016260b737164014cde01d961dcc64",
+   "desde": "2026-12-18"
+  },
+  "biblioteca": {
+   "origem": "estudio:sinais-estudio/lote-01/070 - BIBLIOTECA.mp4#t2",
+   "sha1": "d41ed244da207ec88761d4d49abedd7f054a59bc",
+   "desde": "2026-12-18"
+  },
+  "bloco": {
+   "origem": "estudio:sinais-estudio/lote-01/036 - BLOCO.mp4#t2",
+   "sha1": "ebc0f892e55824eeb8e5ab55aaa537f7356461b4",
+   "desde": "2026-12-18"
+  },
+  "boa-tarde": {
+   "origem": "app:boa-tarde#t1",
+   "sha1": "c206055af3f0d392b3a610a36daa029a0fb109da",
+   "desde": "2026-12-18"
+  },
+  "boi-bumba": {
+   "origem": "estudio:sinais-estudio/lote-01/037 - BOI-BUMBÁ.mp4#t2",
+   "sha1": "8deca0c2cc40460827851c2d1b0ae7c1489ce255",
+   "desde": "2026-12-18"
+  },
+  "bolo": {
+   "origem": "estudio:sinais-estudio/lote-01/001 - BOLO.mp4#t2",
+   "sha1": "a1b301911d597a774553295229af783aae0b6ac0",
+   "desde": "2026-12-18"
+  },
+  "bom-dia": {
+   "origem": "estudio:sinais-estudio/lote-01/079 - BOM DIA.mp4#t2",
+   "sha1": "6532022e82d8898b790a63fa95ae6a3697e7146a",
+   "desde": "2026-12-18"
+  },
+  "borboleta": {
+   "origem": "app:borboleta#t1",
+   "sha1": "bc7d06b0a813e7dde4b104ab165b4aafb38add5a",
+   "desde": "2026-12-18"
+  },
+  "bravo": {
+   "origem": "estudio:sinais-estudio/lote-01/081 - BRAVO.mp4#t2",
+   "sha1": "b941b79c0e4f315e7d9ef06dfb7c81379af0b76f",
+   "desde": "2026-12-18"
+  },
+  "cachorro": {
+   "origem": "app:cachorro#t1",
+   "sha1": "d15d946ee71cf0008d941d7267d24243b13be45c",
+   "desde": "2026-12-18"
+  },
+  "cadeira": {
+   "origem": "estudio:sinais-estudio/lote-01/010 - CADEIRA.mp4#t2",
+   "sha1": "afc74babc70b0bd450b91ba8e5406ab1335e39c1",
+   "desde": "2026-12-18"
+  },
+  "cafe": {
+   "origem": "app:cafe#t1",
+   "sha1": "646b43f4bf66140382734c201d3f4d2ce577d791",
+   "desde": "2026-12-18"
+  },
+  "calmo": {
+   "origem": "app:calmo#t1",
+   "sha1": "d5a616056c84f7cf6d8af61e540f1f7f78f7f582",
+   "desde": "2026-12-18"
+  },
+  "cama": {
+   "origem": "app:cama#t1",
+   "sha1": "e4eb414418ad2c32c7f9cf0c66078987e22c5db8",
+   "desde": "2026-12-18"
+  },
+  "cansado": {
+   "origem": "app:cansado#t1",
+   "sha1": "11de95f32892d4fb636091edf3afb0371a9ed6bc",
+   "desde": "2026-12-18"
+  },
+  "capacete": {
+   "origem": "estudio:sinais-estudio/lote-01/011 - CAPACETE.mp4#t2",
+   "sha1": "9225bbf6f592a8f69fa35023555fac2cdd47e297",
+   "desde": "2026-12-18"
+  },
+  "carnaval": {
+   "origem": "estudio:sinais-estudio/lote-01/038 - CARNAVAL.mp4#t2",
+   "sha1": "becccaf5841ee10f007912bed880b4a43b9b3242",
+   "desde": "2026-12-18"
+  },
+  "carro": {
+   "origem": "app:carro#t1",
+   "sha1": "bb1ce4c5b928376df24e6bf23777b90b04bbe480",
+   "desde": "2026-12-18"
+  },
+  "casa": {
+   "origem": "app:casa#t1",
+   "sha1": "b42e5b91d69f8843af4b0954a0d1051d8e219cea",
+   "desde": "2026-12-18"
+  },
+  "ceara": {
+   "origem": "app:ceara#t1",
+   "sha1": "62f7be706a65657607da190ab9fcc850dd61bf25",
+   "desde": "2026-12-18"
+  },
+  "ceara-sporting-club": {
+   "origem": "app:ceara-sporting-club#t1",
+   "sha1": "d76a04a74104555bd6ee0f0c3653b0d20f6cd245",
+   "desde": "2026-12-18"
+  },
+  "celular": {
+   "origem": "estudio:sinais-estudio/lote-01/012 - CELULAR.mp4#t2",
+   "sha1": "45c2af50cca18fb96e06c78f7dc4038982aa06a4",
+   "desde": "2026-12-18"
+  },
+  "cerveja": {
+   "origem": "app:cerveja#t1",
+   "sha1": "5fc39c66d5bf61270d2422c6e8ef32b6d5b5aa41",
+   "desde": "2026-12-18"
+  },
+  "chapecoense": {
+   "origem": "app:chapecoense#t1",
+   "sha1": "b2c86aab9a528a983121cf0acaad3f3285ad7872",
+   "desde": "2026-12-18"
+  },
+  "chefe": {
+   "origem": "estudio:sinais-estudio/lote-01/062 - CHEFE.mp4#t2",
+   "sha1": "1b670d3f1c0059b7d64f5d70b7c83bbb4c3683b5",
+   "desde": "2026-12-18"
+  },
+  "cidade": {
+   "origem": "app:cidade#t1",
+   "sha1": "dceefece4c10f56780216600842e0420f8a0e2fb",
+   "desde": "2026-12-18"
+  },
+  "cliente": {
+   "origem": "estudio:sinais-estudio/lote-01/063 - CLIENTE.mp4#t2",
+   "sha1": "3977ab5dd596f484d309c25ec7ca41e1d152cd96",
+   "desde": "2026-12-18"
+  },
+  "cobra": {
+   "origem": "app:cobra#t1",
+   "sha1": "b44bad8fb8c7786727f6b689e1ca45915e7406bb",
+   "desde": "2026-12-18"
+  },
+  "coda": {
+   "origem": "estudio:sinais-estudio/lote-01/064 - CODA.mp4#t2",
+   "sha1": "2b57f0225d814a56bd18f932fabd930cdc7088fd",
+   "desde": "2026-12-18"
+  },
+  "com-licenca": {
+   "origem": "estudio:sinais-estudio/lote-01/056 - COM LICENÇA.mp4#t2",
+   "sha1": "f052c050a1838e6d492bbd7c5c1b48c914f4906d",
+   "desde": "2026-12-18"
+  },
+  "comer": {
+   "origem": "app:comer#t1",
+   "sha1": "3ac81d3752ecb9ba34a0f4c308a47503be9ddb70",
+   "desde": "2026-12-18"
+  },
+  "conclave": {
+   "origem": "estudio:sinais-estudio/lote-01/013 - CONCLAVE.mp4#t2",
+   "sha1": "e4269276ecc8ec59a032b14ca42c2ba4c6c1ca72",
+   "desde": "2026-12-18"
+  },
+  "corinthians": {
+   "origem": "app:corinthians#t2",
+   "sha1": "9c3e327334109eecdb05bf970621c14e1322376b",
+   "desde": "2026-12-18"
+  },
+  "correr": {
+   "origem": "app:correr#t1",
+   "sha1": "f797f38a1134aeb5cf469fb763f0f85040d8aa23",
+   "desde": "2026-12-18"
+  },
+  "covid": {
+   "origem": "estudio:sinais-estudio/lote-01/014 - COVID.mp4#t2",
+   "sha1": "05e6a194da62a33fb8abf5e6c08677a9acba66c7",
+   "desde": "2026-12-18"
+  },
+  "crianca": {
+   "origem": "app:crianca#t1",
+   "sha1": "2511268e40699209d1fd36cb78a7f62dcc702fa6",
+   "desde": "2026-12-18"
+  },
+  "cruzeiro": {
+   "origem": "app:cruzeiro#t1",
+   "sha1": "07263af75199d73339134eb7cb30ff32a78e982e",
+   "desde": "2026-12-18"
+  },
+  "cultura": {
+   "origem": "estudio:sinais-estudio/lote-01/039 - CULTURA.mp4#t2",
+   "sha1": "d7763bac5b2570bf77b113c7def6bf3a1023c58a",
+   "desde": "2026-12-18"
+  },
+  "danca": {
+   "origem": "estudio:sinais-estudio/lote-01/040 - DANÇA.mp4#t2",
+   "sha1": "4e5e67eb16173cfa16605e8d09e31b0b6b286632",
+   "desde": "2026-12-18"
+  },
+  "de-nada": {
+   "origem": "estudio:sinais-estudio/lote-01/057 - DE NADA.mp4#t2",
+   "sha1": "54d0d731da8558c77153be223b807aa9d9cfbc2e",
+   "desde": "2026-12-18"
+  },
+  "democracia": {
+   "origem": "estudio:sinais-estudio/lote-01/015 - DEMOCRACIA.mp4#t2",
+   "sha1": "7a551b2213d137fb9f1225dd00ddcda2145ac252",
+   "desde": "2026-12-18"
+  },
+  "descanso": {
+   "origem": "estudio:sinais-estudio/lote-01/016 - DESCANSO.mp4#t2",
+   "sha1": "7a8a2c62f443eb36c8301168721dec0b65c1ff1b",
+   "desde": "2026-12-18"
+  },
+  "desculpa": {
+   "origem": "app:desculpa#t1",
+   "sha1": "2e377beb8f21a19c982f5284e451b4ef551686ac",
+   "desde": "2026-12-18"
+  },
+  "dinheiro": {
+   "origem": "app:dinheiro#t1",
+   "sha1": "8361c283037ef3cae1f94bdddb2d6a0c0eca50c5",
+   "desde": "2026-12-18"
+  },
+  "distrito-federal": {
+   "origem": "app:distrito-federal#t1",
+   "sha1": "7e184e77d9ec2e0f4424e9e0795f04893b340704",
+   "desde": "2026-12-18"
+  },
+  "ele-ela": {
+   "origem": "app:ele-ela#t1",
+   "sha1": "7f9e7ca2ad7e29096c4f98d039b558f4feec78f9",
+   "desde": "2026-12-18"
+  },
+  "elefante": {
+   "origem": "app:elefante#t1",
+   "sha1": "f878c35ee5936b9cb0844e9f0662c2dc91e6febe",
+   "desde": "2026-12-18"
+  },
+  "elevador": {
+   "origem": "estudio:sinais-estudio/lote-01/017 - ELEVADOR.mp4#t1",
+   "sha1": "2aa3d7f1f19ff3f75f1a85d13eca2494b523e014",
+   "desde": "2026-12-18"
+  },
+  "empresa": {
+   "origem": "estudio:sinais-estudio/lote-01/071 - EMPRESA.mp4#t2",
+   "sha1": "d31e6a73bf4b076d1d03386a8054613ff48f3cef",
+   "desde": "2026-12-18"
+  },
+  "ensinar": {
+   "origem": "app:ensinar#t1",
+   "sha1": "4e0ed3fed41d9973ddff2a07efd001fd9e923c33",
+   "desde": "2026-12-18"
+  },
+  "escada-rolante": {
+   "origem": "estudio:sinais-estudio/lote-01/018 - ESCADA ROLANTE.mp4#t2",
+   "sha1": "046f5703268627ddd127f11628f14996411e259d",
+   "desde": "2026-12-18"
+  },
+  "escola": {
+   "origem": "app:escola#t1",
+   "sha1": "2a41827760505c422d4b8d2b70a3773b31379fde",
+   "desde": "2026-12-18"
+  },
+  "escritorio": {
+   "origem": "estudio:sinais-estudio/lote-01/072 - ESCRITÓRIO.mp4#t2",
+   "sha1": "1854ffc2c8402595046b361f5dca88358ffe0d2a",
+   "desde": "2026-12-18"
+  },
+  "esporte": {
+   "origem": "estudio:sinais-estudio/lote-01/050 - ESPORTE.mp4#t2",
+   "sha1": "4aae75615bfc8d1b5c02d8ddc357891320b8afa0",
+   "desde": "2026-12-18"
+  },
+  "esporte-clube-bahia": {
+   "origem": "app:esporte-clube-bahia#t1",
+   "sha1": "1c69b583e89e358f4d590c6b64de88f77f6c7288",
+   "desde": "2026-12-18"
+  },
+  "estudar": {
+   "origem": "app:estudar#t1",
+   "sha1": "e7cc9ff922b11e7025167186e89620b4be9f7a11",
+   "desde": "2026-12-18"
+  },
+  "eu": {
+   "origem": "app:eu#t1",
+   "sha1": "5d5a78dfa04c69b4a21a3fa9a277d61fb4efdf62",
+   "desde": "2026-12-18"
+  },
+  "eu-te-amo": {
+   "origem": "app:eu-te-amo#t1",
+   "sha1": "f824ad9abeecbb0c9917372bf4c03e86a73ae4d3",
+   "desde": "2026-12-18"
+  },
+  "evento": {
+   "origem": "estudio:sinais-estudio/lote-01/019 - EVENTO.mp4#t2",
+   "sha1": "1828efa0ba7e4c15211ec01d3e06cab54e6475ce",
+   "desde": "2026-12-18"
+  },
+  "falar": {
+   "origem": "app:falar#t1",
+   "sha1": "39e743deb5e5aa7ca4c9454e677143569c81b6f1",
+   "desde": "2026-12-18"
+  },
+  "familia": {
+   "origem": "app:familia#t1",
+   "sha1": "2cffc79936adc78888ac8205b0eb1903e1805e94",
+   "desde": "2026-12-18"
+  },
+  "farra": {
+   "origem": "estudio:sinais-estudio/lote-01/041 - FARRA.mp4#t2",
+   "sha1": "0a68a59dd5969bdd340079f29f2f27f0786469e0",
+   "desde": "2026-12-18"
+  },
+  "feijao": {
+   "origem": "app:feijao#t1",
+   "sha1": "08173f765ba29f31413dae8b2a34fc77165cf174",
+   "desde": "2026-12-18"
+  },
+  "feliz": {
+   "origem": "app:feliz#t1",
+   "sha1": "7548ebbecea7d1f63c4c3caec372b00bb93393ff",
+   "desde": "2026-12-18"
+  },
+  "feliz-aniversario": {
+   "origem": "app:feliz-aniversario#t1",
+   "sha1": "b7ba7dcadc3061052cf056a823927250caeb34bc",
+   "desde": "2026-12-18"
+  },
+  "feliz-ano-novo": {
+   "origem": "app:feliz-ano-novo#t1",
+   "sha1": "3d015bcd2b5b2f67b533831d6f25861abaffa09b",
+   "desde": "2026-12-18"
+  },
+  "festa-junina": {
+   "origem": "estudio:sinais-estudio/lote-01/042 - FESTA JUNINA.mp4#t2",
+   "sha1": "b1783b45a2690b3590d5f6dda4e9a3a19dc3bd64",
+   "desde": "2026-12-18"
+  },
+  "fica-em-casa": {
+   "origem": "estudio:sinais-estudio/lote-01/058 - FICA EM CASA.mp4#t1",
+   "sha1": "7ae134527994316b771b154a989f77bbbe948750",
+   "desde": "2026-12-18"
+  },
+  "figueirense": {
+   "origem": "app:figueirense#t1",
+   "sha1": "222d48c7946a080ab050f8e1225f90ee2496b43c",
+   "desde": "2026-12-18"
+  },
+  "filha": {
+   "origem": "app:filha#t1",
+   "sha1": "cdedb2fc89fc5217c0a0fe2593f0d03ede839b35",
+   "desde": "2026-12-18"
+  },
+  "filho": {
+   "origem": "app:filho#t2",
+   "sha1": "d71b1f196ede062ede335fe5b21b7401f8a6caf3",
+   "desde": "2026-12-18"
+  },
+  "flamengo": {
+   "origem": "app:flamengo#t2",
+   "sha1": "6001787aa29e413d826478a1cd9bf65db65793b8",
+   "desde": "2026-12-18"
+  },
+  "floresta": {
+   "origem": "app:floresta#t1",
+   "sha1": "200b82953b3927826e5c7c5016e8cb6c10995596",
+   "desde": "2026-12-18"
+  },
+  "florianopolis": {
+   "origem": "estudio:sinais-estudio/lote-01/073 - FLORIANÓPOLIS.mp4#t2",
+   "sha1": "6cff276550d50768fcf24999a1bf4c1b84a80dcf",
+   "desde": "2026-12-18"
+  },
+  "fluminense": {
+   "origem": "app:fluminense#t1",
+   "sha1": "a3500bc7d86b6120d6459f92158a11dc5fa09197",
+   "desde": "2026-12-18"
+  },
+  "fofoca": {
+   "origem": "estudio:sinais-estudio/lote-01/059 - FOFOCA.mp4#t2",
+   "sha1": "009eab624714477792faaeb49a2b8eaf330a1659",
+   "desde": "2026-12-18"
+  },
+  "fogueira": {
+   "origem": "estudio:sinais-estudio/lote-01/043 - FOGUEIRA.mp4#t2",
+   "sha1": "6b32ea43f21a0390616188a939d0ddd3d8bf03fe",
+   "desde": "2026-12-18"
+  },
+  "forro": {
+   "origem": "estudio:sinais-estudio/lote-01/044 - FORRÓ.mp4#t2",
+   "sha1": "ab23b405f38de435aee7c208a64bc2f6d7cf5bc1",
+   "desde": "2026-12-18"
+  },
+  "fortaleza": {
+   "origem": "app:fortaleza#t1",
+   "sha1": "f051a0256a4df6ec9176e1f9e7baf9ce15f33678",
+   "desde": "2026-12-18"
+  },
+  "frango": {
+   "origem": "app:frango#t1",
+   "sha1": "f77bdace5f8cfb5a07cbd1a455a5b9930b1b6ff7",
+   "desde": "2026-12-18"
+  },
+  "frevo": {
+   "origem": "estudio:sinais-estudio/lote-01/045 - FREVO.mp4#t2",
+   "sha1": "ff76bac37bbdbcad7cc116672c9b10acfa0763b0",
+   "desde": "2026-12-18"
+  },
+  "fruta": {
+   "origem": "app:fruta#t1",
+   "sha1": "7ad95e60c5694d36df289338ccb1a1249ce6e63b",
+   "desde": "2026-12-18"
+  },
+  "futebol": {
+   "origem": "estudio:sinais-estudio/lote-01/051 - FUTEBOL.mp4#t2",
+   "sha1": "b33599dcb22dda7243dcd04a860e9c421939efc8",
+   "desde": "2026-12-18"
+  },
+  "gato": {
+   "origem": "app:gato#t1",
+   "sha1": "bab19f01b05a441fd5136a1bb74ea87304fd217c",
+   "desde": "2026-12-18"
+  },
+  "goias": {
+   "origem": "app:goias#t1",
+   "sha1": "603713c8665178d3cb86d0cc1b43afab04b430c8",
+   "desde": "2026-12-18"
+  },
+  "gostar": {
+   "origem": "app:gostar#t1",
+   "sha1": "45d7a0778686f5dda3be87ea0ec05478ea8c6bc7",
+   "desde": "2026-12-18"
+  },
+  "grupo-de-risco": {
+   "origem": "estudio:sinais-estudio/lote-01/020 - GRUPO DE RISCO.mp4#t2",
+   "sha1": "9c9c15b6df65d0ac1c06dfedf856b0b465093e20",
+   "desde": "2026-12-18"
+  },
+  "helicoptero": {
+   "origem": "estudio:sinais-estudio/lote-01/021 - HELICÓPTERO.mp4#t2",
+   "sha1": "6475366035bbf75a19c078463d70d9a9afa65c80",
+   "desde": "2026-12-18"
+  },
+  "hip-hop": {
+   "origem": "estudio:sinais-estudio/lote-01/046 - HIP HOP.mp4#t2",
+   "sha1": "2dbdea882958f1c24c1080015daad942662d025d",
+   "desde": "2026-12-18"
+  },
+  "hospital": {
+   "origem": "app:hospital#t1",
+   "sha1": "30536d6c6f14c2a07c4be702ccf11e557a4bda9c",
+   "desde": "2026-12-18"
+  },
+  "internacional": {
+   "origem": "app:internacional#t1",
+   "sha1": "d2c25e2cd5c279d8a4b4cced2ca8750ec3b8aa1f",
+   "desde": "2026-12-18"
+  },
+  "internet": {
+   "origem": "estudio:sinais-estudio/lote-01/022 - INTERNET.mp4#t2",
+   "sha1": "fd484f9c21f00c90ff2501644132ff31125b163c",
+   "desde": "2026-12-18"
+  },
+  "interprete": {
+   "origem": "estudio:sinais-estudio/lote-01/065 - INTÉRPRETE.mp4#t2",
+   "sha1": "8e8cba6484be7bd466ecda5dd67e567e75f6bbd1",
+   "desde": "2026-12-18"
+  },
+  "irma": {
+   "origem": "app:irma#t6",
+   "sha1": "669195555d30f00832ac42e0bcd98f03123e6238",
+   "desde": "2026-12-18"
+  },
+  "irmao": {
+   "origem": "app:irmao#t6",
+   "sha1": "87e5e092e74e3e300a2685746ab7b3e0dee54d8b",
+   "desde": "2026-12-18"
+  },
+  "janela": {
+   "origem": "app:janela#t1",
+   "sha1": "91947bf22ba8bd012591901c74064ba2a8ba2fe8",
+   "desde": "2026-12-18"
+  },
+  "lady-gaga": {
+   "origem": "estudio:sinais-estudio/lote-01/066 - LADY GAGA.mp4#t2",
+   "sha1": "ae3584a63addaa3e8b271cd95a356c4887bf8415",
+   "desde": "2026-12-18"
+  },
+  "leao": {
+   "origem": "app:leao#t2",
+   "sha1": "08ed0804b9d9405c5103ed1a283a86348834c661",
+   "desde": "2026-12-18"
+  },
+  "leite": {
+   "origem": "app:leite#t1",
+   "sha1": "faf752c9bcd53c97d0e3b902687504b6068f80a2",
+   "desde": "2026-12-18"
+  },
+  "letra-b": {
+   "origem": "app:letra-b#t1",
+   "sha1": "b1742257fdc0fec517c3456f31669bc995a512ce",
+   "desde": "2026-12-18"
+  },
+  "letra-c": {
+   "origem": "app:letra-c#t1",
+   "sha1": "708e7cca9d04d746889a3ec0efa6c2a5bac251ec",
+   "desde": "2026-12-18"
+  },
+  "letra-d": {
+   "origem": "app:letra-d#t1",
+   "sha1": "ee99fc0e753f51529b436e55abb5c7f0b7f938c7",
+   "desde": "2026-12-18"
+  },
+  "letra-e": {
+   "origem": "app:letra-e#t1",
+   "sha1": "de5ef0f8b27cdfb7441bacaf5bd059ab98c9b72b",
+   "desde": "2026-12-18"
+  },
+  "letra-f": {
+   "origem": "app:letra-f#t1",
+   "sha1": "dc7a884f540770d772982bef3b092a9343a71479",
+   "desde": "2026-12-18"
+  },
+  "letra-g": {
+   "origem": "app:letra-g#t1",
+   "sha1": "cdd2dfed39ff2ece2d452b7a71af800f08948b38",
+   "desde": "2026-12-18"
+  },
+  "letra-h": {
+   "origem": "app:letra-h#t1",
+   "sha1": "9ef20cf19668df63d889b7993639eedb59e61167",
+   "desde": "2026-12-18"
+  },
+  "letra-i": {
+   "origem": "app:letra-i#t1",
+   "sha1": "eeab44bae954181e4db5e2a4d37fa4e2edf5577e",
+   "desde": "2026-12-18"
+  },
+  "letra-j": {
+   "origem": "app:letra-j#t1",
+   "sha1": "e64fd3a7e9950238ce03fcaf8eda7da6866fe18a",
+   "desde": "2026-12-18"
+  },
+  "letra-k": {
+   "origem": "app:letra-k#t1",
+   "sha1": "ae7bfd1ac9080aa564e250469ef5200bad0181ce",
+   "desde": "2026-12-18"
+  },
+  "letra-l": {
+   "origem": "app:letra-l#t1",
+   "sha1": "62b980fd4a26e794a7bde7a13c68d0f196af9b49",
+   "desde": "2026-12-18"
+  },
+  "letra-m": {
+   "origem": "app:letra-m#t1",
+   "sha1": "05457a34da2edbde49eb78860af27c905bbaa1a9",
+   "desde": "2026-12-18"
+  },
+  "letra-o": {
+   "origem": "app:letra-o#t1",
+   "sha1": "ac9c25edaf66cd61121fca56eb1d2bcdafc4b48b",
+   "desde": "2026-12-18"
+  },
+  "letra-q": {
+   "origem": "app:letra-q#t1",
+   "sha1": "1cb0687f63ef6cc385bab8dcf2aa3481b39a561f",
+   "desde": "2026-12-18"
+  },
+  "letra-r": {
+   "origem": "app:r#t1",
+   "sha1": "4e6858de35d7e1e7bda501fa1ca8e7b8ed673647",
+   "desde": "2026-12-18"
+  },
+  "letra-t": {
+   "origem": "app:letra-t#t1",
+   "sha1": "21d0668a8d503d2ce05b09d78167796c1f08263e",
+   "desde": "2026-12-18"
+  },
+  "letra-u": {
+   "origem": "app:letra-u#t1",
+   "sha1": "8d4963ca141d882e59550e07866a00a7f00a4aeb",
+   "desde": "2026-12-18"
+  },
+  "letra-v": {
+   "origem": "app:letra-v#t1",
+   "sha1": "fb8d32d40c6a34a93df53514d41dc0aebfd68285",
+   "desde": "2026-12-18"
+  },
+  "letra-w": {
+   "origem": "app:letra-w#t1",
+   "sha1": "49fe82c50a824463a2f40e017987675472319e17",
+   "desde": "2026-12-18"
+  },
+  "libras-se": {
+   "origem": "estudio:sinais-estudio/lote-01/047 - LIBRAS.SE.mp4#t2",
+   "sha1": "0ef7474b2b2494bc992622c23d47b870e45c3868",
+   "desde": "2026-12-18"
+  },
+  "livro": {
+   "origem": "app:livro#t1",
+   "sha1": "9fcdfc7e3e35aefecb60aaaacfd9f2441cc2e3a5",
+   "desde": "2026-12-18"
+  },
+  "maca-do-amor": {
+   "origem": "estudio:sinais-estudio/lote-01/002 - MAÇÃ DO AMOR.mp4#t2",
+   "sha1": "9811d2e7c51a2b5626a1f9110b983866c8a87c75",
+   "desde": "2026-12-18"
+  },
+  "macaco": {
+   "origem": "app:macaco#t1",
+   "sha1": "13d985a58ecaeb01d3046184a365bf54d71fac6a",
+   "desde": "2026-12-18"
+  },
+  "mala": {
+   "origem": "estudio:sinais-estudio/lote-01/023 - MALA.mp4#t2",
+   "sha1": "2cc11e20b038356bc302f2c14c2ca60e3d17ccce",
+   "desde": "2026-12-18"
+  },
+  "malvada": {
+   "origem": "estudio:sinais-estudio/lote-01/060 - MALVADA.mp4#t2",
+   "sha1": "a295d44ccb53caeebc2f9ce0c3b107a748d97fcb",
+   "desde": "2026-12-18"
+  },
+  "maranhao": {
+   "origem": "app:maranhao#t1",
+   "sha1": "0c1641b8cf8eb1d87be080cb0a2b55bed6cc39fb",
+   "desde": "2026-12-18"
+  },
+  "marrom": {
+   "origem": "app:marrom#t1",
+   "sha1": "eab324de87af6da6b30e616dc3d6057aebf365cd",
+   "desde": "2026-12-18"
+  },
+  "mato-grosso-do-sul": {
+   "origem": "app:mato-grosso-do-sul#t2",
+   "sha1": "d06541172174fae716a9b658dd8b86ef54562b7a",
+   "desde": "2026-12-18"
+  },
+  "medico": {
+   "origem": "app:medico#t1",
+   "sha1": "b91596cf5eea4f61b1f29786564499b15687a993",
+   "desde": "2026-12-18"
+  },
+  "medo": {
+   "origem": "app:medo#t1",
+   "sha1": "0b5a2ba843736e3929499a46def5bef641010517",
+   "desde": "2026-12-18"
+  },
+  "mesa": {
+   "origem": "site",
+   "sha1": "9f144424dfc86b9523d9f7d635f71aaa45087f47",
+   "desde": "2026-12-18"
+  },
+  "metro": {
+   "origem": "estudio:sinais-estudio/lote-01/074 - METRÔ.mp4#t1",
+   "sha1": "86b0576ed0a12cc262849f7ac7d43122314d4e7d",
+   "desde": "2026-12-18"
+  },
+  "milho": {
+   "origem": "estudio:sinais-estudio/lote-01/003 - MILHO.mp4#t2",
+   "sha1": "b1c616a368438cf2206cd1884fcd1cdbbf4673a3",
+   "desde": "2026-12-18"
+  },
+  "mochila": {
+   "origem": "estudio:sinais-estudio/lote-01/024 - MOCHILA.mp4#t2",
+   "sha1": "42d63d1aad892b8127dddf8b3df834a332dcf0fe",
+   "desde": "2026-12-18"
+  },
+  "montanha": {
+   "origem": "app:montanha#t3",
+   "sha1": "a094272dc1ec86ceb708884a3f6b01bcedb120a8",
+   "desde": "2026-12-18"
+  },
+  "morango-do-amor": {
+   "origem": "estudio:sinais-estudio/lote-01/004 - MORANGO DO AMOR.mp4#t2",
+   "sha1": "7e44f9527998331ec7b41c312127e28e1aba9032",
+   "desde": "2026-12-18"
+  },
+  "morar": {
+   "origem": "app:morar#t1",
+   "sha1": "dcdb439fe29543778c6db6eea0f43a3d9262c29e",
+   "desde": "2026-12-18"
+  },
+  "museu": {
+   "origem": "app:museu#t1",
+   "sha1": "ff522a3560fa38da7246e73f1cc76ecf6c5f46d3",
+   "desde": "2026-12-18"
+  },
+  "musica": {
+   "origem": "app:musica#t1",
+   "sha1": "0b71b4e7b5da8e7be9fb51a1c2f9e377f04c5d28",
+   "desde": "2026-12-18"
+  },
+  "nao": {
+   "origem": "app:nao#t1",
+   "sha1": "abe89180f2b09a0c73aff52dd39e83c1c20c597c",
+   "desde": "2026-12-18"
+  },
+  "natacao": {
+   "origem": "estudio:sinais-estudio/lote-01/052 - NATAÇÃO.mp4#t2",
+   "sha1": "8333448066e18cfb2e99b102a6940724378f8bff",
+   "desde": "2026-12-18"
+  },
+  "nojo": {
+   "origem": "estudio:sinais-estudio/lote-01/082 - NOJO.mp4#t2",
+   "sha1": "1113d10f1be7de715230bf23bcd18e9e5ff0a36a",
+   "desde": "2026-12-18"
+  },
+  "numero-0": {
+   "origem": "app:numero-0#t1",
+   "sha1": "7830163121d0195372e2de2aa3cf04334739f2bb",
+   "desde": "2026-12-18"
+  },
+  "numero-1": {
+   "origem": "app:numero-1#t1",
+   "sha1": "d48f8380d12d0653f053a9fc2b1888292c666bf3",
+   "desde": "2026-12-18"
+  },
+  "numero-10": {
+   "origem": "app:numero-10#t1",
+   "sha1": "f5bccf027bc68cf27c941c91a6cb8c8957e3960f",
+   "desde": "2026-12-18"
+  },
+  "numero-11": {
+   "origem": "app:numero-11#t1",
+   "sha1": "ce76239489a3ae1d3a0468ba44dad12ee0745666",
+   "desde": "2026-12-18"
+  },
+  "numero-12": {
+   "origem": "app:numero-12#t1",
+   "sha1": "24e26f5435a06f287f10331624bcaaee9577ed13",
+   "desde": "2026-12-18"
+  },
+  "numero-13": {
+   "origem": "app:numero-13#t1",
+   "sha1": "eb658c70dcd481df8ba0bbdad063f41ee141b118",
+   "desde": "2026-12-18"
+  },
+  "numero-14": {
+   "origem": "app:numero-14#t1",
+   "sha1": "5bade4acd8a4c1ff0bda59fcc7a056611e50cc8c",
+   "desde": "2026-12-18"
+  },
+  "numero-15": {
+   "origem": "app:numero-15#t1",
+   "sha1": "2496b2efa728904128d1930a439beeecc252d949",
+   "desde": "2026-12-18"
+  },
+  "numero-16": {
+   "origem": "app:numero-16#t1",
+   "sha1": "d1620dbea11ad29ce93d263674604f806c89ec8c",
+   "desde": "2026-12-18"
+  },
+  "numero-17": {
+   "origem": "app:numero-17#t1",
+   "sha1": "834927a44c97501e544e28449796a765c882b0c4",
+   "desde": "2026-12-18"
+  },
+  "numero-18": {
+   "origem": "app:numero-18#t1",
+   "sha1": "05090d4a9d7f18851f01b51fb9510a87d20daf5c",
+   "desde": "2026-12-18"
+  },
+  "numero-19": {
+   "origem": "app:numero-19#t1",
+   "sha1": "b06efebf26b89342ae543a56b27eaec529bee97c",
+   "desde": "2026-12-18"
+  },
+  "numero-2": {
+   "origem": "app:numero-2#t1",
+   "sha1": "5983690e045598a7e6f443ed8fe6ab454d325644",
+   "desde": "2026-12-18"
+  },
+  "numero-20": {
+   "origem": "app:numero-20#t1",
+   "sha1": "d93c0559146658cfa76581a5979444cb5985fd90",
+   "desde": "2026-12-18"
+  },
+  "numero-3": {
+   "origem": "app:numero-3#t1",
+   "sha1": "8b771f9b243047e836494cbefb85719d7971244b",
+   "desde": "2026-12-18"
+  },
+  "numero-4": {
+   "origem": "app:numero-4#t1",
+   "sha1": "324c39401d202c4eaef41b3118eb9c257b3c6abc",
+   "desde": "2026-12-18"
+  },
+  "numero-5": {
+   "origem": "app:numero-5#t1",
+   "sha1": "1c71bdd1b0c670634fb83db51601b3b2585c9213",
+   "desde": "2026-12-18"
+  },
+  "numero-6": {
+   "origem": "app:numero-6#t1",
+   "sha1": "11b4d4093084e9e1821fad4791d7bddfb9cf6e75",
+   "desde": "2026-12-18"
+  },
+  "numero-7": {
+   "origem": "app:numero-7#t1",
+   "sha1": "a7900ab0ebb7133da9d27d875183cea57d7213da",
+   "desde": "2026-12-18"
+  },
+  "numero-8": {
+   "origem": "app:numero-8#t1",
+   "sha1": "2607919975a10b2f478f3581d410f86ec12fa2ed",
+   "desde": "2026-12-18"
+  },
+  "numero-9": {
+   "origem": "app:numero-9#t1",
+   "sha1": "7511a0a6ef5e857d091ab6fb519cb002194bc540",
+   "desde": "2026-12-18"
+  },
+  "obrigado": {
+   "origem": "app:obrigado#t1",
+   "sha1": "1386e5658c0b4eee267257cbbac9a76c5203ac53",
+   "desde": "2026-12-18"
+  },
+  "ola": {
+   "origem": "app:ola#t1",
+   "sha1": "0a0bae648891ea61f6770998faf46482fdd69118",
+   "desde": "2026-12-18"
+  },
+  "olhar": {
+   "origem": "app:olhar#t1",
+   "sha1": "6dde07e4fc441d57545c809c756e08e98a68dcb0",
+   "desde": "2026-12-18"
+  },
+  "onibus": {
+   "origem": "app:onibus#t1",
+   "sha1": "1b114952582270614e416579107a647b18295591",
+   "desde": "2026-12-18"
+  },
+  "ouvinte": {
+   "origem": "app:ouvinte#t1",
+   "sha1": "c0494e1d4f7e1426c0d312f2a9167a60c0d35691",
+   "desde": "2026-12-18"
+  },
+  "pacoca": {
+   "origem": "estudio:sinais-estudio/lote-01/005 - PAÇOCA.mp4#t2",
+   "sha1": "05ca0ade2d0ecbe8269757ec32be135613f65134",
+   "desde": "2026-12-18"
+  },
+  "pai": {
+   "origem": "app:pai#t2",
+   "sha1": "ad22fd664c2a5b583f5623e7a5c53badbc27ae20",
+   "desde": "2026-12-18"
+  },
+  "palmeiras": {
+   "origem": "app:palmeiras#t1",
+   "sha1": "518332d7859fde4bd363635f5f3a785793f613b8",
+   "desde": "2026-12-18"
+  },
+  "papa": {
+   "origem": "estudio:sinais-estudio/lote-01/067 - PAPA.mp4#t2",
+   "sha1": "3a3b161b1dc87e7d43db19bb83b33ee0b8c0fba2",
+   "desde": "2026-12-18"
+  },
+  "para": {
+   "origem": "app:para#t1",
+   "sha1": "388525f445a3e72e597e125e61eac2dbcb2b368b",
+   "desde": "2026-12-18"
+  },
+  "parabens": {
+   "origem": "app:parabens#t1",
+   "sha1": "5939c9a5caf83404caf5567f97873bcb8cf62811",
+   "desde": "2026-12-18"
+  },
+  "parana": {
+   "origem": "app:parana#t1",
+   "sha1": "89f5278c8a2d763860efded4b3cfdb2398ad6db6",
+   "desde": "2026-12-18"
+  },
+  "passaro": {
+   "origem": "app:passaro#t1",
+   "sha1": "015a377cd987b8e4571b3909faa1a55dc7343029",
+   "desde": "2026-12-18"
+  },
+  "peixe": {
+   "origem": "app:peixe#t1",
+   "sha1": "551ad343fe16764b42734eb29a1f294bfcb39984",
+   "desde": "2026-12-18"
+  },
+  "piaui": {
+   "origem": "app:piaui#t1",
+   "sha1": "c6f1585a140a0717b27a10418b73e0151c69e93a",
+   "desde": "2026-12-18"
+  },
+  "pipoca": {
+   "origem": "estudio:sinais-estudio/lote-01/006 - PIPOCA.mp4#t2",
+   "sha1": "5ce05172784f43d1adadf215d217fffd74d65a1d",
+   "desde": "2026-12-18"
+  },
+  "pizza": {
+   "origem": "estudio:sinais-estudio/lote-01/007 - PIZZA.mp4#t2",
+   "sha1": "bf8e7dc91880271dd24e1a92a89a85801630156c",
+   "desde": "2026-12-18"
+  },
+  "por-favor": {
+   "origem": "estudio:sinais-estudio/lote-01/061 - POR FAVOR.mp4#t2",
+   "sha1": "b98b583f76a5e30ac7a47d6f49b494edbdb60514",
+   "desde": "2026-12-18"
+  },
+  "porta": {
+   "origem": "app:porta#t2",
+   "sha1": "96606a7f122444a10ad2495ee3b2a2ea57172a17",
+   "desde": "2026-12-18"
+  },
+  "praia": {
+   "origem": "app:praia#t1",
+   "sha1": "3c421b36a6de4b970fc1f7f077177365c435b67f",
+   "desde": "2026-12-18"
+  },
+  "predio": {
+   "origem": "estudio:sinais-estudio/lote-01/075 - PRÉDIO.mp4#t2",
+   "sha1": "7c4dfa033611dac4fd796668724178cc364313a7",
+   "desde": "2026-12-18"
+  },
+  "preto": {
+   "origem": "app:preto#t2",
+   "sha1": "333b353c325231d328ae4cd176323bad67a304bf",
+   "desde": "2026-12-18"
+  },
+  "professor": {
+   "origem": "app:professor#t1",
+   "sha1": "efd4dfe9ec6708098ac08ed45cfcca22e0964863",
+   "desde": "2026-12-18"
+  },
+  "queijo": {
+   "origem": "app:queijo#t1",
+   "sha1": "0358d134310a7b6503ebbfaaf3f5b8b097d08d2b",
+   "desde": "2026-12-18"
+  },
+  "raiva": {
+   "origem": "app:raiva#t1",
+   "sha1": "30b8a7829d7ed49b9abc9f6328bf28d4b6a59eec",
+   "desde": "2026-12-18"
+  },
+  "reuniao": {
+   "origem": "estudio:sinais-estudio/lote-01/025 - REUNIÃO.mp4#t2",
+   "sha1": "f4321a7f845c15aabafc9f4c8747ac28e56a5d66",
+   "desde": "2026-12-18"
+  },
+  "rio": {
+   "origem": "estudio:sinais-estudio/lote-01/076 - RIO.mp4#t2",
+   "sha1": "82cfe9f7ffdd80c0722b27d31b509fa13cf9f8f6",
+   "desde": "2026-12-18"
+  },
+  "rondonia": {
+   "origem": "app:rondonia#t1",
+   "sha1": "85c0d0600bfa991e45e4134f9941f904e90f92d7",
+   "desde": "2026-12-18"
+  },
+  "rotina": {
+   "origem": "estudio:sinais-estudio/lote-01/026 - ROTINA.mp4#t2",
+   "sha1": "c8c91082ec8990e531b380b7fe940f3c3729a410",
+   "desde": "2026-12-18"
+  },
+  "roupa": {
+   "origem": "app:roupa#t1",
+   "sha1": "fc2bdb9de912f651081970fa5052e9da76406c71",
+   "desde": "2026-12-18"
+  },
+  "roxo": {
+   "origem": "app:roxo#t1",
+   "sha1": "c5e86033eaf308b49ce53231cd86a321da197a60",
+   "desde": "2026-12-18"
+  },
+  "samba": {
+   "origem": "estudio:sinais-estudio/lote-01/049 - SAMBA.mp4#t2",
+   "sha1": "d700ad1cadf83c017f9ccac66c3db6392bc81bc9",
+   "desde": "2026-12-18"
+  },
+  "santos": {
+   "origem": "app:santos#t1",
+   "sha1": "1ac2edb5a9d9367b49635bf2f4cf455168cfc892",
+   "desde": "2026-12-18"
+  },
+  "sao-paulo-futebol-clube": {
+   "origem": "app:sao-paulo-futebol-clube#t1",
+   "sha1": "1d6656b8c4a8f1e1dae3b82f07f9deb1c86e5939",
+   "desde": "2026-12-18"
+  },
+  "sapato": {
+   "origem": "app:sapato#t1",
+   "sha1": "987d7006204925817af7782cc866636f965e6855",
+   "desde": "2026-12-18"
+  },
+  "saudade": {
+   "origem": "app:saudade#t1",
+   "sha1": "56cc34ef4df943982271c2d46ae0e4408d40f023",
+   "desde": "2026-12-18"
+  },
+  "sim": {
+   "origem": "app:sim#t1",
+   "sha1": "d1a08ad6f6cc18bf3a3342d82746984e6c7705c7",
+   "desde": "2026-12-18"
+  },
+  "skate": {
+   "origem": "estudio:sinais-estudio/lote-01/054 - SKATE.mp4#t2",
+   "sha1": "f660e9979ec3849bd4fd47868aec2f66a61e81ad",
+   "desde": "2026-12-18"
+  },
+  "sonhar": {
+   "origem": "app:sonhar#t1",
+   "sha1": "95fcf62a5a87b11a9974c28b0dd81f9c067a7e24",
+   "desde": "2026-12-18"
+  },
+  "sorvete": {
+   "origem": "app:sorvete#t1",
+   "sha1": "a518156e1191aa3f00f58b3d733f9941cf98d799",
+   "desde": "2026-12-18"
+  },
+  "suco": {
+   "origem": "app:suco#t1",
+   "sha1": "4a40c9cbe1ce427188a32d08644cfdef541b2ea3",
+   "desde": "2026-12-18"
+  },
+  "supermercado": {
+   "origem": "estudio:sinais-estudio/lote-01/077 - SUPERMERCADO.mp4#t2",
+   "sha1": "175a5456895f50bb9c845800f6d7e20975ba43e7",
+   "desde": "2026-12-18"
+  },
+  "surdo": {
+   "origem": "app:surdo#t1",
+   "sha1": "5675b7b4c30ccfbaac4f1a736863ff6248990503",
+   "desde": "2026-12-18"
+  },
+  "surpresa": {
+   "origem": "app:surpresa#t1",
+   "sha1": "3cd98504f13427cd11c65c4e1c93fc208e24a9f5",
+   "desde": "2026-12-18"
+  },
+  "tartaruga": {
+   "origem": "app:tartaruga#t1",
+   "sha1": "8144e8cd42077d162b40466dd4a3cea2715a7810",
+   "desde": "2026-12-18"
+  },
+  "tchau": {
+   "origem": "app:tchau#t1",
+   "sha1": "34b35e539bb678c5da44b6c0005e51bd2ad52bcb",
+   "desde": "2026-12-18"
+  },
+  "teatro": {
+   "origem": "app:teatro#t2",
+   "sha1": "99c4c709d45b07e6ad49347d7ea74fcf0bf01c1a",
+   "desde": "2026-12-18"
+  },
+  "tecnologia": {
+   "origem": "estudio:sinais-estudio/lote-01/027 - TECNOLOGIA.mp4#t2",
+   "sha1": "d73efdd939f186d313060af625c400e249839530",
+   "desde": "2026-12-18"
+  },
+  "telefone": {
+   "origem": "app:telefone#t1",
+   "sha1": "0016616d95e16909fe3a50d84d7907211ebf1776",
+   "desde": "2026-12-18"
+  },
+  "televisao": {
+   "origem": "estudio:sinais-estudio/lote-01/028 - TELEVISÃO.mp4#t2",
+   "sha1": "daefd80f19c84174e2db9579051267f61021b818",
+   "desde": "2026-12-18"
+  },
+  "trabalho": {
+   "origem": "app:trabalho#t1",
+   "sha1": "90d7a76d4b899f6cace05b2a9fcc9d6b7b172191",
+   "desde": "2026-12-18"
+  },
+  "transmissao": {
+   "origem": "estudio:sinais-estudio/lote-01/029 - TRANSMISSÃO.mp4#t2",
+   "sha1": "def461a34a7e07e3d4f2ece3d9625f20f7479906",
+   "desde": "2026-12-18"
+  },
+  "triste": {
+   "origem": "app:triste#t1",
+   "sha1": "9458d1994f7bee1477ce85b3924a55833091363a",
+   "desde": "2026-12-18"
+  },
+  "tudo-bem": {
+   "origem": "estudio:sinais-estudio/lote-01/080 - TUDO BEM.mp4#t2",
+   "sha1": "98aee5020d625d19f51db349f5f0b2bdd50e46d2",
+   "desde": "2026-12-18"
+  },
+  "vasco": {
+   "origem": "app:vasco#t1",
+   "sha1": "b672fba4f64c6d5cad5b66dc5695d26688453d53",
+   "desde": "2026-12-18"
+  },
+  "vegetariano": {
+   "origem": "estudio:sinais-estudio/lote-01/008 - VEGETARIANO.mp4#t2",
+   "sha1": "3934e81969af85f15e7ddc60c44b08aed2b4f431",
+   "desde": "2026-12-18"
+  },
+  "verde": {
+   "origem": "app:verde#t1",
+   "sha1": "7d776029c8ea34a2d3e557518c124206ff8e3978",
+   "desde": "2026-12-18"
+  },
+  "vergonha": {
+   "origem": "app:vergonha#t1",
+   "sha1": "d42cd5d5303b7ddeb90902e5679506da6f51c1d4",
+   "desde": "2026-12-18"
+  },
+  "vermelho": {
+   "origem": "app:vermelho#t2",
+   "sha1": "387d802040141d5c7b52016a0c371cbca180003a",
+   "desde": "2026-12-18"
+  },
+  "viajar": {
+   "origem": "app:viajar#t2",
+   "sha1": "7a1f692613a94a5d8a41f518b307890c414659b9",
+   "desde": "2026-12-18"
+  },
+  "video": {
+   "origem": "estudio:sinais-estudio/lote-01/030 - VÍDEO.mp4#t2",
+   "sha1": "3b4cb3cadf2a75090601d302474492d3e64b9ffc",
+   "desde": "2026-12-18"
+  },
+  "voce": {
+   "origem": "app:voce#t1",
+   "sha1": "5b3871bdb0a5261a6c5183ed943dfbd17c6b43b2",
+   "desde": "2026-12-18"
+  },
+  "volei": {
+   "origem": "estudio:sinais-estudio/lote-01/055 - VÔLEI.mp4#t2",
+   "sha1": "558dfd2d3274f2dfe1b3835b22981b39368d433d",
+   "desde": "2026-12-18"
+  }
+ },
+ "ilustracoes": {
+  "abelha": {
+   "origem": "app:abelha/v1",
+   "sha1": "7d8165f9dff3fc2b42516dcfbf300f0a7d45dc78",
+   "desde": "2026-12-18"
+  },
+  "academia": {
+   "origem": "estudio:v1",
+   "sha1": "7b6ced4e909adcec2c3ef18da317d147668fdce1",
+   "desde": "2026-12-18"
+  },
+  "acessibilidade": {
+   "origem": "estudio:v1",
+   "sha1": "af3c71b0af05af5d487dfc3b095b212af58f049f",
+   "desde": "2026-12-18"
+  },
+  "aeroporto": {
+   "origem": "estudio:v1",
+   "sha1": "23f0c12f507e8f7a35e4c6808c29b03d592b2f8c",
+   "desde": "2026-12-18"
+  },
+  "agua": {
+   "origem": "app:agua/v1",
+   "sha1": "d0597860106240676621b425a1a037ddae170023",
+   "desde": "2026-12-18"
+  },
+  "ajuda": {
+   "origem": "app:ajuda/v1",
+   "sha1": "f3bae0b9f37665f25adada33134b5bd3b9838099",
+   "desde": "2026-12-18"
+  },
+  "alagoas": {
+   "origem": "app:alagoas/v1",
+   "sha1": "59ca666e1b1e3515e2e535621405b43ab37b3cb6",
+   "desde": "2026-12-18"
+  },
+  "alegre": {
+   "origem": "app:alegre/v1",
+   "sha1": "16cccf3de2cdf045ce4f4c449351364aca017df5",
+   "desde": "2026-12-18"
+  },
+  "amapa": {
+   "origem": "app:amapa/v1",
+   "sha1": "29e35eaa8bd9114d848123f8529775798f9707be",
+   "desde": "2026-12-18"
+  },
+  "amarelo": {
+   "origem": "app:amarelo/v1",
+   "sha1": "901a5242a098c5e11d3c1b4c51db287e2e685e24",
+   "desde": "2026-12-18"
+  },
+  "amigo": {
+   "origem": "app:amigo/v1",
+   "sha1": "317b0ba91115d2cf41844cc2225af3f24dffd1cc",
+   "desde": "2026-12-18"
+  },
+  "amor": {
+   "origem": "app:amor/v1",
+   "sha1": "936a0ea9e8689976c3d986653383ca0a048862c3",
+   "desde": "2026-12-18"
+  },
+  "ansioso": {
+   "origem": "app:ansioso/v1",
+   "sha1": "d1b1a31fcc4b0bf490026ab533c7fb76209bb2b7",
+   "desde": "2026-12-18"
+  },
+  "aprender": {
+   "origem": "app:aprender/v1",
+   "sha1": "1a304aa0bb0e504e6fce069afe56b136dd6f0b43",
+   "desde": "2026-12-18"
+  },
+  "arroz": {
+   "origem": "app:arroz/v1",
+   "sha1": "3d973bc6d9d59c69a1fa28173fe66a94254a7c7f",
+   "desde": "2026-12-18"
+  },
+  "athletico-paranaense": {
+   "origem": "app:athletico-paranaense/v1",
+   "sha1": "4c8edd0dd5c20db85f4417a940111eb780facb32",
+   "desde": "2026-12-18"
+  },
+  "atletico-mineiro": {
+   "origem": "app:atletico-mineiro/v1",
+   "sha1": "c28715c91b95016bb5b84b799c495a8aaef1c728",
+   "desde": "2026-12-18"
+  },
+  "avai": {
+   "origem": "app:avai/v1",
+   "sha1": "297c89b43c614ffaffa4927814ca3ed413d5868a",
+   "desde": "2026-12-18"
+  },
+  "azul": {
+   "origem": "app:azul/v1",
+   "sha1": "0eb4f49306d97c5dee0ffa119dc4f644cc393154",
+   "desde": "2026-12-18"
+  },
+  "bahia": {
+   "origem": "app:bahia/v1",
+   "sha1": "d5a9a28261a845cbda162284774ed57c1dff1329",
+   "desde": "2026-12-18"
+  },
+  "balao": {
+   "origem": "estudio:v1",
+   "sha1": "ce9525538c91a3fae121c61b2478ca41eb23ead7",
+   "desde": "2026-12-18"
+  },
+  "bale": {
+   "origem": "estudio:v1",
+   "sha1": "0ed1b2f5ab1132152de7edd52689827fd4e4d248",
+   "desde": "2026-12-18"
+  },
+  "banana": {
+   "origem": "app:banana/v1",
+   "sha1": "d05054acc2003dfe63cdd99c48607caaa683233c",
+   "desde": "2026-12-18"
+  },
+  "bandeirinha": {
+   "origem": "estudio:v1",
+   "sha1": "20b86da15020ea008f505c6e0bc2c9684bde004c",
+   "desde": "2026-12-18"
+  },
+  "banheiro": {
+   "origem": "app:banheiro/v1",
+   "sha1": "a57798498758bc3e6705820dba7399881494ebe0",
+   "desde": "2026-12-18"
+  },
+  "barco": {
+   "origem": "estudio:v1",
+   "sha1": "d48627bfe16ac804ef8da353b18c77ad83445d76",
+   "desde": "2026-12-18"
+  },
+  "barraca": {
+   "origem": "estudio:v1",
+   "sha1": "179c9667505321289d3cb3d7ef3bb98f0bb8aa1e",
+   "desde": "2026-12-18"
+  },
+  "bebe": {
+   "origem": "app:bebe/v1",
+   "sha1": "34dd32030931bb0847c4a3d662346854a7702b85",
+   "desde": "2026-12-18"
+  },
+  "bem-vindo": {
+   "origem": "estudio:v1",
+   "sha1": "6245c3e9db5567e8a45593e57259db7779c3bdeb",
+   "desde": "2026-12-18"
+  },
+  "biblioteca": {
+   "origem": "estudio:v1",
+   "sha1": "2375f7c662734d42a128bbb7b499bb70f0722dbb",
+   "desde": "2026-12-18"
+  },
+  "bloco": {
+   "origem": "estudio:v1",
+   "sha1": "dbd142a23da05f1f3ad4762af8b5b76b86f47964",
+   "desde": "2026-12-18"
+  },
+  "boa-tarde": {
+   "origem": "app:boa-tarde/v1",
+   "sha1": "e10ae50acc25861165c0ed0d2cdc8192825fbbbb",
+   "desde": "2026-12-18"
+  },
+  "boi-bumba": {
+   "origem": "estudio:v1",
+   "sha1": "5cc0716b834e7fa74ccf904bd589b9d1fdefa6c9",
+   "desde": "2026-12-18"
+  },
+  "bolo": {
+   "origem": "estudio:v1",
+   "sha1": "f992f564e617e33391d56c711400f7d2954d8edf",
+   "desde": "2026-12-18"
+  },
+  "bom-dia": {
+   "origem": "estudio:v1",
+   "sha1": "54b356513b705dfa8862bfffa81135a948009bb1",
+   "desde": "2026-12-18"
+  },
+  "borboleta": {
+   "origem": "app:borboleta/v1",
+   "sha1": "207278023b3986e7656aefa838719c6c03747101",
+   "desde": "2026-12-18"
+  },
+  "bravo": {
+   "origem": "estudio:v1",
+   "sha1": "af6cb6bb92d8cb45cb4ef71ec64f5bd7b4457c50",
+   "desde": "2026-12-18"
+  },
+  "cachorro": {
+   "origem": "app:cachorro/v1",
+   "sha1": "a376f774741a4710275fcdf459f620022b2bdd39",
+   "desde": "2026-12-18"
+  },
+  "cadeira": {
+   "origem": "estudio:v1",
+   "sha1": "8d09e1c34f8e1ab62650737abe36f1ee89a63304",
+   "desde": "2026-12-18"
+  },
+  "cafe": {
+   "origem": "app:cafe/v1",
+   "sha1": "35483497aa4e6c7a7c51c5c2f64a4fe1010fba43",
+   "desde": "2026-12-18"
+  },
+  "calmo": {
+   "origem": "app:calmo/v1",
+   "sha1": "9059a8d56ef9fa29360c9382889dc1b1d5aef658",
+   "desde": "2026-12-18"
+  },
+  "cama": {
+   "origem": "app:cama/v1",
+   "sha1": "28fedf12e3a748f1c12372f0618e653d94fcc504",
+   "desde": "2026-12-18"
+  },
+  "cansado": {
+   "origem": "app:cansado/v1",
+   "sha1": "367070186a682def38427d399ede88c260c17adc",
+   "desde": "2026-12-18"
+  },
+  "capacete": {
+   "origem": "estudio:v1",
+   "sha1": "1ef18ae08d981bfe5082c668c2d8faf92eef7868",
+   "desde": "2026-12-18"
+  },
+  "carnaval": {
+   "origem": "estudio:v1",
+   "sha1": "566642bbf5b1c1cc0a7d9d82826b7e37ab200d25",
+   "desde": "2026-12-18"
+  },
+  "carro": {
+   "origem": "app:carro/v1",
+   "sha1": "bfef7a725f65f6dd9bd6152a8e75323b40ad4908",
+   "desde": "2026-12-18"
+  },
+  "casa": {
+   "origem": "app:casa/v1",
+   "sha1": "9079cdd3129bddf04797a134a656897c3037d8f2",
+   "desde": "2026-12-18"
+  },
+  "ceara": {
+   "origem": "app:ceara/v1",
+   "sha1": "8d13f963a3d8f8eebf386868010233779478ed29",
+   "desde": "2026-12-18"
+  },
+  "ceara-sporting-club": {
+   "origem": "app:ceara-sporting-club/v1",
+   "sha1": "3d9af606480f1cb924ad8f3ceaf896cfba90d56d",
+   "desde": "2026-12-18"
+  },
+  "celular": {
+   "origem": "estudio:v1",
+   "sha1": "530b4d45615ff49436b4559099445139ca02ab06",
+   "desde": "2026-12-18"
+  },
+  "cerveja": {
+   "origem": "app:cerveja/v1",
+   "sha1": "2289a8112cd9446e3e3c3bb166cdec9d167ff12e",
+   "desde": "2026-12-18"
+  },
+  "chapecoense": {
+   "origem": "app:chapecoense/v1",
+   "sha1": "369e7a8b0c886e93405aff07bc4d4c9e7dd1cfbd",
+   "desde": "2026-12-18"
+  },
+  "chefe": {
+   "origem": "estudio:v1",
+   "sha1": "dc222fbff65b4b405e718d203bd3da7b8b846f71",
+   "desde": "2026-12-18"
+  },
+  "cidade": {
+   "origem": "app:cidade/v1",
+   "sha1": "fff72e8b90e9a7841acf8676ca3bef81a9869f76",
+   "desde": "2026-12-18"
+  },
+  "cliente": {
+   "origem": "estudio:v1",
+   "sha1": "36a4c854a7de69ea85c04057b2b3d02e0688449d",
+   "desde": "2026-12-18"
+  },
+  "cobra": {
+   "origem": "app:cobra/v1",
+   "sha1": "d01896223710d29f60307f376ebd5e08d97f06d0",
+   "desde": "2026-12-18"
+  },
+  "coda": {
+   "origem": "estudio:v1",
+   "sha1": "e9cb517e8a00ec733c0e974c6a624c1f2350657a",
+   "desde": "2026-12-18"
+  },
+  "com-licenca": {
+   "origem": "estudio:v1",
+   "sha1": "f3aa9ffde19ed1658b6f2818af3945956a4c600d",
+   "desde": "2026-12-18"
+  },
+  "comer": {
+   "origem": "app:comer/v1",
+   "sha1": "db3aa2eb83c36eb9c1ecb9e03ce2abd360163570",
+   "desde": "2026-12-18"
+  },
+  "conclave": {
+   "origem": "estudio:v1",
+   "sha1": "a6f5147143dd48d9314ee3838de5dd0fa8e20712",
+   "desde": "2026-12-18"
+  },
+  "corinthians": {
+   "origem": "app:corinthians/v1",
+   "sha1": "2e7804f8fc8fffa4f122442c84193cf65f5b762d",
+   "desde": "2026-12-18"
+  },
+  "correr": {
+   "origem": "app:correr/v1",
+   "sha1": "8703b5e8ec8faccbae78999a9a875ef551673d3d",
+   "desde": "2026-12-18"
+  },
+  "covid": {
+   "origem": "estudio:v1",
+   "sha1": "41722e77911a19a57125e9367e6f1d3effec9fcd",
+   "desde": "2026-12-18"
+  },
+  "crianca": {
+   "origem": "app:crianca/v1",
+   "sha1": "fa5ccd929bf699d9d3ac8faeb209ac5d0deb38a2",
+   "desde": "2026-12-18"
+  },
+  "cruzeiro": {
+   "origem": "app:cruzeiro/v1",
+   "sha1": "2dd087adbb7f2ce1397841e975bc4bf2e28708db",
+   "desde": "2026-12-18"
+  },
+  "cultura": {
+   "origem": "estudio:v1",
+   "sha1": "0beceeda31e341f8e8b1849cf839c3fc7fd6e8cd",
+   "desde": "2026-12-18"
+  },
+  "danca": {
+   "origem": "estudio:v1",
+   "sha1": "58891889116c936246ca48df7d9d092c8f9b8bb0",
+   "desde": "2026-12-18"
+  },
+  "de-nada": {
+   "origem": "estudio:v1",
+   "sha1": "e1de9a079d2ce7b27384676bd67d97b4e41bdf21",
+   "desde": "2026-12-18"
+  },
+  "democracia": {
+   "origem": "estudio:v1",
+   "sha1": "840a51d6c5cedc73508cc3613679c1fcb1dd32ed",
+   "desde": "2026-12-18"
+  },
+  "descanso": {
+   "origem": "estudio:v1",
+   "sha1": "9908b8bcaf87ad5287454cca2d4f30807d0c07be",
+   "desde": "2026-12-18"
+  },
+  "desculpa": {
+   "origem": "app:desculpa/v1",
+   "sha1": "0a534d3448bdf4408cb55d66c2c0d1a01ccf385d",
+   "desde": "2026-12-18"
+  },
+  "dinheiro": {
+   "origem": "app:dinheiro/v1",
+   "sha1": "a2e42d77453867db3312bae2f97c6b715e0ac14d",
+   "desde": "2026-12-18"
+  },
+  "distrito-federal": {
+   "origem": "app:distrito-federal/v1",
+   "sha1": "fc921c81a39daf418379052a6a24ce675c740a31",
+   "desde": "2026-12-18"
+  },
+  "ele-ela": {
+   "origem": "app:ele-ela/v1",
+   "sha1": "0f4e3aef540df8d9837d85369bb3e6d11080579f",
+   "desde": "2026-12-18"
+  },
+  "elefante": {
+   "origem": "app:elefante/v1",
+   "sha1": "08d0d590b15f86884c5371694151af2f809b57ae",
+   "desde": "2026-12-18"
+  },
+  "elevador": {
+   "origem": "estudio:v1",
+   "sha1": "d80efc73c90f13ac3bc00325162cda3b2763edd1",
+   "desde": "2026-12-18"
+  },
+  "empresa": {
+   "origem": "estudio:v1",
+   "sha1": "a38b3d1026b3f9fcd0b85834f93a97cb603fae70",
+   "desde": "2026-12-18"
+  },
+  "ensinar": {
+   "origem": "app:ensinar/v1",
+   "sha1": "db20ac8bcfe5d9ca10eb3929174a9c480dde71c0",
+   "desde": "2026-12-18"
+  },
+  "escada-rolante": {
+   "origem": "estudio:v1",
+   "sha1": "8971563fce8b92c34a0fb7ee00d79ad84f0cbf5e",
+   "desde": "2026-12-18"
+  },
+  "escola": {
+   "origem": "app:escola/v1",
+   "sha1": "ce4942dcb45692f1ac86490c6f8d447e817b453e",
+   "desde": "2026-12-18"
+  },
+  "escritorio": {
+   "origem": "estudio:v1",
+   "sha1": "70409173dbd2d860af94a73801d54e595986aa2c",
+   "desde": "2026-12-18"
+  },
+  "esporte": {
+   "origem": "estudio:v1",
+   "sha1": "07d20c2803de90ec298408d43a571312aaf06519",
+   "desde": "2026-12-18"
+  },
+  "esporte-clube-bahia": {
+   "origem": "app:esporte-clube-bahia/v1",
+   "sha1": "fec43bdd5fb5f246d1a5badb849ec03e47c3b1cd",
+   "desde": "2026-12-18"
+  },
+  "estudar": {
+   "origem": "app:estudar/v2",
+   "sha1": "61245fd569e9ac2f37cf3d5f95d03773dd26c307",
+   "desde": "2026-12-18"
+  },
+  "eu": {
+   "origem": "app:eu/v1",
+   "sha1": "d35c9da0f5ebe96b191b6afad70c7c6c5d20e853",
+   "desde": "2026-12-18"
+  },
+  "eu-te-amo": {
+   "origem": "app:eu-te-amo/v1",
+   "sha1": "c7e2514238643f4ffa97c6228534988767d12b1e",
+   "desde": "2026-12-18"
+  },
+  "evento": {
+   "origem": "estudio:v1",
+   "sha1": "914bb0eda4f5fde00169a72fae729d0223abe2a8",
+   "desde": "2026-12-18"
+  },
+  "falar": {
+   "origem": "app:falar/v1",
+   "sha1": "d8fe5ccbc52ba5940ab9deddd7f684eacb9d0caa",
+   "desde": "2026-12-18"
+  },
+  "familia": {
+   "origem": "app:familia/v1",
+   "sha1": "eb0d237fd8593a462f68894e8f1f857f7ac94997",
+   "desde": "2026-12-18"
+  },
+  "farra": {
+   "origem": "estudio:v1",
+   "sha1": "0b2c986d7b35a9c2d915b2ca25fe398fdb35e5a5",
+   "desde": "2026-12-18"
+  },
+  "feijao": {
+   "origem": "app:feijao/v1",
+   "sha1": "40bd56d23c2266c93cc91b7a11bbd8ddd2ea9800",
+   "desde": "2026-12-18"
+  },
+  "feliz": {
+   "origem": "app:feliz/v1",
+   "sha1": "ae6d83987b9f5845aec1e56ddd9cadfe650a7a49",
+   "desde": "2026-12-18"
+  },
+  "feliz-aniversario": {
+   "origem": "app:feliz-aniversario/v2",
+   "sha1": "a533b232bf5c0624203cd5f48b2ce781741dc6db",
+   "desde": "2026-12-18"
+  },
+  "feliz-ano-novo": {
+   "origem": "app:feliz-ano-novo/v1",
+   "sha1": "33be563da6fffdcf6c0daab128d07ec245500f1e",
+   "desde": "2026-12-18"
+  },
+  "festa-junina": {
+   "origem": "estudio:v1",
+   "sha1": "ef2428be7d070548797a2fc5a52643495ced4f35",
+   "desde": "2026-12-18"
+  },
+  "fica-em-casa": {
+   "origem": "estudio:v1",
+   "sha1": "d654f6a56ca2c597eedf3d7da9c1fdd1276d31c4",
+   "desde": "2026-12-18"
+  },
+  "figueirense": {
+   "origem": "app:figueirense/v1",
+   "sha1": "7958d36724f8c9b574a69030e452168c0b1612a6",
+   "desde": "2026-12-18"
+  },
+  "filha": {
+   "origem": "app:filha/v1",
+   "sha1": "2947bb14cf4856343fc37941936e1ec622548f1e",
+   "desde": "2026-12-18"
+  },
+  "filho": {
+   "origem": "app:filho/v1",
+   "sha1": "a7b86ceced5ad7a112669766c85f7d0cb90466c4",
+   "desde": "2026-12-18"
+  },
+  "flamengo": {
+   "origem": "app:flamengo/v1",
+   "sha1": "c16ad8e713b141021e6410f37c4e5a4f4798972e",
+   "desde": "2026-12-18"
+  },
+  "floresta": {
+   "origem": "app:floresta/v1",
+   "sha1": "5a7ad2196e2ac91a353ad436a74cd2ec37ca32cf",
+   "desde": "2026-12-18"
+  },
+  "florianopolis": {
+   "origem": "estudio:v1",
+   "sha1": "58cfd9a98c7838683643538ddfbb7af956b51518",
+   "desde": "2026-12-18"
+  },
+  "fluminense": {
+   "origem": "app:fluminense/v1",
+   "sha1": "31055185634aa17863ea632d6ffa5b948fb7148e",
+   "desde": "2026-12-18"
+  },
+  "fofoca": {
+   "origem": "estudio:v1",
+   "sha1": "6ca0c4890f8fb054cbaf4d8cc50b669168adb7ae",
+   "desde": "2026-12-18"
+  },
+  "fogueira": {
+   "origem": "estudio:v1",
+   "sha1": "349e84c9623b667456b748bc85182e2ac74fae2d",
+   "desde": "2026-12-18"
+  },
+  "forro": {
+   "origem": "estudio:v1",
+   "sha1": "4577507e8456fb3f4b4db90855b0986bb054c3c0",
+   "desde": "2026-12-18"
+  },
+  "fortaleza": {
+   "origem": "app:fortaleza/v1",
+   "sha1": "cf473a8cbe8daad6ff92a206c9f7ce3311586e2d",
+   "desde": "2026-12-18"
+  },
+  "frango": {
+   "origem": "app:frango/v1",
+   "sha1": "72ba4d9e15ac9a3840bd8ea15319048cd1628f2f",
+   "desde": "2026-12-18"
+  },
+  "frevo": {
+   "origem": "estudio:v1",
+   "sha1": "732f60d0ac9bdbb93fcff1f7a4876771be84de67",
+   "desde": "2026-12-18"
+  },
+  "fruta": {
+   "origem": "app:fruta/v3",
+   "sha1": "550534631a63fadc587bdc0ee21ef0c719639847",
+   "desde": "2026-12-18"
+  },
+  "futebol": {
+   "origem": "estudio:v1",
+   "sha1": "bccf8a67111b6f413a1689b8b4e2be71219a2f5e",
+   "desde": "2026-12-18"
+  },
+  "gato": {
+   "origem": "app:gato/v1",
+   "sha1": "f086a366d4cb08dd04c46072071c582d9ad5ea78",
+   "desde": "2026-12-18"
+  },
+  "goias": {
+   "origem": "app:goias/v1",
+   "sha1": "a07cc95ebfdb95d9b9ff2d4bb466af1eb8d44e8a",
+   "desde": "2026-12-18"
+  },
+  "gostar": {
+   "origem": "app:gostar/v1",
+   "sha1": "7238782fb02099cddafc0eec42b16a9f62ad0697",
+   "desde": "2026-12-18"
+  },
+  "grupo-de-risco": {
+   "origem": "estudio:v1",
+   "sha1": "178fc9fa888436f42bf69ceb3bab9dd1c90e704f",
+   "desde": "2026-12-18"
+  },
+  "helicoptero": {
+   "origem": "estudio:v1",
+   "sha1": "2a443c7e0a0f409f051c8501f9ae06909d16aade",
+   "desde": "2026-12-18"
+  },
+  "hip-hop": {
+   "origem": "estudio:v1",
+   "sha1": "565e5384345f9c3f2a8d156e42d464854c5f398f",
+   "desde": "2026-12-18"
+  },
+  "hospital": {
+   "origem": "app:hospital/v1",
+   "sha1": "1fcc76f54ffff960a61154acf55be23d52e4f9e6",
+   "desde": "2026-12-18"
+  },
+  "internacional": {
+   "origem": "app:internacional/v1",
+   "sha1": "aa755685505eba1c5f913a39fdc52896cc4f0c0e",
+   "desde": "2026-12-18"
+  },
+  "internet": {
+   "origem": "estudio:v1",
+   "sha1": "f45bfd6c530f3f95be893942014d84eb7ea54e4e",
+   "desde": "2026-12-18"
+  },
+  "interprete": {
+   "origem": "estudio:v1",
+   "sha1": "a57b3c155243e7062177aa3618df4b5e66a21ded",
+   "desde": "2026-12-18"
+  },
+  "janela": {
+   "origem": "app:janela/v1",
+   "sha1": "a13daf654ffc02ee7b72ec6273dcf1776cb72e8c",
+   "desde": "2026-12-18"
+  },
+  "lady-gaga": {
+   "origem": "estudio:v1",
+   "sha1": "9699817c1eab9b50294d16a2743da6db09086929",
+   "desde": "2026-12-18"
+  },
+  "leao": {
+   "origem": "app:leao/v1",
+   "sha1": "274dba8b67ba2aa530956987bd5fc032321f09b6",
+   "desde": "2026-12-18"
+  },
+  "leite": {
+   "origem": "app:leite/v1",
+   "sha1": "b78daf1106c165cdac2214a8ca45fac7082e8d4d",
+   "desde": "2026-12-18"
+  },
+  "letra-b": {
+   "origem": "app:letra-b/v2",
+   "sha1": "32cefb7faaddf9f40a1a405d1e1db59de82ce981",
+   "desde": "2026-12-18"
+  },
+  "letra-c": {
+   "origem": "app:letra-c/v1",
+   "sha1": "aab87f40354f35d02b722ddb8d815a871f81872e",
+   "desde": "2026-12-18"
+  },
+  "letra-d": {
+   "origem": "app:letra-d/v1",
+   "sha1": "10c59fd69b01526b683b83fd353785a40aa2ae1b",
+   "desde": "2026-12-18"
+  },
+  "letra-e": {
+   "origem": "app:letra-e/v1",
+   "sha1": "719c11ba68c24addaf2b981b6871ae20e7b19ce3",
+   "desde": "2026-12-18"
+  },
+  "letra-f": {
+   "origem": "app:letra-f/v1",
+   "sha1": "716ac049733ffe23db17651aa412bb8d92d42622",
+   "desde": "2026-12-18"
+  },
+  "letra-g": {
+   "origem": "app:letra-g/v1",
+   "sha1": "0b39c7ddcf039fb25cbcc1778fc005636a45b358",
+   "desde": "2026-12-18"
+  },
+  "letra-h": {
+   "origem": "app:letra-h/v1",
+   "sha1": "87c38475632e617d7d740b8c3a48063db778a3b1",
+   "desde": "2026-12-18"
+  },
+  "letra-i": {
+   "origem": "app:letra-i/v1",
+   "sha1": "4bf763e457552c837c5c898caed0d172f425ba58",
+   "desde": "2026-12-18"
+  },
+  "letra-j": {
+   "origem": "app:letra-j/v1",
+   "sha1": "5c8364b9dd1f0b76992ca300be0435f98a22b33e",
+   "desde": "2026-12-18"
+  },
+  "letra-k": {
+   "origem": "app:letra-k/v1",
+   "sha1": "003f95f904a158eb912d46763243ed184807c4fb",
+   "desde": "2026-12-18"
+  },
+  "letra-l": {
+   "origem": "app:letra-l/v1",
+   "sha1": "8caf9e362d5f7106a6a1580251c34e03ef85eafe",
+   "desde": "2026-12-18"
+  },
+  "letra-m": {
+   "origem": "app:letra-m/v1",
+   "sha1": "81138a9124e4094f5b7ec1e13e76866a59649196",
+   "desde": "2026-12-18"
+  },
+  "letra-o": {
+   "origem": "app:letra-o/v1",
+   "sha1": "30110adb56d5efeb4701af948fbb5af71b9cbb63",
+   "desde": "2026-12-18"
+  },
+  "letra-q": {
+   "origem": "app:letra-q/v1",
+   "sha1": "9f859071de81b6a4f6fdab9d85966fb7bcfa5714",
+   "desde": "2026-12-18"
+  },
+  "letra-r": {
+   "origem": "app:r/v1",
+   "sha1": "cdf6d5c19637732c2a858665b20248d06979a7ef",
+   "desde": "2026-12-18"
+  },
+  "letra-t": {
+   "origem": "app:letra-t/v1",
+   "sha1": "59d7d4f7be323bdd8d0135d5a80d797efbafb06c",
+   "desde": "2026-12-18"
+  },
+  "letra-u": {
+   "origem": "app:letra-u/v1",
+   "sha1": "7be69945f7f84618ba09cb301e472cbbf75079d3",
+   "desde": "2026-12-18"
+  },
+  "letra-v": {
+   "origem": "app:letra-v/v1",
+   "sha1": "9b79cc0c1b9630cea715e481ff68d91cd75bbb26",
+   "desde": "2026-12-18"
+  },
+  "letra-w": {
+   "origem": "app:letra-w/v1",
+   "sha1": "c72eb82e3ad0447e99b4d1d3df18182222bb6f7e",
+   "desde": "2026-12-18"
+  },
+  "libras-se": {
+   "origem": "estudio:v1",
+   "sha1": "259cabf30c36bd0e0770686f46f41a688d6382ca",
+   "desde": "2026-12-18"
+  },
+  "livro": {
+   "origem": "app:livro/v2",
+   "sha1": "5873e4b9b9e45eb83d4b0abec96847e2c9f41240",
+   "desde": "2026-12-18"
+  },
+  "maca-do-amor": {
+   "origem": "estudio:v1",
+   "sha1": "57930b984f07178420b3b337602f558dec7093ab",
+   "desde": "2026-12-18"
+  },
+  "macaco": {
+   "origem": "app:macaco/v1",
+   "sha1": "94a5ca2f4342914f3d536f12b98e0e065ff11bbf",
+   "desde": "2026-12-18"
+  },
+  "mala": {
+   "origem": "estudio:v1",
+   "sha1": "8714843ab9c310c4ec465895e557ca69097cb7eb",
+   "desde": "2026-12-18"
+  },
+  "malvada": {
+   "origem": "estudio:v1",
+   "sha1": "6b30a9364d25434fbfcf60d6ad42d75b058030ed",
+   "desde": "2026-12-18"
+  },
+  "maranhao": {
+   "origem": "app:maranhao/v1",
+   "sha1": "be310f9b5475a1993ec9c991322cbfd2aea7da5e",
+   "desde": "2026-12-18"
+  },
+  "marrom": {
+   "origem": "app:marrom/v1",
+   "sha1": "eaa248c3b68027868e7e75a1fa4e90cbaf254b30",
+   "desde": "2026-12-18"
+  },
+  "mato-grosso-do-sul": {
+   "origem": "app:mato-grosso-do-sul/v1",
+   "sha1": "9db0f2bc7608ee9aebb8a74bbd432bf44a3710b1",
+   "desde": "2026-12-18"
+  },
+  "medico": {
+   "origem": "app:medico/v1",
+   "sha1": "895f6c201885ac2dde1513a258eab18585e90eef",
+   "desde": "2026-12-18"
+  },
+  "medo": {
+   "origem": "app:medo/v1",
+   "sha1": "6049e8976b57de0b6989a23765bf14b4455ece7b",
+   "desde": "2026-12-18"
+  },
+  "metro": {
+   "origem": "estudio:v1",
+   "sha1": "9a4686183f28da5d7a3eb766b15e85ba2c8b9a33",
+   "desde": "2026-12-18"
+  },
+  "milho": {
+   "origem": "estudio:v1",
+   "sha1": "c576a117fa372a8f3b85b1d81322aa7c61f7ee24",
+   "desde": "2026-12-18"
+  },
+  "mochila": {
+   "origem": "estudio:v1",
+   "sha1": "62417d413e6efadaf541e113cbc8812deca8af42",
+   "desde": "2026-12-18"
+  },
+  "montanha": {
+   "origem": "app:montanha/v1",
+   "sha1": "fb8c792c57a5c6e7afd895733a5a5b94228373f1",
+   "desde": "2026-12-18"
+  },
+  "morango-do-amor": {
+   "origem": "estudio:v1",
+   "sha1": "234ed8ea09850ec9b99ff459faa541f28fee9e61",
+   "desde": "2026-12-18"
+  },
+  "morar": {
+   "origem": "app:morar/v1",
+   "sha1": "8b461464837b46d11f284446ea644578c33e791d",
+   "desde": "2026-12-18"
+  },
+  "museu": {
+   "origem": "app:museu/v1",
+   "sha1": "9445192e4551aab38eb73bb8112042073f2bc1c2",
+   "desde": "2026-12-18"
+  },
+  "musica": {
+   "origem": "app:musica/v1",
+   "sha1": "af51908e9c807982956af98059d79f3cf9a9d29e",
+   "desde": "2026-12-18"
+  },
+  "nao": {
+   "origem": "app:nao/v1",
+   "sha1": "e4f2f58eb4c065975591c06fbd910c22388fcd8d",
+   "desde": "2026-12-18"
+  },
+  "natacao": {
+   "origem": "estudio:v1",
+   "sha1": "a7f594bb9cfa86a0d0f890bedc86e061ba5079b8",
+   "desde": "2026-12-18"
+  },
+  "nojo": {
+   "origem": "estudio:v1",
+   "sha1": "3db6c3da3b1c4eb5ad97217d1662ed48c579f39d",
+   "desde": "2026-12-18"
+  },
+  "obrigado": {
+   "origem": "app:obrigado/v1",
+   "sha1": "a870f0c19e82e868a9256d47e28e358faae1cf07",
+   "desde": "2026-12-18"
+  },
+  "ola": {
+   "origem": "app:ola/v1",
+   "sha1": "668bce6c9709c144e339abdb6bf47839d9c255fd",
+   "desde": "2026-12-18"
+  },
+  "olhar": {
+   "origem": "app:olhar/v1",
+   "sha1": "c46595a90d889771bc7fddb27789452a0373aee8",
+   "desde": "2026-12-18"
+  },
+  "onibus": {
+   "origem": "app:onibus/v1",
+   "sha1": "73b92dba0a642cfb468018c745a11c5ef04d03c9",
+   "desde": "2026-12-18"
+  },
+  "ouvinte": {
+   "origem": "app:ouvinte/v1",
+   "sha1": "1b38e5d80a85de33810bc31de5f169b1da079eb1",
+   "desde": "2026-12-18"
+  },
+  "pacoca": {
+   "origem": "estudio:v1",
+   "sha1": "6ece29b4b7c0282d2e307445ec980755a98748ac",
+   "desde": "2026-12-18"
+  },
+  "pai": {
+   "origem": "app:pai/v1",
+   "sha1": "e5dfe1ec4dacd4e3abef7689cd1b4f912391e7bc",
+   "desde": "2026-12-18"
+  },
+  "palmeiras": {
+   "origem": "app:palmeiras/v1",
+   "sha1": "f76b2ad5e97bc62def257566ca343d0b79111e6a",
+   "desde": "2026-12-18"
+  },
+  "papa": {
+   "origem": "estudio:v1",
+   "sha1": "54f3d50508761adbd1b6e7aa7185a8a5cad2432d",
+   "desde": "2026-12-18"
+  },
+  "para": {
+   "origem": "app:para/v1",
+   "sha1": "8ab16c268d1ba40c02043bd0e4f4268d0cd5a5f9",
+   "desde": "2026-12-18"
+  },
+  "parabens": {
+   "origem": "app:parabens/v1",
+   "sha1": "dbe5f25533574b144387e7712726fb0cd9f5649a",
+   "desde": "2026-12-18"
+  },
+  "parana": {
+   "origem": "app:parana/v1",
+   "sha1": "d325c1638f8471bdbcc09a0201b01fe2db5a413b",
+   "desde": "2026-12-18"
+  },
+  "passaro": {
+   "origem": "app:passaro/v1",
+   "sha1": "f616808a3549e724c562f42fe420c6a8a61620e9",
+   "desde": "2026-12-18"
+  },
+  "peixe": {
+   "origem": "app:peixe/v1",
+   "sha1": "d246946f8f1750ca3dc54168755c064be7c9a3f4",
+   "desde": "2026-12-18"
+  },
+  "piaui": {
+   "origem": "app:piaui/v1",
+   "sha1": "3c27eb5706eabeb3536a15592fb4cae79328f578",
+   "desde": "2026-12-18"
+  },
+  "pipoca": {
+   "origem": "estudio:v1",
+   "sha1": "8a3a35edc88af76ee9c987402b2ee674ccdaf5dd",
+   "desde": "2026-12-18"
+  },
+  "pizza": {
+   "origem": "estudio:v1",
+   "sha1": "446fe9faa4a8d7a50f1d5f5f746b421edc09d77e",
+   "desde": "2026-12-18"
+  },
+  "por-favor": {
+   "origem": "estudio:v1",
+   "sha1": "799e18d0c7c26c3255f46ae2e3c0a372bcffa494",
+   "desde": "2026-12-18"
+  },
+  "porta": {
+   "origem": "app:porta/v1",
+   "sha1": "08317c42f30a23138addd51f831d7f80537e7629",
+   "desde": "2026-12-18"
+  },
+  "praia": {
+   "origem": "app:praia/v1",
+   "sha1": "b2d7a7f5ee5d061b5bef6a11dad6076064700ab2",
+   "desde": "2026-12-18"
+  },
+  "predio": {
+   "origem": "estudio:v1",
+   "sha1": "b503ad4838f37be0fa982f4be043af1828de23f9",
+   "desde": "2026-12-18"
+  },
+  "preto": {
+   "origem": "app:preto/v1",
+   "sha1": "6aea484f3e7e4d10036e738384bc5d8bf78515bb",
+   "desde": "2026-12-18"
+  },
+  "professor": {
+   "origem": "app:professor/v1",
+   "sha1": "a879bfbd0505b314ec98ea6a8464c0e593994dad",
+   "desde": "2026-12-18"
+  },
+  "queijo": {
+   "origem": "app:queijo/v1",
+   "sha1": "61878608bafadac789eddf2636b264770a92a663",
+   "desde": "2026-12-18"
+  },
+  "raiva": {
+   "origem": "app:raiva/v1",
+   "sha1": "69438829420ff4722a049007df12ae1a6dedfba4",
+   "desde": "2026-12-18"
+  },
+  "reuniao": {
+   "origem": "estudio:v1",
+   "sha1": "177bfe800376a33e15db22295e181da3d7b7dffd",
+   "desde": "2026-12-18"
+  },
+  "rio": {
+   "origem": "estudio:v1",
+   "sha1": "9c474722caa55611bb1f0a6c4fd608f878d04048",
+   "desde": "2026-12-18"
+  },
+  "rondonia": {
+   "origem": "app:rondonia/v1",
+   "sha1": "b06660bf066e86cd46b829ac2eeda1870cf07c21",
+   "desde": "2026-12-18"
+  },
+  "rotina": {
+   "origem": "estudio:v1",
+   "sha1": "695b6ceafe371aecd942989a743d0ace7a5b58a9",
+   "desde": "2026-12-18"
+  },
+  "roupa": {
+   "origem": "app:roupa/v1",
+   "sha1": "d9999b64c4cf681ac096941a20da9529025c7bb8",
+   "desde": "2026-12-18"
+  },
+  "roxo": {
+   "origem": "app:roxo/v1",
+   "sha1": "72f8798478df76e734e7afac7253473a37f85049",
+   "desde": "2026-12-18"
+  },
+  "samba": {
+   "origem": "estudio:v1",
+   "sha1": "4455e501af8a41ad6aa41defae225b6362a23085",
+   "desde": "2026-12-18"
+  },
+  "santos": {
+   "origem": "app:santos/v1",
+   "sha1": "d152b2602f2fc86814fb51256d6525d1ab98888f",
+   "desde": "2026-12-18"
+  },
+  "sao-paulo-futebol-clube": {
+   "origem": "app:sao-paulo-futebol-clube/v1",
+   "sha1": "93b9dfcc2422ca106a4891d6e2f592fa4494e0c3",
+   "desde": "2026-12-18"
+  },
+  "sapato": {
+   "origem": "app:sapato/v1",
+   "sha1": "eabe33f611b4bf9a2292d471fe91858cbc2421ab",
+   "desde": "2026-12-18"
+  },
+  "saudade": {
+   "origem": "app:saudade/v1",
+   "sha1": "ca0f4eece9f84d749fdc6b15617d9c69d10fc0ab",
+   "desde": "2026-12-18"
+  },
+  "sim": {
+   "origem": "app:sim/v1",
+   "sha1": "a3f4fc8692e3c3ef6476c5033225ebd23f8a63b7",
+   "desde": "2026-12-18"
+  },
+  "skate": {
+   "origem": "estudio:v1",
+   "sha1": "5f9bd532336f9c0b51776adf4fb4ebffc1f2ca7a",
+   "desde": "2026-12-18"
+  },
+  "sonhar": {
+   "origem": "app:sonhar/v1",
+   "sha1": "f4c7b0986ea8a9087d346989bc1c9782f9ed3631",
+   "desde": "2026-12-18"
+  },
+  "sorvete": {
+   "origem": "app:sorvete/v1",
+   "sha1": "e0f6f993c32d8c81ed3f8cc71ce65a830f0afa93",
+   "desde": "2026-12-18"
+  },
+  "suco": {
+   "origem": "app:suco/v1",
+   "sha1": "fe6fc06edade036db2bfb8210d2a370ac4a45f4f",
+   "desde": "2026-12-18"
+  },
+  "supermercado": {
+   "origem": "estudio:v1",
+   "sha1": "dec09fdfc617b135f71e4d634b83777ebc943957",
+   "desde": "2026-12-18"
+  },
+  "surdo": {
+   "origem": "app:surdo/v1",
+   "sha1": "b68bf634647f29d22eddede56f288e470d679eb5",
+   "desde": "2026-12-18"
+  },
+  "surpresa": {
+   "origem": "app:surpresa/v1",
+   "sha1": "eb8025cdff3f0227d20eea6931ace041257dd381",
+   "desde": "2026-12-18"
+  },
+  "tartaruga": {
+   "origem": "app:tartaruga/v1",
+   "sha1": "2469005f0b91c2c65d7cc3810a696603eaa438ce",
+   "desde": "2026-12-18"
+  },
+  "tchau": {
+   "origem": "app:tchau/v1",
+   "sha1": "da7a387dc3cb9b59f98de6680d18584b46861b92",
+   "desde": "2026-12-18"
+  },
+  "teatro": {
+   "origem": "app:teatro/v1",
+   "sha1": "b9276d96b988188ab045461f6340202cef0849e0",
+   "desde": "2026-12-18"
+  },
+  "tecnologia": {
+   "origem": "estudio:v1",
+   "sha1": "78c1b6ab2ac992685ca8673b755ef1167b64821e",
+   "desde": "2026-12-18"
+  },
+  "telefone": {
+   "origem": "app:telefone/v1",
+   "sha1": "4e0d2b90c482472e6322af8681f516614b1ca7de",
+   "desde": "2026-12-18"
+  },
+  "televisao": {
+   "origem": "estudio:v1",
+   "sha1": "25be6915875ffaba2027467aba7f5b9e2ecfb57d",
+   "desde": "2026-12-18"
+  },
+  "trabalho": {
+   "origem": "app:trabalho/v1",
+   "sha1": "2e39273a72cbd4d3f402626c6daf512c3a23b04f",
+   "desde": "2026-12-18"
+  },
+  "transmissao": {
+   "origem": "estudio:v1",
+   "sha1": "5cc937c6d2204e3c28796c1f5195c1666baf555c",
+   "desde": "2026-12-18"
+  },
+  "triste": {
+   "origem": "app:triste/v1",
+   "sha1": "02b5112d5ef730f3f4e6c6fd52f48164cd3a2cc3",
+   "desde": "2026-12-18"
+  },
+  "tudo-bem": {
+   "origem": "estudio:v1",
+   "sha1": "1317f928897b5f374d63cc2bd8e03697b860300d",
+   "desde": "2026-12-18"
+  },
+  "vasco": {
+   "origem": "app:vasco/v1",
+   "sha1": "9432d7e2e70661499fdd0514be452691688a5db7",
+   "desde": "2026-12-18"
+  },
+  "vegetariano": {
+   "origem": "estudio:v1",
+   "sha1": "32f174a2d59c4b8757bacac4bf15ffc19a8cc411",
+   "desde": "2026-12-18"
+  },
+  "verde": {
+   "origem": "app:verde/v1",
+   "sha1": "32a9f69d5ef14388fe4a223533475d2c7be77e23",
+   "desde": "2026-12-18"
+  },
+  "vergonha": {
+   "origem": "app:vergonha/v1",
+   "sha1": "98685f4366aa6aa1974c3df14f09ce2e5392dd17",
+   "desde": "2026-12-18"
+  },
+  "vermelho": {
+   "origem": "app:vermelho/v1",
+   "sha1": "b6a83d4201d0abeb3b977ea2e96e89e972018c7a",
+   "desde": "2026-12-18"
+  },
+  "viajar": {
+   "origem": "app:viajar/v1",
+   "sha1": "704fd874d192a55603c2a13b2c41b564f89c5843",
+   "desde": "2026-12-18"
+  },
+  "video": {
+   "origem": "estudio:v1",
+   "sha1": "ec89f62b0ceb9658b00192659346de77a686f541",
+   "desde": "2026-12-18"
+  },
+  "voce": {
+   "origem": "app:voce/v1",
+   "sha1": "23328a9368ee62a99c5c7be9d23369eeca1436f1",
+   "desde": "2026-12-18"
+  },
+  "volei": {
+   "origem": "estudio:v1",
+   "sha1": "992d068e5fa9e5d2f3186fbf0f35a50758169e66",
+   "desde": "2026-12-18"
+  }
+ }
+}

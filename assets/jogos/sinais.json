@@ -1,7 +1,7 @@
 {
  "_leia": "Gerado por tools/aprender/build.py (catalogo_jogos). Não edite à mão: edite sinal/sinais.json e tools/aprender/palavras.json.",
  "versao": 1,
- "atualizado_em": "2026-12-17",
+ "atualizado_em": "2026-12-18",
  "base": "https://libras.se",
  "interprete": "Bruna Garcia, TILS da LIBRAS.SE",
  "categorias": [
@@ -57,7 +57,7 @@
    "exemplo": "Bom dia! Tudo bem com você?",
    "video": "/assets/videos/sinais/bom-dia.mp4",
    "poster": "/assets/videos/sinais/bom-dia.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bom-dia.webp",
    "bytes": 182874,
    "pagina": "/sinal/bom-dia/"
   },
@@ -69,7 +69,7 @@
    "exemplo": "Por favor, pode repetir mais devagar?",
    "video": "/assets/videos/sinais/por-favor.mp4",
    "poster": "/assets/videos/sinais/por-favor.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/por-favor.webp",
    "bytes": 131779,
    "pagina": "/sinal/por-favor/"
   },
@@ -2133,7 +2133,7 @@
    "exemplo": "Eu vou à academia depois do trabalho.",
    "video": "/assets/videos/sinais/academia.mp4",
    "poster": "/assets/videos/sinais/academia.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/academia.webp",
    "bytes": 146634,
    "pagina": "/sinal/academia/"
   },
@@ -2145,7 +2145,7 @@
    "exemplo": "O evento tem acessibilidade em Libras.",
    "video": "/assets/videos/sinais/acessibilidade.mp4",
    "poster": "/assets/videos/sinais/acessibilidade.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/acessibilidade.webp",
    "bytes": 143889,
    "pagina": "/sinal/acessibilidade/"
   },
@@ -2157,7 +2157,7 @@
    "exemplo": "Vou te buscar no aeroporto às oito.",
    "video": "/assets/videos/sinais/aeroporto.mp4",
    "poster": "/assets/videos/sinais/aeroporto.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/aeroporto.webp",
    "bytes": 139455,
    "pagina": "/sinal/aeroporto/"
   },
@@ -2169,7 +2169,7 @@
    "exemplo": "A escola enfeitou o pátio com balões de papel.",
    "video": "/assets/videos/sinais/balao.mp4",
    "poster": "/assets/videos/sinais/balao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/balao.webp",
    "bytes": 205987,
    "pagina": "/sinal/balao/"
   },
@@ -2181,7 +2181,7 @@
    "exemplo": "Minha filha faz aula de balé às terças.",
    "video": "/assets/videos/sinais/bale.mp4",
    "poster": "/assets/videos/sinais/bale.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bale.webp",
    "bytes": 172320,
    "pagina": "/sinal/bale/"
   },
@@ -2193,7 +2193,7 @@
    "exemplo": "As crianças ajudaram a pendurar as bandeirinhas.",
    "video": "/assets/videos/sinais/bandeirinha.mp4",
    "poster": "/assets/videos/sinais/bandeirinha.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bandeirinha.webp",
    "bytes": 159568,
    "pagina": "/sinal/bandeirinha/"
   },
@@ -2205,7 +2205,7 @@
    "exemplo": "Fizemos um passeio de barco no rio.",
    "video": "/assets/videos/sinais/barco.mp4",
    "poster": "/assets/videos/sinais/barco.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/barco.webp",
    "bytes": 149928,
    "pagina": "/sinal/barco/"
   },
@@ -2217,7 +2217,7 @@
    "exemplo": "A barraca de pescaria era a preferida das crianças.",
    "video": "/assets/videos/sinais/barraca.mp4",
    "poster": "/assets/videos/sinais/barraca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/barraca.webp",
    "bytes": 137988,
    "pagina": "/sinal/barraca/"
   },
@@ -2229,7 +2229,7 @@
    "exemplo": "Bem-vindo à nossa casa.",
    "video": "/assets/videos/sinais/bem-vindo.mp4",
    "poster": "/assets/videos/sinais/bem-vindo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bem-vindo.webp",
    "bytes": 185884,
    "pagina": "/sinal/bem-vindo/"
   },
@@ -2241,7 +2241,7 @@
    "exemplo": "Vou devolver o livro na biblioteca.",
    "video": "/assets/videos/sinais/biblioteca.mp4",
    "poster": "/assets/videos/sinais/biblioteca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/biblioteca.webp",
    "bytes": 192009,
    "pagina": "/sinal/biblioteca/"
   },
@@ -2253,7 +2253,7 @@
    "exemplo": "Vamos sair no bloco no sábado de carnaval.",
    "video": "/assets/videos/sinais/bloco.mp4",
    "poster": "/assets/videos/sinais/bloco.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bloco.webp",
    "bytes": 138353,
    "pagina": "/sinal/bloco/"
   },
@@ -2265,7 +2265,7 @@
    "exemplo": "O boi-bumbá é a maior festa de Parintins.",
    "video": "/assets/videos/sinais/boi-bumba.mp4",
    "poster": "/assets/videos/sinais/boi-bumba.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/boi-bumba.webp",
    "bytes": 121226,
    "pagina": "/sinal/boi-bumba/"
   },
@@ -2277,7 +2277,7 @@
    "exemplo": "Minha avó fez bolo de fubá.",
    "video": "/assets/videos/sinais/bolo.mp4",
    "poster": "/assets/videos/sinais/bolo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bolo.webp",
    "bytes": 130921,
    "pagina": "/sinal/bolo/"
   },
@@ -2289,7 +2289,7 @@
    "exemplo": "Meu pai ficou bravo com a bagunça.",
    "video": "/assets/videos/sinais/bravo.mp4",
    "poster": "/assets/videos/sinais/bravo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bravo.webp",
    "bytes": 139704,
    "pagina": "/sinal/bravo/"
   },
@@ -2301,7 +2301,7 @@
    "exemplo": "Pode pegar mais uma cadeira na cozinha?",
    "video": "/assets/videos/sinais/cadeira.mp4",
    "poster": "/assets/videos/sinais/cadeira.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/cadeira.webp",
    "bytes": 131438,
    "pagina": "/sinal/cadeira/"
   },
@@ -2313,7 +2313,7 @@
    "exemplo": "Não esqueça o capacete antes de subir na moto.",
    "video": "/assets/videos/sinais/capacete.mp4",
    "poster": "/assets/videos/sinais/capacete.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/capacete.webp",
    "bytes": 195938,
    "pagina": "/sinal/capacete/"
   },
@@ -2325,7 +2325,7 @@
    "exemplo": "Vamos viajar no feriado de carnaval.",
    "video": "/assets/videos/sinais/carnaval.mp4",
    "poster": "/assets/videos/sinais/carnaval.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/carnaval.webp",
    "bytes": 113089,
    "pagina": "/sinal/carnaval/"
   },
@@ -2337,7 +2337,7 @@
    "exemplo": "Meu celular está sem bateria.",
    "video": "/assets/videos/sinais/celular.mp4",
    "poster": "/assets/videos/sinais/celular.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/celular.webp",
    "bytes": 131452,
    "pagina": "/sinal/celular/"
   },
@@ -2349,7 +2349,7 @@
    "exemplo": "Preciso falar com a minha chefe sobre as férias.",
    "video": "/assets/videos/sinais/chefe.mp4",
    "poster": "/assets/videos/sinais/chefe.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/chefe.webp",
    "bytes": 133173,
    "pagina": "/sinal/chefe/"
   },
@@ -2361,7 +2361,7 @@
    "exemplo": "A loja atende muitos clientes aos sábados.",
    "video": "/assets/videos/sinais/cliente.mp4",
    "poster": "/assets/videos/sinais/cliente.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/cliente.webp",
    "bytes": 142439,
    "pagina": "/sinal/cliente/"
   },
@@ -2373,7 +2373,7 @@
    "exemplo": "Ela é coda: os pais são surdos e ela aprendeu Libras em casa.",
    "video": "/assets/videos/sinais/coda.mp4",
    "poster": "/assets/videos/sinais/coda.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/coda.webp",
    "bytes": 124786,
    "pagina": "/sinal/coda/"
   },
@@ -2385,7 +2385,7 @@
    "exemplo": "Com licença, posso passar?",
    "video": "/assets/videos/sinais/com-licenca.mp4",
    "poster": "/assets/videos/sinais/com-licenca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/com-licenca.webp",
    "bytes": 150038,
    "pagina": "/sinal/com-licenca/"
   },
@@ -2397,7 +2397,7 @@
    "exemplo": "O conclave começou hoje no Vaticano.",
    "video": "/assets/videos/sinais/conclave.mp4",
    "poster": "/assets/videos/sinais/conclave.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/conclave.webp",
    "bytes": 187724,
    "pagina": "/sinal/conclave/"
   },
@@ -2409,7 +2409,7 @@
    "exemplo": "Ele pegou covid e ficou uma semana em casa.",
    "video": "/assets/videos/sinais/covid.mp4",
    "poster": "/assets/videos/sinais/covid.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/covid.webp",
    "bytes": 128183,
    "pagina": "/sinal/covid/"
   },
@@ -2421,7 +2421,7 @@
    "exemplo": "A Libras faz parte da cultura surda.",
    "video": "/assets/videos/sinais/cultura.mp4",
    "poster": "/assets/videos/sinais/cultura.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/cultura.webp",
    "bytes": 112125,
    "pagina": "/sinal/cultura/"
   },
@@ -2433,7 +2433,7 @@
    "exemplo": "Ela faz aula de dança duas vezes por semana.",
    "video": "/assets/videos/sinais/danca.mp4",
    "poster": "/assets/videos/sinais/danca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/danca.webp",
    "bytes": 151934,
    "pagina": "/sinal/danca/"
   },
@@ -2445,7 +2445,7 @@
    "exemplo": "Obrigado pela carona! De nada, quando precisar é só falar.",
    "video": "/assets/videos/sinais/de-nada.mp4",
    "poster": "/assets/videos/sinais/de-nada.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/de-nada.webp",
    "bytes": 143754,
    "pagina": "/sinal/de-nada/"
   },
@@ -2457,7 +2457,7 @@
    "exemplo": "O voto é uma das bases da democracia.",
    "video": "/assets/videos/sinais/democracia.mp4",
    "poster": "/assets/videos/sinais/democracia.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/democracia.webp",
    "bytes": 127751,
    "pagina": "/sinal/democracia/"
   },
@@ -2469,7 +2469,7 @@
    "exemplo": "Depois do plantão, preciso de descanso.",
    "video": "/assets/videos/sinais/descanso.mp4",
    "poster": "/assets/videos/sinais/descanso.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/descanso.webp",
    "bytes": 153255,
    "pagina": "/sinal/descanso/"
   },
@@ -2481,7 +2481,7 @@
    "exemplo": "O elevador está quebrado, vamos de escada.",
    "video": "/assets/videos/sinais/elevador.mp4",
    "poster": "/assets/videos/sinais/elevador.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/elevador.webp",
    "bytes": 188268,
    "pagina": "/sinal/elevador/"
   },
@@ -2493,7 +2493,7 @@
    "exemplo": "Eu trabalho numa empresa de tecnologia.",
    "video": "/assets/videos/sinais/empresa.mp4",
    "poster": "/assets/videos/sinais/empresa.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/empresa.webp",
    "bytes": 156712,
    "pagina": "/sinal/empresa/"
   },
@@ -2505,7 +2505,7 @@
    "exemplo": "Pegue a escada rolante até o segundo piso.",
    "video": "/assets/videos/sinais/escada-rolante.mp4",
    "poster": "/assets/videos/sinais/escada-rolante.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/escada-rolante.webp",
    "bytes": 182625,
    "pagina": "/sinal/escada-rolante/"
   },
@@ -2517,7 +2517,7 @@
    "exemplo": "Hoje eu vou trabalhar no escritório.",
    "video": "/assets/videos/sinais/escritorio.mp4",
    "poster": "/assets/videos/sinais/escritorio.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/escritorio.webp",
    "bytes": 103126,
    "pagina": "/sinal/escritorio/"
   },
@@ -2529,7 +2529,7 @@
    "exemplo": "Qual esporte você pratica?",
    "video": "/assets/videos/sinais/esporte.mp4",
    "poster": "/assets/videos/sinais/esporte.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/esporte.webp",
    "bytes": 103248,
    "pagina": "/sinal/esporte/"
   },
@@ -2541,7 +2541,7 @@
    "exemplo": "O evento começa às sete da noite.",
    "video": "/assets/videos/sinais/evento.mp4",
    "poster": "/assets/videos/sinais/evento.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/evento.webp",
    "bytes": 133956,
    "pagina": "/sinal/evento/"
   },
@@ -2553,7 +2553,7 @@
    "exemplo": "A turma saiu para a farra depois do bloco.",
    "video": "/assets/videos/sinais/farra.mp4",
    "poster": "/assets/videos/sinais/farra.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/farra.webp",
    "bytes": 244395,
    "pagina": "/sinal/farra/"
   },
@@ -2565,7 +2565,7 @@
    "exemplo": "A festa junina da escola é no sábado.",
    "video": "/assets/videos/sinais/festa-junina.mp4",
    "poster": "/assets/videos/sinais/festa-junina.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/festa-junina.webp",
    "bytes": 167488,
    "pagina": "/sinal/festa-junina/"
   },
@@ -2577,7 +2577,7 @@
    "exemplo": "Se puder, fica em casa e se cuida.",
    "video": "/assets/videos/sinais/fica-em-casa.mp4",
    "poster": "/assets/videos/sinais/fica-em-casa.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/fica-em-casa.webp",
    "bytes": 155957,
    "pagina": "/sinal/fica-em-casa/"
   },
@@ -2589,7 +2589,7 @@
    "exemplo": "Eu moro em Florianópolis.",
    "video": "/assets/videos/sinais/florianopolis.mp4",
    "poster": "/assets/videos/sinais/florianopolis.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/florianopolis.webp",
    "bytes": 128748,
    "pagina": "/sinal/florianopolis/"
   },
@@ -2601,7 +2601,7 @@
    "exemplo": "Isso é só fofoca, ninguém confirmou.",
    "video": "/assets/videos/sinais/fofoca.mp4",
    "poster": "/assets/videos/sinais/fofoca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/fofoca.webp",
    "bytes": 124031,
    "pagina": "/sinal/fofoca/"
   },
@@ -2613,7 +2613,7 @@
    "exemplo": "A fogueira foi acesa no começo da festa junina.",
    "video": "/assets/videos/sinais/fogueira.mp4",
    "poster": "/assets/videos/sinais/fogueira.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/fogueira.webp",
    "bytes": 224013,
    "pagina": "/sinal/fogueira/"
   },
@@ -2625,7 +2625,7 @@
    "exemplo": "Vamos dançar forró no sábado?",
    "video": "/assets/videos/sinais/forro.mp4",
    "poster": "/assets/videos/sinais/forro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/forro.webp",
    "bytes": 204456,
    "pagina": "/sinal/forro/"
   },
@@ -2637,7 +2637,7 @@
    "exemplo": "No carnaval de Olinda, todo mundo dança frevo.",
    "video": "/assets/videos/sinais/frevo.mp4",
    "poster": "/assets/videos/sinais/frevo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/frevo.webp",
    "bytes": 173677,
    "pagina": "/sinal/frevo/"
   },
@@ -2649,7 +2649,7 @@
    "exemplo": "Vamos jogar futebol depois da aula?",
    "video": "/assets/videos/sinais/futebol.mp4",
    "poster": "/assets/videos/sinais/futebol.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/futebol.webp",
    "bytes": 134879,
    "pagina": "/sinal/futebol/"
   },
@@ -2661,7 +2661,7 @@
    "exemplo": "Minha avó faz parte do grupo de risco.",
    "video": "/assets/videos/sinais/grupo-de-risco.mp4",
    "poster": "/assets/videos/sinais/grupo-de-risco.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/grupo-de-risco.webp",
    "bytes": 173674,
    "pagina": "/sinal/grupo-de-risco/"
   },
@@ -2673,7 +2673,7 @@
    "exemplo": "O helicóptero pousou no alto do prédio.",
    "video": "/assets/videos/sinais/helicoptero.mp4",
    "poster": "/assets/videos/sinais/helicoptero.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/helicoptero.webp",
    "bytes": 137561,
    "pagina": "/sinal/helicoptero/"
   },
@@ -2685,7 +2685,7 @@
    "exemplo": "Ele faz aula de hip hop toda semana.",
    "video": "/assets/videos/sinais/hip-hop.mp4",
    "poster": "/assets/videos/sinais/hip-hop.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/hip-hop.webp",
    "bytes": 169322,
    "pagina": "/sinal/hip-hop/"
   },
@@ -2697,7 +2697,7 @@
    "exemplo": "A internet caiu de novo.",
    "video": "/assets/videos/sinais/internet.mp4",
    "poster": "/assets/videos/sinais/internet.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/internet.webp",
    "bytes": 129510,
    "pagina": "/sinal/internet/"
   },
@@ -2709,7 +2709,7 @@
    "exemplo": "A palestra terá intérprete de Libras.",
    "video": "/assets/videos/sinais/interprete.mp4",
    "poster": "/assets/videos/sinais/interprete.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/interprete.webp",
    "bytes": 134281,
    "pagina": "/sinal/interprete/"
   },
@@ -2721,7 +2721,7 @@
    "exemplo": "A Lady Gaga fez show em Copacabana.",
    "video": "/assets/videos/sinais/lady-gaga.mp4",
    "poster": "/assets/videos/sinais/lady-gaga.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/lady-gaga.webp",
    "bytes": 152970,
    "pagina": "/sinal/lady-gaga/"
   },
@@ -2733,7 +2733,7 @@
    "exemplo": "A LIBRAS.SE fez a janela de Libras do vídeo.",
    "video": "/assets/videos/sinais/libras-se.mp4",
    "poster": "/assets/videos/sinais/libras-se.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/libras-se.webp",
    "bytes": 131735,
    "pagina": "/sinal/libras-se/"
   },
@@ -2745,7 +2745,7 @@
    "exemplo": "Comprei uma maçã do amor na festa junina.",
    "video": "/assets/videos/sinais/maca-do-amor.mp4",
    "poster": "/assets/videos/sinais/maca-do-amor.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/maca-do-amor.webp",
    "bytes": 139557,
    "pagina": "/sinal/maca-do-amor/"
   },
@@ -2757,7 +2757,7 @@
    "exemplo": "Já arrumei a mala para a viagem.",
    "video": "/assets/videos/sinais/mala.mp4",
    "poster": "/assets/videos/sinais/mala.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/mala.webp",
    "bytes": 112046,
    "pagina": "/sinal/mala/"
   },
@@ -2769,7 +2769,7 @@
    "exemplo": "A vilã da novela é muito malvada.",
    "video": "/assets/videos/sinais/malvada.mp4",
    "poster": "/assets/videos/sinais/malvada.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/malvada.webp",
    "bytes": 126588,
    "pagina": "/sinal/malvada/"
   },
@@ -2781,7 +2781,7 @@
    "exemplo": "Eu vou para o trabalho de metrô.",
    "video": "/assets/videos/sinais/metro.mp4",
    "poster": "/assets/videos/sinais/metro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/metro.webp",
    "bytes": 123907,
    "pagina": "/sinal/metro/"
   },
@@ -2793,7 +2793,7 @@
    "exemplo": "Comemos milho verde cozido na festa junina.",
    "video": "/assets/videos/sinais/milho.mp4",
    "poster": "/assets/videos/sinais/milho.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/milho.webp",
    "bytes": 138383,
    "pagina": "/sinal/milho/"
   },
@@ -2805,7 +2805,7 @@
    "exemplo": "Esqueci o caderno na mochila.",
    "video": "/assets/videos/sinais/mochila.mp4",
    "poster": "/assets/videos/sinais/mochila.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/mochila.webp",
    "bytes": 136441,
    "pagina": "/sinal/mochila/"
   },
@@ -2817,7 +2817,7 @@
    "exemplo": "Você já provou morango do amor?",
    "video": "/assets/videos/sinais/morango-do-amor.mp4",
    "poster": "/assets/videos/sinais/morango-do-amor.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/morango-do-amor.webp",
    "bytes": 173949,
    "pagina": "/sinal/morango-do-amor/"
   },
@@ -2829,7 +2829,7 @@
    "exemplo": "Meu filho faz aula de natação duas vezes por semana.",
    "video": "/assets/videos/sinais/natacao.mp4",
    "poster": "/assets/videos/sinais/natacao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/natacao.webp",
    "bytes": 153320,
    "pagina": "/sinal/natacao/"
   },
@@ -2841,7 +2841,7 @@
    "exemplo": "Eu tenho nojo de barata.",
    "video": "/assets/videos/sinais/nojo.mp4",
    "poster": "/assets/videos/sinais/nojo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/nojo.webp",
    "bytes": 157331,
    "pagina": "/sinal/nojo/"
   },
@@ -2853,7 +2853,7 @@
    "exemplo": "Comprei paçoca na festa junina.",
    "video": "/assets/videos/sinais/pacoca.mp4",
    "poster": "/assets/videos/sinais/pacoca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/pacoca.webp",
    "bytes": 190368,
    "pagina": "/sinal/pacoca/"
   },
@@ -2865,7 +2865,7 @@
    "exemplo": "O papa fez um discurso na praça.",
    "video": "/assets/videos/sinais/papa.mp4",
    "poster": "/assets/videos/sinais/papa.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/papa.webp",
    "bytes": 162784,
    "pagina": "/sinal/papa/"
   },
@@ -2877,7 +2877,7 @@
    "exemplo": "Vamos fazer pipoca para ver o filme?",
    "video": "/assets/videos/sinais/pipoca.mp4",
    "poster": "/assets/videos/sinais/pipoca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/pipoca.webp",
    "bytes": 116565,
    "pagina": "/sinal/pipoca/"
   },
@@ -2889,7 +2889,7 @@
    "exemplo": "Vamos pedir uma pizza hoje à noite?",
    "video": "/assets/videos/sinais/pizza.mp4",
    "poster": "/assets/videos/sinais/pizza.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/pizza.webp",
    "bytes": 140635,
    "pagina": "/sinal/pizza/"
   },
@@ -2901,7 +2901,7 @@
    "exemplo": "Eu moro em um prédio perto do centro.",
    "video": "/assets/videos/sinais/predio.mp4",
    "poster": "/assets/videos/sinais/predio.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/predio.webp",
    "bytes": 149298,
    "pagina": "/sinal/predio/"
   },
@@ -2913,7 +2913,7 @@
    "exemplo": "A reunião começa às nove horas.",
    "video": "/assets/videos/sinais/reuniao.mp4",
    "poster": "/assets/videos/sinais/reuniao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/reuniao.webp",
    "bytes": 140755,
    "pagina": "/sinal/reuniao/"
   },
@@ -2925,7 +2925,7 @@
    "exemplo": "O rio estava cheio depois da chuva.",
    "video": "/assets/videos/sinais/rio.mp4",
    "poster": "/assets/videos/sinais/rio.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/rio.webp",
    "bytes": 137653,
    "pagina": "/sinal/rio/"
   },
@@ -2937,7 +2937,7 @@
    "exemplo": "Minha rotina começa às seis da manhã.",
    "video": "/assets/videos/sinais/rotina.mp4",
    "poster": "/assets/videos/sinais/rotina.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/rotina.webp",
    "bytes": 143758,
    "pagina": "/sinal/rotina/"
   },
@@ -2949,7 +2949,7 @@
    "exemplo": "A escola de samba ensaiou a semana inteira.",
    "video": "/assets/videos/sinais/samba.mp4",
    "poster": "/assets/videos/sinais/samba.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/samba.webp",
    "bytes": 192826,
    "pagina": "/sinal/samba/"
   },
@@ -2961,7 +2961,7 @@
    "exemplo": "Ele anda de skate na praça todo fim de semana.",
    "video": "/assets/videos/sinais/skate.mp4",
    "poster": "/assets/videos/sinais/skate.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/skate.webp",
    "bytes": 143963,
    "pagina": "/sinal/skate/"
   },
@@ -2973,7 +2973,7 @@
    "exemplo": "Preciso ir ao supermercado comprar arroz.",
    "video": "/assets/videos/sinais/supermercado.mp4",
    "poster": "/assets/videos/sinais/supermercado.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/supermercado.webp",
    "bytes": 134317,
    "pagina": "/sinal/supermercado/"
   },
@@ -2985,7 +2985,7 @@
    "exemplo": "A tecnologia facilita a comunicação a distância.",
    "video": "/assets/videos/sinais/tecnologia.mp4",
    "poster": "/assets/videos/sinais/tecnologia.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/tecnologia.webp",
    "bytes": 155405,
    "pagina": "/sinal/tecnologia/"
   },
@@ -2997,7 +2997,7 @@
    "exemplo": "Desliga a televisão, vamos jantar.",
    "video": "/assets/videos/sinais/televisao.mp4",
    "poster": "/assets/videos/sinais/televisao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/televisao.webp",
    "bytes": 143897,
    "pagina": "/sinal/televisao/"
   },
@@ -3009,7 +3009,7 @@
    "exemplo": "A transmissão do jogo começa às quatro.",
    "video": "/assets/videos/sinais/transmissao.mp4",
    "poster": "/assets/videos/sinais/transmissao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/transmissao.webp",
    "bytes": 109863,
    "pagina": "/sinal/transmissao/"
   },
@@ -3021,7 +3021,7 @@
    "exemplo": "Oi, tudo bem?",
    "video": "/assets/videos/sinais/tudo-bem.mp4",
    "poster": "/assets/videos/sinais/tudo-bem.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/tudo-bem.webp",
    "bytes": 130660,
    "pagina": "/sinal/tudo-bem/"
   },
@@ -3033,7 +3033,7 @@
    "exemplo": "Eu sou vegetariana há cinco anos.",
    "video": "/assets/videos/sinais/vegetariano.mp4",
    "poster": "/assets/videos/sinais/vegetariano.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/vegetariano.webp",
    "bytes": 142981,
    "pagina": "/sinal/vegetariano/"
   },
@@ -3045,7 +3045,7 @@
    "exemplo": "Me manda um vídeo explicando.",
    "video": "/assets/videos/sinais/video.mp4",
    "poster": "/assets/videos/sinais/video.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/video.webp",
    "bytes": 145522,
    "pagina": "/sinal/video/"
   },
@@ -3057,7 +3057,7 @@
    "exemplo": "Vamos jogar vôlei na praia no sábado?",
    "video": "/assets/videos/sinais/volei.mp4",
    "poster": "/assets/videos/sinais/volei.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/volei.webp",
    "bytes": 163645,
    "pagina": "/sinal/volei/"
   }

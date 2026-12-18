@@ -5571,6 +5571,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://libras.se/sinal/categoria/esportes/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/categoria/sentimentos/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -5620,6 +5626,12 @@
   </url>
   <url>
     <loc>https://libras.se/sinal/categoria/lugares/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/categoria/cultura/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

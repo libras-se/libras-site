@@ -8,7 +8,7 @@
   "faq_comum": [
     {
       "q": "Os sinais desta página valem para todo o Brasil?",
-      "a": "Os vídeos mostram uma das formas usadas no Brasil, gravadas por intérprete profissional da LIBRAS.SE. Como em qualquer língua, alguns sinais variam entre regiões e comunidades surdas. Se na sua cidade o sinal for diferente, as duas formas podem estar certas."
+      "a": "Os vídeos mostram uma das formas usadas no Brasil, gravadas por intérpretes profissionais da LIBRAS.SE. Como em qualquer língua, alguns sinais variam entre regiões e comunidades surdas. Se na sua cidade o sinal for diferente, as duas formas podem estar certas."
     },
     {
       "q": "Ver os sinais basta para aprender Libras?",
@@ -88,6 +88,31 @@
         {
           "q": "Como fazer o sinal do Flamengo em Libras?",
           "a": "Abra a página <a href=\"/sinal/flamengo/\">Flamengo em Libras</a>: o vídeo mostra o sinal em loop e em câmera lenta, com frases de exemplo. O mesmo vale para os outros clubes desta lista."
+        }
+      ]
+    },
+    {
+      "categoria": "Esportes",
+      "slug": "esportes",
+      "h1": "Esportes em",
+      "title": "Esportes em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Sinais de esportes em Libras em vídeo: futebol, vôlei, natação, skate, olimpíada e esporte, com intérprete profissional e exemplos de uso.",
+      "sub": "Os sinais de {n} esportes em Libras, em vídeo e com intérprete profissional. Abra um sinal para ver em câmera lenta, a definição e frases de exemplo.",
+      "nota": "Para falar de treino, jogo e competição com pessoas surdas, da aula de natação às Olimpíadas.",
+      "editorial": [
+        {
+          "h": "Esporte e comunidade surda",
+          "p": "Atletas surdos têm uma competição própria, as Surdolimpíadas, criada em 1924. Leia no blog <a href=\"/blog/surdolimpiadas-as-olimpiadas-exclusivas-para-surdos/\">como funcionam as Surdolimpíadas</a> e <a href=\"/blog/por-que-nao-ha-surdos-nas-paralimpiadas/\">por que não há surdos nas Paralimpíadas</a>."
+        },
+        {
+          "h": "Do esporte para o time do coração",
+          "p": "Depois de aprender o sinal de futebol, veja os sinais dos <a href=\"/sinal/categoria/times-de-futebol/\">times de futebol</a> e leia sobre <a href=\"/blog/futebol-paixao-nacional-libras/\">transmissões de jogos em Libras</a>."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Como fazer o sinal de futebol em Libras?",
+          "a": "Abra a página <a href=\"/sinal/futebol/\">Futebol em Libras</a>: o vídeo mostra o sinal em loop e em câmera lenta, com a ilustração do movimento e frases de exemplo. O mesmo vale para vôlei, natação, skate e os outros esportes desta lista."
         }
       ]
     },
@@ -313,6 +338,31 @@
         {
           "q": "Como dizer que vou à praia em Libras?",
           "a": "Combine os sinais de <a href=\"/sinal/eu/\">eu</a>, <a href=\"/sinal/viajar/\">viajar</a> e <a href=\"/sinal/praia/\">praia</a>. Veja cada um na sua página e repare na ordem das frases de exemplo."
+        }
+      ]
+    },
+    {
+      "categoria": "Cultura",
+      "slug": "cultura",
+      "h1": "Cultura e festas em",
+      "title": "Cultura e festas em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Sinais de cultura em Libras em vídeo: carnaval, samba, frevo, festa junina, forró, boi-bumbá, dança, música e mais, com intérprete profissional.",
+      "sub": "{n} sinais de festas, ritmos e manifestações culturais em Libras, em vídeo e com intérprete profissional. Abra um sinal para ver em câmera lenta, a definição e frases de exemplo.",
+      "nota": "Do carnaval à festa junina, para conversar sobre as festas, a música e a dança com pessoas surdas.",
+      "editorial": [
+        {
+          "h": "Festas brasileiras em Libras",
+          "p": "Carnaval, festa junina e boi-bumbá têm sinais próprios, e muitos lembram um gesto da festa, como a fogueira que sobe ou o tamborim do samba. A comunidade surda participa dessas festas: leia no blog como a <a href=\"/blog/rosas-de-ouro-leva-libras-pro-carnaval-paulista/\">Rosas de Ouro levou a Libras ao carnaval paulista</a> e como uma <a href=\"/blog/com-libras-quadrilha-junina-vence-concurso-no-maranhao/\">quadrilha junina com Libras venceu um concurso no Maranhão</a>."
+        },
+        {
+          "h": "Música e dança para quem é surdo",
+          "p": "Pessoas surdas dançam, tocam e cantam em Libras, sentindo o ritmo pela vibração e pelo movimento. Conheça a <a href=\"/blog/conheca-a-primeira-dupla-musical-de-libras/\">primeira dupla musical de Libras</a> e saiba por que a <a href=\"/blog/libras-pode-ser-reconhecida-como-referencia-cultural-brasileira/\">Libras pode ser reconhecida como referência cultural brasileira</a>. Para saber mais, veja a página de <a href=\"/cultura-surda/\">cultura surda</a>."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Como fazer o sinal de carnaval em Libras?",
+          "a": "Abra a página <a href=\"/sinal/carnaval/\">Carnaval em Libras</a>: o vídeo mostra o sinal em loop e em câmera lenta, com a ilustração do movimento e frases de exemplo. O mesmo vale para samba, frevo, forró e os outros sinais desta lista."
         }
       ]
     }

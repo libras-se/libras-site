@@ -2237,11 +2237,12 @@ i[class^="d-"]{display:inline-block;width:8px;height:8px;border-radius:50%;flex-
 .slide-img::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,53,56,0) 30%,rgba(14,53,56,.55) 58%,rgba(8,30,32,.94) 100%)}
 .slide-txt{position:absolute;left:0;right:0;bottom:0;padding:30px 34px 34px;display:flex;flex-direction:column;gap:9px}
 .slide-txt .kick{background:rgba(255,255,255,.95);border-radius:6px;padding:4px 9px;width:fit-content}
-.slide-t{font-size:clamp(1.35rem,calc(2.6vw * var(--fz,1)),2.35rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;max-width:820px;text-wrap:balance}
-.slide-r{font-size:.95rem;font-weight:300;color:rgba(255,255,255,.82);max-width:680px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.slide-m{font-size:.72rem;color:rgba(255,255,255,.6);font-weight:700;letter-spacing:.04em}
+.slide-k{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
+.slide-t{font-size:clamp(1.35rem,calc(2.6vw * var(--fz,1)),2.35rem);font-weight:900;letter-spacing:-.03em;line-height:1.08;max-width:820px;text-wrap:balance;text-shadow:0 2px 4px rgba(8,30,32,.55),0 4px 22px rgba(8,30,32,.6)}
+.slide-r{font-size:.95rem;font-weight:300;color:rgba(255,255,255,.9);text-shadow:0 1px 3px rgba(8,30,32,.7),0 2px 14px rgba(8,30,32,.55);max-width:680px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.slide-m{font-size:.72rem;color:rgba(255,255,255,.92);font-weight:700;letter-spacing:.04em;text-shadow:0 1px 3px rgba(8,30,32,.8),0 2px 10px rgba(8,30,32,.6)}
 .slide.on .slide-txt>*{animation:sobe .7s cubic-bezier(.2,.7,.2,1) both}
-.slide.on .slide-t{animation-delay:.08s}.slide.on .slide-r{animation-delay:.16s}.slide.on .slide-m{animation-delay:.22s}
+.slide.on .slide-t{animation-delay:.08s}.slide.on .slide-r{animation-delay:.16s}
 @keyframes sobe{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
 .car-btn{position:absolute;top:50%;z-index:3;width:46px;height:46px;border-radius:50%;border:none;background:rgba(255,255,255,.18);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;transform:translateY(-50%);opacity:0;transition:opacity .25s,background .2s}
 .car-btn svg{width:20px;height:20px}
@@ -2265,7 +2266,7 @@ i[class^="d-"]{display:inline-block;width:8px;height:8px;border-radius:50%;flex-
 .mais h2 .pz{width:9px;height:9px;border-radius:50%;background:#e5484d;animation:pulso2 1.8s infinite}
 @keyframes pulso2{0%{box-shadow:0 0 0 0 rgba(229,72,77,.6)}70%{box-shadow:0 0 0 8px rgba(229,72,77,0)}100%{box-shadow:0 0 0 0 rgba(229,72,77,0)}}
 .mais ol{list-style:none}
-.mais li a{display:grid;grid-template-columns:44px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);align-items:start}
+.mais li a{text-decoration:none;display:grid;grid-template-columns:44px 1fr;gap:10px;padding:13px 0;border-bottom:1px solid var(--line);align-items:start}
 .mais li:last-child a{border-bottom:none}
 .mais .n{font-size:2.1rem;font-weight:900;line-height:.9;letter-spacing:-.05em;background:var(--gb);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 .mais .mt{display:flex;flex-direction:column;gap:4px}
@@ -2733,10 +2734,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="/blog/avatar-de-libras-e-para-texto/" class="slide-a" tabindex="0">
             <span class="slide-img"><img src="/assets/img/blog/thumbs/avatar-de-libras-e-para-texto-960.webp" srcset="/assets/img/blog/thumbs/avatar-de-libras-e-para-texto-960.webp 960w, /assets/img/blog/thumbs/avatar-de-libras-e-para-texto-1600.webp 1600w" sizes="(max-width:1100px) 100vw, 860px" alt="" width="960" height="540" decoding="async" fetchpriority="high"></span>
             <span class="slide-txt">
-              <span class="kick k-inclusao">Acessibilidade</span>
+              <span class="slide-k"><span class="kick k-inclusao">Acessibilidade</span><span class="slide-m"><time datetime="2026-12-08">8 dez 2026</time> · 4 min de leitura</span></span>
               <span class="slide-t">Avatar de Libras é para texto, não para vídeo</span>
               <span class="slide-r">Avatar de Libras é feito para texto de sites e aplicativos. Veja onde o boneco ajuda, onde falha e por que vídeo e ao vivo pedem intérprete.</span>
-              <span class="slide-m"><time datetime="2026-12-08">8 dez 2026</time> · 4 min de leitura</span>
             </span>
           </a>
         </article>
@@ -2744,10 +2744,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="/blog/empresa-e-obrigada-a-ter-interprete-de-libras/" class="slide-a" tabindex="-1">
             <span class="slide-img"><img src="/assets/img/blog/thumbs/empresa-e-obrigada-a-ter-interprete-de-libras-960.webp" srcset="/assets/img/blog/thumbs/empresa-e-obrigada-a-ter-interprete-de-libras-960.webp 960w, /assets/img/blog/thumbs/empresa-e-obrigada-a-ter-interprete-de-libras-1600.webp 1600w" sizes="(max-width:1100px) 100vw, 860px" alt="" width="960" height="540" decoding="async" loading="lazy"></span>
             <span class="slide-txt">
-              <span class="kick k-direitos">Direitos</span>
+              <span class="slide-k"><span class="kick k-direitos">Direitos</span><span class="slide-m"><time datetime="2026-11-22">22 nov 2026</time> · 9 min de leitura</span></span>
               <span class="slide-t">Empresa é obrigada a ter intérprete de Libras? O que a lei diz e quando ele é indispensável</span>
               <span class="slide-r">Empresa é obrigada a ter intérprete de Libras? Veja o que a LBI exige, quando o intérprete é indispensável no trabalho e o que dizem as decisões recentes.</span>
-              <span class="slide-m"><time datetime="2026-11-22">22 nov 2026</time> · 9 min de leitura</span>
             </span>
           </a>
         </article>
@@ -2755,10 +2754,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="/blog/feliz-natal-em-libras/" class="slide-a" tabindex="-1">
             <span class="slide-img"><img src="/assets/img/blog/thumbs/feliz-natal-em-libras-960.webp" srcset="/assets/img/blog/thumbs/feliz-natal-em-libras-960.webp 960w, /assets/img/blog/thumbs/feliz-natal-em-libras-1600.webp 1600w" sizes="(max-width:1100px) 100vw, 860px" alt="" width="960" height="540" decoding="async" loading="lazy"></span>
             <span class="slide-txt">
-              <span class="kick k-lingua">Língua &amp; Cultura</span>
+              <span class="slide-k"><span class="kick k-lingua">Língua &amp; Cultura</span><span class="slide-m"><time datetime="2026-11-22">22 nov 2026</time> · 8 min de leitura</span></span>
               <span class="slide-t">Feliz Natal em Libras: como sinalizar e mandar mensagens de fim de ano</span>
               <span class="slide-r">Feliz Natal em Libras: veja como sinalizar FELIZ, NATAL e FELIZ ANO NOVO, gravar sua mensagem para o WhatsApp e levar a Libras à campanha da empresa.</span>
-              <span class="slide-m"><time datetime="2026-11-22">22 nov 2026</time> · 8 min de leitura</span>
             </span>
           </a>
         </article>
@@ -2766,10 +2764,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="/blog/como-atender-um-cliente-surdo/" class="slide-a" tabindex="-1">
             <span class="slide-img"><img src="/assets/img/blog/thumbs/como-atender-um-cliente-surdo-960.webp" srcset="/assets/img/blog/thumbs/como-atender-um-cliente-surdo-960.webp 960w, /assets/img/blog/thumbs/como-atender-um-cliente-surdo-1600.webp 1600w" sizes="(max-width:1100px) 100vw, 860px" alt="" width="960" height="540" decoding="async" loading="lazy"></span>
             <span class="slide-txt">
-              <span class="kick k-inclusao">Acessibilidade</span>
+              <span class="slide-k"><span class="kick k-inclusao">Acessibilidade</span><span class="slide-m"><time datetime="2026-11-22">22 nov 2026</time> · 9 min de leitura</span></span>
               <span class="slide-t">Como atender um cliente surdo: guia prático para lojas, SAC e recepção</span>
               <span class="slide-r">Como atender um cliente surdo: o que fazer no balcão, no SAC e no WhatsApp, sinais de Libras para a equipe e o que diz o novo decreto do SAC.</span>
-              <span class="slide-m"><time datetime="2026-11-22">22 nov 2026</time> · 9 min de leitura</span>
             </span>
           </a>
         </article>
@@ -2777,10 +2774,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="/blog/papai-noel-em-libras-no-natal-de-2026/" class="slide-a" tabindex="-1">
             <span class="slide-img"><img src="/assets/img/blog/thumbs/papai-noel-em-libras-no-natal-de-2026-960.webp" srcset="/assets/img/blog/thumbs/papai-noel-em-libras-no-natal-de-2026-960.webp 960w, /assets/img/blog/thumbs/papai-noel-em-libras-no-natal-de-2026-1600.webp 1600w" sizes="(max-width:1100px) 100vw, 860px" alt="" width="960" height="540" decoding="async" loading="lazy"></span>
             <span class="slide-txt">
-              <span class="kick k-cultura">Cultura</span>
+              <span class="slide-k"><span class="kick k-cultura">Cultura</span><span class="slide-m"><time datetime="2026-11-16">16 nov 2026</time> · 4 min de leitura</span></span>
               <span class="slide-t">Papai Noel em Libras: shoppings preparam o Natal de 2026 para crianças surdas</span>
               <span class="slide-r">Papai Noel em Libras: no Natal de 2026, shoppings de Mauá e do DF recebem crianças surdas com sinais e tradução. Veja o que lojas podem aprender.</span>
-              <span class="slide-m"><time datetime="2026-11-16">16 nov 2026</time> · 4 min de leitura</span>
             </span>
           </a>
         </article>
@@ -2788,10 +2784,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <a href="/blog/surdocegueira-o-que-e-e-guia-interprete/" class="slide-a" tabindex="-1">
             <span class="slide-img"><img src="/assets/img/blog/thumbs/surdocegueira-o-que-e-e-guia-interprete-960.webp" srcset="/assets/img/blog/thumbs/surdocegueira-o-que-e-e-guia-interprete-960.webp 960w, /assets/img/blog/thumbs/surdocegueira-o-que-e-e-guia-interprete-1600.webp 1600w" sizes="(max-width:1100px) 100vw, 860px" alt="" width="960" height="540" decoding="async" loading="lazy"></span>
             <span class="slide-txt">
-              <span class="kick k-lingua">Língua &amp; Cultura</span>
+              <span class="slide-k"><span class="kick k-lingua">Língua &amp; Cultura</span><span class="slide-m"><time datetime="2026-11-22">22 nov 2026</time> · 10 min de leitura</span></span>
               <span class="slide-t">Surdocegueira: o que é, como a pessoa se comunica e o papel do guia-intérprete</span>
               <span class="slide-r">Surdocegueira é uma deficiência única. Veja os tipos, as formas de comunicação pelo toque, o papel do guia-intérprete e como receber uma pessoa surdocega.</span>
-              <span class="slide-m"><time datetime="2026-11-22">22 nov 2026</time> · 10 min de leitura</span>
             </span>
           </a>
         </article>
@@ -2813,7 +2808,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
       <aside class="mais" aria-labelledby="mais-t">
         <h2 id="mais-t"><span class="pz" aria-hidden="true"></span>Mais lidas</h2>
-        <ol><li><a href="/blog/voce-sabe-o-que-e-datilologia/"><span class="n">1</span><span class="mt"><span class="kick k-lingua">Língua &amp; Cultura</span><b>Datilologia: o alfabeto manual da Libras explicado</b></span></a></li><li><a href="/blog/entenda-porque-e-errado-o-termo-surdo-mudo/"><span class="n">2</span><span class="mt"><span class="kick k-lingua">Língua &amp; Cultura</span><b>Entenda por que é errado o termo surdo-mudo</b></span></a></li><li><a href="/blog/gestuante-entra-para-a-lingua-portuguesa/"><span class="n">3</span><span class="mt"><span class="kick k-lingua">Língua &amp; Cultura</span><b>Gestuante entra para a língua portuguesa: entenda o significado e o uso</b></span></a></li><li><a href="/blog/garantir-libras-sem-improviso/"><span class="n">4</span><span class="mt"><span class="kick k-inclusao">Acessibilidade</span><b>Acessibilidade em eventos: como garantir interpretação em Libras sem improviso</b></span></a></li><li><a href="/blog/surdolimpiadas-as-olimpiadas-exclusivas-para-surdos/"><span class="n">5</span><span class="mt"><span class="kick k-esporte">Esporte</span><b>Surdolimpíadas: os jogos dos surdos e por que eles não estão nas Paralimpíadas</b></span></a></li><li class="extra"><a href="/blog/libras-nao-e-segunda-lingua-oficial-do-brasil/"><span class="n">6</span><span class="mt"><span class="kick k-direitos">Direitos</span><b>Libras não é a segunda língua oficial do Brasil: entenda a lei</b></span></a></li><li class="extra"><a href="/blog/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado/"><span class="n">7</span><span class="mt"><span class="kick k-inclusao">Acessibilidade</span><b>Libras ou legendas? Quando usar cada recurso de acessibilidade</b></span></a></li></ol>
+        <ol><li><a class="mais-a" href="/blog/voce-sabe-o-que-e-datilologia/"><span class="n">1</span><span class="mt"><span class="kick k-lingua">Língua &amp; Cultura</span><b>Datilologia: o alfabeto manual da Libras explicado</b></span></a></li><li><a class="mais-a" href="/blog/entenda-porque-e-errado-o-termo-surdo-mudo/"><span class="n">2</span><span class="mt"><span class="kick k-lingua">Língua &amp; Cultura</span><b>Entenda por que é errado o termo surdo-mudo</b></span></a></li><li><a class="mais-a" href="/blog/gestuante-entra-para-a-lingua-portuguesa/"><span class="n">3</span><span class="mt"><span class="kick k-lingua">Língua &amp; Cultura</span><b>Gestuante entra para a língua portuguesa: entenda o significado e o uso</b></span></a></li><li><a class="mais-a" href="/blog/garantir-libras-sem-improviso/"><span class="n">4</span><span class="mt"><span class="kick k-inclusao">Acessibilidade</span><b>Acessibilidade em eventos: como garantir interpretação em Libras sem improviso</b></span></a></li><li><a class="mais-a" href="/blog/surdolimpiadas-as-olimpiadas-exclusivas-para-surdos/"><span class="n">5</span><span class="mt"><span class="kick k-esporte">Esporte</span><b>Surdolimpíadas: os jogos dos surdos e por que eles não estão nas Paralimpíadas</b></span></a></li><li class="extra"><a class="mais-a" href="/blog/libras-nao-e-segunda-lingua-oficial-do-brasil/"><span class="n">6</span><span class="mt"><span class="kick k-direitos">Direitos</span><b>Libras não é a segunda língua oficial do Brasil: entenda a lei</b></span></a></li><li class="extra"><a class="mais-a" href="/blog/libras-ou-legendas-entenda-quando-ecomo-cada-recurso-deve-ser-usado/"><span class="n">7</span><span class="mt"><span class="kick k-inclusao">Acessibilidade</span><b>Libras ou legendas? Quando usar cada recurso de acessibilidade</b></span></a></li></ol>
         <button type="button" class="mais-ver" aria-expanded="false">Ver todas as mais lidas</button>
       </aside>
     </div>

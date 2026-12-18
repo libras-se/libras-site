@@ -12,6 +12,7 @@ publicar.py. Sem ele, a página usa o vídeo do canal do YouTube (assets/videos/
 gerada por producao-conteudo/youtube-sinais/exportar_site.py), em formato vertical. Quando os dois existem, o do canal
 aparece como "outra versão". Sem nenhum vídeo, a página sai em modo "vídeo em preparação" (sem VideoObject e fora do
 sitemap de vídeo). Os jogos e atividades (tools/aprender) continuam só com os vídeos da intérprete.
+Sinais gravados no Estúdio (tools/sinais/estudio.json) usam o crédito do intérprete e a data do lote de lá.
 """
 import html
 import importlib.util
@@ -55,6 +56,9 @@ def duration(slug):
 _canal_json = ROOT / "sinal" / "canal.json"
 CANAL = json.loads(_canal_json.read_text()) if _canal_json.exists() else {"canal": "", "sinais": {}}
 INTERPRETE = data["interprete"].split(",")[0]
+# sinais gravados no Estúdio por outros intérpretes (crédito e data do lote): tools/sinais/estudio.json
+_estudio_json = HERE / "estudio.json"
+ESTUDIO = json.loads(_estudio_json.read_text())["sinais"] if _estudio_json.exists() else {}
 
 
 def video_canal(c):
@@ -70,6 +74,8 @@ def seg_txt(d):
 
 sinais = []
 for s in data["sinais"]:
+    if s["slug"] in ESTUDIO:  # o vídeo é do lote do Estúdio: a data dele vale para o uploadDate e o sitemap
+        s["publicado_em"] = ESTUDIO[s["slug"]]["publicado_em"]
     s["video"] = (ROOT / VID_DIR.lstrip("/") / f"{s['slug']}.mp4").exists()
     s["dur"] = duration(s["slug"]) if s["video"] else None
     s["ilustracao"] = s["video"] and (ROOT / ILU_DIR.lstrip("/") / f"{s['slug']}.webp").exists()
@@ -79,7 +85,7 @@ for s in data["sinais"]:
              if (ROOT / CANAL_DIR.lstrip("/") / f"{c['arquivo']}.mp4").exists()]
     # vid: o vídeo principal da página (o da intérprete; sem ele, o do canal). outras: as versões do canal que sobram.
     s["vid"] = ({"src": f"{VID_DIR}/{s['slug']}.mp4", "poster": f"{VID_DIR}/{s['slug']}.webp", "w": 1280, "h": 720,
-                 "dur": s["dur"], "credito": INTERPRETE, "canal": False} if s["video"] else (canal[0] if canal else None))
+                 "dur": s["dur"], "credito": ESTUDIO.get(s["slug"], {}).get("interprete", INTERPRETE), "canal": False} if s["video"] else (canal[0] if canal else None))
     s["outras"] = canal if s["video"] else canal[1:]
     s["canal"] = canal
     if not s["vid"]:
@@ -226,7 +232,7 @@ def page(s):
         <p class="player-kicker">Sinal em vídeo</p>
         <h3 class="player-title">Como é o sinal de {esc(s['palavra'])} em Libras</h3>
         <p class="player-desc">O vídeo no topo da página repete o sinal em loop. Use a câmera lenta para observar a configuração das mãos, o movimento e a expressão facial, que faz parte do sinal.{CANAL_TXT if vert else ''}</p>
-        <p class="player-credit">Interpretação: {esc(v['credito'] if vert else data['interprete'])}{f' · <a href="{v["youtube"]}" target="_blank" rel="noopener">ver o vídeo completo no YouTube</a>' if vert else ''}</p>
+        <p class="player-credit">Interpretação: {esc(v['credito'] if vert or s['slug'] in ESTUDIO else data['interprete'])}{f' · <a href="{v["youtube"]}" target="_blank" rel="noopener">ver o vídeo completo no YouTube</a>' if vert else ''}</p>
       </div>
       </div>
     </div>

@@ -181,14 +181,8 @@ def page(s):
     ]
     if not s["vid"]:
         graph = graph[:2]
-    graph += [{"@type": "VideoObject", "name": f"{s['palavra']} em Libras: short do quadro Sinal novo todo dia",
-               "description": f"Short do canal da LIBRAS.SE no YouTube ({titulo_curto(c['titulo'])}) com o sinal de "
-                              f"{s['palavra']} em Libras e a explicação de quem interpreta.",
-               "thumbnailUrl": f"https://i.ytimg.com/vi/{c['yt_id']}/hqdefault.jpg",
-               "embedUrl": f"https://www.youtube.com/embed/{c['yt_id']}", "url": c["youtube"],
-               "uploadDate": c["data"] + "T00:00:00-03:00", "inLanguage": "bzs", "isFamilyFriendly": True,
-               **({"duration": f"PT{c['yt_dur']}S"} if c.get("yt_dur") else {})}
-              for c in shorts_unicos(s)]
+    # Um só VideoObject por página (o vídeo do topo): o Google indexa um vídeo por página e, com dois,
+    # escolhia às vezes o short do YouTube ou a versão do canal. Os shorts continuam na página, sem esquema.
     ld = {"@context": "https://schema.org", "@graph": graph}
     defs = "\n".join(f'        <li><span class="def-num">{i}.</span><p class="def-text">{d}</p></li>'
                      for i, d in enumerate(s["definicoes"], 1))
@@ -214,7 +208,7 @@ def page(s):
         fundo = f'\n        <img class="vert-bg" src="{poster}" alt="" aria-hidden="true">' if vert else ""
         hero_video = f'''    <div class="hero-vid">
       <div class="player-media{' vert' if vert else ''}">{fundo}
-        <video id="sinalVid" src="{video}" poster="{poster}" width="{vw}" height="{vh}" autoplay muted loop playsinline preload="auto" aria-label="Vídeo do sinal de {esc(s['palavra'])} em Libras"></video>
+        <video id="sinalVid" src="{video}" poster="{poster}" width="{vw}" height="{vh}" controls controlslist="nodownload noremoteplayback" disableremoteplayback autoplay muted loop playsinline preload="auto" aria-label="Vídeo do sinal de {esc(s['palavra'])} em Libras"></video>
       </div>
       <div class="hero-ctrls">
         <div class="player-ctrls">
@@ -335,29 +329,15 @@ def youtube_completo(s):
 '''
 
 
-def video_youtube_sitemap(s, c):
-    """<video:video> do short completo (player do YouTube) para o sitemap."""
-    titulo = esc(f"{s['palavra']} em Libras: short do quadro Sinal novo todo dia")
-    desc = esc(f"Short do canal da LIBRAS.SE no YouTube ({titulo_curto(c['titulo'])}) com o sinal de {s['palavra']} "
-               "em Libras e a explicação de quem interpreta.")
-    dur = f"\n      <video:duration>{c['yt_dur']}</video:duration>" if c.get("yt_dur") else ""
-    return f"""
-    <video:video>
-      <video:thumbnail_loc>https://i.ytimg.com/vi/{c['yt_id']}/hqdefault.jpg</video:thumbnail_loc>
-      <video:title>{titulo}</video:title>
-      <video:description>{desc}</video:description>
-      <video:player_loc>https://www.youtube.com/embed/{c['yt_id']}</video:player_loc>{dur}
-      <video:publication_date>{c['data']}T00:00:00-03:00</video:publication_date>
-      <video:family_friendly>yes</video:family_friendly>
-    </video:video>"""
-
-
 def outras_versoes(s):
     """Versões do canal do YouTube que não estão no cabeçalho: sinal já gravado em estúdio ou com dois shorts."""
     if not s["outras"]:
         return ""
     itens = "\n".join(f'''      <figure class="versao">
-        <video src="{c['src']}" poster="{c['poster']}" width="{c['w']}" height="{c['h']}" autoplay muted loop playsinline preload="metadata" aria-label="Outra versão do sinal de {esc(s['palavra'])} em Libras"></video>
+        <button type="button" class="versao-play" data-src="{c['src']}" data-w="{c['w']}" data-h="{c['h']}" aria-label="Ver outra versão do sinal de {esc(s['palavra'])} em Libras">
+          <img src="{c['poster']}" width="{c['w']}" height="{c['h']}" alt="" loading="lazy" decoding="async">
+          <span class="versao-ico" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><polygon points="8 5 19 12 8 19 8 5"/></svg></span>
+        </button>
         <figcaption>Interpretação: {esc(c['credito'])} · <a href="{c['youtube']}" target="_blank" rel="noopener">ver no YouTube</a></figcaption>
       </figure>''' for c in s["outras"])
     return f'''  <section aria-labelledby="versoes-h">
@@ -546,7 +526,6 @@ def sitemap():
         lastmod = s.get("publicado_em", data["publicado_em"])
         if s["canal"]:  # a página mudou quando os vídeos do canal entraram ou mudaram
             lastmod = max(lastmod, CANAL.get("atualizado_em", lastmod))
-        shorts = "".join(video_youtube_sitemap(s, c) for c in shorts_unicos(s))
         block += f"""
   <url>
     <loc>{SITE}/sinal/{s['slug']}/</loc>
@@ -561,7 +540,7 @@ def sitemap():
       <video:duration>{max(1, round(v['dur']))}</video:duration>
       <video:publication_date>{pub}T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
-    </video:video>{shorts}
+    </video:video>
   </url>"""
     for c in CAT_PAGINAS:
         datas = [s.get("publicado_em", data["publicado_em"]) for s in sinais if s["categoria"] == c["categoria"]]

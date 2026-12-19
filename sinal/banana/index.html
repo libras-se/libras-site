@@ -271,6 +271,15 @@ section+section{margin-top:52px}
 .versoes-txt{flex-basis:100%;font-size:.9rem;font-weight:300;color:var(--txs);line-height:1.6}
 .versao{margin:0;width:min(230px,100%);display:flex;flex-direction:column;gap:8px}
 .versao video{width:100%;height:auto;aspect-ratio:9/16;border-radius:var(--rlg);background:#0e3538;display:block}
+/* controles nativos (aparecem ao passar o mouse ou tocar): os vídeos dos sinais não têm som, então sem botão de volume */
+video::-webkit-media-controls-mute-button,video::-webkit-media-controls-volume-slider,video::-webkit-media-controls-volume-control-container{display:none}
+.versao-play{position:relative;display:block;width:100%;aspect-ratio:9/16;padding:0;border:none;border-radius:var(--rlg);overflow:hidden;background:#0e3538;cursor:pointer}
+.versao-play img{width:100%;height:100%;object-fit:cover;display:block;transition:transform var(--tr)}
+.versao-play:hover img{transform:scale(1.03)}
+.versao-ico{position:absolute;left:50%;top:50%;width:58px;height:58px;margin:-29px 0 0 -29px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:rgba(14,53,56,.72);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.35);color:#fff;box-shadow:0 6px 24px rgba(0,0,0,.25);transition:var(--tr);pointer-events:none}
+.versao-ico svg{width:24px;height:24px;margin-left:3px}
+.versao-play:hover .versao-ico{background:var(--teal-dd);transform:scale(1.08)}
+.versao-play:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
 .versao figcaption{font-size:.74rem;color:var(--txm);text-align:center}
 .versao figcaption a{color:inherit;text-decoration:underline}
 .versoes-txt a{color:var(--teal-dd);text-decoration:underline}
@@ -624,7 +633,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </div>
     <div class="hero-vid">
       <div class="player-media">
-        <video id="sinalVid" src="/assets/videos/sinais/banana.mp4" poster="/assets/videos/sinais/banana.webp" width="1280" height="720" autoplay muted loop playsinline preload="auto" aria-label="Vídeo do sinal de Banana em Libras"></video>
+        <video id="sinalVid" src="/assets/videos/sinais/banana.mp4" poster="/assets/videos/sinais/banana.webp" width="1280" height="720" controls controlslist="nodownload noremoteplayback" disableremoteplayback autoplay muted loop playsinline preload="auto" aria-label="Vídeo do sinal de Banana em Libras"></video>
       </div>
       <div class="hero-ctrls">
         <div class="player-ctrls">
@@ -919,10 +928,26 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
     bSlow.setAttribute('aria-pressed', String(slow));
     if (v.paused) v.play().catch(function () {});
   });
+  // a velocidade também muda pelos controles nativos (menu do navegador): o botão acompanha
+  v.addEventListener('ratechange', function () { bSlow.setAttribute('aria-pressed', String(v.playbackRate < 1)); });
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) v.pause();
   else v.play().catch(sync);
   sync();
 })();
+
+/* Outra versão do sinal: só a capa na página; o vídeo carrega no clique, para não competir com o do topo */
+document.querySelectorAll('.versao-play').forEach(function (b) {
+  b.addEventListener('click', function () {
+    var vid = document.createElement('video');
+    vid.src = b.dataset.src;
+    vid.width = +b.dataset.w; vid.height = +b.dataset.h;
+    vid.controls = true; vid.autoplay = true; vid.muted = true; vid.loop = true; vid.playsInline = true;
+    vid.setAttribute('controlslist', 'nodownload noremoteplayback');
+    vid.setAttribute('aria-label', b.getAttribute('aria-label').replace(/^Ver o/, 'O'));
+    b.replaceWith(vid);
+    vid.focus();
+  });
+});
 
 document.getElementById('reportForm').addEventListener('submit', function (e) {
   e.preventDefault();

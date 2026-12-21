@@ -54,8 +54,8 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   "url": "https://libras.se/estudio/",
   "applicationCategory": "MultimediaApplication",
   "operatingSystem": "Windows, macOS",
-  "description": "Software e serviço para equipes de intérpretes de Libras, feito por intérpretes: legenda antecipada, resumo e glossário de cada vídeo antes da gravação, calibração do chroma key com nota, gravação em Full HD, controle pelo celular, envio automático, painel de produção, suporte 24/7 para problemas com os intérpretes, reunião mensal com a equipe e ambiente seguro aprovado pelo compliance, com conta individual, criptografia e logs detalhados.",
-  "featureList": ["Legenda antecipada na tela do intérprete, fora da gravação", "Resumo, tom e tópicos de cada vídeo", "Glossário com termos, nomes próprios, dificuldade e os minutos em que aparecem", "Momentos em que o professor aponta para a tela", "Calibração do chroma key com nota", "Gravação em Full HD", "Controle pelo celular", "Envio automático com aviso no WhatsApp", "Nota técnica, revisão e aprovação", "Painel de produção"],
+  "description": "Software e serviço para equipes de intérpretes de Libras, feito por intérpretes: legenda antecipada, resumo e glossário de cada vídeo antes da gravação, calibração do chroma key com nota, gravação em Full HD, controle pelo celular com o app TILS LIBRAS.SE (iPhone), envio automático, painel de produção, suporte 24/7 para problemas com os intérpretes, reunião mensal com a equipe e ambiente seguro aprovado pelo compliance, com conta individual, criptografia e logs detalhados.",
+  "featureList": ["Legenda antecipada na tela do intérprete, fora da gravação", "Resumo, tom e tópicos de cada vídeo", "Glossário com termos, nomes próprios, dificuldade e os minutos em que aparecem", "Momentos em que o professor aponta para a tela", "Calibração do chroma key com nota", "Gravação em Full HD", "Controle pelo celular com o app TILS LIBRAS.SE, para os intérpretes (iPhone)", "Envio automático com aviso no WhatsApp", "Nota técnica, revisão e aprovação", "Painel de produção"],
   "image": "https://libras.se/assets/img/og/estudio.webp",
   "publisher": {"@type": "Organization", "name": "LIBRAS.SE", "url": "https://libras.se"}
 }
@@ -111,6 +111,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Não. A calibração roda no próprio computador. O celular pareado recebe só status e texto."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Os intérpretes têm um app no celular?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sim. O TILS LIBRAS.SE, na App Store para iPhone, é o app dos intérpretes. Ele vira o controle remoto do Estúdio no computador: baixa as aulas, monta o Modo Foco e começa a gravar sem sair da posição. Também avisa os trabalhos novos, a confirmação de cada entrega e o resultado da revisão. O app é só para os intérpretes; a coordenação segue no painel."
       }
     },
     {
@@ -661,6 +669,8 @@ section{position:relative}
 .faq details[open] summary::after{transform:rotate(45deg)}
 .faq summary:focus-visible{outline:3px solid var(--teal);border-radius:20px}
 .faq details p{padding:0 24px 22px;font-size:.94rem;color:var(--txs);font-weight:300;line-height:1.6}
+.ft p a,.req li small a,.faq details p a{color:var(--teal-dd);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.ft p a:focus-visible,.req li small a:focus-visible,.faq details p a:focus-visible{outline:2px solid var(--teal);border-radius:3px;outline-offset:2px}
 
 /* contato */
 .cta{padding:100px 0 120px}
@@ -1277,7 +1287,7 @@ mark.grifo.on{background-position:0 0}
       <div class="ft rv d3"><span class="ico"><svg viewBox="0 0 24 24"><path d="m2 2 20 20"/><path d="M5.8 5.8A7 7 0 0 0 9 19h8.5a4.5 4.5 0 0 0 1.3-.2"/><path d="M21.5 16.5A4.5 4.5 0 0 0 17.5 10h-1.8A7 7 0 0 0 10 5.1"/></svg></span><h3>Sem internet</h3><p>A preparação fica no computador.</p></div>
       <div class="ft rv"><span class="ico"><svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span><h3>Calibração com nota</h3><p>Câmera pronta antes de gravar.</p></div>
       <div class="ft rv d1"><span class="ico"><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m10 9 5 3-5 3z"/></svg></span><h3>Full HD automático</h3><p>MP4 1080p, 30 quadros.</p></div>
-      <div class="ft rv d2"><span class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><h3>Controle pelo celular</h3><p>Grava sem sair da posição.</p></div>
+      <div class="ft rv d2"><span class="ico"><svg viewBox="0 0 24 24"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><h3>Controle pelo celular</h3><p>Grava sem sair da posição, com o app <a href="https://apps.apple.com/br/app/tils-libras-se/id6848193938" target="_blank" rel="noopener noreferrer" data-track="app_tils">TILS LIBRAS.SE</a>.</p></div>
       <div class="ft rv d3"><span class="ico"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="M17 8l-5-5-5 5M12 3v12"/></svg></span><h3>Envio automático</h3><p>Retoma se a internet cair.</p></div>
       <div class="ft rv"><span class="ico"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg></span><h3>Aviso no WhatsApp</h3><p>Cada entrega confirmada.</p></div>
       <div class="ft rv d1"><span class="ico"><svg viewBox="0 0 24 24"><path d="M12 20a8 8 0 1 0-8-8"/><path d="M12 12l4-3"/></svg></span><h3>Nota técnica</h3><p>De 0 a 100 em cada arquivo.</p></div>
@@ -1314,6 +1324,7 @@ mark.grifo.on{background-position:0 0}
         <h2 id="lic-t">O software e o serviço, em uma licença</h2>
         <ul>
           <li><i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></i>O Estúdio para cada intérprete e administrador</li>
+          <li><i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></i>App TILS LIBRAS.SE no iPhone dos intérpretes: controle da gravação e avisos de cada entrega</li>
           <li><i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></i>Legenda antecipada, resumo e glossário de cada vídeo para o intérprete</li>
           <li><i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></i>Painel de produção e revisão</li>
           <li><i><svg viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></svg></i>Reunião mensal de produtividade com a sua equipe</li>
@@ -1330,6 +1341,7 @@ mark.grifo.on{background-position:0 0}
           <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg></span><span>Câmera Full HD<small>USB ou webcam</small></span></li>
           <li><span class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/></svg></span><span>Fundo verde<small>tecido ou painel portátil</small></span></li>
           <li><span class="ico"><svg viewBox="0 0 24 24"><path d="M5 12.55a11 11 0 0 1 14 0M8.5 16a6 6 0 0 1 7 0M2 8.8a16 16 0 0 1 20 0M12 20h.01"/></svg></span><span>Internet<small>só para enviar</small></span></li>
+          <li><span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M11 18h2"/></svg></span><span>iPhone, opcional<small>com o app <a href="https://apps.apple.com/br/app/tils-libras-se/id6848193938" target="_blank" rel="noopener noreferrer" data-track="app_tils">TILS LIBRAS.SE</a></small></span></li>
         </ul>
       </div>
     </div>
@@ -1350,6 +1362,7 @@ mark.grifo.on{background-position:0 0}
       <details><summary>Serve para intérpretes da própria instituição?</summary><p>Sim. Cada intérprete e cada administrador tem a sua conta. A coordenação distribui as aulas e aprova as entregas no painel.</p></details>
       <details><summary>Em que formatos o vídeo é entregue?</summary><p>Full HD (1920×1080, 30 quadros) em MP4: já inserido na aula, com fundo transparente para edição ou no fundo verde original.</p></details>
       <details><summary>A imagem da câmera sai do computador na calibração?</summary><p>Não. A calibração roda no próprio computador. O celular pareado recebe só status e texto.</p></details>
+      <details><summary>Os intérpretes têm um app no celular?</summary><p>Sim. O <a href="https://apps.apple.com/br/app/tils-libras-se/id6848193938" target="_blank" rel="noopener noreferrer" data-track="app_tils">TILS LIBRAS.SE</a>, na App Store para iPhone, é o app dos intérpretes. Ele vira o controle remoto do Estúdio no computador: baixa as aulas, monta o Modo Foco e começa a gravar sem sair da posição. Também avisa os trabalhos novos, a confirmação de cada entrega e o resultado da revisão. O app é só para os intérpretes; a coordenação segue no painel.</p></details>
       <details><summary>E se a demanda passar da capacidade da equipe?</summary><p>A rede de mais de 50 intérpretes da LIBRAS.SE, espalhada pelo Brasil, entra na mesma fila e no mesmo padrão, e aparece no mesmo painel. Você só usa quando o prazo apertar.</p></details>
     </div>
   </div>

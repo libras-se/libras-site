@@ -146,7 +146,7 @@
       "slug": "saudacoes",
       "h1": "Saudações em",
       "title": "Saudações em Libras: sinais em vídeo | LIBRAS.SE",
-      "description": "Saudações em Libras em vídeo: olá, tchau, boa tarde, parabéns, feliz aniversário e feliz ano novo, com intérprete profissional e exemplos de uso.",
+      "description": "Saudações em Libras em vídeo: oi, olá, bom dia, boa tarde, até logo, prazer em conhecer, parabéns e mais, com intérprete profissional.",
       "sub": "Os sinais para cumprimentar, se despedir e comemorar em Libras, em vídeo e com intérprete profissional.",
       "nota": "Cumprimentar em Libras é o primeiro passo para conversar com uma pessoa surda.",
       "editorial": [
@@ -171,7 +171,7 @@
       "slug": "expressoes",
       "h1": "Expressões do dia a dia em",
       "title": "Expressões em Libras: obrigado, desculpa e mais | LIBRAS.SE",
-      "description": "Expressões do dia a dia em Libras em vídeo: obrigado, desculpa, sim, não e ajuda, com intérprete profissional, definição e exemplos de uso.",
+      "description": "Expressões do dia a dia em Libras em vídeo: obrigado, desculpa, entendi, não entendi, sim, não e mais, com intérprete profissional e exemplos.",
       "sub": "Palavras curtas que aparecem em toda conversa, em vídeo e com intérprete profissional.",
       "nota": "SIM e NÃO costumam vir acompanhados do movimento da cabeça, que reforça o sentido do sinal.",
       "editorial": [
@@ -196,7 +196,7 @@
       "slug": "familia-e-pessoas",
       "h1": "Família e pessoas em",
       "title": "Família e pessoas em Libras: sinais em vídeo | LIBRAS.SE",
-      "description": "Sinais de família e pessoas em Libras em vídeo: pai, filho, filha, irmão, irmã, bebê, amigo, criança, professor, surdo e mais, com intérprete profissional.",
+      "description": "Família em Libras em vídeo: pai, tio, tia, primo, neto, marido, esposa, irmão, filho, amigo e mais, com intérprete profissional e exemplos.",
       "sub": "Os sinais para falar da família, dos amigos e das pessoas do dia a dia, em vídeo e com intérprete profissional.",
       "nota": "Inclui SURDO e OUVINTE, dois sinais importantes para entender a comunidade surda.",
       "editorial": [
@@ -221,7 +221,7 @@
       "slug": "verbos",
       "h1": "Verbos em",
       "title": "Verbos em Libras: sinais em vídeo | LIBRAS.SE",
-      "description": "Verbos em Libras em vídeo: comer, aprender, ensinar, estudar, falar, gostar, morar, viajar e mais, com intérprete profissional e frases de exemplo.",
+      "description": "Verbos em Libras em vídeo: querer, precisar, ir, ter, saber, comer, beber, ler, comprar, estudar e mais, com intérprete profissional e exemplos.",
       "sub": "Os verbos para montar as primeiras frases em Libras, em vídeo e com intérprete profissional.",
       "nota": "Em Libras, o verbo não muda com o tempo como no português: passado e futuro são indicados por outros sinais, como ONTEM e AMANHÃ.",
       "editorial": [
@@ -363,6 +363,85 @@
         {
           "q": "Como fazer o sinal de carnaval em Libras?",
           "a": "Abra a página <a href=\"/sinal/carnaval/\">Carnaval em Libras</a>: o vídeo mostra o sinal em loop e em câmera lenta, com a ilustração do movimento e frases de exemplo. O mesmo vale para samba, frevo, forró e os outros sinais desta lista."
+        }
+      ]
+    },
+    {
+      "categoria": "Perguntas",
+      "slug": "perguntas",
+      "h1": "Perguntas em",
+      "title": "Perguntas em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Como perguntar em Libras: veja os sinais de o quê, onde, quando, por quê, como e quanto em vídeo, com intérprete profissional e exemplos de uso.",
+      "sub": "As palavras que abrem uma pergunta em Libras, em vídeo e com intérprete profissional.",
+      "nota": "O rosto faz parte da pergunta: sobrancelhas e cabeça mostram que se espera uma resposta.",
+      "editorial": [
+        {
+          "h": "O rosto faz o papel do ponto de interrogação",
+          "p": "Na escrita, a pergunta termina com um sinal gráfico. Em Libras, ela aparece na <a href=\"/glossario/expressao-nao-manual/\">expressão não manual</a>, junto com as mãos. Observe o rosto da intérprete em cada vídeo."
+        },
+        {
+          "h": "Perguntas para atender bem",
+          "p": "ONDE, QUANDO e QUANTO resolvem muita coisa em lojas e recepções. Combine com os sinais de <a href=\"/sinal/categoria/lugares/\">lugares</a> e de <a href=\"/sinal/categoria/tempo/\">tempo</a>. Para equipes inteiras, veja os <a href=\"/libras-para-empresas/\">serviços de Libras para empresas</a>."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Onde fica a palavra de pergunta na frase em Libras?",
+          "a": "Muitas vezes no fim, como em VOCÊ MORAR ONDE, mas a ordem pode mudar conforme a frase. A expressão facial é o que confirma que se trata de uma pergunta."
+        }
+      ]
+    },
+    {
+      "categoria": "Tempo",
+      "slug": "tempo",
+      "h1": "Dias, meses e tempo em",
+      "title": "Dias da semana e meses em Libras: em vídeo | LIBRAS.SE",
+      "description": "Dias da semana e meses do ano em Libras em vídeo, mais hoje, ontem, amanhã, agora, sempre e nunca, com intérprete profissional.",
+      "sub": "Dias da semana, meses do ano e palavras de tempo em Libras, em vídeo e com intérprete profissional.",
+      "nota": "Os sinais de tempo costumam vir no começo da frase e valem para tudo o que vem depois.",
+      "editorial": [
+        {
+          "h": "Passado e futuro sem mudar o verbo",
+          "p": "Em Libras, quem mostra o tempo são sinais como ONTEM, HOJE e AMANHÃ. O <a href=\"/sinal/categoria/verbos/\">verbo</a> continua igual, em vez de ganhar terminações como em português."
+        },
+        {
+          "h": "Marcar uma data",
+          "p": "Junte o dia, o mês e os <a href=\"/aprender-libras/numeros-em-libras/\">números em Libras</a>. Para a sala de aula, o calendário da comunidade surda, gratuito na área de <a href=\"/materiais/\">materiais</a>, traz as datas mais importantes do ano."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Como são os dias da semana em Libras?",
+          "a": "Cada dia tem um sinal próprio. Veja de <a href=\"/sinal/segunda-feira/\">segunda-feira</a> a <a href=\"/sinal/domingo/\">domingo</a>, cada um com vídeo em câmera lenta e frases de exemplo."
+        },
+        {
+          "q": "Os meses têm sinal ou são soletrados?",
+          "a": "Os meses têm sinais, e alguns variam entre regiões. Em conversas do dia a dia também pode aparecer a <a href=\"/glossario/datilologia/\">datilologia</a>. Nesta página estão os meses de <a href=\"/sinal/fevereiro/\">fevereiro</a> a <a href=\"/sinal/dezembro/\">dezembro</a>; o vídeo de janeiro entra em breve."
+        }
+      ]
+    },
+    {
+      "categoria": "Adjetivos",
+      "slug": "adjetivos",
+      "h1": "Adjetivos em",
+      "title": "Adjetivos em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Adjetivos em Libras em vídeo: grande, pequeno, bonito, feio, bom e ruim, com intérprete profissional, definição e exemplos de uso.",
+      "sub": "Sinais para descrever pessoas, objetos e lugares, em vídeo e com intérprete profissional.",
+      "nota": "O mesmo sinal serve para masculino e feminino: BONITO e BONITA não mudam em Libras.",
+      "editorial": [
+        {
+          "h": "Aprenda em pares",
+          "p": "GRANDE e PEQUENO, BONITO e FEIO, BOM e RUIM: os opostos ajudam a memorizar, porque um lembra o outro. Pratique descrevendo o que está por perto."
+        },
+        {
+          "h": "Muito bonito, enorme, péssimo",
+          "p": "A intensidade aparece no tamanho do movimento e na <a href=\"/glossario/expressao-nao-manual/\">expressão do rosto</a>. Para completar a descrição, veja as <a href=\"/sinal/categoria/cores/\">cores</a> e os <a href=\"/sinal/categoria/sentimentos/\">sentimentos</a>."
+        }
+      ],
+      "faq": [
+        {
+          "q": "O adjetivo vem antes ou depois em Libras?",
+          "a": "Costuma vir depois do que descreve, como em CASA GRANDE, mas a ordem pode variar conforme o que se quer destacar."
         }
       ]
     }

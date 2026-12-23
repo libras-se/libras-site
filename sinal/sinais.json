@@ -6716,6 +6716,2242 @@
         "Uso comum": "Formal e informal"
       },
       "publicado_em": "2026-11-20"
+    },
+    {
+      "slug": "o-que",
+      "palavra": "O quê?",
+      "categoria": "Perguntas",
+      "classe": "pronome interrogativo",
+      "pron": "/o quê/",
+      "busca": "o que o quê oque pergunta qual coisa interrogativo",
+      "resumo": "Sinal usado para perguntar \"o quê?\", quando se quer saber qual é a coisa, o assunto ou a ação.",
+      "definicoes": [
+        "Palavra usada para perguntar por uma coisa, um acontecimento ou uma ação, ou para pedir que alguém repita o que disse.",
+        "<em>Em Libras:</em> a pergunta aparece também no rosto: sobrancelhas, olhar e posição da cabeça mostram que se espera uma resposta. Muitas vezes o sinal vem no fim da frase."
+      ],
+      "exemplos": [
+        "O que você quer comer?",
+        "O que aconteceu ontem?",
+        "Ele disse o quê?"
+      ],
+      "contexto": [
+        "<strong>Pergunta sem ponto de interrogação:</strong> Na escrita, o ponto marca a pergunta. Em Libras, quem faz esse papel é a <a href=\"/glossario/expressao-nao-manual/\">expressão não manual</a>, feita com o rosto e a cabeça junto com o sinal.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Conversa"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "onde",
+      "palavra": "Onde?",
+      "categoria": "Perguntas",
+      "classe": "pronome interrogativo",
+      "pron": "/on-de/",
+      "busca": "onde aonde lugar localização pergunta endereço",
+      "resumo": "Sinal usado para perguntar \"onde?\", para saber o lugar de alguém, de alguma coisa ou de um acontecimento.",
+      "definicoes": [
+        "Palavra usada para perguntar o lugar em que alguém ou algo está, ou onde alguma coisa acontece.",
+        "<em>Em Libras:</em> é muito útil para pedir informação na rua, em lojas e em repartições. O rosto acompanha com expressão de pergunta."
+      ],
+      "exemplos": [
+        "Onde fica o banheiro?",
+        "Onde você mora?",
+        "Onde está o meu celular?"
+      ],
+      "contexto": [
+        "<strong>Pergunta de quem atende o público:</strong> Junto com sinais como <a href=\"/sinal/banheiro/\">banheiro</a> e <a href=\"/sinal/hospital/\">hospital</a>, resolve boa parte das dúvidas de quem chega a um lugar pela primeira vez.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Conversa"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "quando",
+      "palavra": "Quando?",
+      "categoria": "Perguntas",
+      "classe": "pronome interrogativo",
+      "pron": "/quan-do/",
+      "busca": "quando data dia hora pergunta tempo",
+      "resumo": "Sinal usado para perguntar \"quando?\", para saber o dia, a hora ou o momento de alguma coisa.",
+      "definicoes": [
+        "Palavra usada para perguntar em que dia, hora ou época algo aconteceu ou vai acontecer.",
+        "<em>Em Libras:</em> a resposta costuma trazer um sinal de tempo, como hoje, amanhã ou um dia da semana, que localiza a conversa no passado ou no futuro."
+      ],
+      "exemplos": [
+        "Quando é a sua viagem?",
+        "Quando começa a aula?",
+        "Quando você nasceu?"
+      ],
+      "contexto": [
+        "<strong>Combina com datas:</strong> Para responder, vale conhecer os sinais de <a href=\"/sinal/categoria/tempo/\">tempo</a> e os <a href=\"/aprender-libras/numeros-em-libras/\">números em Libras</a>, usados em dias e horários.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Conversa"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "por-que",
+      "palavra": "Por quê?",
+      "categoria": "Perguntas",
+      "classe": "pronome interrogativo",
+      "pron": "/por quê/",
+      "busca": "por que porque por quê motivo razão pergunta",
+      "resumo": "Sinal usado para perguntar \"por quê?\", quando se quer saber o motivo de alguma coisa.",
+      "definicoes": [
+        "Expressão usada para perguntar a causa ou o motivo de um fato, de uma escolha ou de um sentimento.",
+        "<em>Em Libras:</em> a expressão facial de dúvida faz parte da pergunta. O mesmo assunto, dito sem essa expressão, pode ser entendido como explicação."
+      ],
+      "exemplos": [
+        "Por que você está triste?",
+        "Por que a loja fechou?",
+        "Você não foi à festa. Por quê?"
+      ],
+      "contexto": [
+        "<strong>Quatro grafias, uma ideia:</strong> O português escreve \"por que\", \"por quê\", \"porque\" e \"porquê\". Em Libras essa diferença de ortografia não existe: o contexto e o rosto mostram se é pergunta ou resposta.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Conversa"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "como",
+      "palavra": "Como?",
+      "categoria": "Perguntas",
+      "classe": "pronome interrogativo",
+      "pron": "/co-mo/",
+      "busca": "como modo maneira jeito pergunta",
+      "resumo": "Sinal usado para perguntar \"como?\", para saber o modo, o jeito ou o estado de alguma coisa.",
+      "definicoes": [
+        "Palavra usada para perguntar de que maneira algo é feito, acontece ou está.",
+        "<em>Em Libras:</em> serve para pedir explicação sobre um caminho, uma tarefa ou o funcionamento de algo. A comparação, como em \"alto como o pai\", pode usar outro sinal."
+      ],
+      "exemplos": [
+        "Como você veio para cá?",
+        "Como funciona este aplicativo?",
+        "Como se faz este bolo?"
+      ],
+      "contexto": [
+        "<strong>Bom para quem está aprendendo:</strong> Perguntar como é o sinal de uma palavra é um jeito direto de aumentar o vocabulário conversando com pessoas surdas.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Conversa"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "quanto",
+      "palavra": "Quanto?",
+      "categoria": "Perguntas",
+      "classe": "pronome interrogativo",
+      "pron": "/quan-to/",
+      "busca": "quanto quantos quantas quantidade preço valor pergunta",
+      "resumo": "Sinal usado para perguntar \"quanto?\", para saber quantidade, número ou valor.",
+      "definicoes": [
+        "Palavra usada para perguntar a quantidade, o número ou o preço de alguma coisa.",
+        "<em>Em Libras:</em> em perguntas de preço, o assunto dinheiro costuma aparecer antes ou no contexto da conversa. O rosto marca a pergunta."
+      ],
+      "exemplos": [
+        "Quanto custa esta camisa?",
+        "Quantos irmãos você tem?",
+        "Quanto tempo falta para o filme?"
+      ],
+      "contexto": [
+        "<strong>Na hora da compra:</strong> Com este sinal, o de <a href=\"/sinal/dinheiro/\">dinheiro</a> e os <a href=\"/aprender-libras/numeros-em-libras/\">números</a>, dá para perguntar e entender preços.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Conversa"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "hoje",
+      "palavra": "Hoje",
+      "categoria": "Tempo",
+      "classe": "advérbio de tempo",
+      "pron": "/ho-je/",
+      "busca": "hoje dia atual agora tempo",
+      "resumo": "Sinal usado para falar de hoje, o dia em que se está.",
+      "definicoes": [
+        "O dia em que estamos; também a época atual, em frases como \"hoje quase todos têm celular\".",
+        "<em>Em Libras:</em> sinais de tempo costumam aparecer no começo da frase e valem para o que vem depois, sem que o verbo precise mudar."
+      ],
+      "exemplos": [
+        "Hoje é meu aniversário.",
+        "Hoje vou almoçar em casa.",
+        "A reunião é hoje às três."
+      ],
+      "contexto": [
+        "<strong>O tempo vem primeiro:</strong> Dizer HOJE antes do resto da frase já avisa que tudo acontece no dia de hoje. É uma organização comum em Libras.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "ontem",
+      "palavra": "Ontem",
+      "categoria": "Tempo",
+      "classe": "advérbio de tempo",
+      "pron": "/on-tem/",
+      "busca": "ontem dia anterior passado tempo",
+      "resumo": "Sinal usado para falar de ontem, o dia antes de hoje.",
+      "definicoes": [
+        "O dia anterior ao de hoje.",
+        "<em>Em Libras:</em> é um dos sinais que colocam a conversa no passado. O verbo não ganha terminação de passado como em português."
+      ],
+      "exemplos": [
+        "Ontem choveu muito.",
+        "Eu trabalhei até tarde ontem.",
+        "Vocês se viram ontem?"
+      ],
+      "contexto": [
+        "<strong>Falar do passado:</strong> Em português, \"comi\" e \"como\" são formas diferentes. Em Libras o sinal de <a href=\"/sinal/comer/\">comer</a> é o mesmo, e ONTEM mostra que já aconteceu.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "amanha",
+      "palavra": "Amanhã",
+      "categoria": "Tempo",
+      "classe": "advérbio de tempo",
+      "pron": "/a-ma-nhã/",
+      "busca": "amanhã amanha dia seguinte futuro tempo",
+      "resumo": "Sinal usado para falar de amanhã, o dia depois de hoje.",
+      "definicoes": [
+        "O dia seguinte ao de hoje; também o futuro, em sentido mais amplo.",
+        "<em>Em Libras:</em> coloca a conversa no futuro e costuma vir no início da frase. É bastante usado para marcar compromissos."
+      ],
+      "exemplos": [
+        "Amanhã eu te ligo.",
+        "A prova é amanhã de manhã.",
+        "Amanhã não vou trabalhar."
+      ],
+      "contexto": [
+        "<strong>Amanhã não é manhã:</strong> Em português as duas palavras são parecidas, mas têm sentidos diferentes: \"manhã\" é uma parte do dia. Este sinal é o do dia seguinte.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "agora",
+      "palavra": "Agora",
+      "categoria": "Tempo",
+      "classe": "advérbio de tempo",
+      "pron": "/a-go-ra/",
+      "busca": "agora já neste momento imediato tempo",
+      "resumo": "Sinal usado para falar de agora, o momento em que se está falando.",
+      "definicoes": [
+        "Neste momento, neste instante; também \"a partir deste ponto\", como em \"agora vamos ao próximo assunto\".",
+        "<em>Em Libras:</em> a intensidade do movimento e a expressão facial podem mostrar urgência, como em um pedido para vir logo."
+      ],
+      "exemplos": [
+        "Agora estou ocupado.",
+        "Preciso sair agora.",
+        "Agora é a sua vez."
+      ],
+      "contexto": [
+        "<strong>Agora e hoje:</strong> Os dois falam do presente, mas AGORA aponta para o instante, enquanto <a href=\"/sinal/hoje/\">hoje</a> vale para o dia inteiro.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "depois",
+      "palavra": "Depois",
+      "categoria": "Tempo",
+      "classe": "advérbio de tempo",
+      "pron": "/de-pois/",
+      "busca": "depois mais tarde após em seguida tempo",
+      "resumo": "Sinal usado para falar de depois, algo que acontece mais tarde ou em seguida.",
+      "definicoes": [
+        "Em um momento posterior; mais tarde ou logo em seguida a outra coisa.",
+        "<em>Em Libras:</em> ajuda a contar histórias e explicar etapas, porque mostra a ordem dos acontecimentos."
+      ],
+      "exemplos": [
+        "Depois do almoço eu lavo a louça.",
+        "Depois a gente conversa.",
+        "Primeiro o dever, depois o jogo."
+      ],
+      "contexto": [
+        "<strong>Contar em ordem:</strong> Em receitas, instruções e relatos, <a href=\"/sinal/antes/\">antes</a> e depois organizam a sequência e deixam a explicação mais clara.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "antes",
+      "palavra": "Antes",
+      "categoria": "Tempo",
+      "classe": "advérbio de tempo",
+      "pron": "/an-tes/",
+      "busca": "antes anterior primeiro passado tempo",
+      "resumo": "Sinal usado para falar de antes, algo que vem primeiro ou que aconteceu em um tempo anterior.",
+      "definicoes": [
+        "Em um momento anterior a outro; também em um tempo passado, em comparação com o presente.",
+        "<em>Em Libras:</em> pode comparar duas situações, como a vida de antes e a de agora. O contexto mostra quanto tempo passou."
+      ],
+      "exemplos": [
+        "Lave as mãos antes de comer.",
+        "Antes eu morava em Recife.",
+        "Cheguei antes de todo mundo."
+      ],
+      "contexto": [
+        "<strong>Par com depois:</strong> Aprenda junto com <a href=\"/sinal/depois/\">depois</a>: os dois aparecem em rotinas, receitas e combinados.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "sempre",
+      "palavra": "Sempre",
+      "categoria": "Tempo",
+      "classe": "advérbio de tempo",
+      "pron": "/sem-pre/",
+      "busca": "sempre todo dia toda vez frequência tempo",
+      "resumo": "Sinal usado para falar de sempre, o que acontece todas as vezes ou o tempo todo.",
+      "definicoes": [
+        "Todas as vezes, em todo momento ou de modo constante.",
+        "<em>Em Libras:</em> indica frequência e combina com verbos do dia a dia para falar de hábitos."
+      ],
+      "exemplos": [
+        "Ela sempre chega cedo.",
+        "Eu sempre tomo café sem açúcar.",
+        "Sempre viajamos em janeiro."
+      ],
+      "contexto": [
+        "<strong>Falar de hábitos:</strong> SEMPRE e <a href=\"/sinal/nunca/\">nunca</a> são os dois extremos da frequência. Entre eles, a conversa usa outros sinais e a expressão facial.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "nunca",
+      "palavra": "Nunca",
+      "categoria": "Tempo",
+      "classe": "advérbio de tempo",
+      "pron": "/nun-ca/",
+      "busca": "nunca jamais nenhuma vez negação tempo",
+      "resumo": "Sinal usado para falar de nunca, o que não acontece em nenhum momento.",
+      "definicoes": [
+        "Em tempo nenhum; nem uma vez.",
+        "<em>Em Libras:</em> já tem sentido de negação, e a expressão do rosto e o movimento da cabeça costumam reforçar esse \"não\"."
+      ],
+      "exemplos": [
+        "Eu nunca andei de avião.",
+        "Ele nunca se atrasa.",
+        "Nunca vi esse filme."
+      ],
+      "contexto": [
+        "<strong>Negar em Libras:</strong> A negação pode vir em um sinal próprio, como este ou o de <a href=\"/sinal/nao/\">não</a>, e também no movimento da cabeça.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "semana",
+      "palavra": "Semana",
+      "categoria": "Tempo",
+      "classe": "substantivo feminino",
+      "pron": "/se-ma-na/",
+      "busca": "semana sete dias semanal período tempo",
+      "resumo": "Sinal usado para falar de semana, o período de sete dias.",
+      "definicoes": [
+        "Período de sete dias seguidos, em geral contado de domingo a sábado ou de segunda a domingo.",
+        "<em>Em Libras:</em> aparece em combinados e prazos, junto com números ou com sinais que indicam passado e futuro."
+      ],
+      "exemplos": [
+        "A semana passou rápido.",
+        "Tenho aula três vezes por semana.",
+        "Na próxima semana estou de férias."
+      ],
+      "contexto": [
+        "<strong>Os dias da semana:</strong> Cada dia tem o seu sinal. Veja de <a href=\"/sinal/segunda-feira/\">segunda-feira</a> a <a href=\"/sinal/domingo/\">domingo</a>, todos em vídeo.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "mes",
+      "palavra": "Mês",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/mês/",
+      "busca": "mês mes mensal meses período tempo",
+      "resumo": "Sinal usado para falar de mês, cada uma das doze partes do ano.",
+      "definicoes": [
+        "Cada um dos doze períodos em que o ano é dividido, com 28 a 31 dias.",
+        "<em>Em Libras:</em> combina com números para falar de prazos e idades de bebês, e com o nome de cada mês para marcar datas."
+      ],
+      "exemplos": [
+        "O aluguel vence no começo do mês.",
+        "O bebê tem três meses.",
+        "Este mês tem feriado."
+      ],
+      "contexto": [
+        "<strong>De janeiro a dezembro:</strong> Os doze meses têm sinais próprios, reunidos na página de <a href=\"/sinal/categoria/tempo/\">tempo em Libras</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "ano",
+      "palavra": "Ano",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/a-no/",
+      "busca": "ano anos anual doze meses período tempo",
+      "resumo": "Sinal usado para falar de ano, o período de doze meses.",
+      "definicoes": [
+        "Período de doze meses, de janeiro a dezembro ou contado a partir de qualquer data.",
+        "<em>Em Libras:</em> aparece em datas, na idade e em planos. O sinal de <a href=\"/sinal/feliz-ano-novo/\">feliz ano novo</a> tem página própria."
+      ],
+      "exemplos": [
+        "Este ano vou aprender Libras.",
+        "Ela estuda na escola há dois anos.",
+        "O ano começou bem."
+      ],
+      "contexto": [
+        "<strong>Idade e data:</strong> Em português, \"ano\" serve para a data e para a idade. Em Libras, a forma de dizer a idade pode ser diferente da forma de dizer o ano do calendário.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "hora",
+      "palavra": "Hora",
+      "categoria": "Tempo",
+      "classe": "substantivo feminino",
+      "pron": "/ho-ra/",
+      "busca": "hora horas horário relógio tempo",
+      "resumo": "Sinal usado para falar de hora, de horário ou do tempo marcado no relógio.",
+      "definicoes": [
+        "Cada uma das 24 partes do dia, com sessenta minutos; também o momento marcado para alguma coisa.",
+        "<em>Em Libras:</em> a hora do relógio e a duração, como em \"esperei uma hora\", podem ser sinalizadas de jeitos diferentes. O contexto indica o sentido."
+      ],
+      "exemplos": [
+        "Que horas são?",
+        "Está na hora de dormir.",
+        "A consulta é às nove horas."
+      ],
+      "contexto": [
+        "<strong>Marcar um horário:</strong> Para combinar um encontro, junte este sinal com os <a href=\"/aprender-libras/numeros-em-libras/\">números em Libras</a> e um dia da semana.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "segunda-feira",
+      "palavra": "Segunda-feira",
+      "categoria": "Tempo",
+      "classe": "substantivo feminino",
+      "pron": "/se-gun-da fei-ra/",
+      "busca": "segunda segunda-feira segunda feira dia da semana",
+      "resumo": "Sinal usado para falar de segunda-feira, o dia que vem depois do domingo.",
+      "definicoes": [
+        "Dia da semana entre o domingo e a terça-feira; para muita gente, o começo da semana de trabalho.",
+        "<em>Em Libras:</em> os dias da semana costumam aparecer no início da frase, para situar o que vem depois."
+      ],
+      "exemplos": [
+        "A aula começa na segunda-feira.",
+        "Segunda-feira eu volto ao trabalho.",
+        "A loja não abre às segundas-feiras."
+      ],
+      "contexto": [
+        "<strong>Segunda não é só número:</strong> \"Segunda\" também quer dizer a que vem depois da primeira. Aqui o sinal é o do dia da semana, não o da ordem.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "terca-feira",
+      "palavra": "Terça-feira",
+      "categoria": "Tempo",
+      "classe": "substantivo feminino",
+      "pron": "/ter-ça fei-ra/",
+      "busca": "terça terca terça-feira terca feira dia da semana",
+      "resumo": "Sinal usado para falar de terça-feira, o dia entre segunda e quarta.",
+      "definicoes": [
+        "Dia da semana que vem depois da segunda-feira e antes da quarta-feira.",
+        "<em>Em Libras:</em> é usado para marcar compromissos e falar de rotina, como aulas e consultas que se repetem."
+      ],
+      "exemplos": [
+        "Tenho dentista na terça-feira.",
+        "O ensaio é toda terça-feira.",
+        "Terça-feira vai chover."
+      ],
+      "contexto": [
+        "<strong>Terça de carnaval:</strong> A terça-feira mais conhecida do calendário é a de <a href=\"/sinal/carnaval/\">carnaval</a>, que cai em fevereiro ou março.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "quarta-feira",
+      "palavra": "Quarta-feira",
+      "categoria": "Tempo",
+      "classe": "substantivo feminino",
+      "pron": "/quar-ta fei-ra/",
+      "busca": "quarta quarta-feira quarta feira dia da semana meio da semana",
+      "resumo": "Sinal usado para falar de quarta-feira, o dia no meio da semana.",
+      "definicoes": [
+        "Dia da semana entre a terça-feira e a quinta-feira.",
+        "<em>Em Libras:</em> como os outros dias, pode ser combinado com sinais de tempo para dizer se é a quarta que passou ou a que vem."
+      ],
+      "exemplos": [
+        "Quarta-feira tem jogo na televisão.",
+        "A entrega chega na quarta-feira.",
+        "Nossa reunião mudou para quarta-feira."
+      ],
+      "contexto": [
+        "<strong>Dia de futebol:</strong> No Brasil, muitos jogos são às quartas à noite. Aproveite para ver o sinal de <a href=\"/sinal/futebol/\">futebol</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "quinta-feira",
+      "palavra": "Quinta-feira",
+      "categoria": "Tempo",
+      "classe": "substantivo feminino",
+      "pron": "/quin-ta fei-ra/",
+      "busca": "quinta quinta-feira quinta feira dia da semana",
+      "resumo": "Sinal usado para falar de quinta-feira, o dia entre quarta e sexta.",
+      "definicoes": [
+        "Dia da semana que vem depois da quarta-feira e antes da sexta-feira.",
+        "<em>Em Libras:</em> ajuda a combinar datas próximas do fim da semana, em conversas de trabalho, escola e lazer."
+      ],
+      "exemplos": [
+        "A feira do bairro é na quinta-feira.",
+        "Quinta-feira é feriado.",
+        "Entrego o trabalho na quinta-feira."
+      ],
+      "contexto": [
+        "<strong>Estreia no cinema:</strong> Filmes novos costumam estrear às quintas-feiras no Brasil, e cada vez mais sessões oferecem recursos de <a href=\"/glossario/acessibilidade-audiovisual/\">acessibilidade audiovisual</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "sexta-feira",
+      "palavra": "Sexta-feira",
+      "categoria": "Tempo",
+      "classe": "substantivo feminino",
+      "pron": "/sex-ta fei-ra/",
+      "busca": "sexta sexta-feira sexta feira dia da semana fim de semana sextou",
+      "resumo": "Sinal usado para falar de sexta-feira, o último dia útil para muita gente.",
+      "definicoes": [
+        "Dia da semana entre a quinta-feira e o sábado.",
+        "<em>Em Libras:</em> em conversas informais, a expressão facial pode mostrar a animação de quem espera o fim de semana."
+      ],
+      "exemplos": [
+        "Sexta-feira vamos sair para jantar.",
+        "O prazo termina na sexta-feira.",
+        "Sexta-feira saio mais cedo."
+      ],
+      "contexto": [
+        "<strong>Sextou:</strong> A expressão \"sextou\" é uma brincadeira do português com a palavra sexta. Em Libras, essa alegria aparece no rosto e no ritmo da conversa.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "sabado",
+      "palavra": "Sábado",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/sá-ba-do/",
+      "busca": "sábado sabado fim de semana dia da semana",
+      "resumo": "Sinal usado para falar de sábado, o primeiro dia do fim de semana.",
+      "definicoes": [
+        "Dia da semana entre a sexta-feira e o domingo.",
+        "<em>Em Libras:</em> aparece bastante em convites e planos de lazer. Como todo dia da semana, pode variar entre regiões."
+      ],
+      "exemplos": [
+        "Sábado vou à praia.",
+        "A festa é no sábado à noite.",
+        "O curso tem aula aos sábados."
+      ],
+      "contexto": [
+        "<strong>Encontros da comunidade surda:</strong> Associações e grupos de surdos costumam fazer encontros nos fins de semana: uma boa chance de praticar a língua com quem a usa todo dia.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "domingo",
+      "palavra": "Domingo",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/do-min-go/",
+      "busca": "domingo fim de semana dia da semana descanso",
+      "resumo": "Sinal usado para falar de domingo, dia de descanso para muita gente.",
+      "definicoes": [
+        "Dia da semana entre o sábado e a segunda-feira.",
+        "<em>Em Libras:</em> é comum em conversas sobre família, passeio e descanso."
+      ],
+      "exemplos": [
+        "Domingo almoçamos na casa da minha avó.",
+        "No domingo eu descanso.",
+        "O parque fica cheio aos domingos."
+      ],
+      "contexto": [
+        "<strong>Domingo em família:</strong> Veja também os sinais de <a href=\"/sinal/familia/\">família</a> e de <a href=\"/sinal/descanso/\">descanso</a>, bons companheiros deste dia.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "fevereiro",
+      "palavra": "Fevereiro",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/fe-ve-rei-ro/",
+      "busca": "fevereiro mês mes carnaval volta às aulas",
+      "resumo": "Sinal usado para falar de fevereiro, o mês mais curto do ano.",
+      "definicoes": [
+        "Segundo mês do ano, com 28 dias, ou 29 nos anos bissextos.",
+        "<em>Em Libras:</em> como os outros meses, situa a conversa no calendário e costuma vir perto do início da frase."
+      ],
+      "exemplos": [
+        "As aulas começam em fevereiro.",
+        "Fevereiro tem 28 dias.",
+        "Em fevereiro faz muito calor."
+      ],
+      "contexto": [
+        "<strong>Mês de festa e de escola:</strong> Fevereiro costuma ter <a href=\"/sinal/carnaval/\">carnaval</a> e volta às aulas, dois assuntos que rendem vocabulário para a turma.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "marco",
+      "palavra": "Março",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/mar-ço/",
+      "busca": "março marco mês mes outono",
+      "resumo": "Sinal usado para falar de março, o terceiro mês do ano.",
+      "definicoes": [
+        "Terceiro mês do ano, com 31 dias; marca o fim do verão e o começo do outono no Brasil.",
+        "<em>Em Libras:</em> é usado em datas e prazos, junto com números e com o sinal de ano quando necessário."
+      ],
+      "exemplos": [
+        "O outono começa em março.",
+        "Em março eu mudo de emprego.",
+        "O curso vai até março."
+      ],
+      "contexto": [
+        "<strong>Uma data de março:</strong> Em 3 de março é lembrado o Dia Mundial da Audição, campanha da Organização Mundial da Saúde pelo cuidado com a audição.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "abril",
+      "palavra": "Abril",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/a-bril/",
+      "busca": "abril mês mes dia nacional da libras páscoa",
+      "resumo": "Sinal usado para falar de abril, o quarto mês do ano.",
+      "definicoes": [
+        "Quarto mês do ano, com 30 dias.",
+        "<em>Em Libras:</em> tem um lugar especial na comunidade surda, por causa da data que lembra o reconhecimento da língua."
+      ],
+      "exemplos": [
+        "O feriado é em abril.",
+        "Abril tem o Dia Nacional da Libras.",
+        "Ela volta em abril."
+      ],
+      "contexto": [
+        "<strong>24 de abril:</strong> É o Dia Nacional da Libras, que lembra a <a href=\"/glossario/lei-10436/\">Lei 10.436, de 24 de abril de 2002</a>, a lei que reconheceu a língua.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "maio",
+      "palavra": "Maio",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/mai-o/",
+      "busca": "maio mês mes dia das mães",
+      "resumo": "Sinal usado para falar de maio, o quinto mês do ano.",
+      "definicoes": [
+        "Quinto mês do ano, com 31 dias.",
+        "<em>Em Libras:</em> serve para marcar datas e aniversários. Os nomes dos meses podem ter mais de uma forma, conforme a região."
+      ],
+      "exemplos": [
+        "O Dia das Mães é em maio.",
+        "Maio começa com feriado.",
+        "Vamos nos casar em maio."
+      ],
+      "contexto": [
+        "<strong>Maio, com O no fim:</strong> Em português, \"maio\" é o mês, e \"maiô\" é a roupa de banho. O sinal desta página é o do mês.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "junho",
+      "palavra": "Junho",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/ju-nho/",
+      "busca": "junho mês mes festa junina são joão inverno",
+      "resumo": "Sinal usado para falar de junho, o sexto mês do ano.",
+      "definicoes": [
+        "Sexto mês do ano, com 30 dias; traz as festas juninas e o começo do inverno.",
+        "<em>Em Libras:</em> costuma aparecer em conversas sobre festas, viagens e o meio do ano."
+      ],
+      "exemplos": [
+        "A quadrilha da escola é em junho.",
+        "Em junho começa o inverno.",
+        "Junho é o mês de São João."
+      ],
+      "contexto": [
+        "<strong>Mês das festas juninas:</strong> Combine com os sinais de <a href=\"/sinal/festa-junina/\">festa junina</a>, <a href=\"/sinal/fogueira/\">fogueira</a> e <a href=\"/sinal/milho/\">milho</a>. Em 27 de junho é lembrado o Dia Internacional da Surdocegueira.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "julho",
+      "palavra": "Julho",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/ju-lho/",
+      "busca": "julho mês mes férias inverno",
+      "resumo": "Sinal usado para falar de julho, o sétimo mês do ano.",
+      "definicoes": [
+        "Sétimo mês do ano, com 31 dias; em muitas escolas, mês de férias de inverno.",
+        "<em>Em Libras:</em> em português, \"junho\" e \"julho\" se confundem com facilidade na leitura labial, por isso conferir o sinal evita erro de data."
+      ],
+      "exemplos": [
+        "As férias são em julho.",
+        "Em julho faz frio no Sul.",
+        "O congresso será em julho."
+      ],
+      "contexto": [
+        "<strong>Dia de quem interpreta:</strong> Em 26 de julho é lembrado o Dia do Tradutor e Intérprete de Libras, criado em Santa Catarina e adotado por outros estados. Veja o sinal de <a href=\"/sinal/interprete/\">intérprete</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "agosto",
+      "palavra": "Agosto",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/a-gos-to/",
+      "busca": "agosto mês mes dia dos pais",
+      "resumo": "Sinal usado para falar de agosto, o oitavo mês do ano.",
+      "definicoes": [
+        "Oitavo mês do ano, com 31 dias.",
+        "<em>Em Libras:</em> é usado em datas, prazos e aniversários, junto com o número do dia."
+      ],
+      "exemplos": [
+        "O Dia dos Pais é em agosto.",
+        "As aulas voltam em agosto.",
+        "Agosto parece um mês comprido."
+      ],
+      "contexto": [
+        "<strong>Mês dos pais:</strong> No segundo domingo de agosto o Brasil comemora o Dia dos Pais. O sinal de <a href=\"/sinal/pai/\">pai</a> também está em vídeo.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "setembro",
+      "palavra": "Setembro",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/se-tem-bro/",
+      "busca": "setembro mês mes setembro azul dia do surdo primavera",
+      "resumo": "Sinal usado para falar de setembro, o nono mês do ano e o mês da comunidade surda.",
+      "definicoes": [
+        "Nono mês do ano, com 30 dias; marca o começo da primavera no Brasil.",
+        "<em>Em Libras:</em> é um dos meses mais citados pela comunidade surda, por concentrar as datas do Setembro Azul."
+      ],
+      "exemplos": [
+        "A primavera começa em setembro.",
+        "Setembro é o mês da comunidade surda.",
+        "O evento será no fim de setembro."
+      ],
+      "contexto": [
+        "<strong>Setembro Azul:</strong> Em 23 de setembro é o Dia Internacional das Línguas de Sinais, e em 26 de setembro, o Dia Nacional dos Surdos, que lembra a fundação do <a href=\"/glossario/ines/\">INES</a>, em 1857.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "outubro",
+      "palavra": "Outubro",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/ou-tu-bro/",
+      "busca": "outubro mês mes dia das crianças dia do professor",
+      "resumo": "Sinal usado para falar de outubro, o décimo mês do ano.",
+      "definicoes": [
+        "Décimo mês do ano, com 31 dias.",
+        "<em>Em Libras:</em> aparece em datas comemorativas da escola e em planos para o fim do ano."
+      ],
+      "exemplos": [
+        "O Dia das Crianças é em outubro.",
+        "Em outubro tem eleição a cada dois anos.",
+        "A obra termina em outubro."
+      ],
+      "contexto": [
+        "<strong>Crianças e professores:</strong> Outubro tem o Dia das Crianças, no dia 12, e o Dia do Professor, no dia 15. Veja os sinais de <a href=\"/sinal/crianca/\">criança</a> e de <a href=\"/sinal/professor/\">professor</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "novembro",
+      "palavra": "Novembro",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/no-vem-bro/",
+      "busca": "novembro mês mes",
+      "resumo": "Sinal usado para falar de novembro, o décimo primeiro mês do ano.",
+      "definicoes": [
+        "Décimo primeiro mês do ano, com 30 dias.",
+        "<em>Em Libras:</em> como todo mês, ganha precisão quando vem com o número do dia e, se preciso, o ano."
+      ],
+      "exemplos": [
+        "Novembro tem dois feriados nacionais ou mais.",
+        "Minha filha faz anos em novembro.",
+        "Em novembro começam as provas finais."
+      ],
+      "contexto": [
+        "<strong>Surdocegueira:</strong> Em 12 de novembro é o Dia Nacional da Pessoa com Surdocegueira, criado pela Lei 14.605/2023. Conheça o trabalho do <a href=\"/glossario/guia-interprete/\">guia-intérprete</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "dezembro",
+      "palavra": "Dezembro",
+      "categoria": "Tempo",
+      "classe": "substantivo masculino",
+      "pron": "/de-zem-bro/",
+      "busca": "dezembro mês mes natal fim de ano férias verão",
+      "resumo": "Sinal usado para falar de dezembro, o último mês do ano.",
+      "definicoes": [
+        "Décimo segundo e último mês do ano, com 31 dias; tem o Natal e a festa de fim de ano.",
+        "<em>Em Libras:</em> é comum em conversas de despedida, férias e planos para o ano que vem."
+      ],
+      "exemplos": [
+        "Em dezembro a família se reúne.",
+        "As aulas terminam em dezembro.",
+        "Dezembro é um mês corrido."
+      ],
+      "contexto": [
+        "<strong>Duas datas de dezembro:</strong> Em 3 de dezembro é o Dia Internacional da Pessoa com Deficiência. Em 22 de dezembro de 2005 saiu o <a href=\"/glossario/decreto-5626/\">Decreto 5.626</a>, que regulamentou a lei da Libras.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Datas e calendário"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "nos",
+      "palavra": "Nós",
+      "categoria": "Pronomes",
+      "classe": "pronome pessoal",
+      "pron": "/nós/",
+      "busca": "nós nos a gente pronome primeira pessoa plural",
+      "resumo": "Sinal usado para falar de nós, o grupo que inclui quem está sinalizando.",
+      "definicoes": [
+        "Pronome que indica a pessoa que fala junto com uma ou mais pessoas.",
+        "<em>Em Libras:</em> o espaço ajuda a mostrar quem faz parte do grupo: o olhar e a direção do sinal podem incluir pessoas presentes ou já citadas."
+      ],
+      "exemplos": [
+        "Nós vamos ao cinema.",
+        "Nós somos amigos há anos.",
+        "Nós aprendemos Libras juntos."
+      ],
+      "contexto": [
+        "<strong>Nós, a gente:</strong> Em português, \"nós\" e \"a gente\" têm o mesmo sentido, com formalidade diferente. Em Libras, o que importa é deixar claro quem está incluído.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "voces",
+      "palavra": "Vocês",
+      "categoria": "Pronomes",
+      "classe": "pronome pessoal",
+      "pron": "/vo-cês/",
+      "busca": "vocês voces pronome segunda pessoa plural grupo",
+      "resumo": "Sinal usado para falar com duas ou mais pessoas: vocês.",
+      "definicoes": [
+        "Pronome usado para se dirigir a mais de uma pessoa ao mesmo tempo.",
+        "<em>Em Libras:</em> é dirigido ao grupo, e o olhar passa pelas pessoas com quem se fala. Para uma pessoa só, veja <a href=\"/sinal/voce/\">você</a>."
+      ],
+      "exemplos": [
+        "Vocês querem almoçar agora?",
+        "De onde vocês são?",
+        "Vocês entenderam a explicação?"
+      ],
+      "contexto": [
+        "<strong>Falar com um grupo:</strong> Antes de sinalizar para várias pessoas, espere que todas estejam olhando. Quem não vê o começo da frase perde a informação.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "eles",
+      "palavra": "Eles",
+      "categoria": "Pronomes",
+      "classe": "pronome pessoal",
+      "pron": "/e-les/",
+      "busca": "eles elas pronome terceira pessoa plural",
+      "resumo": "Sinal usado para falar de eles ou elas, pessoas que não são quem fala nem com quem se fala.",
+      "definicoes": [
+        "Pronome usado para falar de duas ou mais pessoas de quem se está falando.",
+        "<em>Em Libras:</em> se as pessoas estão por perto, o sinal se dirige a elas. Se não estão, um ponto do <a href=\"/glossario/espaco-de-sinalizacao/\">espaço de sinalização</a> pode representá-las."
+      ],
+      "exemplos": [
+        "Eles moram no interior.",
+        "Eles chegaram atrasados.",
+        "Eu vi eles no mercado."
+      ],
+      "contexto": [
+        "<strong>Eles e elas:</strong> O português separa masculino e feminino. Em Libras, o pronome não precisa dessa marca: o contexto mostra de quem se fala.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "oi",
+      "palavra": "Oi",
+      "categoria": "Saudações",
+      "classe": "interjeição",
+      "pron": "/oi/",
+      "busca": "oi olá ola cumprimento saudação informal",
+      "resumo": "Sinal usado para dizer oi, um cumprimento informal.",
+      "definicoes": [
+        "Cumprimento informal usado para iniciar uma conversa ou chamar a atenção de alguém.",
+        "<em>Em Libras:</em> vem com contato visual e expressão simpática. É usado entre amigos, na família e em conversas do dia a dia."
+      ],
+      "exemplos": [
+        "Oi, tudo bem?",
+        "Oi, eu sou a Ana.",
+        "Ela me deu oi de longe."
+      ],
+      "contexto": [
+        "<strong>Oi ou olá:</strong> Os dois são cumprimentos. Veja também a página de <a href=\"/sinal/ola/\">olá</a> e compare os vídeos.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Informal"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "ate-logo",
+      "palavra": "Até logo",
+      "categoria": "Saudações",
+      "classe": "interjeição",
+      "pron": "/a-té lo-go/",
+      "busca": "até logo ate logo até mais tchau despedida",
+      "resumo": "Sinal usado para dizer até logo, uma despedida de quem espera se ver de novo.",
+      "definicoes": [
+        "Expressão de despedida usada quando se espera encontrar a pessoa outra vez.",
+        "<em>Em Libras:</em> mantenha o olhar na pessoa até terminar a despedida: virar o rosto antes pode encerrar a conversa cedo demais."
+      ],
+      "exemplos": [
+        "Até logo, nos vemos amanhã!",
+        "Ela disse até logo e saiu.",
+        "Até logo, bom trabalho!"
+      ],
+      "contexto": [
+        "<strong>Despedidas demoradas:</strong> Na comunidade surda, é comum a despedida se estender em mais conversa. Para uma saída rápida, veja o sinal de <a href=\"/sinal/tchau/\">tchau</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Informal"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "prazer-em-conhecer",
+      "palavra": "Prazer em conhecer",
+      "categoria": "Saudações",
+      "classe": "interjeição",
+      "pron": "/pra-zer em co-nhe-cer/",
+      "busca": "prazer em conhecer muito prazer apresentação conhecer pessoas",
+      "resumo": "Sinal usado para dizer prazer em conhecer, quando duas pessoas são apresentadas.",
+      "definicoes": [
+        "Expressão de cortesia dita ao ser apresentado a alguém pela primeira vez.",
+        "<em>Em Libras:</em> aparece nas apresentações, depois do nome soletrado e do sinal de cada pessoa. O sorriso acompanha a cortesia."
+      ],
+      "exemplos": [
+        "Prazer em conhecer você!",
+        "Este é meu irmão. Prazer em conhecer.",
+        "Foi um prazer conhecer a sua família."
+      ],
+      "contexto": [
+        "<strong>Como se apresentar:</strong> Soletre o seu nome com a <a href=\"/glossario/datilologia/\">datilologia</a> e, se tiver, mostre o seu sinal. Veja <a href=\"/blog/como-sao-criados-sinais-de-pessoas-na-libras/\">como são criados os sinais de pessoas</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Informal"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "entendi",
+      "palavra": "Entendi",
+      "categoria": "Expressões",
+      "classe": "expressão",
+      "pron": "/en-ten-di/",
+      "busca": "entendi compreendi entendido ok resposta",
+      "resumo": "Sinal usado para dizer entendi, mostrando que a mensagem ficou clara.",
+      "definicoes": [
+        "Resposta usada para mostrar que se compreendeu uma explicação, um pedido ou uma informação.",
+        "<em>Em Libras:</em> durante a conversa, mostrar que está entendendo dá segurança a quem sinaliza. Um aceno de cabeça costuma acompanhar."
+      ],
+      "exemplos": [
+        "Entendi, obrigado!",
+        "Agora entendi a regra do jogo.",
+        "Entendi o caminho."
+      ],
+      "contexto": [
+        "<strong>Responda com sinceridade:</strong> Dizer que entendeu só por educação atrapalha a conversa. Se algo ficou confuso, use <a href=\"/sinal/nao-entendi/\">não entendi</a> e peça para repetir.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Conversa"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "nao-entendi",
+      "palavra": "Não entendi",
+      "categoria": "Expressões",
+      "classe": "expressão",
+      "pron": "/não en-ten-di/",
+      "busca": "não entendi nao entendi dúvida não compreendi repetir",
+      "resumo": "Sinal usado para dizer não entendi, quando a mensagem não ficou clara.",
+      "definicoes": [
+        "Resposta usada para avisar que não se compreendeu o que foi dito ou explicado.",
+        "<em>Em Libras:</em> a expressão de dúvida e o movimento da cabeça reforçam a negação."
+      ],
+      "exemplos": [
+        "Não entendi a pergunta.",
+        "Desculpa, não entendi.",
+        "Não entendi o final do filme."
+      ],
+      "contexto": [
+        "<strong>Essencial para iniciantes:</strong> É um dos sinais mais úteis para quem está aprendendo. Junte com o de <a href=\"/sinal/repetir/\">repetir</a> e a conversa continua.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Conversa"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "repetir",
+      "palavra": "Repetir",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/re-pe-tir/",
+      "busca": "repetir de novo outra vez novamente repita",
+      "resumo": "Sinal usado para falar de repetir, fazer ou dizer de novo.",
+      "definicoes": [
+        "Fazer ou dizer outra vez a mesma coisa.",
+        "<em>Em Libras:</em> é muito usado em aula e em conversas para pedir que a pessoa sinalize de novo."
+      ],
+      "exemplos": [
+        "Pode repetir, por favor?",
+        "O professor repetiu a explicação.",
+        "Vou repetir o exercício."
+      ],
+      "contexto": [
+        "<strong>Peça sem vergonha:</strong> Pedir para repetir é normal entre quem aprende. Com o sinal de <a href=\"/sinal/por-favor/\">por favor</a>, o pedido fica mais gentil.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "bom-apetite",
+      "palavra": "Bom apetite",
+      "categoria": "Expressões",
+      "classe": "expressão",
+      "pron": "/bom a-pe-ti-te/",
+      "busca": "bom apetite comer refeição almoço jantar mesa",
+      "resumo": "Sinal usado para desejar bom apetite a quem vai comer.",
+      "definicoes": [
+        "Expressão de cortesia dita a quem está começando uma refeição.",
+        "<em>Em Libras:</em> como as mãos ficam ocupadas com os talheres, conversar em Libras à mesa pede pausas. O desejo costuma vir antes da primeira garfada."
+      ],
+      "exemplos": [
+        "Bom apetite a todos!",
+        "O garçom desejou bom apetite.",
+        "A comida chegou, bom apetite!"
+      ],
+      "contexto": [
+        "<strong>À mesa com pessoas surdas:</strong> Prefira lugares em que todos se vejam bem e com boa luz. Veja também os sinais de <a href=\"/sinal/categoria/alimentos/\">alimentos</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Refeições"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "querer",
+      "palavra": "Querer",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/que-rer/",
+      "busca": "querer quero vontade desejo desejar",
+      "resumo": "Sinal usado para falar de querer, ter vontade de alguma coisa.",
+      "definicoes": [
+        "Ter vontade de fazer, de ter ou de receber alguma coisa.",
+        "<em>Em Libras:</em> é um verbo de apoio, que aparece antes ou depois da ação desejada. A negação pode ter forma própria."
+      ],
+      "exemplos": [
+        "Eu quero água.",
+        "Ela quer viajar nas férias.",
+        "Você quer dançar?"
+      ],
+      "contexto": [
+        "<strong>Quero ou preciso?</strong> QUERER fala de vontade, e <a href=\"/sinal/precisar/\">precisar</a>, de necessidade. A diferença muda o peso do pedido.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "precisar",
+      "palavra": "Precisar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/pre-ci-sar/",
+      "busca": "precisar preciso necessidade necessário dever",
+      "resumo": "Sinal usado para falar de precisar, ter necessidade de alguma coisa.",
+      "definicoes": [
+        "Ter necessidade de algo ou de fazer alguma coisa.",
+        "<em>Em Libras:</em> a expressão facial mostra o grau: uma necessidade comum ou algo urgente."
+      ],
+      "exemplos": [
+        "Preciso de ajuda.",
+        "Você precisa descansar.",
+        "Precisamos comprar pão."
+      ],
+      "contexto": [
+        "<strong>Em situações de atendimento:</strong> \"O que você precisa?\" é uma pergunta importante em recepções e hospitais. Veja também o sinal de <a href=\"/sinal/ajuda/\">ajuda</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "ir",
+      "palavra": "Ir",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/ir/",
+      "busca": "ir vou vai deslocar partir destino",
+      "resumo": "Sinal usado para falar de ir, sair de um lugar em direção a outro.",
+      "definicoes": [
+        "Deslocar-se de um lugar para outro; também indica o que se pretende fazer, como em \"vou estudar\".",
+        "<em>Em Libras:</em> é um verbo ligado ao espaço: a direção do movimento pode mostrar para onde a pessoa vai."
+      ],
+      "exemplos": [
+        "Eu vou à escola de ônibus.",
+        "Vamos ao parque?",
+        "Ela foi ao médico."
+      ],
+      "contexto": [
+        "<strong>Ir e vir:</strong> O ponto de vista importa: IR se afasta de quem fala, e <a href=\"/sinal/vir/\">vir</a> se aproxima. A direção do sinal acompanha essa ideia.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "vir",
+      "palavra": "Vir",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/vir/",
+      "busca": "vir vem venha chegar aproximar",
+      "resumo": "Sinal usado para falar de vir, chegar perto de quem fala.",
+      "definicoes": [
+        "Deslocar-se em direção ao lugar em que está a pessoa que fala; também ter origem em algum lugar.",
+        "<em>Em Libras:</em> a direção do movimento ajuda a mostrar de onde a pessoa sai e aonde chega."
+      ],
+      "exemplos": [
+        "Você vem à minha festa?",
+        "Ele veio de Manaus.",
+        "Venha aqui, por favor."
+      ],
+      "contexto": [
+        "<strong>Chamar alguém:</strong> Para chamar uma pessoa surda, acene no campo de visão dela ou toque de leve no ombro. Depois use o sinal.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "ter",
+      "palavra": "Ter",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/ter/",
+      "busca": "ter tenho possuir existir haver tem",
+      "resumo": "Sinal usado para falar de ter, possuir alguma coisa.",
+      "definicoes": [
+        "Possuir ou trazer consigo; no uso informal do português, também existir, como em \"tem gente na sala\".",
+        "<em>Em Libras:</em> pode falar de posse e de existência, conforme o contexto. \"Não ter\" costuma usar uma forma própria."
+      ],
+      "exemplos": [
+        "Eu tenho dois gatos.",
+        "Você tem irmãos?",
+        "Tem leite na geladeira."
+      ],
+      "contexto": [
+        "<strong>Não é ter que:</strong> Em \"tenho que sair\", o português usa \"ter\" com sentido de obrigação. Em Libras, essa ideia combina melhor com <a href=\"/sinal/precisar/\">precisar</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "saber",
+      "palavra": "Saber",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/sa-ber/",
+      "busca": "saber sei conhecimento conhecer",
+      "resumo": "Sinal usado para falar de saber, ter conhecimento ou habilidade.",
+      "definicoes": [
+        "Ter conhecimento de um fato ou habilidade para fazer alguma coisa.",
+        "<em>Em Libras:</em> \"não saber\" pode ter um sinal próprio, diferente de apenas juntar o de não."
+      ],
+      "exemplos": [
+        "Eu sei nadar.",
+        "Você sabe onde ele mora?",
+        "Ela sabe Libras."
+      ],
+      "contexto": [
+        "<strong>A pergunta clássica:</strong> \"Você sabe Libras?\" é uma das primeiras perguntas entre quem se conhece. Veja o sinal de <a href=\"/sinal/libras/\">Libras</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "entender",
+      "palavra": "Entender",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/en-ten-der/",
+      "busca": "entender compreender compreensão perceber",
+      "resumo": "Sinal usado para falar de entender, compreender uma ideia ou uma mensagem.",
+      "definicoes": [
+        "Compreender o sentido de algo, como uma explicação, um texto ou uma situação.",
+        "<em>Em Libras:</em> a mesma ideia aparece nas respostas <a href=\"/sinal/entendi/\">entendi</a> e <a href=\"/sinal/nao-entendi/\">não entendi</a>. O rosto mostra se é pergunta, afirmação ou dúvida."
+      ],
+      "exemplos": [
+        "Você entende Libras?",
+        "Preciso entender o problema.",
+        "As crianças entenderam a história."
+      ],
+      "contexto": [
+        "<strong>Entender é direito:</strong> Informação em Libras permite que a pessoa surda compreenda sem depender de terceiros, na escola, no banco ou no hospital.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "beber",
+      "palavra": "Beber",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/be-ber/",
+      "busca": "beber tomar bebida água suco",
+      "resumo": "Sinal usado para falar de beber, tomar um líquido.",
+      "definicoes": [
+        "Engolir um líquido, como água, suco ou café.",
+        "<em>Em Libras:</em> o tipo de copo ou de bebida pode influenciar a forma da mão. O vídeo mostra uma forma de uso geral."
+      ],
+      "exemplos": [
+        "Beba bastante água.",
+        "Ele bebe café sem açúcar.",
+        "Quer beber alguma coisa?"
+      ],
+      "contexto": [
+        "<strong>Combine com bebidas:</strong> Treine com <a href=\"/sinal/agua/\">água</a>, <a href=\"/sinal/suco/\">suco</a>, <a href=\"/sinal/leite/\">leite</a> e <a href=\"/sinal/cafe/\">café</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "brincar",
+      "palavra": "Brincar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/brin-car/",
+      "busca": "brincar brincadeira diversão criança brinquedo",
+      "resumo": "Sinal usado para falar de brincar, divertir-se com jogos e faz de conta.",
+      "definicoes": [
+        "Divertir-se, em geral com jogos, brinquedos ou imaginação; também dizer algo de brincadeira.",
+        "<em>Em Libras:</em> a expressão alegre acompanha o sinal. É muito usado com crianças, em casa e na escola."
+      ],
+      "exemplos": [
+        "As crianças brincam no quintal.",
+        "Vamos brincar de esconde-esconde?",
+        "Estou só brincando!"
+      ],
+      "contexto": [
+        "<strong>Aprender brincando:</strong> Brincadeiras em Libras ajudam a criança surda e a ouvinte a usar a língua juntas. Veja os <a href=\"/jogos/\">jogos de Libras</a> gratuitos.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "ler",
+      "palavra": "Ler",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/ler/",
+      "busca": "ler leitura livro texto leio",
+      "resumo": "Sinal usado para falar de ler, compreender um texto escrito.",
+      "definicoes": [
+        "Percorrer com os olhos um texto e compreender o que está escrito.",
+        "<em>Em Libras:</em> o que se lê pode mudar o modo de sinalizar, como um livro, um cartaz ou o celular."
+      ],
+      "exemplos": [
+        "Eu leio antes de dormir.",
+        "Você leu a mensagem?",
+        "Ela está aprendendo a ler."
+      ],
+      "contexto": [
+        "<strong>Português como segunda língua:</strong> Para muitas pessoas surdas, a Libras é a primeira língua, e o português escrito, a segunda. É o que propõe a <a href=\"/glossario/educacao-bilingue/\">educação bilíngue</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "escrever",
+      "palavra": "Escrever",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/es-cre-ver/",
+      "busca": "escrever escrita texto anotar redigir",
+      "resumo": "Sinal usado para falar de escrever, registrar palavras em um papel ou uma tela.",
+      "definicoes": [
+        "Representar palavras e ideias por meio da escrita.",
+        "<em>Em Libras:</em> escrever à mão e digitar podem ter sinais diferentes. O contexto mostra qual é o caso."
+      ],
+      "exemplos": [
+        "Escreva seu nome aqui.",
+        "Ele escreveu uma carta.",
+        "Gosto de escrever histórias."
+      ],
+      "contexto": [
+        "<strong>Libras também se escreve:</strong> Existem sistemas de escrita para línguas de sinais, como o <a href=\"/glossario/signwriting/\">SignWriting</a>, que registra mãos, movimentos e expressões.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "pensar",
+      "palavra": "Pensar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/pen-sar/",
+      "busca": "pensar pensamento refletir ideia achar",
+      "resumo": "Sinal usado para falar de pensar, refletir sobre alguma coisa.",
+      "definicoes": [
+        "Formar ideias, refletir ou avaliar alguma coisa antes de decidir.",
+        "<em>Em Libras:</em> a duração do movimento e o olhar podem mostrar um pensamento rápido ou demorado."
+      ],
+      "exemplos": [
+        "Preciso pensar um pouco.",
+        "Pense antes de responder.",
+        "Estou pensando em mudar de casa."
+      ],
+      "contexto": [
+        "<strong>Pensar em Libras:</strong> Quem tem a Libras como primeira língua pode pensar, sonhar e contar histórias nela. É uma língua completa, não um código do português.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "conhecer",
+      "palavra": "Conhecer",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/co-nhe-cer/",
+      "busca": "conhecer conheço encontrar saber quem é",
+      "resumo": "Sinal usado para falar de conhecer, ter contato com uma pessoa, um lugar ou um assunto.",
+      "definicoes": [
+        "Ter contato ou familiaridade com uma pessoa, um lugar ou um assunto.",
+        "<em>Em Libras:</em> conhecer alguém e saber uma informação são ideias próximas, mas diferentes. O contexto ajuda a separar as duas."
+      ],
+      "exemplos": [
+        "Você conhece o meu primo?",
+        "Quero conhecer a Bahia.",
+        "Eu conheço essa rua."
+      ],
+      "contexto": [
+        "<strong>Conhecer pessoas:</strong> Ao ser apresentado a alguém, use também <a href=\"/sinal/prazer-em-conhecer/\">prazer em conhecer</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "comprar",
+      "palavra": "Comprar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/com-prar/",
+      "busca": "comprar compra compras loja mercado",
+      "resumo": "Sinal usado para falar de comprar, obter algo pagando por isso.",
+      "definicoes": [
+        "Adquirir alguma coisa em troca de dinheiro.",
+        "<em>Em Libras:</em> aparece com o produto, o lugar e o valor da compra, nem sempre na ordem do português."
+      ],
+      "exemplos": [
+        "Vou comprar frutas.",
+        "Ela comprou um carro.",
+        "Onde você comprou esse sapato?"
+      ],
+      "contexto": [
+        "<strong>Na loja:</strong> Junte com <a href=\"/sinal/quanto/\">quanto</a>, <a href=\"/sinal/pagar/\">pagar</a> e <a href=\"/sinal/dinheiro/\">dinheiro</a> para dar conta de uma compra simples.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "pagar",
+      "palavra": "Pagar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/pa-gar/",
+      "busca": "pagar pagamento conta dinheiro pix cartão",
+      "resumo": "Sinal usado para falar de pagar, dar dinheiro em troca de algo.",
+      "definicoes": [
+        "Entregar o valor devido por um produto, um serviço ou uma dívida.",
+        "<em>Em Libras:</em> dinheiro, cartão e Pix são modos de pagamento que podem ser explicados junto com este sinal."
+      ],
+      "exemplos": [
+        "Já paguei a conta de luz.",
+        "Posso pagar com cartão?",
+        "Ele pagou o almoço."
+      ],
+      "contexto": [
+        "<strong>Atendimento acessível:</strong> Mostrar o valor na tela ou no papel facilita o pagamento para clientes surdos, mesmo quando a equipe ainda não sabe Libras.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "esperar",
+      "palavra": "Esperar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/es-pe-rar/",
+      "busca": "esperar aguardar espera paciência",
+      "resumo": "Sinal usado para falar de esperar, aguardar alguém ou alguma coisa.",
+      "definicoes": [
+        "Ficar aguardando que algo aconteça ou que alguém chegue; também ter esperança.",
+        "<em>Em Libras:</em> o rosto mostra se a espera é tranquila ou cansativa. A esperança, outro sentido da palavra, pode usar um sinal diferente."
+      ],
+      "exemplos": [
+        "Espere um pouco, por favor.",
+        "Estou esperando o ônibus.",
+        "Esperei uma hora na fila."
+      ],
+      "contexto": [
+        "<strong>Fila com chamada de voz:</strong> Quem é surdo não ouve o próprio nome. Painel com senha ou um aceno na hora certa evita que a pessoa perca a vez.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "abrir",
+      "palavra": "Abrir",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/a-brir/",
+      "busca": "abrir aberto abertura porta janela",
+      "resumo": "Sinal usado para falar de abrir, fazer com que algo deixe de estar fechado.",
+      "definicoes": [
+        "Mover ou tirar o que fecha alguma coisa; também começar a funcionar, como uma loja.",
+        "<em>Em Libras:</em> a forma do sinal costuma acompanhar o objeto: abrir uma porta, uma janela e uma garrafa podem ser sinalizadas de modos diferentes."
+      ],
+      "exemplos": [
+        "Abra a janela, está calor.",
+        "A loja abre às nove.",
+        "Não consigo abrir o pote."
+      ],
+      "contexto": [
+        "<strong>O objeto muda o sinal:</strong> Mãos que imitam o jeito de segurar ou a forma da coisa são um recurso da língua. Leia sobre <a href=\"/glossario/classificador/\">classificadores</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "fechar",
+      "palavra": "Fechar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/fe-char/",
+      "busca": "fechar fechado fechamento porta trancar",
+      "resumo": "Sinal usado para falar de fechar, fazer com que algo deixe de estar aberto.",
+      "definicoes": [
+        "Mover uma porta, uma tampa ou outra peça para tapar uma abertura; também encerrar o funcionamento.",
+        "<em>Em Libras:</em> assim como em <a href=\"/sinal/abrir/\">abrir</a>, o que se fecha pode mudar a forma do sinal."
+      ],
+      "exemplos": [
+        "Feche a porta, por favor.",
+        "O mercado fecha às dez.",
+        "Ela fechou o livro."
+      ],
+      "contexto": [
+        "<strong>Aprenda em par:</strong> Abrir e fechar são movimentos contrários. Treinar os dois juntos ajuda a perceber a diferença e a memorizar.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "sentar",
+      "palavra": "Sentar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/sen-tar/",
+      "busca": "sentar sentado cadeira assento",
+      "resumo": "Sinal usado para falar de sentar, apoiar o corpo em um assento.",
+      "definicoes": [
+        "Dobrar as pernas e apoiar o corpo em uma cadeira, um banco ou no chão.",
+        "<em>Em Libras:</em> pode ser um convite, um pedido ou a descrição de onde alguém está. O contexto e o olhar mostram qual."
+      ],
+      "exemplos": [
+        "Pode sentar aqui.",
+        "Sentamos na primeira fila.",
+        "O avô gosta de sentar na varanda."
+      ],
+      "contexto": [
+        "<strong>Onde sentar:</strong> Em aulas e palestras, a pessoa surda precisa ver bem o intérprete. Reserve lugares na frente, com boa luz. Veja também <a href=\"/sinal/cadeira/\">cadeira</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "andar",
+      "palavra": "Andar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/an-dar/",
+      "busca": "andar caminhar caminhada passos a pé",
+      "resumo": "Sinal usado para falar de andar, caminhar com os próprios pés.",
+      "definicoes": [
+        "Mover-se dando passos; também usar um meio de transporte, como em \"andar de bicicleta\".",
+        "<em>Em Libras:</em> o ritmo e a direção podem mostrar se a pessoa anda depressa, devagar ou sem rumo."
+      ],
+      "exemplos": [
+        "Eu ando no parque de manhã.",
+        "Ela anda depressa.",
+        "Vamos andando até a praia?"
+      ],
+      "contexto": [
+        "<strong>Andar tem outros sentidos:</strong> \"Andar de skate\" e \"o terceiro andar do prédio\" usam a mesma palavra em português, mas são ideias diferentes. O vídeo trata de caminhar.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "jogar",
+      "palavra": "Jogar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/jo-gar/",
+      "busca": "jogar jogo partida esporte videogame bola",
+      "resumo": "Sinal usado para falar de jogar, participar de um jogo ou de uma partida.",
+      "definicoes": [
+        "Participar de um jogo, de um esporte ou de uma partida; em outro sentido, atirar um objeto.",
+        "<em>Em Libras:</em> jogar bola, cartas ou videogame pode pedir sinais diferentes, próximos do gesto de cada atividade."
+      ],
+      "exemplos": [
+        "Vamos jogar bola?",
+        "Ele joga xadrez muito bem.",
+        "Jogamos cartas no domingo."
+      ],
+      "contexto": [
+        "<strong>Jogue em Libras:</strong> O <a href=\"/jogo/\">jogo diário da LIBRAS.SE</a> e o <a href=\"/jogos/quiz-de-libras/\">quiz de Libras</a> testam o seu vocabulário.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "assistir",
+      "palavra": "Assistir",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/as-sis-tir/",
+      "busca": "assistir ver televisão filme série vídeo",
+      "resumo": "Sinal usado para falar de assistir, ver um filme, um jogo ou um programa.",
+      "definicoes": [
+        "Ver com atenção um espetáculo, um filme, um jogo ou uma aula.",
+        "<em>Em Libras:</em> tem relação com o olhar, e a direção pode mostrar o que está sendo visto."
+      ],
+      "exemplos": [
+        "Vamos assistir a um filme?",
+        "Eu assisto ao jornal à noite.",
+        "Eles assistiram ao jogo no estádio."
+      ],
+      "contexto": [
+        "<strong>Assistir com acessibilidade:</strong> A <a href=\"/glossario/janela-de-libras/\">janela de Libras</a> e a legenda para surdos e ensurdecidos permitem que pessoas surdas acompanhem filmes, aulas e programas.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "cozinhar",
+      "palavra": "Cozinhar",
+      "categoria": "Verbos",
+      "classe": "verbo",
+      "pron": "/co-zi-nhar/",
+      "busca": "cozinhar cozinha comida receita preparar",
+      "resumo": "Sinal usado para falar de cozinhar, preparar comida no fogo.",
+      "definicoes": [
+        "Preparar alimentos, em geral usando o calor do fogão ou do forno.",
+        "<em>Em Libras:</em> receitas são ótimas para praticar, porque juntam verbos, ingredientes, números e a ordem dos passos."
+      ],
+      "exemplos": [
+        "Meu pai cozinha muito bem.",
+        "Vou cozinhar arroz e feijão.",
+        "Quem vai cozinhar hoje?"
+      ],
+      "contexto": [
+        "<strong>Receita em Libras:</strong> Use os sinais de <a href=\"/sinal/arroz/\">arroz</a>, <a href=\"/sinal/feijao/\">feijão</a> e <a href=\"/sinal/frango/\">frango</a>, com antes e depois, para explicar um prato.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "tio",
+      "palavra": "Tio",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo masculino",
+      "pron": "/ti-o/",
+      "busca": "tio família parente irmão do pai irmão da mãe",
+      "resumo": "Sinal usado para falar de tio, o irmão do pai ou da mãe.",
+      "definicoes": [
+        "Irmão do pai ou da mãe; também o marido da tia.",
+        "<em>Em Libras:</em> em sinais de parentesco, a diferença entre masculino e feminino pode aparecer em um sinal acrescentado ou no contexto."
+      ],
+      "exemplos": [
+        "Meu tio mora em Goiás.",
+        "O tio dela é médico.",
+        "Vou pescar com o meu tio."
+      ],
+      "contexto": [
+        "<strong>Tio de carinho:</strong> No Brasil, crianças chamam adultos de \"tio\" sem que sejam parentes. Em Libras, o sinal desta página é o do parentesco.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Família"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "tia",
+      "palavra": "Tia",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo masculino",
+      "pron": "/ti-a/",
+      "busca": "tia família parente irmã do pai irmã da mãe",
+      "resumo": "Sinal usado para falar de tia, a irmã do pai ou da mãe.",
+      "definicoes": [
+        "Irmã do pai ou da mãe; também a esposa do tio.",
+        "<em>Em Libras:</em> faz par com <a href=\"/sinal/tio/\">tio</a>. Compare os dois vídeos e veja o que muda."
+      ],
+      "exemplos": [
+        "Minha tia faz um bolo ótimo.",
+        "A tia dele é professora.",
+        "Dormi na casa da minha tia."
+      ],
+      "contexto": [
+        "<strong>Tia ou professora:</strong> Na escola, muita gente diz \"tia\" para a professora. Em Libras, prefira o sinal de <a href=\"/sinal/professor/\">professor</a> para falar da profissão.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Família"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "primo",
+      "palavra": "Primo",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo masculino",
+      "pron": "/pri-mo/",
+      "busca": "primo família parente filho do tio",
+      "resumo": "Sinal usado para falar de primo, o filho do tio ou da tia.",
+      "definicoes": [
+        "Filho do tio ou da tia.",
+        "<em>Em Libras:</em> como em outros sinais de família, a marca de masculino pode ser dispensada quando já se sabe de quem se fala."
+      ],
+      "exemplos": [
+        "Meu primo tem a minha idade.",
+        "Viajei com o meu primo.",
+        "O primo dela é surdo."
+      ],
+      "contexto": [
+        "<strong>Libras entre primos:</strong> Quando a família aprende a língua, a criança surda participa das brincadeiras com primos e primas sem precisar de alguém no meio.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Família"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "prima",
+      "palavra": "Prima",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo feminino",
+      "pron": "/pri-ma/",
+      "busca": "prima família parente filha da tia",
+      "resumo": "Sinal usado para falar de prima, a filha do tio ou da tia.",
+      "definicoes": [
+        "Filha do tio ou da tia.",
+        "<em>Em Libras:</em> faz par com <a href=\"/sinal/primo/\">primo</a> e segue a mesma lógica dos demais sinais de parentesco."
+      ],
+      "exemplos": [
+        "Minha prima vai se casar.",
+        "Eu e minha prima estudamos juntas.",
+        "A prima dele mora no Chile."
+      ],
+      "contexto": [
+        "<strong>Apresente a família:</strong> Uma boa atividade é montar a árvore da família e sinalizar cada pessoa: <a href=\"/sinal/pai/\">pai</a>, <a href=\"/sinal/tia/\">tia</a>, prima, <a href=\"/sinal/irmao/\">irmão</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Família"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "neto",
+      "palavra": "Neto",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo masculino",
+      "pron": "/ne-to/",
+      "busca": "neto família avô avó filho do filho",
+      "resumo": "Sinal usado para falar de neto, o filho do filho ou da filha.",
+      "definicoes": [
+        "Filho do filho ou da filha de alguém, em relação aos avós.",
+        "<em>Em Libras:</em> o contexto da conversa mostra de quem a pessoa é neto, com pronomes e nomes no espaço."
+      ],
+      "exemplos": [
+        "O neto visita os avós aos domingos.",
+        "Ela tem um neto de cinco anos.",
+        "Meu neto aprendeu a andar."
+      ],
+      "contexto": [
+        "<strong>Avós e netos surdos:</strong> Avós que aprendem alguns sinais criam um vínculo direto com o neto surdo. Comece pelos <a href=\"/aprender-libras/sinais-basicos/\">sinais básicos</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Família"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "neta",
+      "palavra": "Neta",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo feminino",
+      "pron": "/ne-ta/",
+      "busca": "neta família avô avó filha da filha",
+      "resumo": "Sinal usado para falar de neta, a filha do filho ou da filha.",
+      "definicoes": [
+        "Filha do filho ou da filha de alguém, em relação aos avós.",
+        "<em>Em Libras:</em> compare com <a href=\"/sinal/neto/\">neto</a> para perceber como o feminino é indicado no vídeo."
+      ],
+      "exemplos": [
+        "A neta ajuda a avó no jardim.",
+        "Minha neta se formou.",
+        "Eles têm duas netas."
+      ],
+      "contexto": [
+        "<strong>Histórias de família:</strong> Contar histórias é uma tradição forte na comunidade surda, passada de geração em geração em Libras.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Família"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "namorado",
+      "palavra": "Namorado",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo masculino",
+      "pron": "/na-mo-ra-do/",
+      "busca": "namorado namoro namorar relacionamento casal",
+      "resumo": "Sinal usado para falar de namorado, o homem com quem se namora.",
+      "definicoes": [
+        "Homem com quem alguém mantém um namoro.",
+        "<em>Em Libras:</em> a mesma base serve para falar do namoro. O contexto mostra se o assunto é a pessoa ou a relação."
+      ],
+      "exemplos": [
+        "Meu namorado é surdo.",
+        "Ela apresentou o namorado à família.",
+        "O namorado dele cozinha bem."
+      ],
+      "contexto": [
+        "<strong>Casais surdos e ouvintes:</strong> É comum que casais com uma pessoa surda e uma ouvinte conversem em Libras em casa. Os filhos ouvintes de pais surdos são chamados de <a href=\"/glossario/coda/\">Coda</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Relacionamento"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "namorada",
+      "palavra": "Namorada",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo feminino",
+      "pron": "/na-mo-ra-da/",
+      "busca": "namorada namoro namorar relacionamento casal",
+      "resumo": "Sinal usado para falar de namorada, a mulher com quem se namora.",
+      "definicoes": [
+        "Mulher com quem alguém mantém um namoro.",
+        "<em>Em Libras:</em> faz par com <a href=\"/sinal/namorado/\">namorado</a>. A expressão facial pode mostrar carinho."
+      ],
+      "exemplos": [
+        "Minha namorada mora perto.",
+        "Ele comprou flores para a namorada.",
+        "A namorada dela é fotógrafa."
+      ],
+      "contexto": [
+        "<strong>Declaração em Libras:</strong> Veja também os sinais de <a href=\"/sinal/amor/\">amor</a> e de <a href=\"/sinal/eu-te-amo/\">eu te amo</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Relacionamento"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "marido",
+      "palavra": "Marido",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo masculino",
+      "pron": "/ma-ri-do/",
+      "busca": "marido esposo casado casamento cônjuge",
+      "resumo": "Sinal usado para falar de marido, o homem com quem se é casado.",
+      "definicoes": [
+        "Homem casado, em relação à pessoa com quem se casou.",
+        "<em>Em Libras:</em> faz parte do vocabulário de estado civil e família, útil em cadastros, consultas e apresentações."
+      ],
+      "exemplos": [
+        "Meu marido trabalha à noite.",
+        "O marido dela é professor.",
+        "Vim com o meu marido."
+      ],
+      "contexto": [
+        "<strong>No consultório:</strong> Marido ou <a href=\"/sinal/esposa/\">esposa</a> não substituem o intérprete em consultas: a pessoa surda tem direito a entender e decidir por si.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Relacionamento"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "esposa",
+      "palavra": "Esposa",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo feminino",
+      "pron": "/es-po-sa/",
+      "busca": "esposa mulher casada casamento cônjuge",
+      "resumo": "Sinal usado para falar de esposa, a mulher com quem se é casado.",
+      "definicoes": [
+        "Mulher casada, em relação à pessoa com quem se casou.",
+        "<em>Em Libras:</em> em português também se diz \"minha mulher\". O sinal deixa claro que se fala do casamento."
+      ],
+      "exemplos": [
+        "Minha esposa é intérprete de Libras.",
+        "Ele viajou com a esposa.",
+        "A esposa dele chegou."
+      ],
+      "contexto": [
+        "<strong>Casamento acessível:</strong> Cerimônias com convidados surdos ficam completas com intérprete à vista de todos. Conheça o serviço de <a href=\"/libras-ao-vivo/\">Libras ao vivo</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Relacionamento"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "vizinho",
+      "palavra": "Vizinho",
+      "categoria": "Família e pessoas",
+      "classe": "substantivo masculino",
+      "pron": "/vi-zi-nho/",
+      "busca": "vizinho vizinha vizinhança mora perto casa ao lado",
+      "resumo": "Sinal usado para falar de vizinho, quem mora perto.",
+      "definicoes": [
+        "Pessoa que mora perto, na mesma rua, no mesmo prédio ou na casa ao lado.",
+        "<em>Em Libras:</em> a posição das casas pode ser mostrada no espaço, para explicar quem mora de que lado."
+      ],
+      "exemplos": [
+        "O vizinho tem um cachorro.",
+        "Meu vizinho é muito simpático.",
+        "Pedi açúcar ao vizinho."
+      ],
+      "contexto": [
+        "<strong>Vizinho surdo:</strong> Se a campainha não resolve, combine uma mensagem de texto. Muitas casas de pessoas surdas usam campainha luminosa, uma <a href=\"/glossario/tecnologia-assistiva/\">tecnologia assistiva</a> simples.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "grande",
+      "palavra": "Grande",
+      "categoria": "Adjetivos",
+      "classe": "adjetivo",
+      "pron": "/gran-de/",
+      "busca": "grande tamanho enorme maior alto",
+      "resumo": "Sinal usado para falar de grande, o que tem tamanho acima do comum.",
+      "definicoes": [
+        "Que tem tamanho, extensão ou importância acima do comum.",
+        "<em>Em Libras:</em> o tamanho do movimento e o rosto podem mostrar se é só grande ou enorme."
+      ],
+      "exemplos": [
+        "A casa deles é grande.",
+        "Que cachorro grande!",
+        "Preciso de uma mesa maior."
+      ],
+      "contexto": [
+        "<strong>Intensidade no rosto:</strong> Em vez de acrescentar \"muito\", a Libras pode aumentar o movimento e a <a href=\"/glossario/expressao-nao-manual/\">expressão não manual</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Descrição"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "pequeno",
+      "palavra": "Pequeno",
+      "categoria": "Adjetivos",
+      "classe": "adjetivo",
+      "pron": "/pe-que-no/",
+      "busca": "pequeno tamanho menor baixo miúdo",
+      "resumo": "Sinal usado para falar de pequeno, o que tem tamanho abaixo do comum.",
+      "definicoes": [
+        "Que tem tamanho, quantidade ou importância abaixo do comum.",
+        "<em>Em Libras:</em> o que se descreve pode mudar a forma do sinal: um objeto, uma pessoa baixa e um espaço apertado nem sempre usam o mesmo."
+      ],
+      "exemplos": [
+        "O apartamento é pequeno.",
+        "Ganhei um presente pequeno.",
+        "Quando eu era pequeno, morava no sítio."
+      ],
+      "contexto": [
+        "<strong>Par com grande:</strong> Treine os opostos juntos: <a href=\"/sinal/grande/\">grande</a> e pequeno, com objetos de casa na mão.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Descrição"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "bonito",
+      "palavra": "Bonito",
+      "categoria": "Adjetivos",
+      "classe": "adjetivo",
+      "pron": "/bo-ni-to/",
+      "busca": "bonito bonita lindo beleza belo elogio",
+      "resumo": "Sinal usado para falar de bonito, o que agrada aos olhos.",
+      "definicoes": [
+        "Que tem beleza ou agrada a quem vê.",
+        "<em>Em Libras:</em> a expressão facial faz parte do elogio. O mesmo sinal serve para o masculino e para o feminino."
+      ],
+      "exemplos": [
+        "Seu cabelo está bonito.",
+        "Que lugar bonito!",
+        "Ela tem uma casa bonita."
+      ],
+      "contexto": [
+        "<strong>Elogiar em Libras:</strong> Sem expressão no rosto, o elogio pode parecer frio. Olhe para a pessoa e deixe a admiração aparecer.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Descrição"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "feio",
+      "palavra": "Feio",
+      "categoria": "Adjetivos",
+      "classe": "adjetivo",
+      "pron": "/fei-o/",
+      "busca": "feio feia aparência desagradável",
+      "resumo": "Sinal usado para falar de feio, o que não agrada aos olhos.",
+      "definicoes": [
+        "Que não tem beleza ou tem aparência desagradável; também o que é reprovável, como uma atitude feia.",
+        "<em>Em Libras:</em> a expressão do rosto acompanha o sentido e mostra se é crítica séria ou brincadeira."
+      ],
+      "exemplos": [
+        "O tempo está feio.",
+        "Achei a cor feia.",
+        "Mentir é feio."
+      ],
+      "contexto": [
+        "<strong>Descrição direta:</strong> A comunidade surda costuma descrever a aparência de forma direta, com base no que se vê. Em geral isso não é ofensa, é jeito de identificar.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Descrição"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "bom",
+      "palavra": "Bom",
+      "categoria": "Adjetivos",
+      "classe": "adjetivo",
+      "pron": "/bom/",
+      "busca": "bom boa qualidade ótimo legal gostoso",
+      "resumo": "Sinal usado para falar de bom, o que tem qualidade ou agrada.",
+      "definicoes": [
+        "Que tem qualidade, faz bem ou agrada.",
+        "<em>Em Libras:</em> aparece também em saudações, como <a href=\"/sinal/bom-dia/\">bom dia</a> e <a href=\"/sinal/boa-tarde/\">boa tarde</a>, cada uma com página própria."
+      ],
+      "exemplos": [
+        "O filme é bom.",
+        "Ele é um bom amigo.",
+        "Que bom que você veio!"
+      ],
+      "contexto": [
+        "<strong>De bom a ótimo:</strong> A intensidade do movimento e o rosto levam o sentido de \"bom\" até \"muito bom\", sem precisar de outra palavra.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Descrição"
+      },
+      "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "ruim",
+      "palavra": "Ruim",
+      "categoria": "Adjetivos",
+      "classe": "adjetivo",
+      "pron": "/ru-im/",
+      "busca": "ruim mau má qualidade péssimo",
+      "resumo": "Sinal usado para falar de ruim, o que não tem qualidade ou não agrada.",
+      "definicoes": [
+        "Que não tem qualidade, faz mal ou desagrada.",
+        "<em>Em Libras:</em> a expressão facial de desagrado acompanha o sinal e mostra o grau da reclamação."
+      ],
+      "exemplos": [
+        "A comida estava ruim.",
+        "Tive um dia ruim.",
+        "O sinal da internet está ruim."
+      ],
+      "contexto": [
+        "<strong>Para avaliar:</strong> BOM e RUIM ajudam a dar opinião sobre filmes, comidas e serviços. Veja também o sinal de <a href=\"/sinal/bom/\">bom</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Descrição"
+      },
+      "publicado_em": "2026-12-23"
     }
   ]
 }

@@ -3396,7 +3396,7 @@
    "exemplo": "O outono começa em março.",
    "video": "/assets/videos/sinais/marco.mp4",
    "poster": "/assets/videos/sinais/marco.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/marco.webp",
    "bytes": 125095,
    "pagina": "/sinal/marco/"
   },
@@ -3420,7 +3420,7 @@
    "exemplo": "O Dia das Mães é em maio.",
    "video": "/assets/videos/sinais/maio.mp4",
    "poster": "/assets/videos/sinais/maio.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/maio.webp",
    "bytes": 103770,
    "pagina": "/sinal/maio/"
   },
@@ -4044,7 +4044,7 @@
    "exemplo": "A casa deles é grande.",
    "video": "/assets/videos/sinais/grande.mp4",
    "poster": "/assets/videos/sinais/grande.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/grande.webp",
    "bytes": 136884,
    "pagina": "/sinal/grande/"
   },
@@ -4056,7 +4056,7 @@
    "exemplo": "O apartamento é pequeno.",
    "video": "/assets/videos/sinais/pequeno.mp4",
    "poster": "/assets/videos/sinais/pequeno.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/pequeno.webp",
    "bytes": 119815,
    "pagina": "/sinal/pequeno/"
   },
@@ -4080,7 +4080,7 @@
    "exemplo": "O tempo está feio.",
    "video": "/assets/videos/sinais/feio.mp4",
    "poster": "/assets/videos/sinais/feio.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/feio.webp",
    "bytes": 124175,
    "pagina": "/sinal/feio/"
   },
@@ -4104,7 +4104,7 @@
    "exemplo": "A comida estava ruim.",
    "video": "/assets/videos/sinais/ruim.mp4",
    "poster": "/assets/videos/sinais/ruim.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/ruim.webp",
    "bytes": 125716,
    "pagina": "/sinal/ruim/"
   }

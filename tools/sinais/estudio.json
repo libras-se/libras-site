@@ -1573,7 +1573,11 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/027 - FEIO.mp4#t2",
    "sha1_mp4": "df3a5ea65fa4eb29c64a2aab826c50361587e8e2",
-   "sha1_webp": "d34e93f42d4ae104fe5d23be9afa2e9ba03aff4c"
+   "sha1_webp": "d34e93f42d4ae104fe5d23be9afa2e9ba03aff4c",
+   "ilustracao": {
+    "versao": 1,
+    "sha1_webp": "be459d15e01159aed6515cd3e784918e3ff8c390"
+   }
   },
   "fevereiro": {
    "interprete": "Kathleen Rafaella",
@@ -1587,7 +1591,11 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/024 - GRANDE.mp4#t2",
    "sha1_mp4": "889a8f588bd35c0badac8dfd2897774779fc6f24",
-   "sha1_webp": "1297c1c33ddf78e03d2d50b2460df5d28b911d65"
+   "sha1_webp": "1297c1c33ddf78e03d2d50b2460df5d28b911d65",
+   "ilustracao": {
+    "versao": 1,
+    "sha1_webp": "984c37740b6908a8ad68a61ee4ec367d842ca1b7"
+   }
   },
   "julho": {
    "interprete": "Kathleen Rafaella",
@@ -1608,14 +1616,22 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/005 - MAIO.mp4#t2",
    "sha1_mp4": "11c0c1ae8f6d23d917164fb62b6d7165a6e1f80f",
-   "sha1_webp": "a2e14a9d7b03ad88fa22da4da57ec90c37279430"
+   "sha1_webp": "a2e14a9d7b03ad88fa22da4da57ec90c37279430",
+   "ilustracao": {
+    "versao": 1,
+    "sha1_webp": "3a03f5c2784fbdeb4ec040c24eb09e2e9f8eceec"
+   }
   },
   "marco": {
    "interprete": "Kathleen Rafaella",
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/003 - MARÇO.mp4#t2",
    "sha1_mp4": "3f18e6a9bc09db69f61f6c0fab1a7805d10f9565",
-   "sha1_webp": "6baa7fecf0a51f2a4fcb6b2472aedc26f7881d3e"
+   "sha1_webp": "6baa7fecf0a51f2a4fcb6b2472aedc26f7881d3e",
+   "ilustracao": {
+    "versao": 1,
+    "sha1_webp": "d62969eb10bf8a8da61f627bd47f5969f29bccd1"
+   }
   },
   "marido": {
    "interprete": "Kathleen Rafaella",
@@ -1671,7 +1687,11 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/025 - PEQUENO.mp4#t2",
    "sha1_mp4": "a015e507093677082cbb19e75018bfe7da4da5f9",
-   "sha1_webp": "f3d5d2a25418c68f3aeb011710bd019436a21ea9"
+   "sha1_webp": "f3d5d2a25418c68f3aeb011710bd019436a21ea9",
+   "ilustracao": {
+    "versao": 1,
+    "sha1_webp": "9ea86e8368b190e0277205aff59d8359ac49eddc"
+   }
   },
   "prima": {
    "interprete": "Kathleen Rafaella",
@@ -1692,7 +1712,11 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/029 - RUIM.mp4#t2",
    "sha1_mp4": "6d6b612527edb8497b76c2091e19feb237742349",
-   "sha1_webp": "53999dfedf7d845b94c3ed726e21804ac8d399c8"
+   "sha1_webp": "53999dfedf7d845b94c3ed726e21804ac8d399c8",
+   "ilustracao": {
+    "versao": 1,
+    "sha1_webp": "077971e42500aadc8387f4f8b9dd9dc97c3b14cc"
+   }
   },
   "setembro": {
    "interprete": "Kathleen Rafaella",

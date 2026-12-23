@@ -1,0 +1,17 @@
+You are illustrating a Brazilian Sign Language (Libras) dictionary page. Attached, in order:
+- Image 1: the key pose of the sign (photo).
+- Image 2: the whole movement in six numbered moments, reading left to right, top row then bottom row.
+- Image 3: enlarged close-ups of the hands and face at the start, middle and end of the sign.
+- Image 4: the CHARACTER AND STYLE REFERENCE of this interpreter, already approved.
+
+First study images 2 and 3: for each hand, work out which fingers are extended, bent or closed, where the thumb is, where the palm faces, where the hand touches or points, and how it travels. Then use your image generation tool to create ONE new image:
+- Character and style exactly as image 4: same woman, same face, BLONDE hair with center part in a low ponytail, pearl earrings, mint t-shirt, line weight, flat colors and light aqua background. Take only the pose, the hands and the expression from the photos, never the black t-shirt, the dark hair caused by the studio light, or a different hairstyle (braids, bangs).
+- Framing: waist-up, same scale as image 4, head, both elbows and all hands fully inside the image.
+- Hands: reproduce exactly the handshape, finger positions, palm orientation, contact point and location of the photos, on the same side of the image. Do not mirror. A wrong handshape changes the meaning of the sign. Five fingers per hand, anatomically correct.
+- If the sign starts and ends with different handshapes or positions, draw the most informative one in full and use the arrow to show the change.
+- One-handed signs: when the other hand only rests, closed or half closed, at the waist in every moment of image 2, it is NOT part of the sign. Draw that arm relaxed, hanging down beside the body, with the hand below the frame.
+- Facial expression of image 3 (raised or lowered eyebrows, mouth shape, tilt of the head): it is part of the sign.
+- Movement arrows: bold teal (#1aa8b0) strokes with a large solid arrowhead and a thin white outline, beside the moving hand, never covering fingers or face. Show ONLY the movement of the sign itself. Never show the hands rising from rest or returning to rest. Double-headed if it goes back and forth, circular if it circles. If the hand is held still, draw no arrow.
+- No text, no letters, no numbers, no logo, no watermark. Aspect ratio 4:3.
+{{NOTA}}
+Save the final image as {{SAIDA}} in the current directory. Do not change anything else.

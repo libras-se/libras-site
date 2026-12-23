@@ -880,6 +880,615 @@
     "versao": 1,
     "sha1_webp": "992d068e5fa9e5d2f3186fbf0f35a50758169e66"
    }
+  },
+  "libras": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-01/048 - LIBRAS.mp4#t2",
+   "sha1_mp4": "b2747cb88d2e84f27d9534268c7bd442ae68361c",
+   "sha1_webp": "4542a82cae1495bb846b045b7959b9a07fa85418"
+  },
+  "abrir": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/053 - ABRIR.mp4#t2",
+   "sha1_mp4": "29cd253cbe4f2c20915ec343e34dc4f2173211de",
+   "sha1_webp": "c08e4fdaa3580bcfb62be4ab0cb55a3d59c1c206"
+  },
+  "agora": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/011 - AGORA.mp4#t2",
+   "sha1_mp4": "29a84d933cab2a6183b144bf2867a1ac3c2329f5",
+   "sha1_webp": "ddbc1a8945e01040842017a38618dad245e907df"
+  },
+  "amanha": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/010 - AMANHÃ.mp4#t2",
+   "sha1_mp4": "b34100d6565d110123e3726e86af6bcd6067b35e",
+   "sha1_webp": "9f1834fd48b37d6e3c6ee8f8bc7c23e74390ea4b"
+  },
+  "andar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/056 - ANDAR.mp4#t2",
+   "sha1_mp4": "b6a77500344245c66e356a53c5c90c9022a7195d",
+   "sha1_webp": "f7a51cdb0f289c97e3596d94af229f07cd7cb03e"
+  },
+  "ano": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/018 - ANO.mp4#t2",
+   "sha1_mp4": "7343d4d3f7a43bbbeedb3cefcfefb7acfcfa205f",
+   "sha1_webp": "3094a274f69857f813102903fca498a650ca24c8"
+  },
+  "antes": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/013 - ANTES.mp4#t2",
+   "sha1_mp4": "32e8ef1ecc025da6e3adb231667458df0e0a5a74",
+   "sha1_webp": "5c5a3fe9f040a7acc7eeef11ad6266ffa00f59dd"
+  },
+  "assistir": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/058 - ASSISTIR.mp4#t2",
+   "sha1_mp4": "3cac23ad3a06da3fab9c396144931b5b3f2cd651",
+   "sha1_webp": "e2911b69e23ead78bd0e1fbf36912482cc743f9c"
+  },
+  "ate-logo": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/031 - ATÉ LOGO.mp4#t2",
+   "sha1_mp4": "fe3fd9e3ef90c08f93a7d7296f37ae1f878bf15b",
+   "sha1_webp": "e466dffcb9d5405a9fe0e548093c3c3640d7fbb7"
+  },
+  "beber": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/044 - BEBER.mp4#t2",
+   "sha1_mp4": "b972696b3ee2da1884914e8e213d36d086e2e246",
+   "sha1_webp": "02696da2c147168a8d53e8cf74feab2d49fc9e6c"
+  },
+  "bom-apetite": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/036 - BOM APETITE.mp4#t2",
+   "sha1_mp4": "236740c5b3bbe41e6f0796fa3f17b9bcac31a6fd",
+   "sha1_webp": "50bd6f2c6e6c35dad13ababea827ef3105464db2"
+  },
+  "brincar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/045 - BRINCAR.mp4#t2",
+   "sha1_mp4": "f7063c043f3be4fd16e72ef6d371efc362519e24",
+   "sha1_webp": "12670aeb5794f91d14042ab519c11d139f1ef94c"
+  },
+  "como": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/006 - COMO.mp4#t2",
+   "sha1_mp4": "4f57c9afddbfab4e62399bee4eef5178aeb8d2d0",
+   "sha1_webp": "5100179bcd45b5a32ad884f2f39229e678173c9f"
+  },
+  "comprar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/050 - COMPRAR.mp4#t2",
+   "sha1_mp4": "3bfb7b3fe60291b67ba447ad7820c10bc2ddf6f1",
+   "sha1_webp": "ec416903e643d91f6d011db9d01b6e06d7ed5090"
+  },
+  "conhecer": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/049 - CONHECER.mp4#t2",
+   "sha1_mp4": "9a322f46cb3698cd880227a338ba135d17fdd6a3",
+   "sha1_webp": "d06ced8638a1583f67a097330f5be4935c592c42"
+  },
+  "cozinhar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/059 - COZINHAR.mp4#t1",
+   "sha1_mp4": "8eca4895e6528d0828a7f355508cc454a44bcde0",
+   "sha1_webp": "59a150546703c07683681dca0470d0e902c49f9e"
+  },
+  "depois": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/012 - DEPOIS.mp4#t2",
+   "sha1_mp4": "a81711470120f6d40fb50cd3cd167bd0e36a36bc",
+   "sha1_webp": "b8ee029ef0192182b5c223e9046bf4b451baf9e7"
+  },
+  "domingo": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/026 - DOMINGO.mp4#t2",
+   "sha1_mp4": "81c7269cb9dfc64a42513078542a811c0e1de02e",
+   "sha1_webp": "bb53b486f1cd135159bcbe0fea177e103b158409"
+  },
+  "eles": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/029 - ELES.mp4#t2",
+   "sha1_mp4": "7efd72c0674b92b51b422b2b6526b1844a67a7bb",
+   "sha1_webp": "fdac92fe32aca36d1c9f2dcc599d1244edb0d451"
+  },
+  "entender": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/043 - ENTENDER.mp4#t2",
+   "sha1_mp4": "7363f2c24a8e7a44ca46c5c2fe25401d4513ec42",
+   "sha1_webp": "289e52d7bee484248df72026801a633a4fb9375b"
+  },
+  "entendi": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/033 - ENTENDI.mp4#t2",
+   "sha1_mp4": "11f0d42599351e0bfd3c33053482d3c7024e38b0",
+   "sha1_webp": "0a492ff2f4d046c91085b526384c480f30c3d8a5"
+  },
+  "escrever": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/047 - ESCREVER.mp4#t2",
+   "sha1_mp4": "dddba382ac53df03287baa8c628a10592ebec9e3",
+   "sha1_webp": "bdc04ce7892fa3b0a307f5a63e9e498c38fefe14"
+  },
+  "esperar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/052 - ESPERAR.mp4#t2",
+   "sha1_mp4": "3c9608acec66bad5e2c75d5314f7db16403d9c06",
+   "sha1_webp": "26cfe006cf41507ca00da3a7016325aebae84b5a"
+  },
+  "fechar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/054 - FECHAR.mp4#t2",
+   "sha1_mp4": "2d5d0c57e3954bc8ea1cb6484de1d4bbb126adf6",
+   "sha1_webp": "3989eac625703de366063ba151f3bdfafcef9515"
+  },
+  "hoje": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/008 - HOJE.mp4#t2",
+   "sha1_mp4": "07a35379bd1193cb5314aa18a642ccc9b6817110",
+   "sha1_webp": "86560699e8e100150f449411b5a5e275d7f37cd5"
+  },
+  "hora": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/019 - HORA.mp4#t2",
+   "sha1_mp4": "3395fb7a4d6c5245e3c05190b953ddff8860f21d",
+   "sha1_webp": "d53f49804b907fa641dcdcf15a53a3d6a2549fa3"
+  },
+  "ir": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/039 - IR.mp4#t2",
+   "sha1_mp4": "2a492671e20d83f503928e80bf5ddd615b920405",
+   "sha1_webp": "180c657be45ed76b4fff773f5e35ee21824c4917"
+  },
+  "jogar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/057 - JOGAR.mp4#t2",
+   "sha1_mp4": "53d7a9c16eed0e0120b476cd399fcf699f61d2fb",
+   "sha1_webp": "6e3773b3718cdfb7fe6370537790317d11504680"
+  },
+  "ler": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/046 - LER.mp4#t2",
+   "sha1_mp4": "b629753470d22162378cf5f247d7cc529bcbb5c2",
+   "sha1_webp": "f71fda042ba45cabc1e2eb1ec738c73907a58452"
+  },
+  "mes": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/017 - MÊS.mp4#t2",
+   "sha1_mp4": "fdbbe1d2878e73eeea38df5ea6a60c60bea7b594",
+   "sha1_webp": "aff9bb53058b24bf0a11592c553aed3a8cf347a1"
+  },
+  "nao-entendi": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/034 - NÃO ENTENDI.mp4#t2",
+   "sha1_mp4": "fb0cdf374282ecfe79e26cb0aa32ae49c35707ba",
+   "sha1_webp": "035fac10f36c4483f9549b2f56119b7058a56304"
+  },
+  "nos": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/027 - NÓS.mp4#t2",
+   "sha1_mp4": "f90188b30847d0b9de1178ddd2bf5000d637edff",
+   "sha1_webp": "584e5be86b1510815e5485cdaa8d8689ba2a5c3d"
+  },
+  "nunca": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/015 - NUNCA.mp4#t2",
+   "sha1_mp4": "fbd7fce93625b11e8eeff9b84186420a6edf8d7f",
+   "sha1_webp": "d688f7c922a861fc089a0f1cb4412dedc3bbf7f1"
+  },
+  "o-que": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/001 - O QUÊ.mp4#t2",
+   "sha1_mp4": "48ddfb997452d9a441462e9a34ea12d732fe9113",
+   "sha1_webp": "63c818eef3a9f70f3278b7a396c1a55033124aec"
+  },
+  "oi": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/030 - OI.mp4#t2",
+   "sha1_mp4": "8e45a8cd28749f4a4d0611877660604cb79a7010",
+   "sha1_webp": "ba60a92d4fccb3f8e4a8535601a763ac5565cd01"
+  },
+  "onde": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/003 - ONDE.mp4#t2",
+   "sha1_mp4": "3e1cd304697d1cb6dd1dc2f5745365f61d5f93f0",
+   "sha1_webp": "097b8cd6893c0a7008a69d13f63d42b0f021f790"
+  },
+  "ontem": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/009 - ONTEM.mp4#t2",
+   "sha1_mp4": "ae3c77b8d0c0e57b0fb5f38c341574dcfc6039bf",
+   "sha1_webp": "0d4696ff392dc60010eb675570b9e9c37c131481"
+  },
+  "pagar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/051 - PAGAR.mp4#t2",
+   "sha1_mp4": "449d1571df90dfa618acbc34a5de327319239eb5",
+   "sha1_webp": "7cbcf57499116e777a7ccf58c555b24bdfbf4708"
+  },
+  "pensar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/048 - PENSAR.mp4#t2",
+   "sha1_mp4": "944a75a96598b5d4924e9fcff344ddbbd76ef2f2",
+   "sha1_webp": "b73f7c56219276df9728ccc94f70ce9791150748"
+  },
+  "por-que": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/005 - POR QUÊ.mp4#t2",
+   "sha1_mp4": "4851fcf0e57ea1e78fd7834685c9d6076893f266",
+   "sha1_webp": "8b19bc41418174724e91891c0c7755ad142c9d76"
+  },
+  "prazer-em-conhecer": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/032 - PRAZER EM CONHECER.mp4#t2",
+   "sha1_mp4": "9c9284f199b04262582834945c48b26b0425b260",
+   "sha1_webp": "2e95cd80c4f331d5c89cd432fc2bd95bafcb56a3"
+  },
+  "precisar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/038 - PRECISAR.mp4#t2",
+   "sha1_mp4": "682faf37e2bd4247600a052f3a798ca4b91b08e1",
+   "sha1_webp": "e873d548997877ddda492cb84098565e5f24f5ed"
+  },
+  "quando": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/004 - QUANDO.mp4#t2",
+   "sha1_mp4": "3ebfc705fd33dfb18672864e36bcfc98386eedc8",
+   "sha1_webp": "02242b5623fd78fa4a54b6119719a1b8b0c3afff"
+  },
+  "quanto": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/007 - QUANTO.mp4#t2",
+   "sha1_mp4": "aef672c94d5685e5e24f258ec1447ede2a007f2f",
+   "sha1_webp": "8da6aa1142b46087e044d9a5f45653e0870695da"
+  },
+  "quarta-feira": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/022 - QUARTA-FEIRA.mp4#t2",
+   "sha1_mp4": "abb41c70de110c85eb17177c887a111e4e5b55e5",
+   "sha1_webp": "4acf2c4eed81bfb22ed1b8ee67fee8374675776b"
+  },
+  "querer": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/037 - QUERER.mp4#t2",
+   "sha1_mp4": "692ff4c1fb7068314f85b18f2e3081a24d561dd6",
+   "sha1_webp": "410b6088ebf297ac0d5d730e58730a48a1a33b53"
+  },
+  "quinta-feira": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/023 - QUINTA-FEIRA.mp4#t2",
+   "sha1_mp4": "7567e9a489a0b3e3ea01b3bd858e6f09ca8996b4",
+   "sha1_webp": "bb7675a5cfa7e8c74f0037ab0ffb58e67f5d740d"
+  },
+  "repetir": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/035 - REPETIR.mp4#t2",
+   "sha1_mp4": "1306f7f8ade15f213f137d317563ca88905e6700",
+   "sha1_webp": "cc4ed77042b8bcaf6726a9a7a8bcd9cd3b71300e"
+  },
+  "sabado": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/025 - SÁBADO.mp4#t2",
+   "sha1_mp4": "2d717ff56a13492fa5f348827418739a50e5b076",
+   "sha1_webp": "21030b86913190229bf9cab157f52b365fa69c6a"
+  },
+  "saber": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/042 - SABER.mp4#t2",
+   "sha1_mp4": "ad3e493eb871f7398711ee2b12aa98da7c41f4a2",
+   "sha1_webp": "ea0ff1ebe0ab81da15008778847f523773af6621"
+  },
+  "segunda-feira": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/020 - SEGUNDA-FEIRA.mp4#t2",
+   "sha1_mp4": "94207fd58742c3a57f4109e814f204c266dfe025",
+   "sha1_webp": "c81e734af8232a0a5b8488c062b17f5d5427babe"
+  },
+  "semana": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/016 - SEMANA.mp4#t2",
+   "sha1_mp4": "f961fdab871185eb825c0e4d03b7f6881d7081af",
+   "sha1_webp": "958c672ada547ef11904d463ebcc292386481a11"
+  },
+  "sempre": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/014 - SEMPRE.mp4#t2",
+   "sha1_mp4": "eb0a5e029e5511cbfb0385bad85446446a8bf898",
+   "sha1_webp": "7f5b1878bf2b244ab0d01b5b99a5c06513ccf378"
+  },
+  "sentar": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/055 - SENTAR.mp4#t2",
+   "sha1_mp4": "c93aab233cd3a6d3a14ea7780efaa07ba332014f",
+   "sha1_webp": "befea0686e45644820464ad137c47353f363a074"
+  },
+  "sexta-feira": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/024 - SEXTA-FEIRA.mp4#t2",
+   "sha1_mp4": "fca9dab97d5872c6ee85371433de0b2049266ac8",
+   "sha1_webp": "08d51ca37474b7f66c77be5e318e9afe403d346b"
+  },
+  "ter": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/041 - TER.mp4#t2",
+   "sha1_mp4": "45ed03a9907fe8af0bfb4b55544a759f08101a1f",
+   "sha1_webp": "ea73c8208c5709267ffb6a2c45ea446db54fed5f"
+  },
+  "terca-feira": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/021 - TERÇA-FEIRA.mp4#t2",
+   "sha1_mp4": "a9855c106a081cdea5dceeebddf1e3bd1938b8db",
+   "sha1_webp": "4965621ae46bd0665ecebde859008068696811d6"
+  },
+  "vir": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/040 - VIR.mp4#t2",
+   "sha1_mp4": "7e2fbdebfa1044abe186bae5b81d75dde0dcc1a8",
+   "sha1_webp": "0f6ca5536d047e452432439390e610be7a44c888"
+  },
+  "voces": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-02/028 - VOCÊS.mp4#t2",
+   "sha1_mp4": "d2f867aedbd52d24d1ba40e208c5b58801215e16",
+   "sha1_webp": "9ade47a8535e690d1a2e294eceab29abbf774741"
+  },
+  "abril": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/004 - ABRIL.mp4#t2",
+   "sha1_mp4": "5d87bebe707162958522e0ddea5115dc6c1b291d",
+   "sha1_webp": "931ffeabf99f9aaa96bbe0ee5155cfda19f95b25"
+  },
+  "agosto": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/008 - AGOSTO.mp4#t2",
+   "sha1_mp4": "157f70d87327043611cc0e928c68bc291a28892e",
+   "sha1_webp": "0df3ed25917f41ee608672b760e5f29a389b4617"
+  },
+  "bom": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/028 - BOM.mp4#t2",
+   "sha1_mp4": "ba379e2727f469b42bce17d3d7c5c43c9d73959e",
+   "sha1_webp": "0b2120f6f623d8735c834f2349fb024277ec7d51"
+  },
+  "bonito": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/026 - BONITO.mp4#t2",
+   "sha1_mp4": "a1206a6f7d0ec115e76df5ac4188f25c958b54b1",
+   "sha1_webp": "8aa1b753d7f8b7417c3a8579be65ddf1d135e3ab"
+  },
+  "dezembro": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/012 - DEZEMBRO.mp4#t2",
+   "sha1_mp4": "24f7c036355f24716d766711f7c0c2e8f1bbea7a",
+   "sha1_webp": "89129843c9c468036a4040338e2b1804465866c6"
+  },
+  "esposa": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/022 - ESPOSA.mp4#t2",
+   "sha1_mp4": "4e0b59a1abcf3e23214caa2c4f51afab01edd18a",
+   "sha1_webp": "3c6b1849f7b334b1f8ff946261e2500a62c6cec8"
+  },
+  "feio": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/027 - FEIO.mp4#t2",
+   "sha1_mp4": "df3a5ea65fa4eb29c64a2aab826c50361587e8e2",
+   "sha1_webp": "d34e93f42d4ae104fe5d23be9afa2e9ba03aff4c"
+  },
+  "fevereiro": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/002 - FEVEREIRO.mp4#t2",
+   "sha1_mp4": "95f7aaadba7e94eca021b06820f6acdc3b6bc857",
+   "sha1_webp": "e40d05ed80a431c455a1f25005c48fad7d5e8431"
+  },
+  "grande": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/024 - GRANDE.mp4#t2",
+   "sha1_mp4": "889a8f588bd35c0badac8dfd2897774779fc6f24",
+   "sha1_webp": "1297c1c33ddf78e03d2d50b2460df5d28b911d65"
+  },
+  "julho": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/007 - JULHO.mp4#t2",
+   "sha1_mp4": "e4b91d2479e48dcff7cb4e7e4e35c20d647bf698",
+   "sha1_webp": "724d4da981df4eb6366edce26f97ecc6a37612ce"
+  },
+  "junho": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/006 - JUNHO.mp4#t2",
+   "sha1_mp4": "3aa0a246a70e9f2a0f5780448e778121632a177e",
+   "sha1_webp": "4cff1b5b31b0f7f67002795557006e3cef2d473a"
+  },
+  "maio": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/005 - MAIO.mp4#t2",
+   "sha1_mp4": "11c0c1ae8f6d23d917164fb62b6d7165a6e1f80f",
+   "sha1_webp": "a2e14a9d7b03ad88fa22da4da57ec90c37279430"
+  },
+  "marco": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/003 - MARÇO.mp4#t2",
+   "sha1_mp4": "3f18e6a9bc09db69f61f6c0fab1a7805d10f9565",
+   "sha1_webp": "6baa7fecf0a51f2a4fcb6b2472aedc26f7881d3e"
+  },
+  "marido": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/021 - MARIDO.mp4#t2",
+   "sha1_mp4": "b5f98a3be08a49d0f8724b3e50a8e1ad2300de3c",
+   "sha1_webp": "ae3e3b35f20ee67afa27dc9a358d7cc3f57ed285"
+  },
+  "namorada": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/020 - NAMORADA.mp4#t2",
+   "sha1_mp4": "dafee54afd91fed23d4fc098361aa1a57726b8ce",
+   "sha1_webp": "094295c83764ed4a632d1fab8ccd1c35901a5b88"
+  },
+  "namorado": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/019 - NAMORADO.mp4#t2",
+   "sha1_mp4": "140b53a64a9de33388c351bf61ad31b43734329b",
+   "sha1_webp": "85b960ebe2eddad15340c7d9d0c6636541eee87e"
+  },
+  "neta": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/018 - NETA.mp4#t2",
+   "sha1_mp4": "06567e02b4a7a3187423172e5d1de5eb6c566c36",
+   "sha1_webp": "daa0f0dcaeec6e600f26910719f24f9b15c4b0dc"
+  },
+  "neto": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/017 - NETO.mp4#t2",
+   "sha1_mp4": "947b766855b784ce864fc9d6095538a2a9ff5da2",
+   "sha1_webp": "0192f61a21846b869ecb795620f1f8223e470721"
+  },
+  "novembro": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/011 - NOVEMBRO.mp4#t2",
+   "sha1_mp4": "ed2a1ee4d4b8a21624ccf9b995fafb033d3e0a26",
+   "sha1_webp": "08cbfd60f5bf0a990b75148c43c1b4a60756c286"
+  },
+  "outubro": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/010 - OUTUBRO.mp4#t2",
+   "sha1_mp4": "a37439399f9b9bd18636aaf85929c84db008f841",
+   "sha1_webp": "5587e9dd91458dba1d4a4b2985e56cf5b20b8e75"
+  },
+  "pequeno": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/025 - PEQUENO.mp4#t2",
+   "sha1_mp4": "a015e507093677082cbb19e75018bfe7da4da5f9",
+   "sha1_webp": "f3d5d2a25418c68f3aeb011710bd019436a21ea9"
+  },
+  "prima": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/016 - PRIMA.mp4#t2",
+   "sha1_mp4": "31d37ebd4f7c785cea5c53774500df43d549492d",
+   "sha1_webp": "544a78deda3f6f6e0069ae4a99db1e08a664c279"
+  },
+  "primo": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/015 - PRIMO.mp4#t2",
+   "sha1_mp4": "e0ee8b900bc34a46b727498273bf25100f46903c",
+   "sha1_webp": "2be82bef3c3a74168523d2663e71d0a9eb2558b2"
+  },
+  "ruim": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/029 - RUIM.mp4#t2",
+   "sha1_mp4": "6d6b612527edb8497b76c2091e19feb237742349",
+   "sha1_webp": "53999dfedf7d845b94c3ed726e21804ac8d399c8"
+  },
+  "setembro": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/009 - SETEMBRO.mp4#t2",
+   "sha1_mp4": "c0b223f5d2dad4d1bd23293215dc0440a28da5cf",
+   "sha1_webp": "509a6244246e04970d77348eca05cbf8927216b1"
+  },
+  "tia": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/014 - TIA.mp4#t2",
+   "sha1_mp4": "ef9e7fb98db863abe922b56a70bfd3848795fb63",
+   "sha1_webp": "df6d64db8111dfe52e55147c9ddbab0fa3db3c29"
+  },
+  "tio": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/013 - TIO.mp4#t2",
+   "sha1_mp4": "d3bf14c7c96e27c575c6cbd9913d8c568195eace",
+   "sha1_webp": "5e39b3c73edb68dbd112b795460567c1828614d0"
+  },
+  "vizinho": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-23",
+   "origem": "sinais-estudio/lote-03/023 - VIZINHO.mp4#t2",
+   "sha1_mp4": "8b1fa9be6267e16fa42554cd1f9a4cec3eff75b8",
+   "sha1_webp": "6757f3032499b4802a5318b9f01e7a4950be2c74"
   }
  }
 }

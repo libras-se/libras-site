@@ -32,6 +32,9 @@ HERE = Path(__file__).parent
 WORK = Path(os.environ.get("SINAIS_WORK", "/Volumes/Extreme Pro/LIBRAS.SE/TRABALHOS/VIDEOS GLOSSARIO/_processamento"))
 ESTILO = HERE / "ilustracao-estilo.jpg"
 PROMPT = HERE / "ilustracao-prompt.txt"
+# personagem de cada intérprete do Estúdio (a referência manda no rosto, no cabelo e no estilo do desenho)
+PERSONAGENS = {"Kathleen Rafaella": HERE / "ilustracao-kathleen.jpg"}
+PROMPT_ESTUDIO = HERE / "ilustracao-prompt-estudio.txt"
 FPS = 30000 / 1001
 COBRE_MARCA = "drawbox=x=1020:y=15:w=250:h=70:color=0xF0FAFA:t=fill,crop=960:720:160:0"
 
@@ -76,6 +79,25 @@ def quadros(video, meta, pasta):
     return chave, seq
 
 
+def movimento(video, meta, pasta):
+    """Para os sinais do Estúdio: 6 momentos do movimento (3x2) e o close das mãos e do rosto (começo, meio, fim)."""
+    t0, t1 = trecho_ativo(meta, video)
+
+    def grade(nome, fracoes, filtro, colunas):
+        ins = sum([["-ss", f"{t0 + (t1 - t0) * f:.2f}", "-i", str(video)] for f in fracoes], [])
+        n = len(fracoes)
+        fc = "".join(f"[{i}:v]{filtro},trim=end_frame=1,setpts=PTS-STARTPTS[v{i}];" for i in range(n))
+        w, h = (640, 480) if colunas == 3 and n == 6 else (900, 780)
+        lay = "|".join(f"{i % colunas * w}_{i // colunas * h}" for i in range(n))
+        fc += "".join(f"[v{i}]" for i in range(n)) + f"xstack=inputs={n}:layout={lay}"
+        subprocess.run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", fc, "-frames:v", "1",
+                        str(pasta / nome)], check=True)
+        return pasta / nome
+
+    return (grade("seq.png", (0, .2, .4, .6, .8, 1), f"{COBRE_MARCA},scale=640:480", 3),
+            grade("close.png", (.15, .5, .85), "crop=600:520:340:60,scale=900:780:flags=lanczos", 3))
+
+
 def fonte_estudio(slug):
     """Vídeo publicado de um sinal do Estúdio e o meta mínimo que quadros() precisa (sem curva do bruto)."""
     e = json.loads((HERE / "estudio.json").read_text())["sinais"][slug]
@@ -99,12 +121,18 @@ def gerar(slug, nota="", tentativas=2, estudio=False):
     with tempfile.TemporaryDirectory() as td:
         td = Path(td)
         chave, seq = quadros(video, meta, td)
-        shutil.copy(ESTILO, td / "estilo.jpg")
+        ref, modelo, imgs = ESTILO, PROMPT, [chave, seq]
+        if estudio:
+            quem = json.loads((HERE / "estudio.json").read_text())["sinais"][slug]["interprete"]
+            ref, modelo, imgs = PERSONAGENS[quem], PROMPT_ESTUDIO, [chave, *movimento(video, meta, td)]
+        shutil.copy(ref, td / "estilo.jpg")
         extra = f"- Corrections requested by the reviewer (follow them strictly): {nota}\n" if nota else ""
-        prompt = PROMPT.read_text().replace("{{NOTA}}", extra).replace("{{SAIDA}}", "ilustracao.png")
+        prompt = modelo.read_text().replace("{{NOTA}}", extra).replace("{{SAIDA}}", "ilustracao.png")
         for _ in range(tentativas):
-            subprocess.run(["codex", "exec", "--skip-git-repo-check", "-C", str(td), "-s", "workspace-write",
-                            "-i", str(chave), "-i", str(seq), "-i", str(td / "estilo.jpg"), "-"],
+            anexos = sum([["-i", str(i)] for i in (*imgs, td / "estilo.jpg")], [])
+            m = ["-m", os.environ["CODEX_MODEL"]] if os.environ.get("CODEX_MODEL") else []
+            subprocess.run(["codex", "exec", *m, "--skip-git-repo-check", "-C", str(td), "-s", "workspace-write",
+                            *anexos, "-"],
                            input=prompt, text=True, capture_output=True, timeout=900)
             if (td / "ilustracao.png").exists():
                 break
@@ -113,8 +141,10 @@ def gerar(slug, nota="", tentativas=2, estudio=False):
         k = 1 + max([int(p.stem[1:]) for p in destino.glob("v*.png") if p.stem[1:].isdigit()] or [0])
         shutil.copy(td / "ilustracao.png", destino / f"v{k}.png")
         shutil.copy(chave, destino / f"v{k}-referencia.png")
+        if estudio:
+            shutil.copy(imgs[1], destino / f"v{k}-movimento.png")
     (destino / f"v{k}.json").write_text(json.dumps({
-        "versao": k, "tomada": n, "assinatura_video": meta["assinatura"], "nota": nota,
+        "versao": k, "tomada": n, "assinatura_video": meta["assinatura"], "nota": nota, "referencia": ref.name,
         "gerado_em": datetime.datetime.now().astimezone().isoformat(timespec="seconds")}, ensure_ascii=False))
     return slug, k
 

@@ -2736,7 +2736,7 @@
    "exemplo": "Você sabe Libras?",
    "video": "/assets/videos/sinais/libras.mp4",
    "poster": "/assets/videos/sinais/libras.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/libras.webp",
    "bytes": 78796,
    "pagina": "/sinal/libras/"
   },
@@ -3084,7 +3084,7 @@
    "exemplo": "O que você quer comer?",
    "video": "/assets/videos/sinais/o-que.mp4",
    "poster": "/assets/videos/sinais/o-que.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/o-que.webp",
    "bytes": 84496,
    "pagina": "/sinal/o-que/"
   },
@@ -3096,7 +3096,7 @@
    "exemplo": "Onde fica o banheiro?",
    "video": "/assets/videos/sinais/onde.mp4",
    "poster": "/assets/videos/sinais/onde.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/onde.webp",
    "bytes": 76691,
    "pagina": "/sinal/onde/"
   },
@@ -3108,7 +3108,7 @@
    "exemplo": "Quando é a sua viagem?",
    "video": "/assets/videos/sinais/quando.mp4",
    "poster": "/assets/videos/sinais/quando.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/quando.webp",
    "bytes": 85834,
    "pagina": "/sinal/quando/"
   },
@@ -3120,7 +3120,7 @@
    "exemplo": "Por que você está triste?",
    "video": "/assets/videos/sinais/por-que.mp4",
    "poster": "/assets/videos/sinais/por-que.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/por-que.webp",
    "bytes": 80827,
    "pagina": "/sinal/por-que/"
   },
@@ -3132,7 +3132,7 @@
    "exemplo": "Como você veio para cá?",
    "video": "/assets/videos/sinais/como.mp4",
    "poster": "/assets/videos/sinais/como.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/como.webp",
    "bytes": 103554,
    "pagina": "/sinal/como/"
   },
@@ -3144,7 +3144,7 @@
    "exemplo": "Quanto custa esta camisa?",
    "video": "/assets/videos/sinais/quanto.mp4",
    "poster": "/assets/videos/sinais/quanto.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/quanto.webp",
    "bytes": 109423,
    "pagina": "/sinal/quanto/"
   },
@@ -3156,7 +3156,7 @@
    "exemplo": "Hoje é meu aniversário.",
    "video": "/assets/videos/sinais/hoje.mp4",
    "poster": "/assets/videos/sinais/hoje.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/hoje.webp",
    "bytes": 85204,
    "pagina": "/sinal/hoje/"
   },
@@ -3168,7 +3168,7 @@
    "exemplo": "Ontem choveu muito.",
    "video": "/assets/videos/sinais/ontem.mp4",
    "poster": "/assets/videos/sinais/ontem.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/ontem.webp",
    "bytes": 92247,
    "pagina": "/sinal/ontem/"
   },
@@ -3180,7 +3180,7 @@
    "exemplo": "Amanhã eu te ligo.",
    "video": "/assets/videos/sinais/amanha.mp4",
    "poster": "/assets/videos/sinais/amanha.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/amanha.webp",
    "bytes": 119479,
    "pagina": "/sinal/amanha/"
   },
@@ -3192,7 +3192,7 @@
    "exemplo": "Agora estou ocupado.",
    "video": "/assets/videos/sinais/agora.mp4",
    "poster": "/assets/videos/sinais/agora.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/agora.webp",
    "bytes": 79058,
    "pagina": "/sinal/agora/"
   },
@@ -3204,7 +3204,7 @@
    "exemplo": "Depois do almoço eu lavo a louça.",
    "video": "/assets/videos/sinais/depois.mp4",
    "poster": "/assets/videos/sinais/depois.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/depois.webp",
    "bytes": 81497,
    "pagina": "/sinal/depois/"
   },
@@ -3216,7 +3216,7 @@
    "exemplo": "Lave as mãos antes de comer.",
    "video": "/assets/videos/sinais/antes.mp4",
    "poster": "/assets/videos/sinais/antes.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/antes.webp",
    "bytes": 95246,
    "pagina": "/sinal/antes/"
   },
@@ -3228,7 +3228,7 @@
    "exemplo": "Ela sempre chega cedo.",
    "video": "/assets/videos/sinais/sempre.mp4",
    "poster": "/assets/videos/sinais/sempre.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sempre.webp",
    "bytes": 80150,
    "pagina": "/sinal/sempre/"
   },
@@ -3240,7 +3240,7 @@
    "exemplo": "Eu nunca andei de avião.",
    "video": "/assets/videos/sinais/nunca.mp4",
    "poster": "/assets/videos/sinais/nunca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/nunca.webp",
    "bytes": 91813,
    "pagina": "/sinal/nunca/"
   },
@@ -3252,7 +3252,7 @@
    "exemplo": "A semana passou rápido.",
    "video": "/assets/videos/sinais/semana.mp4",
    "poster": "/assets/videos/sinais/semana.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/semana.webp",
    "bytes": 106670,
    "pagina": "/sinal/semana/"
   },
@@ -3264,7 +3264,7 @@
    "exemplo": "O aluguel vence no começo do mês.",
    "video": "/assets/videos/sinais/mes.mp4",
    "poster": "/assets/videos/sinais/mes.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/mes.webp",
    "bytes": 116038,
    "pagina": "/sinal/mes/"
   },
@@ -3276,7 +3276,7 @@
    "exemplo": "Este ano vou aprender Libras.",
    "video": "/assets/videos/sinais/ano.mp4",
    "poster": "/assets/videos/sinais/ano.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/ano.webp",
    "bytes": 112467,
    "pagina": "/sinal/ano/"
   },
@@ -3288,7 +3288,7 @@
    "exemplo": "Que horas são?",
    "video": "/assets/videos/sinais/hora.mp4",
    "poster": "/assets/videos/sinais/hora.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/hora.webp",
    "bytes": 89829,
    "pagina": "/sinal/hora/"
   },
@@ -3300,7 +3300,7 @@
    "exemplo": "A aula começa na segunda-feira.",
    "video": "/assets/videos/sinais/segunda-feira.mp4",
    "poster": "/assets/videos/sinais/segunda-feira.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/segunda-feira.webp",
    "bytes": 96946,
    "pagina": "/sinal/segunda-feira/"
   },
@@ -3312,7 +3312,7 @@
    "exemplo": "Tenho dentista na terça-feira.",
    "video": "/assets/videos/sinais/terca-feira.mp4",
    "poster": "/assets/videos/sinais/terca-feira.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/terca-feira.webp",
    "bytes": 95073,
    "pagina": "/sinal/terca-feira/"
   },
@@ -3324,7 +3324,7 @@
    "exemplo": "Quarta-feira tem jogo na televisão.",
    "video": "/assets/videos/sinais/quarta-feira.mp4",
    "poster": "/assets/videos/sinais/quarta-feira.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/quarta-feira.webp",
    "bytes": 96419,
    "pagina": "/sinal/quarta-feira/"
   },
@@ -3336,7 +3336,7 @@
    "exemplo": "A feira do bairro é na quinta-feira.",
    "video": "/assets/videos/sinais/quinta-feira.mp4",
    "poster": "/assets/videos/sinais/quinta-feira.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/quinta-feira.webp",
    "bytes": 109045,
    "pagina": "/sinal/quinta-feira/"
   },
@@ -3348,7 +3348,7 @@
    "exemplo": "Sexta-feira vamos sair para jantar.",
    "video": "/assets/videos/sinais/sexta-feira.mp4",
    "poster": "/assets/videos/sinais/sexta-feira.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sexta-feira.webp",
    "bytes": 97778,
    "pagina": "/sinal/sexta-feira/"
   },
@@ -3372,7 +3372,7 @@
    "exemplo": "Domingo almoçamos na casa da minha avó.",
    "video": "/assets/videos/sinais/domingo.mp4",
    "poster": "/assets/videos/sinais/domingo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/domingo.webp",
    "bytes": 106366,
    "pagina": "/sinal/domingo/"
   },
@@ -3516,7 +3516,7 @@
    "exemplo": "Nós vamos ao cinema.",
    "video": "/assets/videos/sinais/nos.mp4",
    "poster": "/assets/videos/sinais/nos.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/nos.webp",
    "bytes": 92394,
    "pagina": "/sinal/nos/"
   },
@@ -3540,7 +3540,7 @@
    "exemplo": "Eles moram no interior.",
    "video": "/assets/videos/sinais/eles.mp4",
    "poster": "/assets/videos/sinais/eles.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/eles.webp",
    "bytes": 100420,
    "pagina": "/sinal/eles/"
   },
@@ -3552,7 +3552,7 @@
    "exemplo": "Oi, tudo bem?",
    "video": "/assets/videos/sinais/oi.mp4",
    "poster": "/assets/videos/sinais/oi.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/oi.webp",
    "bytes": 95169,
    "pagina": "/sinal/oi/"
   },
@@ -3564,7 +3564,7 @@
    "exemplo": "Até logo, nos vemos amanhã!",
    "video": "/assets/videos/sinais/ate-logo.mp4",
    "poster": "/assets/videos/sinais/ate-logo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/ate-logo.webp",
    "bytes": 112707,
    "pagina": "/sinal/ate-logo/"
   },
@@ -3576,7 +3576,7 @@
    "exemplo": "Prazer em conhecer você!",
    "video": "/assets/videos/sinais/prazer-em-conhecer.mp4",
    "poster": "/assets/videos/sinais/prazer-em-conhecer.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/prazer-em-conhecer.webp",
    "bytes": 119002,
    "pagina": "/sinal/prazer-em-conhecer/"
   },
@@ -3588,7 +3588,7 @@
    "exemplo": "Entendi, obrigado!",
    "video": "/assets/videos/sinais/entendi.mp4",
    "poster": "/assets/videos/sinais/entendi.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/entendi.webp",
    "bytes": 104260,
    "pagina": "/sinal/entendi/"
   },
@@ -3600,7 +3600,7 @@
    "exemplo": "Não entendi a pergunta.",
    "video": "/assets/videos/sinais/nao-entendi.mp4",
    "poster": "/assets/videos/sinais/nao-entendi.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/nao-entendi.webp",
    "bytes": 121029,
    "pagina": "/sinal/nao-entendi/"
   },
@@ -3636,7 +3636,7 @@
    "exemplo": "Eu quero água.",
    "video": "/assets/videos/sinais/querer.mp4",
    "poster": "/assets/videos/sinais/querer.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/querer.webp",
    "bytes": 102672,
    "pagina": "/sinal/querer/"
   },
@@ -3660,7 +3660,7 @@
    "exemplo": "Eu vou à escola de ônibus.",
    "video": "/assets/videos/sinais/ir.mp4",
    "poster": "/assets/videos/sinais/ir.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/ir.webp",
    "bytes": 89491,
    "pagina": "/sinal/ir/"
   },
@@ -3744,7 +3744,7 @@
    "exemplo": "Eu leio antes de dormir.",
    "video": "/assets/videos/sinais/ler.mp4",
    "poster": "/assets/videos/sinais/ler.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/ler.webp",
    "bytes": 109652,
    "pagina": "/sinal/ler/"
   },
@@ -3804,7 +3804,7 @@
    "exemplo": "Já paguei a conta de luz.",
    "video": "/assets/videos/sinais/pagar.mp4",
    "poster": "/assets/videos/sinais/pagar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/pagar.webp",
    "bytes": 102088,
    "pagina": "/sinal/pagar/"
   },

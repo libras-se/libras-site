@@ -3360,7 +3360,7 @@
    "exemplo": "Sábado vou à praia.",
    "video": "/assets/videos/sinais/sabado.mp4",
    "poster": "/assets/videos/sinais/sabado.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sabado.webp",
    "bytes": 89265,
    "pagina": "/sinal/sabado/"
   },
@@ -3408,7 +3408,7 @@
    "exemplo": "O feriado é em abril.",
    "video": "/assets/videos/sinais/abril.mp4",
    "poster": "/assets/videos/sinais/abril.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/abril.webp",
    "bytes": 126414,
    "pagina": "/sinal/abril/"
   },
@@ -3504,7 +3504,7 @@
    "exemplo": "Em dezembro a família se reúne.",
    "video": "/assets/videos/sinais/dezembro.mp4",
    "poster": "/assets/videos/sinais/dezembro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/dezembro.webp",
    "bytes": 108315,
    "pagina": "/sinal/dezembro/"
   },
@@ -3528,7 +3528,7 @@
    "exemplo": "Vocês querem almoçar agora?",
    "video": "/assets/videos/sinais/voces.mp4",
    "poster": "/assets/videos/sinais/voces.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/voces.webp",
    "bytes": 93312,
    "pagina": "/sinal/voces/"
   },
@@ -3612,7 +3612,7 @@
    "exemplo": "Pode repetir, por favor?",
    "video": "/assets/videos/sinais/repetir.mp4",
    "poster": "/assets/videos/sinais/repetir.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/repetir.webp",
    "bytes": 83268,
    "pagina": "/sinal/repetir/"
   },
@@ -3648,7 +3648,7 @@
    "exemplo": "Preciso de ajuda.",
    "video": "/assets/videos/sinais/precisar.mp4",
    "poster": "/assets/videos/sinais/precisar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/precisar.webp",
    "bytes": 121408,
    "pagina": "/sinal/precisar/"
   },
@@ -3672,7 +3672,7 @@
    "exemplo": "Você vem à minha festa?",
    "video": "/assets/videos/sinais/vir.mp4",
    "poster": "/assets/videos/sinais/vir.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/vir.webp",
    "bytes": 90584,
    "pagina": "/sinal/vir/"
   },
@@ -3684,7 +3684,7 @@
    "exemplo": "Eu tenho dois gatos.",
    "video": "/assets/videos/sinais/ter.mp4",
    "poster": "/assets/videos/sinais/ter.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/ter.webp",
    "bytes": 103441,
    "pagina": "/sinal/ter/"
   },
@@ -3696,7 +3696,7 @@
    "exemplo": "Eu sei nadar.",
    "video": "/assets/videos/sinais/saber.mp4",
    "poster": "/assets/videos/sinais/saber.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/saber.webp",
    "bytes": 114262,
    "pagina": "/sinal/saber/"
   },
@@ -3708,7 +3708,7 @@
    "exemplo": "Você entende Libras?",
    "video": "/assets/videos/sinais/entender.mp4",
    "poster": "/assets/videos/sinais/entender.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/entender.webp",
    "bytes": 117890,
    "pagina": "/sinal/entender/"
   },
@@ -3720,7 +3720,7 @@
    "exemplo": "Beba bastante água.",
    "video": "/assets/videos/sinais/beber.mp4",
    "poster": "/assets/videos/sinais/beber.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/beber.webp",
    "bytes": 94364,
    "pagina": "/sinal/beber/"
   },
@@ -3732,7 +3732,7 @@
    "exemplo": "As crianças brincam no quintal.",
    "video": "/assets/videos/sinais/brincar.mp4",
    "poster": "/assets/videos/sinais/brincar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/brincar.webp",
    "bytes": 125476,
    "pagina": "/sinal/brincar/"
   },
@@ -3756,7 +3756,7 @@
    "exemplo": "Escreva seu nome aqui.",
    "video": "/assets/videos/sinais/escrever.mp4",
    "poster": "/assets/videos/sinais/escrever.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/escrever.webp",
    "bytes": 104642,
    "pagina": "/sinal/escrever/"
   },
@@ -3768,7 +3768,7 @@
    "exemplo": "Preciso pensar um pouco.",
    "video": "/assets/videos/sinais/pensar.mp4",
    "poster": "/assets/videos/sinais/pensar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/pensar.webp",
    "bytes": 109279,
    "pagina": "/sinal/pensar/"
   },
@@ -3780,7 +3780,7 @@
    "exemplo": "Você conhece o meu primo?",
    "video": "/assets/videos/sinais/conhecer.mp4",
    "poster": "/assets/videos/sinais/conhecer.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/conhecer.webp",
    "bytes": 100994,
    "pagina": "/sinal/conhecer/"
   },
@@ -3792,7 +3792,7 @@
    "exemplo": "Vou comprar frutas.",
    "video": "/assets/videos/sinais/comprar.mp4",
    "poster": "/assets/videos/sinais/comprar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/comprar.webp",
    "bytes": 94969,
    "pagina": "/sinal/comprar/"
   },
@@ -3816,7 +3816,7 @@
    "exemplo": "Espere um pouco, por favor.",
    "video": "/assets/videos/sinais/esperar.mp4",
    "poster": "/assets/videos/sinais/esperar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/esperar.webp",
    "bytes": 116201,
    "pagina": "/sinal/esperar/"
   },
@@ -3828,7 +3828,7 @@
    "exemplo": "Abra a janela, está calor.",
    "video": "/assets/videos/sinais/abrir.mp4",
    "poster": "/assets/videos/sinais/abrir.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/abrir.webp",
    "bytes": 89986,
    "pagina": "/sinal/abrir/"
   },
@@ -3840,7 +3840,7 @@
    "exemplo": "Feche a porta, por favor.",
    "video": "/assets/videos/sinais/fechar.mp4",
    "poster": "/assets/videos/sinais/fechar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/fechar.webp",
    "bytes": 78142,
    "pagina": "/sinal/fechar/"
   },
@@ -3852,7 +3852,7 @@
    "exemplo": "Pode sentar aqui.",
    "video": "/assets/videos/sinais/sentar.mp4",
    "poster": "/assets/videos/sinais/sentar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sentar.webp",
    "bytes": 105606,
    "pagina": "/sinal/sentar/"
   },
@@ -3888,7 +3888,7 @@
    "exemplo": "Vamos assistir a um filme?",
    "video": "/assets/videos/sinais/assistir.mp4",
    "poster": "/assets/videos/sinais/assistir.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/assistir.webp",
    "bytes": 113598,
    "pagina": "/sinal/assistir/"
   },
@@ -4092,7 +4092,7 @@
    "exemplo": "O filme é bom.",
    "video": "/assets/videos/sinais/bom.mp4",
    "poster": "/assets/videos/sinais/bom.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bom.webp",
    "bytes": 115806,
    "pagina": "/sinal/bom/"
   },

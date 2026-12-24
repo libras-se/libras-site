@@ -3384,7 +3384,7 @@
    "exemplo": "As aulas começam em fevereiro.",
    "video": "/assets/videos/sinais/fevereiro.mp4",
    "poster": "/assets/videos/sinais/fevereiro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/fevereiro.webp",
    "bytes": 125052,
    "pagina": "/sinal/fevereiro/"
   },
@@ -3432,7 +3432,7 @@
    "exemplo": "A quadrilha da escola é em junho.",
    "video": "/assets/videos/sinais/junho.mp4",
    "poster": "/assets/videos/sinais/junho.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/junho.webp",
    "bytes": 144063,
    "pagina": "/sinal/junho/"
   },
@@ -3444,7 +3444,7 @@
    "exemplo": "As férias são em julho.",
    "video": "/assets/videos/sinais/julho.mp4",
    "poster": "/assets/videos/sinais/julho.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/julho.webp",
    "bytes": 131371,
    "pagina": "/sinal/julho/"
   },
@@ -3456,7 +3456,7 @@
    "exemplo": "O Dia dos Pais é em agosto.",
    "video": "/assets/videos/sinais/agosto.mp4",
    "poster": "/assets/videos/sinais/agosto.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/agosto.webp",
    "bytes": 137153,
    "pagina": "/sinal/agosto/"
   },
@@ -3480,7 +3480,7 @@
    "exemplo": "O Dia das Crianças é em outubro.",
    "video": "/assets/videos/sinais/outubro.mp4",
    "poster": "/assets/videos/sinais/outubro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/outubro.webp",
    "bytes": 95472,
    "pagina": "/sinal/outubro/"
   },
@@ -3492,7 +3492,7 @@
    "exemplo": "Novembro tem dois feriados nacionais ou mais.",
    "video": "/assets/videos/sinais/novembro.mp4",
    "poster": "/assets/videos/sinais/novembro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/novembro.webp",
    "bytes": 107462,
    "pagina": "/sinal/novembro/"
   },
@@ -3624,7 +3624,7 @@
    "exemplo": "Bom apetite a todos!",
    "video": "/assets/videos/sinais/bom-apetite.mp4",
    "poster": "/assets/videos/sinais/bom-apetite.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bom-apetite.webp",
    "bytes": 133568,
    "pagina": "/sinal/bom-apetite/"
   },
@@ -3864,7 +3864,7 @@
    "exemplo": "Eu ando no parque de manhã.",
    "video": "/assets/videos/sinais/andar.mp4",
    "poster": "/assets/videos/sinais/andar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/andar.webp",
    "bytes": 89905,
    "pagina": "/sinal/andar/"
   },
@@ -3876,7 +3876,7 @@
    "exemplo": "Vamos jogar bola?",
    "video": "/assets/videos/sinais/jogar.mp4",
    "poster": "/assets/videos/sinais/jogar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/jogar.webp",
    "bytes": 132592,
    "pagina": "/sinal/jogar/"
   },
@@ -3912,7 +3912,7 @@
    "exemplo": "Meu tio mora em Goiás.",
    "video": "/assets/videos/sinais/tio.mp4",
    "poster": "/assets/videos/sinais/tio.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/tio.webp",
    "bytes": 138016,
    "pagina": "/sinal/tio/"
   },
@@ -3924,7 +3924,7 @@
    "exemplo": "Minha tia faz um bolo ótimo.",
    "video": "/assets/videos/sinais/tia.mp4",
    "poster": "/assets/videos/sinais/tia.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/tia.webp",
    "bytes": 141524,
    "pagina": "/sinal/tia/"
   },
@@ -3936,7 +3936,7 @@
    "exemplo": "Meu primo tem a minha idade.",
    "video": "/assets/videos/sinais/primo.mp4",
    "poster": "/assets/videos/sinais/primo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/primo.webp",
    "bytes": 136642,
    "pagina": "/sinal/primo/"
   },
@@ -3948,7 +3948,7 @@
    "exemplo": "Minha prima vai se casar.",
    "video": "/assets/videos/sinais/prima.mp4",
    "poster": "/assets/videos/sinais/prima.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/prima.webp",
    "bytes": 151221,
    "pagina": "/sinal/prima/"
   },
@@ -3960,7 +3960,7 @@
    "exemplo": "O neto visita os avós aos domingos.",
    "video": "/assets/videos/sinais/neto.mp4",
    "poster": "/assets/videos/sinais/neto.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/neto.webp",
    "bytes": 154720,
    "pagina": "/sinal/neto/"
   },
@@ -3972,7 +3972,7 @@
    "exemplo": "A neta ajuda a avó no jardim.",
    "video": "/assets/videos/sinais/neta.mp4",
    "poster": "/assets/videos/sinais/neta.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/neta.webp",
    "bytes": 129087,
    "pagina": "/sinal/neta/"
   },
@@ -4008,7 +4008,7 @@
    "exemplo": "Meu marido trabalha à noite.",
    "video": "/assets/videos/sinais/marido.mp4",
    "poster": "/assets/videos/sinais/marido.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/marido.webp",
    "bytes": 143295,
    "pagina": "/sinal/marido/"
   },
@@ -4020,7 +4020,7 @@
    "exemplo": "Minha esposa é intérprete de Libras.",
    "video": "/assets/videos/sinais/esposa.mp4",
    "poster": "/assets/videos/sinais/esposa.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/esposa.webp",
    "bytes": 133959,
    "pagina": "/sinal/esposa/"
   },
@@ -4032,7 +4032,7 @@
    "exemplo": "O vizinho tem um cachorro.",
    "video": "/assets/videos/sinais/vizinho.mp4",
    "poster": "/assets/videos/sinais/vizinho.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/vizinho.webp",
    "bytes": 163227,
    "pagina": "/sinal/vizinho/"
   },

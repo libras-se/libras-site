@@ -6,7 +6,7 @@
  * - Formulário "a gente escuta": vai para o CRM por LibrasLead.send (formType
  *   budget, POST /v1/crm/lead-capture). Com a api fora, o lead não se perde:
  *   a tela de sucesso oferece o WhatsApp já com o resumo do pedido.
- * - Reunião e orçamento vivem no HUET (rotas autenticadas do dashboard; quem não
+ * - Reunião e orçamento vivem na plataforma (rotas autenticadas do dashboard; quem não
  *   tem conta passa pelo login e volta para a mesma tela pelo callbackUrl).
  * - Dock fixo, barra de progresso, contadores, linha do passo a passo e eventos GA4.
  */

@@ -1051,7 +1051,11 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-02/059 - COZINHAR.mp4#t1",
    "sha1_mp4": "8eca4895e6528d0828a7f355508cc454a44bcde0",
-   "sha1_webp": "59a150546703c07683681dca0470d0e902c49f9e"
+   "sha1_webp": "59a150546703c07683681dca0470d0e902c49f9e",
+   "ilustracao": {
+    "versao": 3,
+    "sha1_webp": "0ee7a57bef61fee1bf638b83d21ba988150f58c7"
+   }
   },
   "depois": {
    "interprete": "Kathleen Rafaella",
@@ -1564,7 +1568,11 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/026 - BONITO.mp4#t2",
    "sha1_mp4": "a1206a6f7d0ec115e76df5ac4188f25c958b54b1",
-   "sha1_webp": "8aa1b753d7f8b7417c3a8579be65ddf1d135e3ab"
+   "sha1_webp": "8aa1b753d7f8b7417c3a8579be65ddf1d135e3ab",
+   "ilustracao": {
+    "versao": 3,
+    "sha1_webp": "5fd5c4a355a4ef899a176db6b67c51a33aab5d65"
+   }
   },
   "dezembro": {
    "interprete": "Kathleen Rafaella",
@@ -1681,14 +1689,22 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/020 - NAMORADA.mp4#t2",
    "sha1_mp4": "dafee54afd91fed23d4fc098361aa1a57726b8ce",
-   "sha1_webp": "094295c83764ed4a632d1fab8ccd1c35901a5b88"
+   "sha1_webp": "094295c83764ed4a632d1fab8ccd1c35901a5b88",
+   "ilustracao": {
+    "versao": 3,
+    "sha1_webp": "d9d69ee6b857f2ce6ffdfe4d2bf46dba5c865fed"
+   }
   },
   "namorado": {
    "interprete": "Kathleen Rafaella",
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/019 - NAMORADO.mp4#t2",
    "sha1_mp4": "140b53a64a9de33388c351bf61ad31b43734329b",
-   "sha1_webp": "85b960ebe2eddad15340c7d9d0c6636541eee87e"
+   "sha1_webp": "85b960ebe2eddad15340c7d9d0c6636541eee87e",
+   "ilustracao": {
+    "versao": 3,
+    "sha1_webp": "926a9690537cb0409cde53573e2c92e6fa7ae54a"
+   }
   },
   "neta": {
    "interprete": "Kathleen Rafaella",
@@ -1783,7 +1799,11 @@
    "publicado_em": "2026-12-23",
    "origem": "sinais-estudio/lote-03/009 - SETEMBRO.mp4#t2",
    "sha1_mp4": "c0b223f5d2dad4d1bd23293215dc0440a28da5cf",
-   "sha1_webp": "509a6244246e04970d77348eca05cbf8927216b1"
+   "sha1_webp": "509a6244246e04970d77348eca05cbf8927216b1",
+   "ilustracao": {
+    "versao": 3,
+    "sha1_webp": "f544f66e792ce5651337a6125eb57982c00107d9"
+   }
   },
   "tia": {
    "interprete": "Kathleen Rafaella",

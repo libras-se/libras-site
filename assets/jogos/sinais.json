@@ -1,7 +1,7 @@
 {
  "_leia": "Gerado por tools/aprender/build.py (catalogo_jogos). Não edite à mão: edite sinal/sinais.json e tools/aprender/palavras.json.",
  "versao": 1,
- "atualizado_em": "2026-12-23",
+ "atualizado_em": "2026-12-24",
  "base": "https://libras.se",
  "interprete": "Bruna Garcia, TILS da LIBRAS.SE",
  "categorias": [
@@ -3468,7 +3468,7 @@
    "exemplo": "A primavera começa em setembro.",
    "video": "/assets/videos/sinais/setembro.mp4",
    "poster": "/assets/videos/sinais/setembro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/setembro.webp",
    "bytes": 102313,
    "pagina": "/sinal/setembro/"
   },
@@ -3900,7 +3900,7 @@
    "exemplo": "Meu pai cozinha muito bem.",
    "video": "/assets/videos/sinais/cozinhar.mp4",
    "poster": "/assets/videos/sinais/cozinhar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/cozinhar.webp",
    "bytes": 111969,
    "pagina": "/sinal/cozinhar/"
   },
@@ -3984,7 +3984,7 @@
    "exemplo": "Meu namorado é surdo.",
    "video": "/assets/videos/sinais/namorado.mp4",
    "poster": "/assets/videos/sinais/namorado.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/namorado.webp",
    "bytes": 144458,
    "pagina": "/sinal/namorado/"
   },
@@ -3996,7 +3996,7 @@
    "exemplo": "Minha namorada mora perto.",
    "video": "/assets/videos/sinais/namorada.mp4",
    "poster": "/assets/videos/sinais/namorada.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/namorada.webp",
    "bytes": 156543,
    "pagina": "/sinal/namorada/"
   },
@@ -4068,7 +4068,7 @@
    "exemplo": "Seu cabelo está bonito.",
    "video": "/assets/videos/sinais/bonito.mp4",
    "poster": "/assets/videos/sinais/bonito.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bonito.webp",
    "bytes": 117645,
    "pagina": "/sinal/bonito/"
   },

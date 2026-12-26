@@ -96,8 +96,8 @@
    "sha1_mp4": "f1010e01f3016260b737164014cde01d961dcc64",
    "sha1_webp": "c2100c7ef0fa7df69c3f05810520dc9fc75078de",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "6245c3e9db5567e8a45593e57259db7779c3bdeb"
+    "versao": 3,
+    "sha1_webp": "b351304b2c5daec0cfe6f0acfc2d3d3ad7a9410e"
    }
   },
   "biblioteca": {
@@ -316,8 +316,8 @@
    "sha1_mp4": "7a551b2213d137fb9f1225dd00ddcda2145ac252",
    "sha1_webp": "b936173c585dd31332b8a5f2476a97ef7bab3de4",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "840a51d6c5cedc73508cc3613679c1fcb1dd32ed"
+    "versao": 2,
+    "sha1_webp": "f5d0ef9748d6ad0f41973cefa5a565574372fed1"
    }
   },
   "descanso": {
@@ -404,8 +404,8 @@
    "sha1_mp4": "0a68a59dd5969bdd340079f29f2f27f0786469e0",
    "sha1_webp": "ab9180d13b873415190428e2dc41e7119087d888",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "0b2c986d7b35a9c2d915b2ca25fe398fdb35e5a5"
+    "versao": 2,
+    "sha1_webp": "e91d0e9ed85c174c68394611014fe2a3a870c90a"
    }
   },
   "festa-junina": {
@@ -503,8 +503,8 @@
    "sha1_mp4": "9c9c15b6df65d0ac1c06dfedf856b0b465093e20",
    "sha1_webp": "ac5cf4925ce36d4cc7912481eafb55855a34ffdc",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "178fc9fa888436f42bf69ceb3bab9dd1c90e704f"
+    "versao": 2,
+    "sha1_webp": "831f4c51870f02241581f2b8c5d3e52f27d5d4ae"
    }
   },
   "helicoptero": {
@@ -591,8 +591,8 @@
    "sha1_mp4": "2cc11e20b038356bc302f2c14c2ca60e3d17ccce",
    "sha1_webp": "88796f6ca99c558ab543c345ec279d78729d55eb",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "8714843ab9c310c4ec465895e557ca69097cb7eb"
+    "versao": 2,
+    "sha1_webp": "68c9d0431ccdebd213dde4c92d396c1934d2ab4c"
    }
   },
   "malvada": {
@@ -636,7 +636,7 @@
    "sha1_webp": "2f000944ab43852baf8a7f80f855bd3a63a300ba",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "62417d413e6efadaf541e113cbc8812deca8af42"
+    "sha1_webp": "802a01b0a91b85ce80b4098874120b999cc6197c"
    }
   },
   "morango-do-amor": {
@@ -658,7 +658,7 @@
    "sha1_webp": "80fed09644311df9ab2a37d39e2404c56639459b",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "a7f594bb9cfa86a0d0f890bedc86e061ba5079b8"
+    "sha1_webp": "2534d27bd1d3f804fe2e271dd3bb2ff69f74ba69"
    }
   },
   "nojo": {
@@ -669,7 +669,7 @@
    "sha1_webp": "6b9d921b0e2e1461a79ec4a50468d62f9dae2aa7",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "3db6c3da3b1c4eb5ad97217d1662ed48c579f39d"
+    "sha1_webp": "9885726666c02275c19194b4b0143aa3b0660130"
    }
   },
   "pacoca": {
@@ -691,7 +691,7 @@
    "sha1_webp": "ff8ad5517f6dbaed73f69b4f1d30ec6139fa2c60",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "54f3d50508761adbd1b6e7aa7185a8a5cad2432d"
+    "sha1_webp": "48f7de11e0cde6317925345d7322b9f6501fc5bb"
    }
   },
   "pipoca": {
@@ -702,7 +702,7 @@
    "sha1_webp": "07df2103a45c6b1ca6a3ba0c0eab031109544f46",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "8a3a35edc88af76ee9c987402b2ee674ccdaf5dd"
+    "sha1_webp": "d4f52f97501df36b17e432fc2c6bfce7ced68b73"
    }
   },
   "pizza": {
@@ -713,7 +713,7 @@
    "sha1_webp": "3be3c21445be90f90e6751c4cb6614a77f0ec456",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "446fe9faa4a8d7a50f1d5f5f746b421edc09d77e"
+    "sha1_webp": "fd4133fc1d02c73ac4970e27e28f39842009566c"
    }
   },
   "por-favor": {
@@ -724,7 +724,7 @@
    "sha1_webp": "57ba4db87671dfbcf845059128ee3c41e1fd2e64",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "799e18d0c7c26c3255f46ae2e3c0a372bcffa494"
+    "sha1_webp": "d0df8ed9b0222b723640883b50f4cb011f46f40b"
    }
   },
   "predio": {
@@ -746,7 +746,7 @@
    "sha1_webp": "246c95141beaed339cde6da4046aa1ef51ff174a",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "177bfe800376a33e15db22295e181da3d7b7dffd"
+    "sha1_webp": "d9172182864ff86e7e336ab83151ac217eecc201"
    }
   },
   "rio": {
@@ -768,7 +768,7 @@
    "sha1_webp": "3a474f0c1a4938287dfbea75b05e8808b98b8fa7",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "695b6ceafe371aecd942989a743d0ace7a5b58a9"
+    "sha1_webp": "4ddef08815e49afcbea4c1df2232318aed7465bf"
    }
   },
   "samba": {
@@ -779,7 +779,7 @@
    "sha1_webp": "fc1cb8b830ae97fe48a6c3475e01aa1296dd6e4c",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "4455e501af8a41ad6aa41defae225b6362a23085"
+    "sha1_webp": "59a5af1133cd9a1915cf9b8326d54641bbba6671"
    }
   },
   "skate": {
@@ -812,7 +812,7 @@
    "sha1_webp": "75cf340b823944ee9cddcb6c09ca1fbe5394eb68",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "78c1b6ab2ac992685ca8673b755ef1167b64821e"
+    "sha1_webp": "eca2200aad716ddb907a7ef535278e44b3fb13c4"
    }
   },
   "televisao": {
@@ -823,7 +823,7 @@
    "sha1_webp": "601170a2889b11a3581e6e5a5a749fb07e877852",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "25be6915875ffaba2027467aba7f5b9e2ecfb57d"
+    "sha1_webp": "8df3f2d74ffa83133621216e5b5c717078b5016c"
    }
   },
   "transmissao": {
@@ -834,7 +834,7 @@
    "sha1_webp": "caffac35e9cf811a9e13cd338726b6d2e8dde2eb",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "5cc937c6d2204e3c28796c1f5195c1666baf555c"
+    "sha1_webp": "9311427a3a7e6300a89b373f0940ce22cbb5cae0"
    }
   },
   "tudo-bem": {
@@ -845,7 +845,7 @@
    "sha1_webp": "31e910fdf85d6562531b915d51d6fbe0d1295872",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "1317f928897b5f374d63cc2bd8e03697b860300d"
+    "sha1_webp": "e71036fc6099f1f25df0279922e804339e792c40"
    }
   },
   "vegetariano": {
@@ -867,7 +867,7 @@
    "sha1_webp": "6196d2b1092a25239b227d791ca0ba51d0c9c37c",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "ec89f62b0ceb9658b00192659346de77a686f541"
+    "sha1_webp": "5df6bbff1c96f7af770901a9750299a9dda31c7a"
    }
   },
   "volei": {
@@ -878,7 +878,7 @@
    "sha1_webp": "5873d339ff2420c0b3918b1a5b616aca146fe554",
    "ilustracao": {
     "versao": 1,
-    "sha1_webp": "992d068e5fa9e5d2f3186fbf0f35a50758169e66"
+    "sha1_webp": "bf63762bd09613a695b6c9e6b72f5a898d078a7e"
    }
   },
   "libras": {

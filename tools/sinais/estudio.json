@@ -646,8 +646,8 @@
    "sha1_mp4": "7e44f9527998331ec7b41c312127e28e1aba9032",
    "sha1_webp": "f5210f2f4aa70168fedaddf4e74787c063ea2f06",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "234ed8ea09850ec9b99ff459faa541f28fee9e61"
+    "versao": 3,
+    "sha1_webp": "9f24ccc3333f8cc70212ee50b87e8e61a9acc512"
    }
   },
   "natacao": {
@@ -679,8 +679,8 @@
    "sha1_mp4": "05ca0ade2d0ecbe8269757ec32be135613f65134",
    "sha1_webp": "c4941132f147754608c45cd754f25acc6268df92",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "6ece29b4b7c0282d2e307445ec980755a98748ac"
+    "versao": 3,
+    "sha1_webp": "01eb574079beed18859994631a1ecf90666045bb"
    }
   },
   "papa": {

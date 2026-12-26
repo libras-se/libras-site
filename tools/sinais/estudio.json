@@ -19,8 +19,8 @@
    "sha1_mp4": "3ca6486771a66d211e447f15cea24cad03e3d333",
    "sha1_webp": "cbc8df97a181453a191546cfc019e9b04c2672c2",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "af3c71b0af05af5d487dfc3b095b212af58f049f"
+    "versao": 4,
+    "sha1_webp": "558f7a0d40ed0d09316a3c11e84e861850cdc886"
    }
   },
   "aeroporto": {
@@ -63,8 +63,8 @@
    "sha1_mp4": "308b8e04c1bb84b1a29cbb3385f4c6f392bed131",
    "sha1_webp": "63a2d96be7178b819c6402d4a18f2984fbde9566",
    "ilustracao": {
-    "versao": 2,
-    "sha1_webp": "8004792b4fe92be73ee0d77ccafb87b9f7177406"
+    "versao": 3,
+    "sha1_webp": "17922cc36f14638abdc429de5afb09469f9c4e23"
    }
   },
   "barco": {
@@ -74,8 +74,8 @@
    "sha1_mp4": "52edbfeaf2df4fd6910c6e08e7330da835fe0dd2",
    "sha1_webp": "2fa606bf4d671a7af50f7eea0a3a6af105d0571f",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "d48627bfe16ac804ef8da353b18c77ad83445d76"
+    "versao": 4,
+    "sha1_webp": "86dcf19145180be476bde2a81f676668859c9b0e"
    }
   },
   "barraca": {
@@ -580,8 +580,8 @@
    "sha1_mp4": "9811d2e7c51a2b5626a1f9110b983866c8a87c75",
    "sha1_webp": "f06c82256214b4bbfa0b1542cdf26f80687aa0ec",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "9100e828fbfdc55d3bc1ca9b500048831c0b5c28"
+    "versao": 2,
+    "sha1_webp": "dfeb0aa581401d3ea7594e35a5e2388ba4c1104a"
    }
   },
   "mala": {
@@ -734,8 +734,8 @@
    "sha1_mp4": "7c4dfa033611dac4fd796668724178cc364313a7",
    "sha1_webp": "75dfce43e8cedb9cd467b566ce0f06e394efda9b",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "b503ad4838f37be0fa982f4be043af1828de23f9"
+    "versao": 2,
+    "sha1_webp": "7f5d7a6e71f11aaef0e77a369acf6e8ba827473e"
    }
   },
   "reuniao": {
@@ -756,8 +756,8 @@
    "sha1_mp4": "82cfe9f7ffdd80c0722b27d31b509fa13cf9f8f6",
    "sha1_webp": "7649b28c349e4f6f796fa170a02dba5f5aa50223",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "9c474722caa55611bb1f0a6c4fd608f878d04048"
+    "versao": 2,
+    "sha1_webp": "810cb3ce2d02d3518be6c85f3676c412ce38d7d9"
    }
   },
   "rotina": {
@@ -789,8 +789,8 @@
    "sha1_mp4": "f660e9979ec3849bd4fd47868aec2f66a61e81ad",
    "sha1_webp": "67e25dd641ef4fd0f78f164036667f0f7aaf0fb9",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "5f9bd532336f9c0b51776adf4fb4ebffc1f2ca7a"
+    "versao": 2,
+    "sha1_webp": "e8f8ee35ffbea27d36cd38a12b1eb72b0ba0c065"
    }
   },
   "supermercado": {
@@ -800,8 +800,8 @@
    "sha1_mp4": "175a5456895f50bb9c845800f6d7e20975ba43e7",
    "sha1_webp": "0664c384d41043a1d14ded3a8e7cdf9ac8210053",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "dec09fdfc617b135f71e4d634b83777ebc943957"
+    "versao": 2,
+    "sha1_webp": "83cbc4fec412996cbec0ab6c8eccec2ccfa9a6eb"
    }
   },
   "tecnologia": {
@@ -855,8 +855,8 @@
    "sha1_mp4": "3934e81969af85f15e7ddc60c44b08aed2b4f431",
    "sha1_webp": "d777ddcff2cb6b2a5714e5b029a9ac194ab6ee46",
    "ilustracao": {
-    "versao": 1,
-    "sha1_webp": "32f174a2d59c4b8757bacac4bf15ffc19a8cc411"
+    "versao": 2,
+    "sha1_webp": "037421496f9a95aaef037b8ddc80cc26d8e503cf"
    }
   },
   "video": {

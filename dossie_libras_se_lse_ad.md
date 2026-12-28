@@ -667,7 +667,7 @@ Não. A Libras.se trabalha com intérpretes reais. A tecnologia é usada para or
 Libras, LSE e audiodescrição em um fluxo centralizado, com intérpretes reais, parceiros técnicos especializados e entrega organizada para editais, festivais, distribuição e streaming.
 
 **CTA:** Solicitar orçamento para longa-metragem  
-**CTA secundário:** Enviar vídeo pelo HUET
+**CTA secundário:** Enviar vídeo pela plataforma
 
 Microcopy:
 

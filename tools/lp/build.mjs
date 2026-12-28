@@ -122,7 +122,7 @@ function faqFor(p) {
 		},
 		{
 			q: 'Vocês fornecem orçamento para inscrição em edital?',
-			a: `Sim, de forma automatizada. No HUET (huet.libras.se), ${quoteWhere}, ${v.uso}. Se o projeto for aprovado, ajustamos o escopo final com você antes de começar.`,
+			a: `Sim, de forma automatizada. Na plataforma (huet.libras.se), ${quoteWhere}, ${v.uso}. Se o projeto for aprovado, ajustamos o escopo final com você antes de começar.`,
 		},
 		{
 			q: 'Posso conversar com a equipe antes de fechar?',
@@ -210,7 +210,7 @@ function blockProva(p) {
 	const speed =
 		p.slug === 'libras-ao-vivo'
 			? '<div class="lp-num"><strong data-count="24" data-suffix="/7">24/7</strong><span>rede disponível para o seu evento</span></div>'
-			: '<div class="lp-num"><strong data-count="1" data-suffix="h">1h</strong><span>entrega expressa pelo HUET</span></div>';
+			: '<div class="lp-num"><strong data-count="1" data-suffix="h">1h</strong><span>entrega expressa pela plataforma</span></div>';
 	const third =
 		p.slug === 'libras-ao-vivo'
 			? '<div class="lp-num"><strong data-count="2">2</strong><span>intérpretes em revezamento nos eventos longos</span></div>'
@@ -230,7 +230,7 @@ function blockProva(p) {
 }
 
 function blockOuvir(p) {
-	const quoteTitle = p.quotePath ? 'Estimativa automática no HUET' : 'Orçamento automático no HUET';
+	const quoteTitle = p.quotePath ? 'Estimativa automática na plataforma' : 'Orçamento automático na plataforma';
 	const quoteDesc = p.quotePath
 		? 'Informe data, horário e duração e receba na hora uma estimativa em PDF.'
 		: 'Preencha os dados e receba na hora um orçamento prévio em PDF, pronto para edital.';
@@ -287,7 +287,7 @@ function blockOuvir(p) {
           <div class="lp-ok-btns">
             <a class="btn bw" data-lp-ok="wa" data-lp-cta="sucesso-whatsapp" href="${esc(waUrl(p))}" target="_blank" rel="noopener noreferrer">Adiantar pelo WhatsApp</a>
             <a class="btn bp" data-lp-ok="meet" data-lp-cta="sucesso-reuniao" href="${esc(meetUrl(p, 'sucesso-reuniao'))}">Escolher horário para conversar</a>
-            <a class="btn lp-ghost" data-lp-cta="sucesso-orcamento" href="${esc(quoteUrl(p, 'sucesso-orcamento'))}" target="_blank" rel="noopener">${p.quotePath ? 'Gerar estimativa no HUET' : 'Gerar orçamento prévio no HUET'}</a>
+            <a class="btn lp-ghost" data-lp-cta="sucesso-orcamento" href="${esc(quoteUrl(p, 'sucesso-orcamento'))}" target="_blank" rel="noopener">${p.quotePath ? 'Gerar estimativa na plataforma' : 'Gerar orçamento prévio na plataforma'}</a>
           </div>
         </div>
       </div>
@@ -318,7 +318,7 @@ function blockValores(p) {
 	const faqs = faqFor(p)
 		.map((f) => `<details class="lp-rv"><summary>${esc(f.q)}</summary><p>${esc(f.a).replace('huet.libras.se', '<a href="https://huet.libras.se/" target="_blank" rel="noopener">huet.libras.se</a>')}</p></details>`)
 		.join('\n      ');
-	const quoteCta = v.quoteLabel || 'Gerar orçamento prévio no HUET';
+	const quoteCta = v.quoteLabel || 'Gerar orçamento prévio na plataforma';
 	const s2 = p.quotePath ? 'Informe data, horário e duração do evento' : 'Informe o serviço, a minutagem e o prazo';
 	return `<section id="lp-valores" class="lp-sec" aria-labelledby="lp-valores-h">
   <div class="w">
@@ -329,7 +329,7 @@ function blockValores(p) {
         <p class="lp-sub">${esc(v.prices)}. Esses valores são uma base para você planejar, <strong>não uma tabela fechada</strong>: volume, recorrência, prazo e o valor aprovado no edital entram na conversa, e a gente ajusta a proposta para caber no seu projeto.</p>
         <div class="lp-tags"><span>Quanto mais vídeos, mais desconto</span><span>Grandes volumes negociados</span><span>Prazo que cabe no cronograma</span><span>Valor alinhado ao edital</span></div>
         <ol class="lp-steps" aria-label="Como sai o orçamento prévio">
-          <li><b>1</b><div><strong>Crie a sua conta grátis no HUET</strong><span>Leva um minuto, com Google, WhatsApp ou e-mail.</span></div></li>
+          <li><b>1</b><div><strong>Crie a sua conta grátis na plataforma</strong><span>Leva um minuto, com Google, WhatsApp ou e-mail.</span></div></li>
           <li><b>2</b><div><strong>${s2}</strong><span>O cálculo é feito na hora, com os valores de referência.</span></div></li>
           <li><b>3</b><div><strong>Baixe o ${p.quotePath ? 'PDF da estimativa' : 'orçamento prévio em PDF'}</strong><span>Com validade e escopo, ${esc(v.uso)}.</span></div></li>
           <li><b>4</b><div><strong>Aprovou? A gente ajusta e executa</strong><span>Revisamos o escopo final com você e negociamos o que for preciso.</span></div></li>
@@ -520,7 +520,7 @@ function buildSolucoes() {
     <div class="lp-head">
       <span class="lp-lbl">Soluções por tipo de projeto</span>
       <h2 class="lp-h2" id="projetos-h">Do cinema à sala de aula, <span class="lp-gt">uma solução para cada projeto</span></h2>
-      <p class="lp-sub">Escolha o seu cenário e veja como a Libras, a LSE e a audiodescrição entram no seu conteúdo. Os valores são negociáveis e o orçamento prévio para edital sai na hora no HUET.</p>
+      <p class="lp-sub">Escolha o seu cenário e veja como a Libras, a LSE e a audiodescrição entram no seu conteúdo. Os valores são negociáveis e o orçamento prévio para edital sai na hora na plataforma.</p>
     </div>
     <div class="lp-sols">
       ${cards}

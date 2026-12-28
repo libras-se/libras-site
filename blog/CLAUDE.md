@@ -263,8 +263,8 @@ A home é um **portal de notícias e de Libras** gerado por `tools/blog/home.py`
                <article data-post> de todos os posts + barra lateral
 ```
 
-Regras editoriais da home: **sem preços** (os valores ficam na home do site e no
-Huet) e **capas com texto escrito não entram no carrossel** (`capas_com_texto`
+Regras editoriais da home: **sem preços** (os valores ficam na home do site e na
+plataforma) e **capas com texto escrito não entram no carrossel** (`capas_com_texto`
 no `home.json`), porque o título ficaria sobreposto ao texto da imagem. Para destacar
 um post assim, dê a ele uma foto limpa em `capas_destaque`.
 

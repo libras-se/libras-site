@@ -1,7 +1,7 @@
 // Conteúdo de cada LP de solução. Lido por tools/lp/build.mjs.
 //
 // service  → slug do CRM (request.service do lead-capture; vira site_budget_<slug>)
-// quote    → serviço do orçamento automatizado do HUET (?service= no wizard)
+// quote    → serviço do orçamento automatizado da plataforma (?service= no wizard)
 // img      → assets/img/lp/<img>.{avif,webp} (cenas geradas com o Codex)
 // janela   → assets/videos/lp/janela-<janela>.mp4 (sinais reais da rede LIBRAS.SE)
 
@@ -23,7 +23,7 @@ export const PAGES = [
 		img: 'longa',
 		janela: 'longa',
 		card: ['Longa-metragem', 'Libras, LSE e AD para edital, festival e streaming.'],
-		meta: 'Libras, LSE e audiodescrição para longa-metragem com intérpretes humanos. Orçamento prévio para edital na hora no HUET e valores negociáveis.',
+		meta: 'Libras, LSE e audiodescrição para longa-metragem com intérpretes humanos. Orçamento prévio para edital na hora na plataforma e valores negociáveis.',
 		tela: {
 			h2: 'Veja o seu longa com <span class="lp-gt">Libras, LSE e audiodescrição</span>',
 			sub: 'Ligue e desligue cada recurso para ver como ele entra na obra, sem cobrir a cena e no padrão exigido por editais, festivais e plataformas.',
@@ -163,7 +163,7 @@ export const PAGES = [
 		janela: 'aovivo',
 		layers: ['libras', 'lse'],
 		card: ['Libras ao vivo', 'Intérpretes remotos para TV, eventos e lives.'],
-		meta: 'Intérpretes de Libras ao vivo e remotos para TV, eventos, lives e webinars. Estimativa automática no HUET, conversa por vídeo e valores negociáveis.',
+		meta: 'Intérpretes de Libras ao vivo e remotos para TV, eventos, lives e webinars. Estimativa automática na plataforma, conversa por vídeo e valores negociáveis.',
 		tela: {
 			h2: 'No palco, na TV ou na live: <span class="lp-gt">a janela entra ao vivo</span>',
 			sub: 'Intérprete remoto em chroma key padronizado, pronto para a sua mesa de corte. Na versão gravada, a legenda para surdos completa o pacote.',
@@ -175,7 +175,7 @@ export const PAGES = [
 			lseLabel: ['Legenda para surdos', 'Na gravação do evento, entregamos a LSE com falas e sons identificados.'],
 		},
 		ouvirTopic: 'Libras ao vivo para um evento ou transmissão',
-		valores: { prices: 'Intérprete remoto a partir de R$ 300/h, mínimo de 1 hora. Em eventos mais longos, o revezamento entre intérpretes é planejado pela LIBRAS.SE e entra no orçamento', doc: 'Evento · 1 hora', total: 'R$ 300', uso: 'pronto para o edital, o patrocinador ou a aprovação interna', quoteLabel: 'Gerar estimativa do evento no HUET' },
+		valores: { prices: 'Intérprete remoto a partir de R$ 300/h, mínimo de 1 hora. Em eventos mais longos, o revezamento entre intérpretes é planejado pela LIBRAS.SE e entra no orçamento', doc: 'Evento · 1 hora', total: 'R$ 300', uso: 'pronto para o edital, o patrocinador ou a aprovação interna', quoteLabel: 'Gerar estimativa do evento na plataforma' },
 	},
 	{
 		dir: 'libras-para-campanhas-politicas',
@@ -188,7 +188,7 @@ export const PAGES = [
 		janela: 'campanha',
 		layers: ['libras', 'lse'],
 		card: ['Campanhas políticas', 'Libras e LSE para TV e redes em até 1h.'],
-		meta: 'Libras e LSE para campanhas políticas na TV e nas redes, entrega em até 1h. Orçamento automático no HUET, conversa por vídeo e valores negociáveis.',
+		meta: 'Libras e LSE para campanhas políticas na TV e nas redes, entrega em até 1h. Orçamento automático na plataforma, conversa por vídeo e valores negociáveis.',
 		tela: {
 			h2: 'Cada peça da campanha, <span class="lp-gt">com a mesma janela de Libras</span>',
 			sub: 'Do programa de TV ao vídeo vertical, a janela mantém posição, tamanho e identidade visual, e a LSE acompanha as falas.',
@@ -211,7 +211,7 @@ export const PAGES = [
 		img: 'empresas',
 		janela: 'empresas',
 		card: ['Empresas', 'Treinamentos, endomarketing e comunicação interna.'],
-		meta: 'Libras, LSE e audiodescrição para treinamentos, endomarketing e comunicação interna. Orçamento automático no HUET e valores negociáveis por volume.',
+		meta: 'Libras, LSE e audiodescrição para treinamentos, endomarketing e comunicação interna. Orçamento automático na plataforma e valores negociáveis por volume.',
 		tela: {
 			h2: 'Comunicação interna que <span class="lp-gt">chega a toda a equipe</span>',
 			sub: 'Treinamentos, integrações, recados da liderança e vídeos de segurança com Libras, LSE e audiodescrição, para ninguém ficar de fora.',
@@ -234,7 +234,7 @@ export const PAGES = [
 		img: 'publicidade',
 		janela: 'publicidade',
 		card: ['Publicidade', 'Janela de Libras para campanhas em até 1 hora.'],
-		meta: 'Janela de Libras para publicidade com entrega expressa em 1 hora, para agências e marcas. Orçamento automático no HUET e valores negociáveis.',
+		meta: 'Janela de Libras para publicidade com entrega expressa em 1 hora, para agências e marcas. Orçamento automático na plataforma e valores negociáveis.',
 		tela: {
 			h2: 'A sua marca chegando <span class="lp-gt">a 10,7 milhões de pessoas surdas</span>',
 			sub: 'A janela de Libras entra sem brigar com o produto, em todos os formatos da campanha. Ligue cada camada e veja a peça acessível.',

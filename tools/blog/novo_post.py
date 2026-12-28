@@ -780,7 +780,7 @@ def valida(arquivo, glossario):
 
     e["cta"] = texto(d, "cta", r, 10, 300)
     if e["cta"] and PRECO_RE.search(e["cta"]):
-        r.erro("cta: o blog não mostra preço (nada de R$ ou valores); os preços ficam na home do site e no Huet")
+        r.erro("cta: o blog não mostra preço (nada de R$ ou valores); os preços ficam na home do site e na plataforma")
 
     o = d.get("origem")
     if "origem" in d and not isinstance(o, dict):

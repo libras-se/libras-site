@@ -48,6 +48,7 @@ Arquivo absoluto (subpastas): `/assets/fonts/museo-sans-rounded-*.woff2`
 - Cor primária escura: `#0e3538`, nunca `#0a2225` nem preto puro
 - Sem `font-weight:1000` em nenhum outro elemento além do logo
 - WhatsApp: `5548996367511`
+- O app do cliente é "a plataforma", "nosso sistema" ou LIBRAS.SE: **nunca escreva HUET/Huet em texto que o visitante lê** (nome interno; só o link `huet.libras.se` fica). Exceção: E. Huet, fundador do INES.
 - Marca sempre em caixa alta, **LIBRAS.SE**, em texto, títulos, `aria-label`, metadados e JSON-LD. O domínio continua minúsculo (`libras.se`, `huet.libras.se`) e o texto pré-preenchido dos links `wa.me` não muda.
 - Medição: toda página leva no `<head>` o gtag.js (`G-2GD3C5XV1L` + `AW-16996694944`) seguido do snippet do GTM (`GTM-WZ7MN3KX`), e o `<noscript>` do GTM logo após `<body>`. Só com o GTM, os `gtag('event', …)` da página não chegam ao GA4. Copie o bloco do `<head>` de `index.html`.
 - JSON-LD: a `Organization` da LIBRAS.SE usa `"name": "LIBRAS.SE"` e leva `sameAs` com as cinco redes do rodapé.
@@ -347,7 +348,7 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 | Tecnologia       | `/tecnologia/index.html`      |
 | Propósito        | `/proposito/index.html`       |
 | Blog             | `https://libras.se/blog`     |
-| Plataforma Huet  | `https://huet.libras.se/`     |
+| Plataforma da LIBRAS.SE  | `https://huet.libras.se/`     |
 
 ## Contatos e links institucionais
 

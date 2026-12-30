@@ -4119,7 +4119,7 @@
    "exemplo": "Você quer um copo de água?",
    "video": "/assets/videos/sinais/copo.mp4",
    "poster": "/assets/videos/sinais/copo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/copo.webp",
    "bytes": 167342,
    "pagina": "/sinal/copo/"
   },
@@ -4131,7 +4131,7 @@
    "exemplo": "Vou de bicicleta para o trabalho.",
    "video": "/assets/videos/sinais/bicicleta.mp4",
    "poster": "/assets/videos/sinais/bicicleta.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bicicleta.webp",
    "bytes": 266280,
    "pagina": "/sinal/bicicleta/"
   },
@@ -4143,7 +4143,7 @@
    "exemplo": "Ele foi trabalhar de moto.",
    "video": "/assets/videos/sinais/moto.mp4",
    "poster": "/assets/videos/sinais/moto.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/moto.webp",
    "bytes": 129504,
    "pagina": "/sinal/moto/"
   },
@@ -4155,7 +4155,7 @@
    "exemplo": "O avião sai às oito horas.",
    "video": "/assets/videos/sinais/aviao.mp4",
    "poster": "/assets/videos/sinais/aviao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/aviao.webp",
    "bytes": 136054,
    "pagina": "/sinal/aviao/"
   },
@@ -4167,7 +4167,7 @@
    "exemplo": "Pego o trem todos os dias.",
    "video": "/assets/videos/sinais/trem.mp4",
    "poster": "/assets/videos/sinais/trem.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/trem.webp",
    "bytes": 146844,
    "pagina": "/sinal/trem/"
   },
@@ -4179,7 +4179,7 @@
    "exemplo": "Vamos chamar um táxi.",
    "video": "/assets/videos/sinais/taxi.mp4",
    "poster": "/assets/videos/sinais/taxi.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/taxi.webp",
    "bytes": 117985,
    "pagina": "/sinal/taxi/"
   },
@@ -4191,7 +4191,7 @@
    "exemplo": "Pare no semáforo vermelho.",
    "video": "/assets/videos/sinais/semaforo.mp4",
    "poster": "/assets/videos/sinais/semaforo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/semaforo.webp",
    "bytes": 177913,
    "pagina": "/sinal/semaforo/"
   },
@@ -4203,7 +4203,7 @@
    "exemplo": "A estrada está cheia hoje.",
    "video": "/assets/videos/sinais/estrada.mp4",
    "poster": "/assets/videos/sinais/estrada.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/estrada.webp",
    "bytes": 165940,
    "pagina": "/sinal/estrada/"
   },
@@ -4215,7 +4215,7 @@
    "exemplo": "Preciso falar com um advogado.",
    "video": "/assets/videos/sinais/advogado.mp4",
    "poster": "/assets/videos/sinais/advogado.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/advogado.webp",
    "bytes": 164880,
    "pagina": "/sinal/advogado/"
   },
@@ -4227,7 +4227,7 @@
    "exemplo": "O policial ajudou a senhora.",
    "video": "/assets/videos/sinais/policial.mp4",
    "poster": "/assets/videos/sinais/policial.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/policial.webp",
    "bytes": 142598,
    "pagina": "/sinal/policial/"
   },
@@ -4239,7 +4239,7 @@
    "exemplo": "Os bombeiros apagaram o fogo.",
    "video": "/assets/videos/sinais/bombeiro.mp4",
    "poster": "/assets/videos/sinais/bombeiro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/bombeiro.webp",
    "bytes": 212351,
    "pagina": "/sinal/bombeiro/"
   },
@@ -4251,7 +4251,7 @@
    "exemplo": "O motorista do ônibus é simpático.",
    "video": "/assets/videos/sinais/motorista.mp4",
    "poster": "/assets/videos/sinais/motorista.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/motorista.webp",
    "bytes": 158674,
    "pagina": "/sinal/motorista/"
   },
@@ -4263,7 +4263,7 @@
    "exemplo": "O cozinheiro fez uma sopa ótima.",
    "video": "/assets/videos/sinais/cozinheiro.mp4",
    "poster": "/assets/videos/sinais/cozinheiro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/cozinheiro.webp",
    "bytes": 211401,
    "pagina": "/sinal/cozinheiro/"
   },
@@ -4275,7 +4275,7 @@
    "exemplo": "O vendedor mostrou outro tamanho.",
    "video": "/assets/videos/sinais/vendedor.mp4",
    "poster": "/assets/videos/sinais/vendedor.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/vendedor.webp",
    "bytes": 142892,
    "pagina": "/sinal/vendedor/"
   },
@@ -4287,7 +4287,7 @@
    "exemplo": "O engenheiro visitou a obra.",
    "video": "/assets/videos/sinais/engenheiro.mp4",
    "poster": "/assets/videos/sinais/engenheiro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/engenheiro.webp",
    "bytes": 157423,
    "pagina": "/sinal/engenheiro/"
   },
@@ -4299,7 +4299,7 @@
    "exemplo": "Vou comprar pão.",
    "video": "/assets/videos/sinais/pao.mp4",
    "poster": "/assets/videos/sinais/pao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/pao.webp",
    "bytes": 112409,
    "pagina": "/sinal/pao/"
   },
@@ -4311,7 +4311,7 @@
    "exemplo": "Quero um ovo frito.",
    "video": "/assets/videos/sinais/ovo.mp4",
    "poster": "/assets/videos/sinais/ovo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/ovo.webp",
    "bytes": 152861,
    "pagina": "/sinal/ovo/"
   },
@@ -4323,7 +4323,7 @@
    "exemplo": "Eu não como carne.",
    "video": "/assets/videos/sinais/carne.mp4",
    "poster": "/assets/videos/sinais/carne.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/carne.webp",
    "bytes": 149846,
    "pagina": "/sinal/carne/"
   },
@@ -4335,7 +4335,7 @@
    "exemplo": "Vou querer uma salada.",
    "video": "/assets/videos/sinais/salada.mp4",
    "poster": "/assets/videos/sinais/salada.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/salada.webp",
    "bytes": 143366,
    "pagina": "/sinal/salada/"
   },
@@ -4347,7 +4347,7 @@
    "exemplo": "Eu adoro chocolate.",
    "video": "/assets/videos/sinais/chocolate.mp4",
    "poster": "/assets/videos/sinais/chocolate.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/chocolate.webp",
    "bytes": 150266,
    "pagina": "/sinal/chocolate/"
   },
@@ -4359,7 +4359,7 @@
    "exemplo": "Café sem açúcar, por favor.",
    "video": "/assets/videos/sinais/acucar.mp4",
    "poster": "/assets/videos/sinais/acucar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/acucar.webp",
    "bytes": 143004,
    "pagina": "/sinal/acucar/"
   },
@@ -4371,7 +4371,7 @@
    "exemplo": "Passe o sal, por favor.",
    "video": "/assets/videos/sinais/sal.mp4",
    "poster": "/assets/videos/sinais/sal.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sal.webp",
    "bytes": 125058,
    "pagina": "/sinal/sal/"
   },
@@ -4383,7 +4383,7 @@
    "exemplo": "Domingo tem macarrão.",
    "video": "/assets/videos/sinais/macarrao.mp4",
    "poster": "/assets/videos/sinais/macarrao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/macarrao.webp",
    "bytes": 133220,
    "pagina": "/sinal/macarrao/"
   },
@@ -4395,7 +4395,7 @@
    "exemplo": "Comprei uma camisa branca.",
    "video": "/assets/videos/sinais/branco.mp4",
    "poster": "/assets/videos/sinais/branco.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/branco.webp",
    "bytes": 203686,
    "pagina": "/sinal/branco/"
   },
@@ -4407,7 +4407,7 @@
    "exemplo": "Ela pintou a unha de rosa.",
    "video": "/assets/videos/sinais/rosa.mp4",
    "poster": "/assets/videos/sinais/rosa.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/rosa.webp",
    "bytes": 164790,
    "pagina": "/sinal/rosa/"
   },
@@ -4419,7 +4419,7 @@
    "exemplo": "O cone de trânsito é laranja.",
    "video": "/assets/videos/sinais/laranja.mp4",
    "poster": "/assets/videos/sinais/laranja.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/laranja.webp",
    "bytes": 137361,
    "pagina": "/sinal/laranja/"
   },
@@ -4431,7 +4431,7 @@
    "exemplo": "A vaca dá leite.",
    "video": "/assets/videos/sinais/vaca.mp4",
    "poster": "/assets/videos/sinais/vaca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/vaca.webp",
    "bytes": 146111,
    "pagina": "/sinal/vaca/"
   },
@@ -4443,7 +4443,7 @@
    "exemplo": "O cavalo corre rápido.",
    "video": "/assets/videos/sinais/cavalo.mp4",
    "poster": "/assets/videos/sinais/cavalo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/cavalo.webp",
    "bytes": 193424,
    "pagina": "/sinal/cavalo/"
   },
@@ -4455,7 +4455,7 @@
    "exemplo": "O porco está na lama.",
    "video": "/assets/videos/sinais/porco.mp4",
    "poster": "/assets/videos/sinais/porco.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/porco.webp",
    "bytes": 138415,
    "pagina": "/sinal/porco/"
   },
@@ -4467,7 +4467,7 @@
    "exemplo": "A galinha botou um ovo.",
    "video": "/assets/videos/sinais/galinha.mp4",
    "poster": "/assets/videos/sinais/galinha.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/galinha.webp",
    "bytes": 181698,
    "pagina": "/sinal/galinha/"
   },
@@ -4479,7 +4479,7 @@
    "exemplo": "O coelho come cenoura.",
    "video": "/assets/videos/sinais/coelho.mp4",
    "poster": "/assets/videos/sinais/coelho.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/coelho.webp",
    "bytes": 160743,
    "pagina": "/sinal/coelho/"
   },
@@ -4491,7 +4491,7 @@
    "exemplo": "O gato correu atrás do rato.",
    "video": "/assets/videos/sinais/rato.mp4",
    "poster": "/assets/videos/sinais/rato.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/rato.webp",
    "bytes": 145809,
    "pagina": "/sinal/rato/"
   },
@@ -4503,7 +4503,7 @@
    "exemplo": "Hoje tem sol.",
    "video": "/assets/videos/sinais/sol.mp4",
    "poster": "/assets/videos/sinais/sol.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sol.webp",
    "bytes": 183786,
    "pagina": "/sinal/sol/"
   },
@@ -4515,7 +4515,7 @@
    "exemplo": "Vai chover hoje, leve o guarda-chuva.",
    "video": "/assets/videos/sinais/chuva.mp4",
    "poster": "/assets/videos/sinais/chuva.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/chuva.webp",
    "bytes": 189854,
    "pagina": "/sinal/chuva/"
   },
@@ -4527,7 +4527,7 @@
    "exemplo": "A lua está cheia.",
    "video": "/assets/videos/sinais/lua.mp4",
    "poster": "/assets/videos/sinais/lua.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/lua.webp",
    "bytes": 188207,
    "pagina": "/sinal/lua/"
   },
@@ -4539,7 +4539,7 @@
    "exemplo": "O céu está cheio de estrelas.",
    "video": "/assets/videos/sinais/estrela.mp4",
    "poster": "/assets/videos/sinais/estrela.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/estrela.webp",
    "bytes": 184800,
    "pagina": "/sinal/estrela/"
   },
@@ -4551,7 +4551,7 @@
    "exemplo": "A árvore dá sombra.",
    "video": "/assets/videos/sinais/arvore.mp4",
    "poster": "/assets/videos/sinais/arvore.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/arvore.webp",
    "bytes": 207431,
    "pagina": "/sinal/arvore/"
   },
@@ -4563,7 +4563,7 @@
    "exemplo": "Ganhei uma flor.",
    "video": "/assets/videos/sinais/flor.mp4",
    "poster": "/assets/videos/sinais/flor.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/flor.webp",
    "bytes": 174885,
    "pagina": "/sinal/flor/"
   },
@@ -4575,7 +4575,7 @@
    "exemplo": "O mar está calmo hoje.",
    "video": "/assets/videos/sinais/mar.mp4",
    "poster": "/assets/videos/sinais/mar.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/mar.webp",
    "bytes": 207209,
    "pagina": "/sinal/mar/"
   },
@@ -4587,7 +4587,7 @@
    "exemplo": "O vento está forte.",
    "video": "/assets/videos/sinais/vento.mp4",
    "poster": "/assets/videos/sinais/vento.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/vento.webp",
    "bytes": 217052,
    "pagina": "/sinal/vento/"
   }

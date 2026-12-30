@@ -444,6 +444,81 @@
           "a": "Costuma vir depois do que descreve, como em CASA GRANDE, mas a ordem pode variar conforme o que se quer destacar."
         }
       ]
+    },
+    {
+      "categoria": "Transporte",
+      "slug": "transporte",
+      "h1": "Transporte em",
+      "title": "Meios de transporte em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Meios de transporte em Libras em vídeo: avião, bicicleta, moto, trem e táxi, além de semáforo e estrada, com intérprete profissional e exemplos.",
+      "sub": "Os sinais de transporte e trânsito em Libras, em vídeo e com intérprete profissional, para viagens e trajetos do dia a dia.",
+      "nota": "Para contar como você vai ao trabalho, combinar uma viagem ou pedir informação na rua.",
+      "editorial": [
+        {
+          "h": "Monte o seu trajeto",
+          "p": "Comece pelo transporte que você usa todo dia e diga de onde sai e aonde chega. Os sinais de <a href=\"/sinal/carro/\">carro</a>, <a href=\"/sinal/onibus/\">ônibus</a> e <a href=\"/sinal/metro/\">metrô</a> também estão em vídeo, e os de <a href=\"/sinal/categoria/lugares/\">lugares</a> completam a frase."
+        },
+        {
+          "h": "Viagem com acessibilidade",
+          "p": "Avisos só por alto-falante deixam pessoas surdas sem informação em estações e aeroportos. Painéis visuais, texto e vídeos em Libras resolvem. Veja os <a href=\"/libras-para-empresas/\">serviços de Libras para empresas</a>."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Pessoas surdas podem dirigir?",
+          "a": "Sim. No Brasil, pessoas surdas podem tirar a carteira de motorista, passando pelos exames exigidos. Veja os sinais de <a href=\"/sinal/motorista/\">motorista</a> e <a href=\"/sinal/semaforo/\">semáforo</a>."
+        }
+      ]
+    },
+    {
+      "categoria": "Profissões",
+      "slug": "profissoes",
+      "h1": "Profissões em",
+      "title": "Profissões em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Profissões em Libras em vídeo: advogado, policial, bombeiro, motorista, cozinheiro, vendedor e engenheiro, com intérprete profissional e exemplos.",
+      "sub": "Os sinais das profissões em Libras, em vídeo e com intérprete profissional, para falar de trabalho e de carreira.",
+      "nota": "O mesmo sinal costuma servir para homens e mulheres: ADVOGADO e ADVOGADA, por exemplo.",
+      "editorial": [
+        {
+          "h": "O que você faz?",
+          "p": "Perguntar a profissão é um bom começo de conversa. Junte com os sinais de <a href=\"/sinal/trabalho/\">trabalho</a> e <a href=\"/sinal/empresa/\">empresa</a>. <a href=\"/sinal/professor/\">Professor</a>, <a href=\"/sinal/medico/\">médico</a> e <a href=\"/sinal/interprete/\">intérprete</a> também estão em vídeo."
+        },
+        {
+          "h": "Pessoas surdas no trabalho",
+          "p": "Há profissionais surdos em todas as áreas. Reuniões e treinamentos com intérprete garantem que todos participem: veja os <a href=\"/libras-para-empresas/\">serviços de Libras para empresas</a>."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Como se diz advogada em Libras?",
+          "a": "Usa-se o mesmo sinal de <a href=\"/sinal/advogado/\">advogado</a>. Quando é preciso marcar, o sinal de mulher ou de homem pode acompanhar o da profissão."
+        }
+      ]
+    },
+    {
+      "categoria": "Natureza",
+      "slug": "natureza",
+      "h1": "Natureza em",
+      "title": "Natureza em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Sinais da natureza em Libras em vídeo: sol, chuva, lua, estrela, árvore, flor, mar e vento, com intérprete profissional, definição e exemplos.",
+      "sub": "Os sinais do céu, do clima e das plantas em Libras, em vídeo e com intérprete profissional.",
+      "nota": "Bons para falar do tempo, contar histórias e trabalhar ciências com crianças.",
+      "editorial": [
+        {
+          "h": "Como está o tempo?",
+          "p": "Falar do tempo é um treino fácil de repetir todo dia: olhe pela janela e diga se há SOL, CHUVA ou VENTO. Os sinais de <a href=\"/sinal/categoria/tempo/\">tempo e calendário</a>, como hoje e ontem, completam a frase."
+        },
+        {
+          "h": "Aula de ciências",
+          "p": "SOL, LUA e ESTRELA rendem uma aula sobre o céu, e ÁRVORE e FLOR, uma aula sobre plantas. Junte com os <a href=\"/sinal/categoria/animais/\">animais</a> e com as <a href=\"/atividades/\">atividades para imprimir</a>."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Como mostrar que a chuva é forte em Libras?",
+          "a": "A intensidade costuma aparecer no movimento e na <a href=\"/glossario/expressao-nao-manual/\">expressão do rosto</a>, junto com o sinal de <a href=\"/sinal/chuva/\">chuva</a>."
+        }
+      ]
     }
   ]
 }

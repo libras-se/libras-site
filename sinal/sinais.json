@@ -8952,6 +8952,1046 @@
         "Contexto de uso": "Descrição"
       },
       "publicado_em": "2026-12-23"
+    },
+    {
+      "slug": "copo",
+      "palavra": "Copo",
+      "categoria": "Cotidiano",
+      "classe": "substantivo masculino",
+      "pron": "/co-po/",
+      "busca": "copo copos beber água cozinha vidro",
+      "resumo": "Sinal usado para falar de copo, o recipiente em que se bebe água, suco e outras bebidas.",
+      "definicoes": [
+        "Recipiente sem tampa, em geral cilíndrico, de vidro, plástico ou metal, usado para beber.",
+        "<em>Em Libras:</em> aparece em conversas na cozinha, à mesa e em restaurantes, junto com o nome da bebida."
+      ],
+      "exemplos": [
+        "Você quer um copo de água?",
+        "O copo caiu e quebrou.",
+        "Coloque os copos na mesa."
+      ],
+      "contexto": [
+        "<strong>Com a bebida:</strong> Pratique com os sinais de <a href=\"/sinal/agua/\">água</a>, <a href=\"/sinal/suco/\">suco</a> e <a href=\"/sinal/leite/\">leite</a> para dizer o que tem no copo.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "bicicleta",
+      "palavra": "Bicicleta",
+      "categoria": "Transporte",
+      "classe": "substantivo feminino",
+      "pron": "/bi-ci-cle-ta/",
+      "busca": "bicicleta bike pedalar ciclista ciclovia",
+      "resumo": "Sinal usado para falar de bicicleta, o veículo de duas rodas movido a pedal.",
+      "definicoes": [
+        "Veículo de duas rodas movido pela força das pernas nos pedais, usado para transporte, esporte e lazer.",
+        "<em>Em Libras:</em> serve para contar como você vai ao trabalho ou à escola e também para falar de passeio e esporte."
+      ],
+      "exemplos": [
+        "Vou de bicicleta para o trabalho.",
+        "Minha filha aprendeu a andar de bicicleta.",
+        "A ciclovia passa na frente da escola."
+      ],
+      "contexto": [
+        "<strong>No trânsito:</strong> Ciclistas surdos se orientam pela visão. Use também os sinais de <a href=\"/sinal/capacete/\">capacete</a> e <a href=\"/sinal/semaforo/\">semáforo</a> para falar de segurança.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Transporte"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "moto",
+      "palavra": "Moto",
+      "categoria": "Transporte",
+      "classe": "substantivo feminino",
+      "pron": "/mo-to/",
+      "busca": "moto motocicleta motociclista motoboy pilotar",
+      "resumo": "Sinal usado para falar de moto, o veículo motorizado de duas rodas.",
+      "definicoes": [
+        "Forma curta de motocicleta: veículo de duas rodas movido a motor, que leva o piloto e um passageiro.",
+        "<em>Em Libras:</em> é útil para falar de transporte, de entregas e de trabalho."
+      ],
+      "exemplos": [
+        "Ele foi trabalhar de moto.",
+        "A entrega chega de moto em vinte minutos.",
+        "Use sempre o capacete na moto."
+      ],
+      "contexto": [
+        "<strong>Segurança:</strong> Quem anda de moto precisa de equipamento. Veja também o sinal de <a href=\"/sinal/capacete/\">capacete</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Transporte"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "aviao",
+      "palavra": "Avião",
+      "categoria": "Transporte",
+      "classe": "substantivo masculino",
+      "pron": "/a-vi-ão/",
+      "busca": "aviao avião voo voar viagem passagem aérea",
+      "resumo": "Sinal usado para falar de avião, o meio de transporte aéreo mais usado em viagens longas.",
+      "definicoes": [
+        "Aeronave com asas e motores, usada para transportar pessoas e cargas pelo ar.",
+        "<em>Em Libras:</em> faz parte do vocabulário de viagem, junto com aeroporto, mala e o nome dos lugares."
+      ],
+      "exemplos": [
+        "O avião sai às oito horas.",
+        "Tenho medo de andar de avião.",
+        "Vamos de avião para a Bahia."
+      ],
+      "contexto": [
+        "<strong>Para falar de viagem:</strong> Combine com os sinais de <a href=\"/sinal/aeroporto/\">aeroporto</a>, <a href=\"/sinal/mala/\">mala</a> e <a href=\"/sinal/viajar/\">viajar</a>. Para outra aeronave, veja <a href=\"/sinal/helicoptero/\">helicóptero</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Viagem e transporte"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "trem",
+      "palavra": "Trem",
+      "categoria": "Transporte",
+      "classe": "substantivo masculino",
+      "pron": "/trem/",
+      "busca": "trem trens ferrovia estação trilho vagão",
+      "resumo": "Sinal usado para falar de trem, o transporte que anda sobre trilhos.",
+      "definicoes": [
+        "Conjunto de vagões puxados por uma locomotiva ou por motores próprios, que circula sobre trilhos e leva pessoas ou cargas.",
+        "<em>Em Libras:</em> é usado em conversas sobre transporte público, trajetos e viagens."
+      ],
+      "exemplos": [
+        "Pego o trem todos os dias.",
+        "O trem está atrasado.",
+        "A estação de trem fica perto de casa."
+      ],
+      "contexto": [
+        "<strong>Trem e metrô:</strong> São transportes diferentes e têm páginas próprias. Compare com o sinal de <a href=\"/sinal/metro/\">metrô</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Transporte"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "taxi",
+      "palavra": "Táxi",
+      "categoria": "Transporte",
+      "classe": "substantivo masculino",
+      "pron": "/tá-xi/",
+      "busca": "taxi táxi taxista corrida ponto de táxi",
+      "resumo": "Sinal usado para falar de táxi, o carro com motorista que cobra pela corrida.",
+      "definicoes": [
+        "Carro de aluguel com motorista, que leva passageiros e cobra conforme o percurso, em geral marcado no taxímetro.",
+        "<em>Em Libras:</em> ajuda a combinar como chegar a um lugar e a pedir transporte em hotéis e aeroportos."
+      ],
+      "exemplos": [
+        "Vamos chamar um táxi.",
+        "O táxi está esperando na porta.",
+        "Quanto custa o táxi até o aeroporto?"
+      ],
+      "contexto": [
+        "<strong>Na corrida:</strong> Mostrar o endereço escrito no celular facilita a conversa com quem não sabe Libras. Veja também <a href=\"/sinal/motorista/\">motorista</a> e <a href=\"/sinal/aeroporto/\">aeroporto</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Viagem e transporte"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "semaforo",
+      "palavra": "Semáforo",
+      "categoria": "Transporte",
+      "classe": "substantivo masculino",
+      "pron": "/se-má-fo-ro/",
+      "busca": "semaforo semáforo sinal de trânsito farol sinaleira sinaleiro",
+      "resumo": "Sinal usado para falar de semáforo, o equipamento de luzes que organiza o trânsito.",
+      "definicoes": [
+        "Aparelho com luzes vermelha, amarela e verde que indica a motoristas e pedestres quando parar e quando seguir. Conforme a região, é chamado de farol, sinal ou sinaleira.",
+        "<em>Em Libras:</em> aparece em conversas sobre trânsito, direção e caminhos."
+      ],
+      "exemplos": [
+        "Pare no semáforo vermelho.",
+        "O semáforo da esquina está quebrado.",
+        "Vire à direita depois do semáforo."
+      ],
+      "contexto": [
+        "<strong>As cores do trânsito:</strong> Treine junto com os sinais de <a href=\"/sinal/vermelho/\">vermelho</a>, <a href=\"/sinal/amarelo/\">amarelo</a> e <a href=\"/sinal/verde/\">verde</a>. Por ser visual, o semáforo informa pessoas surdas e ouvintes do mesmo jeito.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Trânsito e segurança"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "estrada",
+      "palavra": "Estrada",
+      "categoria": "Transporte",
+      "classe": "substantivo feminino",
+      "pron": "/es-tra-da/",
+      "busca": "estrada rodovia caminho via asfalto viagem",
+      "resumo": "Sinal usado para falar de estrada, o caminho que liga cidades e lugares.",
+      "definicoes": [
+        "Via por onde passam veículos e pessoas, em geral fora da área urbana, ligando cidades, bairros rurais e regiões.",
+        "<em>Em Libras:</em> é usado para falar de viagens, de trajetos e das condições do caminho."
+      ],
+      "exemplos": [
+        "A estrada está cheia hoje.",
+        "Pegamos a estrada bem cedo.",
+        "Essa estrada vai até a praia."
+      ],
+      "contexto": [
+        "<strong>Para contar uma viagem:</strong> Junte com <a href=\"/sinal/carro/\">carro</a>, <a href=\"/sinal/viajar/\">viajar</a> e <a href=\"/sinal/cidade/\">cidade</a> para dizer de onde saiu e aonde chegou.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Viagem e transporte"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "advogado",
+      "palavra": "Advogado",
+      "categoria": "Profissões",
+      "classe": "substantivo masculino",
+      "pron": "/ad-vo-ga-do/",
+      "busca": "advogado advogada direito justiça lei processo",
+      "resumo": "Sinal usado para falar de advogado ou advogada, profissional que defende os direitos das pessoas.",
+      "definicoes": [
+        "Profissional formado em Direito e inscrito na OAB, que orienta e representa pessoas e empresas perante a Justiça.",
+        "<em>Em Libras:</em> o sinal serve para advogado e advogada. É importante em conversas sobre direitos, contratos e processos."
+      ],
+      "exemplos": [
+        "Preciso falar com um advogado.",
+        "Minha irmã é advogada.",
+        "O advogado explicou o contrato."
+      ],
+      "contexto": [
+        "<strong>Atendimento jurídico:</strong> Em consultas e audiências, o <a href=\"/sinal/interprete/\">intérprete</a> de Libras garante que a pessoa surda entenda e seja entendida.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Trabalho e direitos"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "policial",
+      "palavra": "Policial",
+      "categoria": "Profissões",
+      "classe": "substantivo masculino e feminino",
+      "pron": "/po-li-ci-al/",
+      "busca": "policial polícia policia segurança delegacia",
+      "resumo": "Sinal usado para falar de policial, profissional que trabalha na segurança pública.",
+      "definicoes": [
+        "Pessoa que faz parte da polícia e atua na segurança da população, na prevenção e na investigação de crimes.",
+        "<em>Em Libras:</em> é um sinal importante para pedir socorro e relatar o que aconteceu."
+      ],
+      "exemplos": [
+        "O policial ajudou a senhora.",
+        "Ela quer ser policial.",
+        "Chame um policial, por favor."
+      ],
+      "contexto": [
+        "<strong>Em emergências:</strong> Junte com o sinal de <a href=\"/sinal/ajuda/\">ajuda</a>. Agentes que aprendem o básico de Libras conseguem fazer um primeiro contato melhor com pessoas surdas.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Trabalho e emergências"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "bombeiro",
+      "palavra": "Bombeiro",
+      "categoria": "Profissões",
+      "classe": "substantivo masculino",
+      "pron": "/bom-bei-ro/",
+      "busca": "bombeiro bombeira incêndio fogo resgate emergência 193",
+      "resumo": "Sinal usado para falar de bombeiro ou bombeira, profissional que apaga incêndios e faz resgates.",
+      "definicoes": [
+        "Profissional treinado para combater incêndios, socorrer vítimas e atuar em acidentes e desastres.",
+        "<em>Em Libras:</em> aparece em conversas sobre segurança, emergências e profissões."
+      ],
+      "exemplos": [
+        "Os bombeiros apagaram o fogo.",
+        "Meu tio é bombeiro.",
+        "O bombeiro salvou o gato."
+      ],
+      "contexto": [
+        "<strong>Alarme que se vê:</strong> Para pessoas surdas, o aviso de incêndio precisa ser também visual, com luz piscando, e não só sonoro.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Trabalho e emergências"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "motorista",
+      "palavra": "Motorista",
+      "categoria": "Profissões",
+      "classe": "substantivo masculino e feminino",
+      "pron": "/mo-to-ris-ta/",
+      "busca": "motorista dirigir condutor chofer aplicativo ônibus",
+      "resumo": "Sinal usado para falar de motorista, a pessoa que dirige um veículo.",
+      "definicoes": [
+        "Pessoa que conduz um carro, ônibus, caminhão ou outro veículo, por profissão ou no dia a dia.",
+        "<em>Em Libras:</em> o sinal serve para homens e mulheres e pode vir junto com o veículo, como ônibus ou táxi."
+      ],
+      "exemplos": [
+        "O motorista do ônibus é simpático.",
+        "Ela trabalha como motorista de aplicativo.",
+        "Quem é o motorista hoje?"
+      ],
+      "contexto": [
+        "<strong>Surdos ao volante:</strong> Pessoas surdas podem tirar a carteira de motorista no Brasil. Veja também os sinais de <a href=\"/sinal/carro/\">carro</a> e <a href=\"/sinal/onibus/\">ônibus</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Trabalho e transporte"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "cozinheiro",
+      "palavra": "Cozinheiro",
+      "categoria": "Profissões",
+      "classe": "substantivo masculino",
+      "pron": "/co-zi-nhei-ro/",
+      "busca": "cozinheiro cozinheira chef cozinha restaurante comida",
+      "resumo": "Sinal usado para falar de cozinheiro ou cozinheira, quem prepara a comida.",
+      "definicoes": [
+        "Pessoa que prepara refeições, em casa ou como profissão, em restaurantes, escolas, hotéis e hospitais.",
+        "<em>Em Libras:</em> o mesmo sinal vale para cozinheiro e cozinheira. É usado em conversas sobre trabalho e comida."
+      ],
+      "exemplos": [
+        "O cozinheiro fez uma sopa ótima.",
+        "Minha avó foi cozinheira na escola.",
+        "O restaurante procura um cozinheiro."
+      ],
+      "contexto": [
+        "<strong>Da profissão ao verbo:</strong> Compare com o sinal de <a href=\"/sinal/cozinhar/\">cozinhar</a>, o que esse profissional faz, e veja a lista de <a href=\"/sinal/categoria/alimentos/\">alimentos</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Trabalho"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "vendedor",
+      "palavra": "Vendedor",
+      "categoria": "Profissões",
+      "classe": "substantivo masculino",
+      "pron": "/ven-de-dor/",
+      "busca": "vendedor vendedora vender loja comércio atendimento",
+      "resumo": "Sinal usado para falar de vendedor ou vendedora, quem atende e vende em lojas e no comércio.",
+      "definicoes": [
+        "Pessoa que trabalha oferecendo e vendendo produtos ou serviços, em lojas, feiras, na rua ou pela internet.",
+        "<em>Em Libras:</em> o mesmo sinal vale para vendedor e vendedora. É útil em compras e no atendimento ao público."
+      ],
+      "exemplos": [
+        "O vendedor mostrou outro tamanho.",
+        "Ela é vendedora em uma loja de sapatos.",
+        "Pergunte o preço ao vendedor."
+      ],
+      "contexto": [
+        "<strong>Atender bem:</strong> Um vendedor que sabe cumprimentar em Libras já deixa o <a href=\"/sinal/cliente/\">cliente</a> surdo mais à vontade. Veja também <a href=\"/sinal/comprar/\">comprar</a> e <a href=\"/sinal/quanto/\">quanto</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Trabalho e comércio"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "engenheiro",
+      "palavra": "Engenheiro",
+      "categoria": "Profissões",
+      "classe": "substantivo masculino",
+      "pron": "/en-ge-nhei-ro/",
+      "busca": "engenheiro engenheira engenharia obra construção projeto",
+      "resumo": "Sinal usado para falar de engenheiro ou engenheira, profissional que projeta obras, máquinas e sistemas.",
+      "definicoes": [
+        "Profissional formado em Engenharia, que planeja e acompanha construções, equipamentos, processos e tecnologias.",
+        "<em>Em Libras:</em> o mesmo sinal vale para engenheiro e engenheira. A área pode ser explicada em seguida, como civil ou elétrica."
+      ],
+      "exemplos": [
+        "O engenheiro visitou a obra.",
+        "Ela estuda para ser engenheira.",
+        "O projeto do prédio é do engenheiro."
+      ],
+      "contexto": [
+        "<strong>No trabalho:</strong> Para falar do que ele constrói, use os sinais de <a href=\"/sinal/predio/\">prédio</a> e <a href=\"/sinal/casa/\">casa</a>. Para falar do local, veja <a href=\"/sinal/empresa/\">empresa</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Trabalho"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "pao",
+      "palavra": "Pão",
+      "categoria": "Alimentos",
+      "classe": "substantivo masculino",
+      "pron": "/pão/",
+      "busca": "pao pão pãozinho padaria café da manhã francês",
+      "resumo": "Sinal usado para falar de pão, alimento presente no café da manhã dos brasileiros.",
+      "definicoes": [
+        "Alimento feito de farinha, água e fermento, assado no forno. No Brasil, o mais comum é o pão francês, que muda de nome conforme a região.",
+        "<em>Em Libras:</em> faz parte do vocabulário de alimentos, usado em casa, na padaria e no mercado."
+      ],
+      "exemplos": [
+        "Vou comprar pão.",
+        "Você quer pão com queijo?",
+        "O pão está quentinho."
+      ],
+      "contexto": [
+        "<strong>No café da manhã:</strong> Monte a mesa com os sinais de <a href=\"/sinal/cafe/\">café</a>, <a href=\"/sinal/leite/\">leite</a> e <a href=\"/sinal/queijo/\">queijo</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Alimentação"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "ovo",
+      "palavra": "Ovo",
+      "categoria": "Alimentos",
+      "classe": "substantivo masculino",
+      "pron": "/o-vo/",
+      "busca": "ovo ovos omelete frito cozido galinha",
+      "resumo": "Sinal usado para falar de ovo, alimento comum no prato do dia a dia e em receitas.",
+      "definicoes": [
+        "Alimento com casca, clara e gema, em geral de galinha, preparado frito, cozido, mexido ou como ingrediente de massas e bolos.",
+        "<em>Em Libras:</em> aparece em receitas, listas de compras e conversas sobre alimentação."
+      ],
+      "exemplos": [
+        "Quero um ovo frito.",
+        "A receita leva três ovos.",
+        "Os ovos acabaram."
+      ],
+      "contexto": [
+        "<strong>De onde vem:</strong> Aproveite para aprender o sinal de <a href=\"/sinal/galinha/\">galinha</a> e o de <a href=\"/sinal/bolo/\">bolo</a>, uma receita que leva ovo.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Alimentação"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "carne",
+      "palavra": "Carne",
+      "categoria": "Alimentos",
+      "classe": "substantivo feminino",
+      "pron": "/car-ne/",
+      "busca": "carne bife churrasco boi açougue",
+      "resumo": "Sinal usado para falar de carne, alimento de origem animal.",
+      "definicoes": [
+        "Parte dos animais usada como alimento, como a de boi, porco e aves, servida assada, cozida, frita ou em churrasco.",
+        "<em>Em Libras:</em> serve para falar de pratos, compras e preferências, inclusive para dizer que não come carne."
+      ],
+      "exemplos": [
+        "Eu não como carne.",
+        "A carne do churrasco está boa.",
+        "Compre um quilo de carne."
+      ],
+      "contexto": [
+        "<strong>Escolhas à mesa:</strong> Para explicar que não come carne, veja o sinal de <a href=\"/sinal/vegetariano/\">vegetariano</a>. Outras opções são <a href=\"/sinal/frango/\">frango</a> e <a href=\"/sinal/peixe/\">peixe</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Alimentação"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "salada",
+      "palavra": "Salada",
+      "categoria": "Alimentos",
+      "classe": "substantivo feminino",
+      "pron": "/sa-la-da/",
+      "busca": "salada verdura legumes alface tomate saudável",
+      "resumo": "Sinal usado para falar de salada, o prato de verduras e legumes servido frio.",
+      "definicoes": [
+        "Prato feito com verduras, legumes ou frutas, em geral crus e temperados, servido como entrada ou acompanhamento.",
+        "<em>Em Libras:</em> é usado em restaurantes, em casa e em conversas sobre alimentação saudável."
+      ],
+      "exemplos": [
+        "Vou querer uma salada.",
+        "A salada está sem sal.",
+        "Coma a salada primeiro."
+      ],
+      "contexto": [
+        "<strong>Prato completo:</strong> Junte com os sinais de <a href=\"/sinal/arroz/\">arroz</a>, <a href=\"/sinal/feijao/\">feijão</a> e <a href=\"/sinal/carne/\">carne</a> para contar o que tem no almoço.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Alimentação"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "chocolate",
+      "palavra": "Chocolate",
+      "categoria": "Alimentos",
+      "classe": "substantivo masculino",
+      "pron": "/cho-co-la-te/",
+      "busca": "chocolate cacau doce bombom páscoa barra",
+      "resumo": "Sinal usado para falar de chocolate, o doce feito de cacau.",
+      "definicoes": [
+        "Alimento feito com a massa e a manteiga do cacau, em geral com açúcar e leite, vendido em barra, bombom, pó e em receitas.",
+        "<em>Em Libras:</em> é um sinal querido por crianças e adultos, usado em conversas sobre doces, presentes e festas."
+      ],
+      "exemplos": [
+        "Eu adoro chocolate.",
+        "Ganhei uma caixa de chocolate.",
+        "Quero sorvete de chocolate."
+      ],
+      "contexto": [
+        "<strong>Mais doces:</strong> Continue com os sinais de <a href=\"/sinal/bolo/\">bolo</a>, <a href=\"/sinal/sorvete/\">sorvete</a> e <a href=\"/sinal/pacoca/\">paçoca</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Alimentação"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "acucar",
+      "palavra": "Açúcar",
+      "categoria": "Alimentos",
+      "classe": "substantivo masculino",
+      "pron": "/a-çú-car/",
+      "busca": "acucar açúcar açucar doce adoçar adoçante",
+      "resumo": "Sinal usado para falar de açúcar, o ingrediente que adoça bebidas e receitas.",
+      "definicoes": [
+        "Substância doce, extraída principalmente da cana-de-açúcar, usada para adoçar bebidas, doces e massas.",
+        "<em>Em Libras:</em> ajuda a pedir o café do seu jeito, seguir uma receita e falar de saúde."
+      ],
+      "exemplos": [
+        "Café sem açúcar, por favor.",
+        "O suco tem muito açúcar.",
+        "Falta açúcar na receita."
+      ],
+      "contexto": [
+        "<strong>Na hora do café:</strong> Pratique o pedido com os sinais de <a href=\"/sinal/cafe/\">café</a> e <a href=\"/sinal/por-favor/\">por favor</a>. O oposto na cozinha é o <a href=\"/sinal/sal/\">sal</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Alimentação"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "sal",
+      "palavra": "Sal",
+      "categoria": "Alimentos",
+      "classe": "substantivo masculino",
+      "pron": "/sal/",
+      "busca": "sal salgado tempero cozinha pressão",
+      "resumo": "Sinal usado para falar de sal, o tempero mais comum da cozinha.",
+      "definicoes": [
+        "Substância branca em grãos, retirada do mar ou de minas, usada para temperar e conservar alimentos.",
+        "<em>Em Libras:</em> aparece à mesa, em receitas e em orientações de saúde."
+      ],
+      "exemplos": [
+        "Passe o sal, por favor.",
+        "A comida está com muito sal.",
+        "O médico pediu para comer com pouco sal."
+      ],
+      "contexto": [
+        "<strong>À mesa e no consultório:</strong> É útil nas refeições e também em consultas com o <a href=\"/sinal/medico/\">médico</a>. Compare com o sinal de <a href=\"/sinal/acucar/\">açúcar</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Alimentação"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "macarrao",
+      "palavra": "Macarrão",
+      "categoria": "Alimentos",
+      "classe": "substantivo masculino",
+      "pron": "/ma-car-rão/",
+      "busca": "macarrao macarrão massa espaguete macarronada molho",
+      "resumo": "Sinal usado para falar de macarrão, a massa servida com molho.",
+      "definicoes": [
+        "Massa de farinha de trigo, com ou sem ovos, cortada em formatos como espaguete e parafuso, cozida em água e servida com molho.",
+        "<em>Em Libras:</em> faz parte do vocabulário de alimentos, usado em casa, na escola e em restaurantes."
+      ],
+      "exemplos": [
+        "Domingo tem macarrão.",
+        "Quero macarrão com queijo.",
+        "O macarrão está quase pronto."
+      ],
+      "contexto": [
+        "<strong>Almoço de família:</strong> Combine com os sinais de <a href=\"/sinal/domingo/\">domingo</a>, <a href=\"/sinal/familia/\">família</a> e <a href=\"/sinal/queijo/\">queijo</a> para contar como é o almoço na sua casa.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Alimentação"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "branco",
+      "palavra": "Branco",
+      "categoria": "Cores",
+      "classe": "adjetivo e substantivo masculino",
+      "pron": "/bran-co/",
+      "busca": "branco branca cor claro",
+      "resumo": "Sinal usado para falar da cor branca.",
+      "definicoes": [
+        "Cor da neve, do leite e do papel; uma das cores que aparecem na bandeira do Brasil.",
+        "<em>Em Libras:</em> as cores fazem parte do vocabulário básico, usado para descrever roupas, objetos e lugares."
+      ],
+      "exemplos": [
+        "Comprei uma camisa branca.",
+        "A parede é branca.",
+        "No ano novo, muita gente usa branco."
+      ],
+      "contexto": [
+        "<strong>Na frase:</strong> em Libras, o sinal da cor costuma vir depois do que ela descreve, como em CAMISA BRANCA. Treine o contraste com <a href=\"/sinal/preto/\">preto</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "rosa",
+      "palavra": "Rosa",
+      "categoria": "Cores",
+      "classe": "adjetivo e substantivo masculino",
+      "pron": "/ro-sa/",
+      "busca": "rosa cor de rosa pink",
+      "resumo": "Sinal usado para falar da cor rosa.",
+      "definicoes": [
+        "Cor clara obtida da mistura de vermelho com branco.",
+        "<em>Em Libras:</em> aqui, a página trata da cor. A flor chamada rosa pode ter outro sinal, e o contexto da conversa ajuda a distinguir."
+      ],
+      "exemplos": [
+        "Ela pintou a unha de rosa.",
+        "Quero o caderno rosa.",
+        "A mochila rosa é minha."
+      ],
+      "contexto": [
+        "<strong>Cor ou flor?</strong> Em português a palavra é a mesma. Para falar de flores em geral, veja o sinal de <a href=\"/sinal/flor/\">flor</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "laranja",
+      "palavra": "Laranja",
+      "categoria": "Cores",
+      "classe": "adjetivo e substantivo masculino",
+      "pron": "/la-ran-ja/",
+      "busca": "laranja cor alaranjado fruta suco",
+      "resumo": "Sinal usado para falar da cor laranja.",
+      "definicoes": [
+        "Cor entre o vermelho e o amarelo, como a da casca da fruta madura.",
+        "<em>Em Libras:</em> as cores servem para descrever roupas, objetos e lugares. O contexto mostra se a conversa é sobre a cor ou sobre a fruta."
+      ],
+      "exemplos": [
+        "O cone de trânsito é laranja.",
+        "Gosto da camisa laranja.",
+        "O céu ficou laranja no fim da tarde."
+      ],
+      "contexto": [
+        "<strong>Mistura de cores:</strong> Laranja nasce do <a href=\"/sinal/vermelho/\">vermelho</a> com o <a href=\"/sinal/amarelo/\">amarelo</a>. Na frase, a cor costuma vir depois do que ela descreve.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Cotidiano"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "vaca",
+      "palavra": "Vaca",
+      "categoria": "Animais",
+      "classe": "substantivo feminino",
+      "pron": "/va-ca/",
+      "busca": "vaca boi gado leite fazenda",
+      "resumo": "Sinal usado para falar de vaca, a fêmea do boi, criada em fazendas.",
+      "definicoes": [
+        "Mamífero de grande porte, fêmea do boi, criado principalmente para a produção de leite e carne.",
+        "<em>Em Libras:</em> faz parte do vocabulário de animais da fazenda, muito usado com crianças."
+      ],
+      "exemplos": [
+        "A vaca dá leite.",
+        "Vimos as vacas no pasto.",
+        "O bezerro está perto da vaca."
+      ],
+      "contexto": [
+        "<strong>Na fazenda:</strong> Continue com os sinais de <a href=\"/sinal/cavalo/\">cavalo</a>, <a href=\"/sinal/porco/\">porco</a> e <a href=\"/sinal/galinha/\">galinha</a>. Veja também <a href=\"/sinal/leite/\">leite</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "cavalo",
+      "palavra": "Cavalo",
+      "categoria": "Animais",
+      "classe": "substantivo masculino",
+      "pron": "/ca-va-lo/",
+      "busca": "cavalo égua potro cavalgar montar fazenda",
+      "resumo": "Sinal usado para falar de cavalo, animal usado em montaria, trabalho e esporte.",
+      "definicoes": [
+        "Mamífero de quatro patas, com crina e cauda longas, usado para montar, puxar carroças e em esportes.",
+        "<em>Em Libras:</em> faz parte do vocabulário de animais, usado em histórias, passeios e atividades escolares."
+      ],
+      "exemplos": [
+        "O cavalo corre rápido.",
+        "Ela aprendeu a andar a cavalo.",
+        "O cavalo branco é manso."
+      ],
+      "contexto": [
+        "<strong>Para descrever:</strong> Junte com uma cor, como <a href=\"/sinal/branco/\">branco</a>, <a href=\"/sinal/preto/\">preto</a> ou <a href=\"/sinal/marrom/\">marrom</a>, e com um tamanho, como <a href=\"/sinal/grande/\">grande</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "porco",
+      "palavra": "Porco",
+      "categoria": "Animais",
+      "classe": "substantivo masculino",
+      "pron": "/por-co/",
+      "busca": "porco porca suíno leitão porquinho fazenda",
+      "resumo": "Sinal usado para falar de porco, animal criado em fazendas e sítios.",
+      "definicoes": [
+        "Mamífero de corpo arredondado, focinho largo e pernas curtas, criado em fazendas e sítios.",
+        "<em>Em Libras:</em> é usado em conversas sobre a fazenda e em histórias infantis, como a dos três porquinhos."
+      ],
+      "exemplos": [
+        "O porco está na lama.",
+        "Os três porquinhos construíram casas.",
+        "O sítio tem porcos e galinhas."
+      ],
+      "contexto": [
+        "<strong>Contar histórias:</strong> Com os sinais de <a href=\"/sinal/casa/\">casa</a> e <a href=\"/sinal/medo/\">medo</a>, já dá para começar a contar a história dos três porquinhos.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "galinha",
+      "palavra": "Galinha",
+      "categoria": "Animais",
+      "classe": "substantivo feminino",
+      "pron": "/ga-li-nha/",
+      "busca": "galinha galo pintinho ave ovo granja",
+      "resumo": "Sinal usado para falar de galinha, a ave que bota ovos.",
+      "definicoes": [
+        "Ave doméstica, fêmea do galo, criada em sítios e granjas para a produção de ovos e carne.",
+        "<em>Em Libras:</em> aparece no vocabulário de animais e em brincadeiras e músicas infantis."
+      ],
+      "exemplos": [
+        "A galinha botou um ovo.",
+        "Os pintinhos seguem a galinha.",
+        "Minha avó cria galinhas."
+      ],
+      "contexto": [
+        "<strong>Animal e alimento:</strong> Quando a conversa é sobre comida, costuma-se falar de <a href=\"/sinal/frango/\">frango</a>, que tem página própria. Veja também <a href=\"/sinal/ovo/\">ovo</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "coelho",
+      "palavra": "Coelho",
+      "categoria": "Animais",
+      "classe": "substantivo masculino",
+      "pron": "/co-e-lho/",
+      "busca": "coelho coelha coelhinho páscoa cenoura orelha",
+      "resumo": "Sinal usado para falar de coelho, o animal de orelhas compridas ligado à Páscoa.",
+      "definicoes": [
+        "Pequeno mamífero de orelhas longas, pelo macio e patas traseiras fortes, criado também como animal de estimação.",
+        "<em>Em Libras:</em> é um dos sinais preferidos das crianças e aparece muito na época da Páscoa."
+      ],
+      "exemplos": [
+        "O coelho come cenoura.",
+        "Meu coelho é branco.",
+        "As crianças esperam o coelho da Páscoa."
+      ],
+      "contexto": [
+        "<strong>Na Páscoa:</strong> Use junto com os sinais de <a href=\"/sinal/chocolate/\">chocolate</a> e <a href=\"/sinal/ovo/\">ovo</a> para montar uma atividade com a turma.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "rato",
+      "palavra": "Rato",
+      "categoria": "Animais",
+      "classe": "substantivo masculino",
+      "pron": "/ra-to/",
+      "busca": "rato ratazana camundongo ratinho roedor",
+      "resumo": "Sinal usado para falar de rato, o pequeno roedor.",
+      "definicoes": [
+        "Mamífero roedor de focinho fino e cauda comprida, que vive em campos e cidades.",
+        "<em>Em Libras:</em> aparece em conversas do dia a dia, em histórias infantis e em desenhos animados."
+      ],
+      "exemplos": [
+        "O gato correu atrás do rato.",
+        "Vi um rato na garagem.",
+        "O ratinho comeu o queijo."
+      ],
+      "contexto": [
+        "<strong>Uma cena para treinar:</strong> Conte uma história curta com <a href=\"/sinal/gato/\">gato</a>, rato e <a href=\"/sinal/queijo/\">queijo</a>: três sinais fáceis de encaixar.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "sol",
+      "palavra": "Sol",
+      "categoria": "Natureza",
+      "classe": "substantivo masculino",
+      "pron": "/sol/",
+      "busca": "sol ensolarado calor dia verão praia",
+      "resumo": "Sinal usado para falar de sol, a estrela que ilumina e aquece a Terra.",
+      "definicoes": [
+        "Estrela no centro do Sistema Solar, fonte de luz e calor para a Terra. Também nomeia o tempo aberto, sem nuvens.",
+        "<em>Em Libras:</em> serve para falar do tempo, de passeios e de cuidados com a pele."
+      ],
+      "exemplos": [
+        "Hoje tem sol.",
+        "O sol nasce às seis horas.",
+        "Passe protetor antes de tomar sol."
+      ],
+      "contexto": [
+        "<strong>Para falar do tempo:</strong> Compare com o sinal de <a href=\"/sinal/chuva/\">chuva</a> e diga como está o dia usando <a href=\"/sinal/hoje/\">hoje</a> e <a href=\"/sinal/ontem/\">ontem</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Tempo e clima"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "chuva",
+      "palavra": "Chuva",
+      "categoria": "Natureza",
+      "classe": "substantivo feminino",
+      "pron": "/chu-va/",
+      "busca": "chuva chover chovendo temporal guarda-chuva tempo",
+      "resumo": "Sinal usado para falar de chuva, a água que cai das nuvens.",
+      "definicoes": [
+        "Queda de gotas de água formadas nas nuvens, que pode ser fraca, forte ou vir com vento.",
+        "<em>Em Libras:</em> a força da chuva pode aparecer no movimento e na expressão do rosto, que mostram se ela é fina ou forte."
+      ],
+      "exemplos": [
+        "Vai chover hoje, leve o guarda-chuva.",
+        "A chuva parou.",
+        "A chuva forte alagou a rua."
+      ],
+      "contexto": [
+        "<strong>Avisos importantes:</strong> Alertas de temporal precisam chegar também em Libras e em texto. Veja ainda os sinais de <a href=\"/sinal/vento/\">vento</a> e <a href=\"/sinal/sol/\">sol</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Tempo e clima"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "lua",
+      "palavra": "Lua",
+      "categoria": "Natureza",
+      "classe": "substantivo feminino",
+      "pron": "/lu-a/",
+      "busca": "lua luar noite cheia minguante satélite",
+      "resumo": "Sinal usado para falar de lua, o satélite que vemos no céu à noite.",
+      "definicoes": [
+        "Satélite natural da Terra, que reflete a luz do Sol e muda de aparência conforme as fases: nova, crescente, cheia e minguante.",
+        "<em>Em Libras:</em> é usado em conversas sobre a noite, o céu, a ciência e em histórias e poesias."
+      ],
+      "exemplos": [
+        "A lua está cheia.",
+        "Olhe a lua!",
+        "O homem pisou na Lua em 1969."
+      ],
+      "contexto": [
+        "<strong>No céu:</strong> Continue com os sinais de <a href=\"/sinal/estrela/\">estrela</a> e <a href=\"/sinal/sol/\">sol</a> para uma aula de ciências ou uma história antes de dormir.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "estrela",
+      "palavra": "Estrela",
+      "categoria": "Natureza",
+      "classe": "substantivo feminino",
+      "pron": "/es-tre-la/",
+      "busca": "estrela estrelas céu noite astro",
+      "resumo": "Sinal usado para falar de estrela, o astro que brilha no céu.",
+      "definicoes": [
+        "Astro com luz própria, visto da Terra como um ponto brilhante no céu da noite. Também é o nome do desenho com pontas.",
+        "<em>Em Libras:</em> aparece em conversas sobre o céu, em histórias infantis e na decoração de festas."
+      ],
+      "exemplos": [
+        "O céu está cheio de estrelas.",
+        "Vi uma estrela muito brilhante.",
+        "A criança desenhou uma estrela."
+      ],
+      "contexto": [
+        "<strong>Sol também é estrela:</strong> Aproveite a aula de ciências para juntar os sinais de <a href=\"/sinal/sol/\">sol</a> e <a href=\"/sinal/lua/\">lua</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "arvore",
+      "palavra": "Árvore",
+      "categoria": "Natureza",
+      "classe": "substantivo feminino",
+      "pron": "/ár-vo-re/",
+      "busca": "arvore árvore árvores planta tronco folha sombra",
+      "resumo": "Sinal usado para falar de árvore, a planta de tronco alto que dá sombra e frutos.",
+      "definicoes": [
+        "Planta de grande porte, com raiz, tronco, galhos e folhas, que pode dar flores e frutos.",
+        "<em>Em Libras:</em> faz parte do vocabulário de natureza, usado em aulas, passeios e conversas sobre meio ambiente."
+      ],
+      "exemplos": [
+        "A árvore dá sombra.",
+        "Vamos plantar uma árvore.",
+        "O pássaro mora na árvore."
+      ],
+      "contexto": [
+        "<strong>Meio ambiente:</strong> Combine com os sinais de <a href=\"/sinal/floresta/\">floresta</a>, <a href=\"/sinal/flor/\">flor</a> e <a href=\"/sinal/passaro/\">pássaro</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "flor",
+      "palavra": "Flor",
+      "categoria": "Natureza",
+      "classe": "substantivo feminino",
+      "pron": "/flor/",
+      "busca": "flor flores jardim rosa buquê planta",
+      "resumo": "Sinal usado para falar de flor, a parte colorida e perfumada das plantas.",
+      "definicoes": [
+        "Parte da planta responsável pela reprodução, muitas vezes colorida e perfumada, usada em jardins, presentes e enfeites.",
+        "<em>Em Libras:</em> é útil para falar de jardim, de presentes e de datas especiais."
+      ],
+      "exemplos": [
+        "Ganhei uma flor.",
+        "O jardim está cheio de flores.",
+        "Ela gosta de flor amarela."
+      ],
+      "contexto": [
+        "<strong>Com as cores:</strong> Treine com <a href=\"/sinal/amarelo/\">amarelo</a>, <a href=\"/sinal/vermelho/\">vermelho</a> e <a href=\"/sinal/rosa/\">rosa</a> para descrever um buquê. Veja também <a href=\"/sinal/borboleta/\">borboleta</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "mar",
+      "palavra": "Mar",
+      "categoria": "Natureza",
+      "classe": "substantivo masculino",
+      "pron": "/mar/",
+      "busca": "mar oceano onda praia água salgada",
+      "resumo": "Sinal usado para falar de mar, a grande extensão de água salgada.",
+      "definicoes": [
+        "Grande massa de água salgada que cobre a maior parte da Terra e banha o litoral.",
+        "<em>Em Libras:</em> aparece em conversas sobre férias, viagens e natureza."
+      ],
+      "exemplos": [
+        "O mar está calmo hoje.",
+        "Moro perto do mar.",
+        "O barco saiu para o mar."
+      ],
+      "contexto": [
+        "<strong>Mar e praia:</strong> São sinais diferentes. Veja o de <a href=\"/sinal/praia/\">praia</a> e aproveite para aprender <a href=\"/sinal/barco/\">barco</a> e <a href=\"/sinal/peixe/\">peixe</a>.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Natureza"
+      },
+      "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "vento",
+      "palavra": "Vento",
+      "categoria": "Natureza",
+      "classe": "substantivo masculino",
+      "pron": "/ven-to/",
+      "busca": "vento ventar ventania brisa ar",
+      "resumo": "Sinal usado para falar de vento, o ar em movimento.",
+      "definicoes": [
+        "Movimento do ar na atmosfera, que pode ser uma brisa leve ou uma ventania.",
+        "<em>Em Libras:</em> a intensidade pode aparecer no movimento e na expressão do rosto, do vento fraco ao forte."
+      ],
+      "exemplos": [
+        "O vento está forte.",
+        "O vento derrubou a árvore.",
+        "Feche a janela por causa do vento."
+      ],
+      "contexto": [
+        "<strong>Para falar do tempo:</strong> Junte com os sinais de <a href=\"/sinal/chuva/\">chuva</a> e <a href=\"/sinal/sol/\">sol</a> e conte como está o dia aí.",
+        "<strong>Variações regionais:</strong> sinais podem variar entre regiões e comunidades. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Contexto de uso": "Tempo e clima"
+      },
+      "publicado_em": "2026-12-30"
     }
   ]
 }

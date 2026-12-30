@@ -158,7 +158,9 @@ def compor(slug):
     fig0 = Image.open(fig_p).convert("RGBA")
     m = round(W * 0.02)
     melhor = None
-    for frac in (0.40, 0.36, 0.32, 0.28, 0.24):
+    # "tamanho" em elementos.json limita a figurinha quando ela encobre a pose clara (o cálculo não vê os traços claros)
+    maximo = EL["figurinhas"].get(slug, {}).get("tamanho", 0.40)
+    for frac in [f for f in (0.40, 0.36, 0.32, 0.28, 0.24) if f <= maximo]:
         t = round(H * frac)
         cantos = {"se": (m, m), "sd": (W - t - m, m), "ie": (m, H - t - m), "id": (W - t - m, H - t - m)}
         notas = {c: tinta[y:y + t, x:x + t].mean() + (0.004 if c[0] == "i" else 0) for c, (x, y) in cantos.items()}

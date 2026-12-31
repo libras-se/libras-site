@@ -46,9 +46,9 @@
       "slug": "estados",
       "h1": "Estados do Brasil em",
       "title": "Estados do Brasil em Libras: sinais em vídeo | LIBRAS.SE",
-      "description": "Sinais dos estados brasileiros em Libras em vídeo: Bahia, Ceará, Paraná, Pará, Goiás, Distrito Federal e outros, com intérprete profissional.",
+      "description": "Sinais dos 26 estados brasileiros e do Distrito Federal em Libras em vídeo, de São Paulo e Bahia ao Acre e ao Amazonas, com intérprete profissional.",
       "sub": "Os sinais dos estados brasileiros e do Distrito Federal em Libras, em vídeo e com intérprete profissional.",
-      "nota": "A lista cresce a cada lote: novos estados entram quando os vídeos são gravados e revisados.",
+      "nota": "A lista está completa: os 26 estados e o Distrito Federal.",
       "editorial": [
         {
           "h": "Quando não se conhece o sinal",
@@ -62,7 +62,7 @@
       "faq": [
         {
           "q": "Todos os estados têm sinal em Libras?",
-          "a": "Sim. Os estados brasileiros e o Distrito Federal têm sinais usados pela comunidade surda. Esta página reúne os que a LIBRAS.SE já gravou e revisou; os demais entram nos próximos lotes."
+          "a": "Sim. Os estados brasileiros e o Distrito Federal têm sinais usados pela comunidade surda, e esta página reúne todos em vídeo. Veja também os sinais das <a href=\"/sinal/categoria/capitais/\">capitais</a>."
         }
       ]
     },
@@ -517,6 +517,56 @@
         {
           "q": "Como mostrar que a chuva é forte em Libras?",
           "a": "A intensidade costuma aparecer no movimento e na <a href=\"/glossario/expressao-nao-manual/\">expressão do rosto</a>, junto com o sinal de <a href=\"/sinal/chuva/\">chuva</a>."
+        }
+      ]
+    },
+    {
+      "categoria": "Capitais",
+      "slug": "capitais",
+      "h1": "Capitais do Brasil em",
+      "title": "Capitais do Brasil em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Sinais das capitais brasileiras em Libras em vídeo: Brasília, Salvador, Recife, Manaus, Curitiba, Belo Horizonte e outras, com intérprete profissional.",
+      "sub": "Os sinais das capitais brasileiras em Libras, em vídeo e com intérprete profissional.",
+      "nota": "Vitória entra em breve. São Paulo e Rio de Janeiro têm o mesmo nome do estado e estão na lista de estados.",
+      "editorial": [
+        {
+          "h": "De onde você é?",
+          "p": "Contar de onde se vem é um dos primeiros assuntos de uma conversa. Junte o sinal da sua capital com o do <a href=\"/sinal/categoria/estados/\">estado</a> e com <a href=\"/sinal/morar/\">morar</a>. Se você não sabe o sinal de um lugar, soletre o nome com o <a href=\"/aprender-libras/alfabeto-em-libras/\">alfabeto manual</a>, a <a href=\"/glossario/datilologia/\">datilologia</a>."
+        },
+        {
+          "h": "Aula de geografia",
+          "p": "Diga um estado e peça a capital, ou o contrário. Com os sinais de <a href=\"/sinal/categoria/transporte/\">transporte</a>, dá para montar uma viagem pelo Brasil."
+        }
+      ],
+      "faq": [
+        {
+          "q": "Toda cidade tem sinal em Libras?",
+          "a": "Não. Capitais e cidades maiores costumam ter sinal próprio; em muitas cidades menores, o sinal é conhecido só na região ou o nome é soletrado com o alfabeto manual."
+        }
+      ]
+    },
+    {
+      "categoria": "Países",
+      "slug": "paises",
+      "h1": "Países em",
+      "title": "Países em Libras: sinais em vídeo | LIBRAS.SE",
+      "description": "Sinais de países em Libras em vídeo: Brasil, Portugal, Estados Unidos, Argentina, China, Japão, Espanha, Alemanha e França, com intérprete profissional.",
+      "sub": "Os sinais de países em Libras, em vídeo e com intérprete profissional, para falar de viagens, família e notícias.",
+      "nota": "Outros países entram nos próximos lotes.",
+      "editorial": [
+        {
+          "h": "Cada país, uma língua de sinais",
+          "p": "Não existe uma língua de sinais universal. A <a href=\"/sinal/libras/\">Libras</a> é a do Brasil; Portugal, Estados Unidos e França, por exemplo, têm as suas."
+        },
+        {
+          "h": "Monte a sua viagem",
+          "p": "Escolha um país e junte com os sinais de <a href=\"/sinal/viajar/\">viajar</a>, <a href=\"/sinal/aviao/\">avião</a> e <a href=\"/sinal/mala/\">mala</a>. Se você não sabe o sinal de um lugar, soletre o nome com o <a href=\"/aprender-libras/alfabeto-em-libras/\">alfabeto manual</a>, a <a href=\"/glossario/datilologia/\">datilologia</a>."
+        }
+      ],
+      "faq": [
+        {
+          "q": "A Libras é entendida em outros países?",
+          "a": "Não de imediato. Cada país costuma ter a própria língua de sinais. Em encontros internacionais, pessoas surdas usam também os Sinais Internacionais, um conjunto de sinais de apoio."
         }
       ]
     }

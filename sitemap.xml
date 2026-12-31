@@ -164,7 +164,7 @@
   </url>
   <url>
     <loc>https://libras.se/sinal/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -939,6 +939,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/acre/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/acre.webp</video:thumbnail_loc>
+      <video:title>Sinal de Acre em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Acre em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/acre.mp4</video:content_loc>
+      <video:duration>4</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/acucar/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -1074,6 +1089,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/alemanha/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/alemanha.webp</video:thumbnail_loc>
+      <video:title>Sinal de Alemanha em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Alemanha em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/alemanha.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/amanha/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -1115,6 +1145,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/amarelo.mp4</video:content_loc>
       <video:duration>5</video:duration>
       <video:publication_date>2026-10-18T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/amazonas/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/amazonas.webp</video:thumbnail_loc>
+      <video:title>Sinal de Amazonas em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Amazonas em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/amazonas.mp4</video:content_loc>
+      <video:duration>4</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -1220,6 +1265,36 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/aprender.mp4</video:content_loc>
       <video:duration>4</video:duration>
       <video:publication_date>2026-10-06T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/aracaju/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/aracaju.webp</video:thumbnail_loc>
+      <video:title>Sinal de Aracaju em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Aracaju em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/aracaju.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/argentina/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/argentina.webp</video:thumbnail_loc>
+      <video:title>Sinal de Argentina em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Argentina em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/argentina.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -1509,6 +1584,36 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/belem/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/belem.webp</video:thumbnail_loc>
+      <video:title>Sinal de Belém em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Belém em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/belem.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/belo-horizonte/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/belo-horizonte.webp</video:thumbnail_loc>
+      <video:title>Sinal de Belo Horizonte em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Belo Horizonte em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/belo-horizonte.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/bem-vindo/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -1580,6 +1685,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/boa-tarde.mp4</video:content_loc>
       <video:duration>9</video:duration>
       <video:publication_date>2026-10-18T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/boa-vista/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/boa-vista.webp</video:thumbnail_loc>
+      <video:title>Sinal de Boa Vista em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Boa Vista em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/boa-vista.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -1719,6 +1839,36 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/brasil/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/brasil.webp</video:thumbnail_loc>
+      <video:title>Sinal de Brasil em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Brasil em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/brasil.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/brasilia/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/brasilia.webp</video:thumbnail_loc>
+      <video:title>Sinal de Brasília em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Brasília em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/brasilia.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/bravo/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -1820,6 +1970,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/cama.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-10-06T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/campo-grande/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/campo-grande.webp</video:thumbnail_loc>
+      <video:title>Sinal de Campo Grande em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Campo Grande em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/campo-grande.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -2015,6 +2180,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/chefe.mp4</video:content_loc>
       <video:duration>4</video:duration>
       <video:publication_date>2026-12-17T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/china/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/china.webp</video:thumbnail_loc>
+      <video:title>Sinal de China em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de China em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/china.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -2334,6 +2514,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/cuiaba/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/cuiaba.webp</video:thumbnail_loc>
+      <video:title>Sinal de Cuiabá em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Cuiabá em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/cuiaba.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/cultura/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -2345,6 +2540,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/cultura.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-12-17T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/curitiba/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/curitiba.webp</video:thumbnail_loc>
+      <video:title>Sinal de Curitiba em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Curitiba em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/curitiba.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -2694,6 +2904,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/espanha/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/espanha.webp</video:thumbnail_loc>
+      <video:title>Sinal de Espanha em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Espanha em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/espanha.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/esperar/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -2705,6 +2930,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/esperar.mp4</video:content_loc>
       <video:duration>4</video:duration>
       <video:publication_date>2026-12-23T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/espirito-santo/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/espirito-santo.webp</video:thumbnail_loc>
+      <video:title>Sinal de Espírito Santo em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Espírito Santo em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/espirito-santo.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -2750,6 +2990,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/esposa.mp4</video:content_loc>
       <video:duration>4</video:duration>
       <video:publication_date>2026-12-23T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/estados-unidos/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/estados-unidos.webp</video:thumbnail_loc>
+      <video:title>Sinal de Estados Unidos em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Estados Unidos em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/estados-unidos.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -3189,6 +3444,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/fortaleza-ce/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/fortaleza-ce.webp</video:thumbnail_loc>
+      <video:title>Sinal de Fortaleza (CE) em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Fortaleza (CE) em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/fortaleza-ce.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/fortaleza/</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -3200,6 +3470,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/fortaleza.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-10-18T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/franca/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/franca.webp</video:thumbnail_loc>
+      <video:title>Sinal de França em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de França em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/franca.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -3290,6 +3575,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/gato.mp4</video:content_loc>
       <video:duration>4</video:duration>
       <video:publication_date>2026-10-06T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/goiania/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/goiania.webp</video:thumbnail_loc>
+      <video:title>Sinal de Goiânia em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Goiânia em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/goiania.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -3530,6 +3830,36 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/janela.mp4</video:content_loc>
       <video:duration>4</video:duration>
       <video:publication_date>2026-10-06T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/japao/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/japao.webp</video:thumbnail_loc>
+      <video:title>Sinal de Japão em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Japão em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/japao.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/joao-pessoa/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/joao-pessoa.webp</video:thumbnail_loc>
+      <video:title>Sinal de João Pessoa em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de João Pessoa em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/joao-pessoa.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -4029,6 +4359,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/macapa/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/macapa.webp</video:thumbnail_loc>
+      <video:title>Sinal de Macapá em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Macapá em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/macapa.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/macarrao/</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
@@ -4040,6 +4385,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/macarrao.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-12-30T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/maceio/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/maceio.webp</video:thumbnail_loc>
+      <video:title>Sinal de Maceió em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Maceió em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/maceio.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -4085,6 +4445,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/malvada.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-12-17T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/manaus/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/manaus.webp</video:thumbnail_loc>
+      <video:title>Sinal de Manaus em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Manaus em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/manaus.mp4</video:content_loc>
+      <video:duration>4</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -4160,6 +4535,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/marrom.mp4</video:content_loc>
       <video:duration>5</video:duration>
       <video:publication_date>2026-10-18T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/mato-grosso/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/mato-grosso.webp</video:thumbnail_loc>
+      <video:title>Sinal de Mato Grosso em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Mato Grosso em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/mato-grosso.mp4</video:content_loc>
+      <video:duration>4</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -4265,6 +4655,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/milho.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-12-17T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/minas-gerais/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/minas-gerais.webp</video:thumbnail_loc>
+      <video:title>Sinal de Minas Gerais em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Minas Gerais em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/minas-gerais.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -4460,6 +4865,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/natacao.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-12-17T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/natal-rn/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/natal-rn.webp</video:thumbnail_loc>
+      <video:title>Sinal de Natal (RN) em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Natal (RN) em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/natal-rn.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -5094,6 +5514,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/palmas/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/palmas.webp</video:thumbnail_loc>
+      <video:title>Sinal de Palmas em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Palmas em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/palmas.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/palmeiras/</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -5169,6 +5604,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/paraiba/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/paraiba.webp</video:thumbnail_loc>
+      <video:title>Sinal de Paraíba em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Paraíba em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/paraiba.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/parana/</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -5240,6 +5690,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/pequeno.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-12-23T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/pernambuco/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/pernambuco.webp</video:thumbnail_loc>
+      <video:title>Sinal de Pernambuco em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Pernambuco em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/pernambuco.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -5360,6 +5825,51 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/porta.mp4</video:content_loc>
       <video:duration>7</video:duration>
       <video:publication_date>2026-10-06T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/porto-alegre/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/porto-alegre.webp</video:thumbnail_loc>
+      <video:title>Sinal de Porto Alegre em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Porto Alegre em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/porto-alegre.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/porto-velho/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/porto-velho.webp</video:thumbnail_loc>
+      <video:title>Sinal de Porto Velho em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Porto Velho em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/porto-velho.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/portugal/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/portugal.webp</video:thumbnail_loc>
+      <video:title>Sinal de Portugal em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Portugal em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/portugal.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -5604,6 +6114,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/recife/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/recife.webp</video:thumbnail_loc>
+      <video:title>Sinal de Recife em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Recife em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/recife.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/repetir/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -5649,6 +6174,66 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/rio-branco/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/rio-branco.webp</video:thumbnail_loc>
+      <video:title>Sinal de Rio Branco em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Rio Branco em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/rio-branco.mp4</video:content_loc>
+      <video:duration>4</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/rio-de-janeiro/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/rio-de-janeiro.webp</video:thumbnail_loc>
+      <video:title>Sinal de Rio de Janeiro em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Rio de Janeiro em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/rio-de-janeiro.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/rio-grande-do-norte/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/rio-grande-do-norte.webp</video:thumbnail_loc>
+      <video:title>Sinal de Rio Grande do Norte em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Rio Grande do Norte em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/rio-grande-do-norte.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/rio-grande-do-sul/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/rio-grande-do-sul.webp</video:thumbnail_loc>
+      <video:title>Sinal de Rio Grande do Sul em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Rio Grande do Sul em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/rio-grande-do-sul.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/rondonia/</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -5660,6 +6245,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/rondonia.mp4</video:content_loc>
       <video:duration>6</video:duration>
       <video:publication_date>2026-10-18T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/roraima/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/roraima.webp</video:thumbnail_loc>
+      <video:title>Sinal de Roraima em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Roraima em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/roraima.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -5799,6 +6399,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/salvador/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/salvador.webp</video:thumbnail_loc>
+      <video:title>Sinal de Salvador em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Salvador em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/salvador.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/samba/</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
@@ -5814,6 +6429,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/santa-catarina/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/santa-catarina.webp</video:thumbnail_loc>
+      <video:title>Sinal de Santa Catarina em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Santa Catarina em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/santa-catarina.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/santos/</loc>
     <lastmod>2026-10-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -5825,6 +6455,36 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/santos.mp4</video:content_loc>
       <video:duration>4</video:duration>
       <video:publication_date>2026-10-18T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/sao-luis/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/sao-luis.webp</video:thumbnail_loc>
+      <video:title>Sinal de São Luís em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de São Luís em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/sao-luis.mp4</video:content_loc>
+      <video:duration>2</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/sao-paulo/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/sao-paulo.webp</video:thumbnail_loc>
+      <video:title>Sinal de São Paulo em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de São Paulo em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/sao-paulo.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -5945,6 +6605,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/sentar.mp4</video:content_loc>
       <video:duration>3</video:duration>
       <video:publication_date>2026-12-23T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/sergipe/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/sergipe.webp</video:thumbnail_loc>
+      <video:title>Sinal de Sergipe em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Sergipe em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/sergipe.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -6249,6 +6924,21 @@
     </video:video>
   </url>
   <url>
+    <loc>https://libras.se/sinal/teresina/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/teresina.webp</video:thumbnail_loc>
+      <video:title>Sinal de Teresina em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Teresina em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/teresina.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
     <loc>https://libras.se/sinal/tia/</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -6275,6 +6965,21 @@
       <video:content_loc>https://libras.se/assets/videos/sinais/tio.mp4</video:content_loc>
       <video:duration>4</video:duration>
       <video:publication_date>2026-12-23T00:00:00-03:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/tocantins/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://libras.se/assets/videos/sinais/tocantins.webp</video:thumbnail_loc>
+      <video:title>Sinal de Tocantins em Libras</video:title>
+      <video:description>Vídeo curto com o sinal de Tocantins em Libras, interpretado por intérprete profissional da LIBRAS.SE.</video:description>
+      <video:content_loc>https://libras.se/assets/videos/sinais/tocantins.mp4</video:content_loc>
+      <video:duration>3</video:duration>
+      <video:publication_date>2026-12-31T00:00:00-03:00</video:publication_date>
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
@@ -6586,7 +7291,7 @@
   </url>
   <url>
     <loc>https://libras.se/sinal/categoria/estados/</loc>
-    <lastmod>2026-10-18</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6698,6 +7403,18 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
+  <url>
+    <loc>https://libras.se/sinal/categoria/capitais/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://libras.se/sinal/categoria/paises/</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
   <!-- /SINAIS:SITEMAP -->
   <!-- APRENDER:SITEMAP -->
   <url>
@@ -6720,19 +7437,19 @@
   </url>
   <url>
     <loc>https://libras.se/aprender-libras/</loc>
-    <lastmod>2026-12-29</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://libras.se/atividades/bingo-de-libras/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://libras.se/atividades/caca-palavras-em-libras/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -6762,13 +7479,13 @@
   </url>
   <url>
     <loc>https://libras.se/jogos/jogo-da-memoria-libras/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://libras.se/jogos/quiz-de-libras/</loc>
-    <lastmod>2026-12-30</lastmod>
+    <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>

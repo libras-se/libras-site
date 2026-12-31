@@ -5586,7 +5586,7 @@
     {
       "slug": "florianopolis",
       "palavra": "Florianópolis",
-      "categoria": "Lugares",
+      "categoria": "Capitais",
       "classe": "substantivo próprio",
       "pron": "/flo-ri-a-nó-po-lis/",
       "busca": "florianópolis florianopolis floripa santa catarina sc capital ilha ponte hercílio luz hercilio luz cidade sul",
@@ -9992,6 +9992,1290 @@
         "Contexto de uso": "Tempo e clima"
       },
       "publicado_em": "2026-12-30"
+    },
+    {
+      "slug": "sao-paulo",
+      "palavra": "São Paulo",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/são pau-lo/",
+      "busca": "são sao paulo sp estado sudeste paulista paulistano sampa",
+      "resumo": "Sinal usado para falar de São Paulo, estado da região Sudeste do Brasil.",
+      "definicoes": [
+        "Estado da região Sudeste do Brasil, com capital em São Paulo. Sigla: SP. É o estado mais populoso do país, com litoral, serra e um interior de muitas cidades grandes.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "Minha família mora no interior de São Paulo.",
+        "Santos fica no litoral de São Paulo.",
+        "Vou a São Paulo a trabalho."
+      ],
+      "contexto": [
+        "<strong>Estado ou cidade:</strong> a capital tem o mesmo nome do estado. Quando a conversa pede, dá para completar com o sinal de <a href=\"/sinal/cidade/\">cidade</a>.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Sudeste",
+        "Capital": "São Paulo",
+        "Sigla": "SP"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "rio-de-janeiro",
+      "palavra": "Rio de Janeiro",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/ri-o de ja-nei-ro/",
+      "busca": "rio de janeiro rj estado sudeste carioca fluminense cristo redentor pão pao açúcar acucar",
+      "resumo": "Sinal usado para falar do Rio de Janeiro, estado da região Sudeste do Brasil.",
+      "definicoes": [
+        "Estado da região Sudeste do Brasil, com capital em Rio de Janeiro. Sigla: RJ. É conhecido pelas praias, pelas montanhas junto ao mar, pelo Cristo Redentor e pelo Carnaval.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "O Cristo Redentor fica no Rio de Janeiro.",
+        "Passei as férias no Rio de Janeiro.",
+        "Ela nasceu no estado do Rio de Janeiro."
+      ],
+      "contexto": [
+        "<strong>Não confundir:</strong> o sinal de <a href=\"/sinal/rio/\">rio</a>, o curso de água, é outro. Aqui o assunto é o lugar.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Sudeste",
+        "Capital": "Rio de Janeiro",
+        "Sigla": "RJ"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "minas-gerais",
+      "palavra": "Minas Gerais",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/mi-nas ge-rais/",
+      "busca": "minas gerais mg estado belo horizonte sudeste mineiro pão pao de queijo ouro preto",
+      "resumo": "Sinal usado para falar de Minas Gerais, estado da região Sudeste do Brasil.",
+      "definicoes": [
+        "Estado da região Sudeste do Brasil, com capital em <a href=\"/sinal/belo-horizonte/\">Belo Horizonte</a>. Sigla: MG. É conhecido pelas montanhas, pelas cidades históricas, como Ouro Preto, e pelo pão de queijo.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "Ouro Preto fica em Minas Gerais.",
+        "O pão de queijo de Minas Gerais é famoso.",
+        "Meu avô é de Minas Gerais."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com os sinais de <a href=\"/sinal/queijo/\">queijo</a> e <a href=\"/sinal/montanha/\">montanha</a>, que combinam com o estado.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Sudeste",
+        "Capital": "Belo Horizonte",
+        "Sigla": "MG"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "espirito-santo",
+      "palavra": "Espírito Santo",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/es-pí-ri-to san-to/",
+      "busca": "espírito espirito santo es estado vitória vitoria sudeste capixaba moqueca vila velha",
+      "resumo": "Sinal usado para falar do Espírito Santo, estado da região Sudeste do Brasil.",
+      "definicoes": [
+        "Estado da região Sudeste do Brasil, com capital em Vitória. Sigla: ES. Fica entre a Bahia, Minas Gerais e o Rio de Janeiro e é conhecido pelas praias e pela moqueca capixaba.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "Vila Velha fica no Espírito Santo.",
+        "Provei a moqueca do Espírito Santo.",
+        "O Espírito Santo tem praia e montanha."
+      ],
+      "contexto": [
+        "<strong>O nome engana:</strong> aqui o sinal é o do estado. Em contexto religioso, a expressão tem outro sentido e outro sinal.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Sudeste",
+        "Capital": "Vitória",
+        "Sigla": "ES"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "rio-grande-do-sul",
+      "palavra": "Rio Grande do Sul",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/ri-o gran-de do sul/",
+      "busca": "rio grande do sul rs estado porto alegre gaúcho gaucho chimarrão chimarrao gramado",
+      "resumo": "Sinal usado para falar do Rio Grande do Sul, estado da região Sul do Brasil.",
+      "definicoes": [
+        "Estado da região Sul do Brasil, com capital em <a href=\"/sinal/porto-alegre/\">Porto Alegre</a>. Sigla: RS. É o estado mais ao sul do país, conhecido pelo chimarrão, pelo churrasco e pelo inverno frio.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "No Rio Grande do Sul faz frio em julho.",
+        "Gramado fica no Rio Grande do Sul.",
+        "O chimarrão é tradição no Rio Grande do Sul."
+      ],
+      "contexto": [
+        "<strong>Norte e Sul:</strong> o <a href=\"/sinal/rio-grande-do-norte/\">Rio Grande do Norte</a> tem outro sinal. Compare os dois vídeos.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Sul",
+        "Capital": "Porto Alegre",
+        "Sigla": "RS"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "santa-catarina",
+      "palavra": "Santa Catarina",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/san-ta ca-ta-ri-na/",
+      "busca": "santa catarina sc estado florianópolis florianopolis sul catarinense blumenau joinville",
+      "resumo": "Sinal usado para falar de Santa Catarina, estado da região Sul do Brasil.",
+      "definicoes": [
+        "Estado da região Sul do Brasil, com capital em <a href=\"/sinal/florianopolis/\">Florianópolis</a>. Sigla: SC. É conhecido pelas praias, pela serra, onde às vezes neva, e pelas festas de origem alemã, como a de Blumenau.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "Joinville é a maior cidade de Santa Catarina.",
+        "Às vezes neva na serra de Santa Catarina.",
+        "Fomos à praia em Santa Catarina."
+      ],
+      "contexto": [
+        "<strong>Do lado:</strong> Santa Catarina fica entre o <a href=\"/sinal/parana/\">Paraná</a> e o <a href=\"/sinal/rio-grande-do-sul/\">Rio Grande do Sul</a>. Os três sinais formam a região Sul.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Sul",
+        "Capital": "Florianópolis",
+        "Sigla": "SC"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "amazonas",
+      "palavra": "Amazonas",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/a-ma-zo-nas/",
+      "busca": "amazonas am estado manaus norte amazonense amazônia amazonia floresta parintins",
+      "resumo": "Sinal usado para falar do Amazonas, estado da região Norte do Brasil.",
+      "definicoes": [
+        "Estado da região Norte do Brasil, com capital em <a href=\"/sinal/manaus/\">Manaus</a>. Sigla: AM. É o maior estado do Brasil em área, quase todo coberto pela floresta amazônica e cortado por grandes rios.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "O Amazonas é o maior estado do Brasil.",
+        "O festival de Parintins acontece no Amazonas.",
+        "No Amazonas, muita gente viaja de barco."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com os sinais de <a href=\"/sinal/floresta/\">floresta</a>, <a href=\"/sinal/rio/\">rio</a> e <a href=\"/sinal/barco/\">barco</a>. O <a href=\"/sinal/boi-bumba/\">boi-bumbá</a> também é de lá.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Norte",
+        "Capital": "Manaus",
+        "Sigla": "AM"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "acre",
+      "palavra": "Acre",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/a-cre/",
+      "busca": "acre ac estado rio branco norte acreano acriano chico mendes seringueira",
+      "resumo": "Sinal usado para falar do Acre, estado da região Norte do Brasil.",
+      "definicoes": [
+        "Estado da região Norte do Brasil, com capital em <a href=\"/sinal/rio-branco/\">Rio Branco</a>. Sigla: AC. Fica no extremo oeste do país, na divisa com o Peru e a Bolívia, e é a terra do seringueiro Chico Mendes.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "Rio Branco é a capital do Acre.",
+        "O Acre faz fronteira com o Peru.",
+        "Chico Mendes nasceu no Acre."
+      ],
+      "contexto": [
+        "<strong>Outro horário:</strong> o Acre fica duas horas atrás de Brasília. É um bom assunto para treinar o sinal de <a href=\"/sinal/hora/\">hora</a>.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Norte",
+        "Capital": "Rio Branco",
+        "Sigla": "AC"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "roraima",
+      "palavra": "Roraima",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/ro-rai-ma/",
+      "busca": "roraima rr estado boa vista norte roraimense monte",
+      "resumo": "Sinal usado para falar de Roraima, estado da região Norte do Brasil.",
+      "definicoes": [
+        "Estado da região Norte do Brasil, com capital em <a href=\"/sinal/boa-vista/\">Boa Vista</a>. Sigla: RR. É o estado mais ao norte do país, na fronteira com a Venezuela e a Guiana, conhecido pelo Monte Roraima.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "O Monte Roraima fica em Roraima.",
+        "Boa Vista é a capital de Roraima.",
+        "Roraima faz fronteira com a Venezuela."
+      ],
+      "contexto": [
+        "<strong>Não confundir:</strong> os nomes são parecidos em português, mas <a href=\"/sinal/rondonia/\">Rondônia</a> é outro estado e tem outro sinal.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Norte",
+        "Capital": "Boa Vista",
+        "Sigla": "RR"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "tocantins",
+      "palavra": "Tocantins",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/to-can-tins/",
+      "busca": "tocantins to estado palmas norte tocantinense jalapão jalapao",
+      "resumo": "Sinal usado para falar do Tocantins, estado da região Norte do Brasil.",
+      "definicoes": [
+        "Estado da região Norte do Brasil, com capital em <a href=\"/sinal/palmas/\">Palmas</a>. Sigla: TO. É o estado mais novo do Brasil, criado pela Constituição de 1988, e abriga o Jalapão.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "O Jalapão fica no Tocantins.",
+        "O Tocantins foi criado em 1988.",
+        "Palmas é a capital do Tocantins."
+      ],
+      "contexto": [
+        "<strong>Um pouco de história:</strong> a área do Tocantins fazia parte de <a href=\"/sinal/goias/\">Goiás</a> até a divisão do estado.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Norte",
+        "Capital": "Palmas",
+        "Sigla": "TO"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "mato-grosso",
+      "palavra": "Mato Grosso",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/ma-to gros-so/",
+      "busca": "mato grosso mt estado cuiabá cuiaba centro-oeste mato-grossense pantanal chapada dos guimarães guimaraes",
+      "resumo": "Sinal usado para falar de Mato Grosso, estado da região Centro-Oeste do Brasil.",
+      "definicoes": [
+        "Estado da região Centro-Oeste do Brasil, com capital em <a href=\"/sinal/cuiaba/\">Cuiabá</a>. Sigla: MT. Reúne trechos de Pantanal, Cerrado e Amazônia e é conhecido pela Chapada dos Guimarães.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "Cuiabá é a capital de Mato Grosso.",
+        "Conheci a Chapada dos Guimarães, em Mato Grosso.",
+        "Mato Grosso tem uma parte do Pantanal."
+      ],
+      "contexto": [
+        "<strong>Não confundir:</strong> <a href=\"/sinal/mato-grosso-do-sul/\">Mato Grosso do Sul</a> é outro estado, separado de Mato Grosso nos anos 1970, e tem outro sinal.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Centro-Oeste",
+        "Capital": "Cuiabá",
+        "Sigla": "MT"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "pernambuco",
+      "palavra": "Pernambuco",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/per-nam-bu-co/",
+      "busca": "pernambuco pe estado recife nordeste pernambucano olinda porto de galinhas frevo",
+      "resumo": "Sinal usado para falar de Pernambuco, estado da região Nordeste do Brasil.",
+      "definicoes": [
+        "Estado da região Nordeste do Brasil, com capital em <a href=\"/sinal/recife/\">Recife</a>. Sigla: PE. É conhecido pelo frevo, pelo maracatu, pelo Carnaval de Olinda e do Recife e pelas praias.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "O frevo nasceu em Pernambuco.",
+        "Olinda fica em Pernambuco.",
+        "Vou passar o Carnaval em Pernambuco."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com os sinais de <a href=\"/sinal/frevo/\">frevo</a> e <a href=\"/sinal/carnaval/\">Carnaval</a>.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Nordeste",
+        "Capital": "Recife",
+        "Sigla": "PE"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "paraiba",
+      "palavra": "Paraíba",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/pa-ra-í-ba/",
+      "busca": "paraíba paraiba pb estado joão joao pessoa nordeste paraibano campina grande são sao",
+      "resumo": "Sinal usado para falar da Paraíba, estado da região Nordeste do Brasil.",
+      "definicoes": [
+        "Estado da região Nordeste do Brasil, com capital em <a href=\"/sinal/joao-pessoa/\">João Pessoa</a>. Sigla: PB. É onde fica a Ponta do Seixas, o ponto mais oriental das Américas, e a grande festa de São João de Campina Grande.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "O São João de Campina Grande, na Paraíba, é famoso.",
+        "João Pessoa é a capital da Paraíba.",
+        "A Paraíba fica no Nordeste."
+      ],
+      "contexto": [
+        "<strong>Em junho:</strong> junte com os sinais de <a href=\"/sinal/festa-junina/\">festa junina</a> e <a href=\"/sinal/fogueira/\">fogueira</a>.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Nordeste",
+        "Capital": "João Pessoa",
+        "Sigla": "PB"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "rio-grande-do-norte",
+      "palavra": "Rio Grande do Norte",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/ri-o gran-de do nor-te/",
+      "busca": "rio grande do norte rn estado natal nordeste potiguar pipa genipabu dunas sal",
+      "resumo": "Sinal usado para falar do Rio Grande do Norte, estado da região Nordeste do Brasil.",
+      "definicoes": [
+        "Estado da região Nordeste do Brasil, com capital em <a href=\"/sinal/natal-rn/\">Natal</a>. Sigla: RN. É conhecido pelas dunas e falésias do litoral e por produzir quase todo o sal marinho do Brasil.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "As dunas de Genipabu ficam no Rio Grande do Norte.",
+        "Natal é a capital do Rio Grande do Norte.",
+        "O Rio Grande do Norte produz muito sal."
+      ],
+      "contexto": [
+        "<strong>Norte e Sul:</strong> o <a href=\"/sinal/rio-grande-do-sul/\">Rio Grande do Sul</a> tem outro sinal. Compare os dois vídeos.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Nordeste",
+        "Capital": "Natal",
+        "Sigla": "RN"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "sergipe",
+      "palavra": "Sergipe",
+      "categoria": "Estados",
+      "classe": "substantivo próprio",
+      "pron": "/ser-gi-pe/",
+      "busca": "sergipe se estado aracaju nordeste sergipano cânion canion do xingó xingo",
+      "resumo": "Sinal usado para falar de Sergipe, estado da região Nordeste do Brasil.",
+      "definicoes": [
+        "Estado da região Nordeste do Brasil, com capital em <a href=\"/sinal/aracaju/\">Aracaju</a>. Sigla: SE. É o menor estado do Brasil em área, conhecido pelos cânions do rio São Francisco e pelas festas juninas.",
+        "<em>Em Libras:</em> estados costumam ter sinal próprio, usado no lugar de soletrar o nome."
+      ],
+      "exemplos": [
+        "Sergipe é o menor estado do Brasil.",
+        "Aracaju é a capital de Sergipe.",
+        "Visitei os cânions do São Francisco em Sergipe."
+      ],
+      "contexto": [
+        "<strong>Do lado:</strong> Sergipe fica entre <a href=\"/sinal/alagoas/\">Alagoas</a> e a <a href=\"/sinal/bahia/\">Bahia</a>. Os três sinais já estão em vídeo.",
+        "<strong>Variações regionais:</strong> o sinal de um estado pode ser diferente dentro e fora dele. O vídeo mostra uma das formas usadas no Brasil; na dúvida, pergunte à comunidade surda local."
+      ],
+      "dados": {
+        "Região": "Nordeste",
+        "Capital": "Aracaju",
+        "Sigla": "SE"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "brasilia",
+      "palavra": "Brasília",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/bra-sí-lia/",
+      "busca": "brasília brasilia df capital federal congresso niemeyer candango brasiliense",
+      "resumo": "Sinal usado para falar de Brasília, a capital do Brasil.",
+      "definicoes": [
+        "Capital do Brasil, inaugurada em 1960, com projeto urbano de Lúcio Costa e prédios de Oscar Niemeyer.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/distrito-federal/\">Distrito Federal</a>."
+      ],
+      "exemplos": [
+        "Brasília é a capital do Brasil.",
+        "O Congresso Nacional fica em Brasília.",
+        "Meu irmão trabalha em Brasília."
+      ],
+      "contexto": [
+        "<strong>Cidade e Distrito Federal:</strong> Brasília fica no <a href=\"/sinal/distrito-federal/\">Distrito Federal</a>, que também tem página no sinalário.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Fica no": "Distrito Federal",
+        "Região": "Centro-Oeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "rio-branco",
+      "palavra": "Rio Branco",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/ri-o bran-co/",
+      "busca": "rio branco acre ac capital gameleira",
+      "resumo": "Sinal usado para falar de Rio Branco, capital do Acre.",
+      "definicoes": [
+        "Capital do Acre, cortada pelo rio Acre, com o centro histórico às margens da água.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/acre/\">Acre</a>."
+      ],
+      "exemplos": [
+        "Rio Branco fica no Acre.",
+        "O voo chega a Rio Branco à noite.",
+        "Eu moro em Rio Branco."
+      ],
+      "contexto": [
+        "<strong>Nome próprio:</strong> o sinal é o da cidade. Os sinais de <a href=\"/sinal/rio/\">rio</a> e <a href=\"/sinal/branco/\">branco</a> são outros.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Acre",
+        "Região": "Norte"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "maceio",
+      "palavra": "Maceió",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/ma-cei-ó/",
+      "busca": "maceió maceio alagoas al capital pajuçara pajucara praia",
+      "resumo": "Sinal usado para falar de Maceió, capital de Alagoas.",
+      "definicoes": [
+        "Capital de Alagoas, conhecida pelo mar claro, pelas piscinas naturais da Pajuçara e pelas jangadas.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/alagoas/\">Alagoas</a>."
+      ],
+      "exemplos": [
+        "O mar de Maceió é muito claro.",
+        "Fomos de jangada às piscinas naturais de Maceió.",
+        "Maceió é a capital de Alagoas."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com os sinais de <a href=\"/sinal/praia/\">praia</a> e <a href=\"/sinal/mar/\">mar</a>.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Alagoas",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "macapa",
+      "palavra": "Macapá",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/ma-ca-pá/",
+      "busca": "macapá macapa amapá amapa ap capital marco zero equador",
+      "resumo": "Sinal usado para falar de Macapá, capital do Amapá.",
+      "definicoes": [
+        "Capital do Amapá, às margens do rio Amazonas e cortada pela linha do Equador.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/amapa/\">Amapá</a>."
+      ],
+      "exemplos": [
+        "A linha do Equador passa por Macapá.",
+        "Macapá fica às margens do rio Amazonas.",
+        "Conheci o Marco Zero em Macapá."
+      ],
+      "contexto": [
+        "<strong>Curiosidade:</strong> no monumento Marco Zero dá para ficar com um pé em cada hemisfério.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Amapá",
+        "Região": "Norte"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "manaus",
+      "palavra": "Manaus",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/ma-naus/",
+      "busca": "manaus amazonas am capital teatro encontro das águas aguas zona franca",
+      "resumo": "Sinal usado para falar de Manaus, capital do Amazonas.",
+      "definicoes": [
+        "Capital do Amazonas, no meio da floresta, conhecida pelo Teatro Amazonas e pelo encontro das águas.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/amazonas/\">Amazonas</a>."
+      ],
+      "exemplos": [
+        "O Teatro Amazonas fica em Manaus.",
+        "Em Manaus faz calor o ano todo.",
+        "Vimos o encontro das águas perto de Manaus."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com os sinais de <a href=\"/sinal/teatro/\">teatro</a> e <a href=\"/sinal/floresta/\">floresta</a>.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Amazonas",
+        "Região": "Norte"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "salvador",
+      "palavra": "Salvador",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/sal-va-dor/",
+      "busca": "salvador bahia ba capital pelourinho elevador lacerda soteropolitano",
+      "resumo": "Sinal usado para falar de Salvador, capital da Bahia.",
+      "definicoes": [
+        "Capital da Bahia e primeira capital do Brasil, conhecida pelo Pelourinho, pelo Elevador Lacerda e pelo Carnaval.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal da <a href=\"/sinal/bahia/\">Bahia</a>."
+      ],
+      "exemplos": [
+        "O Pelourinho fica em Salvador.",
+        "Salvador foi a primeira capital do Brasil.",
+        "Quero passar o Carnaval em Salvador."
+      ],
+      "contexto": [
+        "<strong>O nome engana:</strong> aqui o sinal é o da cidade, e não o da palavra salvador, de quem salva.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Bahia",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "fortaleza-ce",
+      "palavra": "Fortaleza (CE)",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/for-ta-le-za/",
+      "busca": "fortaleza ceará ceara ce capital cidade iracema praia do futuro",
+      "resumo": "Sinal usado para falar de Fortaleza, capital do Ceará.",
+      "definicoes": [
+        "Capital do Ceará, conhecida pelas praias, como a de Iracema e a do Futuro, e pelas jangadas.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/ceara/\">Ceará</a>."
+      ],
+      "exemplos": [
+        "Fortaleza é a capital do Ceará.",
+        "A Praia de Iracema fica em Fortaleza.",
+        "Vamos a Fortaleza nas férias."
+      ],
+      "contexto": [
+        "<strong>Cidade ou time:</strong> o <a href=\"/sinal/fortaleza/\">Fortaleza Esporte Clube</a> tem página própria. Este é o sinal da cidade.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Ceará",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "goiania",
+      "palavra": "Goiânia",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/goi-â-nia/",
+      "busca": "goiânia goiania goiás goias go capital goianiense parque",
+      "resumo": "Sinal usado para falar de Goiânia, capital de Goiás.",
+      "definicoes": [
+        "Capital de Goiás, planejada nos anos 1930, conhecida pelos parques, pela arborização e pela música sertaneja.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/goias/\">Goiás</a>."
+      ],
+      "exemplos": [
+        "Goiânia tem muitos parques.",
+        "Goiânia é a capital de Goiás.",
+        "Ela estuda em Goiânia."
+      ],
+      "contexto": [
+        "<strong>Perto dali:</strong> Goiânia fica a cerca de 200 km de <a href=\"/sinal/brasilia/\">Brasília</a>.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Goiás",
+        "Região": "Centro-Oeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "sao-luis",
+      "palavra": "São Luís",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/são lu-ís/",
+      "busca": "são sao luís luis maranhão maranhao ma capital azulejos centro histórico historico ilha reggae",
+      "resumo": "Sinal usado para falar de São Luís, capital do Maranhão.",
+      "definicoes": [
+        "Capital do Maranhão, numa ilha, conhecida pelos casarões de azulejos do centro histórico e pelo bumba meu boi.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/maranhao/\">Maranhão</a>."
+      ],
+      "exemplos": [
+        "O centro histórico de São Luís tem casas de azulejo.",
+        "São Luís fica numa ilha.",
+        "O avião para São Luís sai cedo."
+      ],
+      "contexto": [
+        "<strong>Festa e cultura:</strong> o bumba meu boi do Maranhão é parente do <a href=\"/sinal/boi-bumba/\">boi-bumbá</a> do Amazonas.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Maranhão",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "cuiaba",
+      "palavra": "Cuiabá",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/cui-a-bá/",
+      "busca": "cuiabá cuiaba mato grosso mt capital pantanal calor",
+      "resumo": "Sinal usado para falar de Cuiabá, capital de Mato Grosso.",
+      "definicoes": [
+        "Capital de Mato Grosso, conhecida pelo calor forte e por ser porta de entrada para o Pantanal.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/mato-grosso/\">Mato Grosso</a>."
+      ],
+      "exemplos": [
+        "Em Cuiabá faz muito calor.",
+        "De Cuiabá fomos ao Pantanal.",
+        "Cuiabá é a capital de Mato Grosso."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com o sinal de <a href=\"/sinal/sol/\">sol</a> para falar do calor da cidade.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Mato Grosso",
+        "Região": "Centro-Oeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "campo-grande",
+      "palavra": "Campo Grande",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/cam-po gran-de/",
+      "busca": "campo grande mato grosso do sul ms capital cidade morena",
+      "resumo": "Sinal usado para falar de Campo Grande, capital de Mato Grosso do Sul.",
+      "definicoes": [
+        "Capital de Mato Grosso do Sul, chamada de Cidade Morena pela cor da terra.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/mato-grosso-do-sul/\">Mato Grosso do Sul</a>."
+      ],
+      "exemplos": [
+        "Campo Grande é a capital de Mato Grosso do Sul.",
+        "Campo Grande é a Cidade Morena.",
+        "O ônibus para Campo Grande sai à noite."
+      ],
+      "contexto": [
+        "<strong>Nome próprio:</strong> o sinal é o da cidade. O adjetivo <a href=\"/sinal/grande/\">grande</a> tem outro sinal.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Mato Grosso do Sul",
+        "Região": "Centro-Oeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "belo-horizonte",
+      "palavra": "Belo Horizonte",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/be-lo o-ri-zon-te/",
+      "busca": "belo horizonte minas gerais mg capital bh beagá beaga pampulha mineirão mineirao",
+      "resumo": "Sinal usado para falar de Belo Horizonte, capital de Minas Gerais.",
+      "definicoes": [
+        "Capital de Minas Gerais, conhecida como BH, cercada pela Serra do Curral e famosa pela Lagoa da Pampulha.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/minas-gerais/\">Minas Gerais</a>."
+      ],
+      "exemplos": [
+        "A Pampulha fica em Belo Horizonte.",
+        "Moro em BH há dez anos.",
+        "Belo Horizonte é a capital de Minas Gerais."
+      ],
+      "contexto": [
+        "<strong>Do futebol:</strong> os sinais de <a href=\"/sinal/atletico-mineiro/\">Atlético Mineiro</a> e <a href=\"/sinal/cruzeiro/\">Cruzeiro</a> também estão em vídeo.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Minas Gerais",
+        "Região": "Sudeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "belem",
+      "palavra": "Belém",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/be-lém/",
+      "busca": "belém belem pará para pa capital ver-o-peso círio cirio de nazaré nazare açaí acai",
+      "resumo": "Sinal usado para falar de Belém, capital do Pará.",
+      "definicoes": [
+        "Capital do Pará, conhecida pelo mercado Ver-o-Peso, pelo Círio de Nazaré e pelo açaí.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/para/\">Pará</a>."
+      ],
+      "exemplos": [
+        "O Ver-o-Peso fica em Belém.",
+        "Em outubro, Belém recebe o Círio de Nazaré.",
+        "Tomei açaí em Belém."
+      ],
+      "contexto": [
+        "<strong>Qual Belém?</strong> este é o sinal da capital do Pará. Para falar da cidade bíblica de Belém, confirme o sinal com a comunidade surda.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Pará",
+        "Região": "Norte"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "joao-pessoa",
+      "palavra": "João Pessoa",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/jo-ão pes-so-a/",
+      "busca": "joão joao pessoa paraíba paraiba pb capital cabo branco seixas",
+      "resumo": "Sinal usado para falar de João Pessoa, capital da Paraíba.",
+      "definicoes": [
+        "Capital da Paraíba, uma das cidades mais antigas do país e a primeira das Américas a ver o sol nascer.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal da <a href=\"/sinal/paraiba/\">Paraíba</a>."
+      ],
+      "exemplos": [
+        "O sol nasce cedo em João Pessoa.",
+        "João Pessoa é a capital da Paraíba.",
+        "Caminhei na praia em João Pessoa."
+      ],
+      "contexto": [
+        "<strong>Nome próprio:</strong> a cidade leva o nome de um político, mas o sinal do vídeo é o do lugar.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Paraíba",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "curitiba",
+      "palavra": "Curitiba",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/cu-ri-ti-ba/",
+      "busca": "curitiba paraná parana pr capital jardim botânico botanico araucária araucaria ônibus onibus",
+      "resumo": "Sinal usado para falar de Curitiba, capital do Paraná.",
+      "definicoes": [
+        "Capital do Paraná, conhecida pelo Jardim Botânico, pelos parques e pelo frio.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/parana/\">Paraná</a>."
+      ],
+      "exemplos": [
+        "O Jardim Botânico fica em Curitiba.",
+        "Leve casaco para Curitiba.",
+        "Curitiba é a capital do Paraná."
+      ],
+      "contexto": [
+        "<strong>Do futebol:</strong> o sinal do <a href=\"/sinal/athletico-paranaense/\">Athletico Paranaense</a>, clube da cidade, também está em vídeo.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Paraná",
+        "Região": "Sul"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "recife",
+      "palavra": "Recife",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/re-ci-fe/",
+      "busca": "recife pernambuco pe capital boa viagem marco zero galo da madrugada pontes",
+      "resumo": "Sinal usado para falar do Recife, capital de Pernambuco.",
+      "definicoes": [
+        "Capital de Pernambuco, cortada por rios e pontes, conhecida pelo frevo e pelo Galo da Madrugada.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/pernambuco/\">Pernambuco</a>."
+      ],
+      "exemplos": [
+        "O Galo da Madrugada desfila no Recife.",
+        "O Recife tem muitas pontes.",
+        "Moro no Recife desde criança."
+      ],
+      "contexto": [
+        "<strong>Nome próprio:</strong> a cidade tem esse nome por causa dos recifes da costa, mas o sinal é o do lugar.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Pernambuco",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "teresina",
+      "palavra": "Teresina",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/te-re-si-na/",
+      "busca": "teresina piauí piaui pi capital ponte estaiada cajuína cajuina",
+      "resumo": "Sinal usado para falar de Teresina, capital do Piauí.",
+      "definicoes": [
+        "Capital do Piauí e a única do Nordeste longe do mar, entre os rios Parnaíba e Poti.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/piaui/\">Piauí</a>."
+      ],
+      "exemplos": [
+        "Teresina é a capital do Piauí.",
+        "Teresina não tem mar.",
+        "Bebi cajuína em Teresina."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com o sinal de <a href=\"/sinal/rio/\">rio</a>: a cidade fica no encontro de dois.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Piauí",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "natal-rn",
+      "palavra": "Natal (RN)",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/na-tal/",
+      "busca": "natal rio grande do norte rn capital cidade ponta negra morro careca forte dos reis magos",
+      "resumo": "Sinal usado para falar de Natal, capital do Rio Grande do Norte.",
+      "definicoes": [
+        "Capital do Rio Grande do Norte, conhecida pela praia de Ponta Negra, pelo Morro do Careca e pelas dunas.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/rio-grande-do-norte/\">Rio Grande do Norte</a>."
+      ],
+      "exemplos": [
+        "O Morro do Careca fica em Natal.",
+        "Natal é a capital do Rio Grande do Norte.",
+        "Fomos às dunas perto de Natal."
+      ],
+      "contexto": [
+        "<strong>Cidade ou festa:</strong> este é o sinal da cidade. A festa de 25 de dezembro tem outro sinal.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Rio Grande do Norte",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "porto-velho",
+      "palavra": "Porto Velho",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/por-to ve-lho/",
+      "busca": "porto velho rondônia rondonia ro capital madeira-mamoré madeira-mamore rio madeira",
+      "resumo": "Sinal usado para falar de Porto Velho, capital de Rondônia.",
+      "definicoes": [
+        "Capital de Rondônia, às margens do rio Madeira, ligada à história da ferrovia Madeira-Mamoré.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/rondonia/\">Rondônia</a>."
+      ],
+      "exemplos": [
+        "Porto Velho fica às margens do rio Madeira.",
+        "A antiga ferrovia começa em Porto Velho.",
+        "Porto Velho é a capital de Rondônia."
+      ],
+      "contexto": [
+        "<strong>Um pouco de história:</strong> a cidade cresceu com a estrada de ferro. Veja também o sinal de <a href=\"/sinal/trem/\">trem</a>.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Rondônia",
+        "Região": "Norte"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "boa-vista",
+      "palavra": "Boa Vista",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/bo-a vis-ta/",
+      "busca": "boa vista roraima rr capital rio branco leque",
+      "resumo": "Sinal usado para falar de Boa Vista, capital de Roraima.",
+      "definicoes": [
+        "Capital de Roraima, a única do Brasil totalmente ao norte da linha do Equador, com ruas em forma de leque.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/roraima/\">Roraima</a>."
+      ],
+      "exemplos": [
+        "Boa Vista fica ao norte do Equador.",
+        "Boa Vista é a capital de Roraima.",
+        "As avenidas de Boa Vista formam um leque."
+      ],
+      "contexto": [
+        "<strong>Nome próprio:</strong> o sinal é o da cidade, e não a soma das palavras boa e vista.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Roraima",
+        "Região": "Norte"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "porto-alegre",
+      "palavra": "Porto Alegre",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/por-to a-le-gre/",
+      "busca": "porto alegre rio grande do sul rs capital poa guaíba guaiba gasômetro gasometro",
+      "resumo": "Sinal usado para falar de Porto Alegre, capital do Rio Grande do Sul.",
+      "definicoes": [
+        "Capital do Rio Grande do Sul, às margens do Guaíba, conhecida pelo pôr do sol na orla.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/rio-grande-do-sul/\">Rio Grande do Sul</a>."
+      ],
+      "exemplos": [
+        "O pôr do sol no Guaíba, em Porto Alegre, é lindo.",
+        "Porto Alegre é a capital gaúcha.",
+        "Meu time joga em Porto Alegre."
+      ],
+      "contexto": [
+        "<strong>Do futebol:</strong> o <a href=\"/sinal/internacional/\">Internacional</a> é de lá e também tem sinal em vídeo.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Rio Grande do Sul",
+        "Região": "Sul"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "aracaju",
+      "palavra": "Aracaju",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/a-ra-ca-ju/",
+      "busca": "aracaju sergipe se capital atalaia caranguejo",
+      "resumo": "Sinal usado para falar de Aracaju, capital de Sergipe.",
+      "definicoes": [
+        "Capital de Sergipe, conhecida pela Orla de Atalaia e pelo caranguejo.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal de <a href=\"/sinal/sergipe/\">Sergipe</a>."
+      ],
+      "exemplos": [
+        "A Orla de Atalaia fica em Aracaju.",
+        "Comemos caranguejo em Aracaju.",
+        "Aracaju é a capital de Sergipe."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com os sinais de <a href=\"/sinal/praia/\">praia</a> e <a href=\"/sinal/comer/\">comer</a>.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Sergipe",
+        "Região": "Nordeste"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "palmas",
+      "palavra": "Palmas",
+      "categoria": "Capitais",
+      "classe": "substantivo próprio",
+      "pron": "/pal-mas/",
+      "busca": "palmas tocantins to capital lago girassóis girassois",
+      "resumo": "Sinal usado para falar de Palmas, capital do Tocantins.",
+      "definicoes": [
+        "Capital do Tocantins, a mais nova das capitais dos estados, construída a partir de 1989 junto a um grande lago.",
+        "<em>Em Libras:</em> é um sinal de cidade, usado no lugar de soletrar o nome. Para dizer em que estado ela fica, junte com o sinal do <a href=\"/sinal/tocantins/\">Tocantins</a>."
+      ],
+      "exemplos": [
+        "Palmas é a capital do Tocantins.",
+        "Palmas tem praias no lago.",
+        "De Palmas fomos ao Jalapão."
+      ],
+      "contexto": [
+        "<strong>O nome engana:</strong> aqui o sinal é o da cidade, e não o de bater palmas. Em Libras, o aplauso é visual, com as mãos abertas girando no alto.",
+        "<strong>Variações regionais:</strong> o sinal de uma cidade pode variar, e quem mora nela costuma ser a melhor referência. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Estado": "Tocantins",
+        "Região": "Norte"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "brasil",
+      "palavra": "Brasil",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/bra-sil/",
+      "busca": "brasil país pais brasília brasilia brasileiro verde amarelo bandeira",
+      "resumo": "Sinal usado para falar do Brasil, país da América do Sul.",
+      "definicoes": [
+        "País da América do Sul, o maior do continente, com 26 estados e o Distrito Federal.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Eu nasci no Brasil.",
+        "O Brasil tem 26 estados e o Distrito Federal.",
+        "A Libras é a língua de sinais do Brasil."
+      ],
+      "contexto": [
+        "<strong>Língua de sinais:</strong> a <a href=\"/sinal/libras/\">Libras</a> é reconhecida por lei desde 2002. Veja também os sinais dos <a href=\"/sinal/categoria/estados/\">estados</a>.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "América do Sul",
+        "Capital": "Brasília"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "portugal",
+      "palavra": "Portugal",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/por-tu-gal/",
+      "busca": "portugal país pais lisboa português portugues portuguesa porto europa",
+      "resumo": "Sinal usado para falar de Portugal, país da Europa.",
+      "definicoes": [
+        "País da Europa, na Península Ibérica, de onde veio a língua portuguesa.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Lisboa é a capital de Portugal.",
+        "Meus tios moram em Portugal.",
+        "Quero conhecer Portugal."
+      ],
+      "contexto": [
+        "<strong>Mesma língua falada, sinais diferentes:</strong> os surdos portugueses usam a Língua Gestual Portuguesa, a LGP, que não é a Libras.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "Europa",
+        "Capital": "Lisboa"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "estados-unidos",
+      "palavra": "Estados Unidos",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/es-ta-dos u-ni-dos/",
+      "busca": "estados unidos país pais washington, d.c. eua usa americano estadunidense nova york",
+      "resumo": "Sinal usado para falar dos Estados Unidos, país da América do Norte.",
+      "definicoes": [
+        "País da América do Norte, com 50 estados e um distrito federal. Sigla: EUA.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Ela estuda nos Estados Unidos.",
+        "Nova York fica nos Estados Unidos.",
+        "Os Estados Unidos têm 50 estados."
+      ],
+      "contexto": [
+        "<strong>Língua de sinais:</strong> lá se usa a Língua de Sinais Americana, a ASL, que tem raízes na língua de sinais francesa, assim como a Libras.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "América do Norte",
+        "Capital": "Washington, D.C."
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "argentina",
+      "palavra": "Argentina",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/ar-gen-ti-na/",
+      "busca": "argentina país pais buenos aires argentino tango",
+      "resumo": "Sinal usado para falar da Argentina, país da América do Sul.",
+      "definicoes": [
+        "País da América do Sul, vizinho do Brasil, conhecido pelo tango, pelo futebol e pela Patagônia.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Buenos Aires é a capital da Argentina.",
+        "O tango é da Argentina.",
+        "O Brasil joga contra a Argentina."
+      ],
+      "contexto": [
+        "<strong>Língua de sinais:</strong> os surdos argentinos usam a Língua de Sinais Argentina, a LSA. Mesmo entre vizinhos, as línguas de sinais mudam.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "América do Sul",
+        "Capital": "Buenos Aires"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "china",
+      "palavra": "China",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/chi-na/",
+      "busca": "china país pais pequim chinês chines chinesa muralha ásia asia",
+      "resumo": "Sinal usado para falar da China, país da Ásia.",
+      "definicoes": [
+        "País da Ásia, um dos mais populosos do mundo, conhecido pela Grande Muralha.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Pequim é a capital da China.",
+        "A Grande Muralha fica na China.",
+        "Este celular foi feito na China."
+      ],
+      "contexto": [
+        "<strong>Para conversar:</strong> junte com os sinais de <a href=\"/sinal/viajar/\">viajar</a> e <a href=\"/sinal/conhecer/\">conhecer</a> para falar de lugares que você quer visitar.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "Ásia",
+        "Capital": "Pequim"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "japao",
+      "palavra": "Japão",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/ja-pão/",
+      "busca": "japão japao país pais tóquio toquio japonês japones japonesa monte fuji ásia asia",
+      "resumo": "Sinal usado para falar do Japão, país da Ásia.",
+      "definicoes": [
+        "País da Ásia formado por ilhas, conhecido pelo Monte Fuji e pelas cerejeiras em flor.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Tóquio é a capital do Japão.",
+        "O Monte Fuji fica no Japão.",
+        "Meu avô veio do Japão."
+      ],
+      "contexto": [
+        "<strong>Surdolimpíadas:</strong> os jogos de 2025, para atletas surdos, foram em Tóquio. Veja também o sinal de <a href=\"/sinal/esporte/\">esporte</a>.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "Ásia",
+        "Capital": "Tóquio"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "espanha",
+      "palavra": "Espanha",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/es-pa-nha/",
+      "busca": "espanha país pais madri espanhol espanhola barcelona europa",
+      "resumo": "Sinal usado para falar da Espanha, país da Europa.",
+      "definicoes": [
+        "País da Europa, vizinho de Portugal, conhecido pelo flamenco e por cidades como Madri e Barcelona.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Madri é a capital da Espanha.",
+        "O flamenco é da Espanha.",
+        "Barcelona fica na Espanha."
+      ],
+      "contexto": [
+        "<strong>Língua de sinais:</strong> na Espanha há duas línguas de sinais reconhecidas: a espanhola e a catalã.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "Europa",
+        "Capital": "Madri"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "alemanha",
+      "palavra": "Alemanha",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/a-le-ma-nha/",
+      "busca": "alemanha país pais berlim alemão alemao alemã alema europa",
+      "resumo": "Sinal usado para falar da Alemanha, país da Europa.",
+      "definicoes": [
+        "País da Europa central, conhecido por cidades como Berlim e Munique e pela indústria de carros.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Berlim é a capital da Alemanha.",
+        "Ele trabalha na Alemanha.",
+        "Esse carro é da Alemanha."
+      ],
+      "contexto": [
+        "<strong>Língua de sinais:</strong> os surdos alemães usam a Língua de Sinais Alemã, a DGS.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "Europa",
+        "Capital": "Berlim"
+      },
+      "publicado_em": "2026-12-31"
+    },
+    {
+      "slug": "franca",
+      "palavra": "França",
+      "categoria": "Países",
+      "classe": "substantivo próprio",
+      "pron": "/fran-ça/",
+      "busca": "frança franca país pais paris francês frances francesa torre eiffel europa",
+      "resumo": "Sinal usado para falar da França, país da Europa.",
+      "definicoes": [
+        "País da Europa, conhecido pela Torre Eiffel, pelos museus e pela culinária.",
+        "<em>Em Libras:</em> países costumam ter sinal próprio, muitas vezes ligado a uma característica conhecida do lugar."
+      ],
+      "exemplos": [
+        "Paris é a capital da França.",
+        "A Torre Eiffel fica na França.",
+        "Ela aprendeu francês na França."
+      ],
+      "contexto": [
+        "<strong>Parte da nossa história:</strong> o professor surdo francês Ernest Huet ajudou a fundar, no Rio de Janeiro, a escola que hoje é o INES. Por isso a Libras tem raízes na língua de sinais francesa.",
+        "<strong>Variações:</strong> o sinal de um país em Libras pode ser diferente do que os surdos daquele país usam. O vídeo mostra uma das formas usadas no Brasil."
+      ],
+      "dados": {
+        "Continente": "Europa",
+        "Capital": "Paris"
+      },
+      "publicado_em": "2026-12-31"
     }
   ]
 }

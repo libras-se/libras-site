@@ -2277,6 +2277,335 @@
     "versao": 1,
     "sha1_webp": "050a421f908bbeed6737a0172a642a1c6025cf03"
    }
+  },
+  "acre": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/008 - ACRE.mp4#t2",
+   "sha1_mp4": "ac299ce2032b34bca263d27a3d4c2eecd7840843",
+   "sha1_webp": "c01b7c9bc3a4164e3cbb2bde7128b2560f89c2e7"
+  },
+  "alemanha": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/047 - ALEMANHA.mp4#t2",
+   "sha1_mp4": "538b392ef7c6bbe238980b86d746704b85d32ee3",
+   "sha1_webp": "955d867cf51fac2b77ecf36278b18663f1aabdb4"
+  },
+  "amazonas": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/007 - AMAZONAS.mp4#t2",
+   "sha1_mp4": "2ccf40cb1efc4de67ecc57d81f766c2f34ddc0e1",
+   "sha1_webp": "e3d90df78769af73dec16ff6f8f25eb5249022cb"
+  },
+  "aracaju": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/038 - ARACAJU.mp4#t2",
+   "sha1_mp4": "03a40ffaff5026a5e8b7140abba661ba35e35ae9",
+   "sha1_webp": "4e987682de02756bca226788137838d03783ee9a"
+  },
+  "argentina": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/043 - ARGENTINA.mp4#t2",
+   "sha1_mp4": "ffa1a47925e06bcc1553369039519a9f5eacf248",
+   "sha1_webp": "516555b5f928eda3b1a5eb6fdebe611532330255"
+  },
+  "belem": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/029 - BELÉM.mp4#t2",
+   "sha1_mp4": "8077259a559f3f5a8be6cc0ab694880b5bf928b8",
+   "sha1_webp": "3a7f5a93f52083777fbf660f3f3f4e83f8222fa3"
+  },
+  "belo-horizonte": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/028 - BELO HORIZONTE.mp4#t2",
+   "sha1_mp4": "c4d36b1ffb84023c865600956e16f289083e0569",
+   "sha1_webp": "218e82c4facbac7740291d3d0721a0fce6dec58c"
+  },
+  "boa-vista": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/036 - BOA VISTA.mp4#t2",
+   "sha1_mp4": "3a3b263e563530896e134cd6ee3129628973dee6",
+   "sha1_webp": "9487ecc51b4470ec9bac2eb424ef8a286cb83da7"
+  },
+  "brasil": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/040 - BRASIL.mp4#t2",
+   "sha1_mp4": "1e302a90a5e01a4b103e0aaf10ddd0546fd5839b",
+   "sha1_webp": "d60154cde87b734c33f113a1f9f2c4440c5b8ee7"
+  },
+  "brasilia": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/016 - BRASÍLIA.mp4#t2",
+   "sha1_mp4": "24021f1ad70dad4f6e3f3d7d219dadb2394d9cce",
+   "sha1_webp": "c88e7fc80ea4344d20f5fdf6bdbcc90f8e9d3e8f"
+  },
+  "campo-grande": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/027 - CAMPO GRANDE.mp4#t2",
+   "sha1_mp4": "825a6ecbd764d6a96173567aefdfdb15789779b0",
+   "sha1_webp": "1f767f531fb3c83216df26f0ff511d5568f8b969"
+  },
+  "china": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/044 - CHINA.mp4#t2",
+   "sha1_mp4": "700dcbb956ddf0a816cae436d827db3ddd6f9d97",
+   "sha1_webp": "bebd6b45c79c8da4ec61c7c46c442dbeebc5eac9"
+  },
+  "cuiaba": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/026 - CUIABÁ.mp4#t2",
+   "sha1_mp4": "1dab029e9edbff19a962a56c3ff738006cdb2226",
+   "sha1_webp": "df745df9eb334c787d346b9bce0c715a6a4be0c1"
+  },
+  "curitiba": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/031 - CURITIBA.mp4#t2",
+   "sha1_mp4": "a5651122e46ded7eeb2aa5335e9e8d1a105670ef",
+   "sha1_webp": "68b023731785a943d52899b95bfdcc3d778e2002"
+  },
+  "espanha": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/046 - ESPANHA.mp4#t2",
+   "sha1_mp4": "88b88cdbde6079ba77cff535374924ba2cc16d6b",
+   "sha1_webp": "0404f0ae168b0a686f15cfaa6d9bfaceff2d5904"
+  },
+  "espirito-santo": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/004 - ESPÍRITO SANTO.mp4#t2",
+   "sha1_mp4": "551670861d19d9c93e6396aa062547145b93d9ab",
+   "sha1_webp": "a24ddede1e8d5a434e9c0bbc52958d1a066c6f87"
+  },
+  "estados-unidos": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/042 - ESTADOS UNIDOS.mp4#t2",
+   "sha1_mp4": "84b0b78145ff2ab915929d1dfd4b7fedecfb74b9",
+   "sha1_webp": "891c57c24ec4234beb61771e2b691dd5cf28fa2a"
+  },
+  "fortaleza-ce": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/022 - FORTALEZA (CE).mp4#t2",
+   "sha1_mp4": "406dc34470f62a0b0c57f412778e960314a2a573",
+   "sha1_webp": "88e15be9df4b6fdeabd3cbfa808a49e24f5140fc"
+  },
+  "franca": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/048 - FRANÇA.mp4#t2",
+   "sha1_mp4": "8a16f36adf83284540962c5d22735e40e5130907",
+   "sha1_webp": "593905b8fcded23b10598b66d51445de222fb9ab"
+  },
+  "goiania": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/024 - GOIÂNIA.mp4#t2",
+   "sha1_mp4": "7b540282f64aa14776fbfb83ae06700828cecd88",
+   "sha1_webp": "79b41795d81cb6adb890cff4c9d32eb5303cf817"
+  },
+  "japao": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/045 - JAPÃO.mp4#t2",
+   "sha1_mp4": "dfde49678a55ba85265a7c4dde1027b275840dcf",
+   "sha1_webp": "12b99ba9b4fb053a5b7ae7594c9fde81bc75d642"
+  },
+  "joao-pessoa": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/030 - JOÃO PESSOA.mp4#t2",
+   "sha1_mp4": "29122d4dae3a7e605b7498a67f6bc53c7e1e5f37",
+   "sha1_webp": "1049e5e622a9cadad0301745ab86d39ef8962541"
+  },
+  "macapa": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/019 - MACAPÁ.mp4#t2",
+   "sha1_mp4": "bc82404846bd8ac304ee561018e0eb1f681b2d56",
+   "sha1_webp": "90e7389bf03d37638d32a2f7c9444a0d50be5276"
+  },
+  "maceio": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/018 - MACEIÓ.mp4#t2",
+   "sha1_mp4": "0c2e6d77e7226b13e41a4a14be0a5fda19f33193",
+   "sha1_webp": "d4b1877b0f068346aa55b818c48ab9de9dc01ea4"
+  },
+  "manaus": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/020 - MANAUS.mp4#t2",
+   "sha1_mp4": "317fa95af7031678e012d5e0f9cc1e9d96e2201d",
+   "sha1_webp": "3fb07bf6d11b184287ab6d7e4de2e874f308f8d7"
+  },
+  "mato-grosso": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/011 - MATO GROSSO.mp4#t2",
+   "sha1_mp4": "f503e263d4cbedf7bcb228b4fdff1d98f8f734c7",
+   "sha1_webp": "6769d0135bf237543f2192ee5cf4e748b9c38b49"
+  },
+  "minas-gerais": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/003 - MINAS GERAIS.mp4#t2",
+   "sha1_mp4": "840e702752ab0f2690c5c27e61003e7673585a21",
+   "sha1_webp": "c5b0b7c7e3cf243948d593bb1667d4b9bc422c25"
+  },
+  "natal-rn": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/034 - NATAL (RN).mp4#t2",
+   "sha1_mp4": "c032238de31805d80174dccd347741713f3b30a0",
+   "sha1_webp": "9a2e7d851f32aa312eb4915b186026bf9bfa4e9f"
+  },
+  "palmas": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/039 - PALMAS.mp4#t2",
+   "sha1_mp4": "10352254a4ccff87715eadab53c6a4bc7be7c174",
+   "sha1_webp": "a90eec9104912cf30fc34f6ac5ca27dcd0e1064f"
+  },
+  "paraiba": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/013 - PARAÍBA.mp4#t2",
+   "sha1_mp4": "ad52bf1403c2fba3912a64b64a46198cbccb64e1",
+   "sha1_webp": "852dc0b599f83e403e5cf1a19e6819e660163be5"
+  },
+  "pernambuco": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/012 - PERNAMBUCO.mp4#t2",
+   "sha1_mp4": "08b4626627a24cf99742ba6a32d9bc6862af3890",
+   "sha1_webp": "b589ff4d22cfaa1eacaa562f96ab6441ac2cad32"
+  },
+  "porto-alegre": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/037 - PORTO ALEGRE.mp4#t2",
+   "sha1_mp4": "cc013d5d0f03ba0f514385a1963b1c311e1d3a4c",
+   "sha1_webp": "aa680e1f918568ed7a61ce06590ed337f36e26d1"
+  },
+  "porto-velho": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/035 - PORTO VELHO.mp4#t2",
+   "sha1_mp4": "a4028fcdcc79d0b6898b2aee906147777fe6caf5",
+   "sha1_webp": "675abd11b8c696dc8470163b5c4d4992a93529c0"
+  },
+  "portugal": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/041 - PORTUGAL.mp4#t2",
+   "sha1_mp4": "d97f332bb0c5c7bf94d4110b9114ff0476b031af",
+   "sha1_webp": "a6f97742e809dc59bf1a0507c8617dfa5bbb06da"
+  },
+  "recife": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/032 - RECIFE.mp4#t2",
+   "sha1_mp4": "773ec144cf99e0b2734287ad9bacd3430c3a6b80",
+   "sha1_webp": "e12867c823949ee3f41282c3006fc19efb1ebe37"
+  },
+  "rio-branco": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/017 - RIO BRANCO.mp4#t2",
+   "sha1_mp4": "3c50adc42e35180f0ed4d3c906669861527d8446",
+   "sha1_webp": "5bb07d93e6a4b0956c7bc63a2c6a5df2abda5385"
+  },
+  "rio-de-janeiro": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/002 - RIO DE JANEIRO.mp4#t2",
+   "sha1_mp4": "8f5f69fa63f294bab28d08b05e54378f21960e71",
+   "sha1_webp": "d511cd02b9dd5e54db9da719e1a244accbc762f1"
+  },
+  "rio-grande-do-norte": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/014 - RIO GRANDE DO NORTE.mp4#t2",
+   "sha1_mp4": "fb984d5cadd8733d219cdaf4c4f4ab6d6a26953b",
+   "sha1_webp": "57c49075a6288682cee0c75dfc28a9ba933846eb"
+  },
+  "rio-grande-do-sul": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/005 - RIO GRANDE DO SUL.mp4#t2",
+   "sha1_mp4": "f372782c96aec35f1db31998a0fc24d1e1d55829",
+   "sha1_webp": "728cfbefb09bd5395881a31daa9e159eda00af50"
+  },
+  "roraima": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/009 - RORAIMA.mp4#t2",
+   "sha1_mp4": "abaf4e9f4df14a57f5812f623dd6fcb0d25b9533",
+   "sha1_webp": "4985b73377f0717dbb061d2d2698d68a0edf6d71"
+  },
+  "salvador": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/021 - SALVADOR.mp4#t2",
+   "sha1_mp4": "031ad77dd80a9d5ced9aee15dc3572adb6d5b273",
+   "sha1_webp": "c9d1f425c6d61fd9782aa4697a9ec819fd8d05c4"
+  },
+  "santa-catarina": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/006 - SANTA CATARINA.mp4#t2",
+   "sha1_mp4": "b72ae732f40e57691df1ff2fc154ef905dcc8e38",
+   "sha1_webp": "8955c9f9022e34c2b10b038f244a8e57a31f88a1"
+  },
+  "sao-luis": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/025 - SÃO LUÍS.mp4#t2",
+   "sha1_mp4": "1412180fa27efa190b43da783eb329af5681e76d",
+   "sha1_webp": "1cebf8b7abb7717eacfd8d94619d506960ba2971"
+  },
+  "sao-paulo": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/001 - SÃO PAULO.mp4#t2",
+   "sha1_mp4": "11196e7c9591ab633f0f771b72dd889606067905",
+   "sha1_webp": "e84c851a0a87b33a81e9429d53fee233f7f5c389"
+  },
+  "sergipe": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/015 - SERGIPE.mp4#t2",
+   "sha1_mp4": "4c5c2fbb0a9289ffe6340afa73803e17be5158dd",
+   "sha1_webp": "d39a5b3191433078f88a2f6fee71909aaf5fb4ee"
+  },
+  "teresina": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/033 - TERESINA.mp4#t2",
+   "sha1_mp4": "f877fc3e688934333b97e199ad95499258d2634c",
+   "sha1_webp": "1e30ada053bd4b456772be9cd430d604b9cac95c"
+  },
+  "tocantins": {
+   "interprete": "Kathleen Rafaella",
+   "publicado_em": "2026-12-31",
+   "origem": "sinais-estudio/lote-05/010 - TOCANTINS.mp4#t2",
+   "sha1_mp4": "66167bf658c027d70150bd98a2adb4957985c1c1",
+   "sha1_webp": "3aa5f569e96d0419353994b1da5497e56be11b04"
   }
  }
 }

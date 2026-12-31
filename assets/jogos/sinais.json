@@ -4601,7 +4601,7 @@
    "exemplo": "Minha família mora no interior de São Paulo.",
    "video": "/assets/videos/sinais/sao-paulo.mp4",
    "poster": "/assets/videos/sinais/sao-paulo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sao-paulo.webp",
    "bytes": 123384,
    "pagina": "/sinal/sao-paulo/"
   },
@@ -4613,7 +4613,7 @@
    "exemplo": "O Cristo Redentor fica no Rio de Janeiro.",
    "video": "/assets/videos/sinais/rio-de-janeiro.mp4",
    "poster": "/assets/videos/sinais/rio-de-janeiro.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/rio-de-janeiro.webp",
    "bytes": 116493,
    "pagina": "/sinal/rio-de-janeiro/"
   },
@@ -4625,7 +4625,7 @@
    "exemplo": "Ouro Preto fica em Minas Gerais.",
    "video": "/assets/videos/sinais/minas-gerais.mp4",
    "poster": "/assets/videos/sinais/minas-gerais.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/minas-gerais.webp",
    "bytes": 105184,
    "pagina": "/sinal/minas-gerais/"
   },
@@ -4637,7 +4637,7 @@
    "exemplo": "Vila Velha fica no Espírito Santo.",
    "video": "/assets/videos/sinais/espirito-santo.mp4",
    "poster": "/assets/videos/sinais/espirito-santo.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/espirito-santo.webp",
    "bytes": 128299,
    "pagina": "/sinal/espirito-santo/"
   },
@@ -4649,7 +4649,7 @@
    "exemplo": "No Rio Grande do Sul faz frio em julho.",
    "video": "/assets/videos/sinais/rio-grande-do-sul.mp4",
    "poster": "/assets/videos/sinais/rio-grande-do-sul.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/rio-grande-do-sul.webp",
    "bytes": 159392,
    "pagina": "/sinal/rio-grande-do-sul/"
   },
@@ -4661,7 +4661,7 @@
    "exemplo": "Joinville é a maior cidade de Santa Catarina.",
    "video": "/assets/videos/sinais/santa-catarina.mp4",
    "poster": "/assets/videos/sinais/santa-catarina.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/santa-catarina.webp",
    "bytes": 95149,
    "pagina": "/sinal/santa-catarina/"
   },
@@ -4673,7 +4673,7 @@
    "exemplo": "O Amazonas é o maior estado do Brasil.",
    "video": "/assets/videos/sinais/amazonas.mp4",
    "poster": "/assets/videos/sinais/amazonas.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/amazonas.webp",
    "bytes": 171364,
    "pagina": "/sinal/amazonas/"
   },
@@ -4685,7 +4685,7 @@
    "exemplo": "Rio Branco é a capital do Acre.",
    "video": "/assets/videos/sinais/acre.mp4",
    "poster": "/assets/videos/sinais/acre.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/acre.webp",
    "bytes": 201008,
    "pagina": "/sinal/acre/"
   },
@@ -4697,7 +4697,7 @@
    "exemplo": "O Monte Roraima fica em Roraima.",
    "video": "/assets/videos/sinais/roraima.mp4",
    "poster": "/assets/videos/sinais/roraima.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/roraima.webp",
    "bytes": 133702,
    "pagina": "/sinal/roraima/"
   },
@@ -4709,7 +4709,7 @@
    "exemplo": "O Jalapão fica no Tocantins.",
    "video": "/assets/videos/sinais/tocantins.mp4",
    "poster": "/assets/videos/sinais/tocantins.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/tocantins.webp",
    "bytes": 141963,
    "pagina": "/sinal/tocantins/"
   },
@@ -4721,7 +4721,7 @@
    "exemplo": "Cuiabá é a capital de Mato Grosso.",
    "video": "/assets/videos/sinais/mato-grosso.mp4",
    "poster": "/assets/videos/sinais/mato-grosso.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/mato-grosso.webp",
    "bytes": 191180,
    "pagina": "/sinal/mato-grosso/"
   },
@@ -4733,7 +4733,7 @@
    "exemplo": "O frevo nasceu em Pernambuco.",
    "video": "/assets/videos/sinais/pernambuco.mp4",
    "poster": "/assets/videos/sinais/pernambuco.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/pernambuco.webp",
    "bytes": 133815,
    "pagina": "/sinal/pernambuco/"
   },
@@ -4745,7 +4745,7 @@
    "exemplo": "O São João de Campina Grande, na Paraíba, é famoso.",
    "video": "/assets/videos/sinais/paraiba.mp4",
    "poster": "/assets/videos/sinais/paraiba.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/paraiba.webp",
    "bytes": 108813,
    "pagina": "/sinal/paraiba/"
   },
@@ -4757,7 +4757,7 @@
    "exemplo": "As dunas de Genipabu ficam no Rio Grande do Norte.",
    "video": "/assets/videos/sinais/rio-grande-do-norte.mp4",
    "poster": "/assets/videos/sinais/rio-grande-do-norte.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/rio-grande-do-norte.webp",
    "bytes": 136940,
    "pagina": "/sinal/rio-grande-do-norte/"
   },
@@ -4769,7 +4769,7 @@
    "exemplo": "Sergipe é o menor estado do Brasil.",
    "video": "/assets/videos/sinais/sergipe.mp4",
    "poster": "/assets/videos/sinais/sergipe.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sergipe.webp",
    "bytes": 118986,
    "pagina": "/sinal/sergipe/"
   },
@@ -4781,7 +4781,7 @@
    "exemplo": "Brasília é a capital do Brasil.",
    "video": "/assets/videos/sinais/brasilia.mp4",
    "poster": "/assets/videos/sinais/brasilia.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/brasilia.webp",
    "bytes": 102174,
    "pagina": "/sinal/brasilia/"
   },
@@ -4793,7 +4793,7 @@
    "exemplo": "Rio Branco fica no Acre.",
    "video": "/assets/videos/sinais/rio-branco.mp4",
    "poster": "/assets/videos/sinais/rio-branco.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/rio-branco.webp",
    "bytes": 171255,
    "pagina": "/sinal/rio-branco/"
   },
@@ -4805,7 +4805,7 @@
    "exemplo": "O mar de Maceió é muito claro.",
    "video": "/assets/videos/sinais/maceio.mp4",
    "poster": "/assets/videos/sinais/maceio.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/maceio.webp",
    "bytes": 108097,
    "pagina": "/sinal/maceio/"
   },
@@ -4817,7 +4817,7 @@
    "exemplo": "A linha do Equador passa por Macapá.",
    "video": "/assets/videos/sinais/macapa.mp4",
    "poster": "/assets/videos/sinais/macapa.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/macapa.webp",
    "bytes": 111301,
    "pagina": "/sinal/macapa/"
   },
@@ -4829,7 +4829,7 @@
    "exemplo": "O Teatro Amazonas fica em Manaus.",
    "video": "/assets/videos/sinais/manaus.mp4",
    "poster": "/assets/videos/sinais/manaus.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/manaus.webp",
    "bytes": 178015,
    "pagina": "/sinal/manaus/"
   },
@@ -4841,7 +4841,7 @@
    "exemplo": "O Pelourinho fica em Salvador.",
    "video": "/assets/videos/sinais/salvador.mp4",
    "poster": "/assets/videos/sinais/salvador.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/salvador.webp",
    "bytes": 126780,
    "pagina": "/sinal/salvador/"
   },
@@ -4853,7 +4853,7 @@
    "exemplo": "Fortaleza é a capital do Ceará.",
    "video": "/assets/videos/sinais/fortaleza-ce.mp4",
    "poster": "/assets/videos/sinais/fortaleza-ce.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/fortaleza-ce.webp",
    "bytes": 100886,
    "pagina": "/sinal/fortaleza-ce/"
   },
@@ -4865,7 +4865,7 @@
    "exemplo": "Goiânia tem muitos parques.",
    "video": "/assets/videos/sinais/goiania.mp4",
    "poster": "/assets/videos/sinais/goiania.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/goiania.webp",
    "bytes": 114321,
    "pagina": "/sinal/goiania/"
   },
@@ -4877,7 +4877,7 @@
    "exemplo": "O centro histórico de São Luís tem casas de azulejo.",
    "video": "/assets/videos/sinais/sao-luis.mp4",
    "poster": "/assets/videos/sinais/sao-luis.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/sao-luis.webp",
    "bytes": 88355,
    "pagina": "/sinal/sao-luis/"
   },
@@ -4889,7 +4889,7 @@
    "exemplo": "Em Cuiabá faz muito calor.",
    "video": "/assets/videos/sinais/cuiaba.mp4",
    "poster": "/assets/videos/sinais/cuiaba.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/cuiaba.webp",
    "bytes": 112744,
    "pagina": "/sinal/cuiaba/"
   },
@@ -4901,7 +4901,7 @@
    "exemplo": "Campo Grande é a capital de Mato Grosso do Sul.",
    "video": "/assets/videos/sinais/campo-grande.mp4",
    "poster": "/assets/videos/sinais/campo-grande.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/campo-grande.webp",
    "bytes": 85907,
    "pagina": "/sinal/campo-grande/"
   },
@@ -4913,7 +4913,7 @@
    "exemplo": "A Pampulha fica em Belo Horizonte.",
    "video": "/assets/videos/sinais/belo-horizonte.mp4",
    "poster": "/assets/videos/sinais/belo-horizonte.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/belo-horizonte.webp",
    "bytes": 90925,
    "pagina": "/sinal/belo-horizonte/"
   },
@@ -4925,7 +4925,7 @@
    "exemplo": "O Ver-o-Peso fica em Belém.",
    "video": "/assets/videos/sinais/belem.mp4",
    "poster": "/assets/videos/sinais/belem.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/belem.webp",
    "bytes": 121641,
    "pagina": "/sinal/belem/"
   },
@@ -4937,7 +4937,7 @@
    "exemplo": "O sol nasce cedo em João Pessoa.",
    "video": "/assets/videos/sinais/joao-pessoa.mp4",
    "poster": "/assets/videos/sinais/joao-pessoa.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/joao-pessoa.webp",
    "bytes": 113281,
    "pagina": "/sinal/joao-pessoa/"
   },
@@ -4949,7 +4949,7 @@
    "exemplo": "O Jardim Botânico fica em Curitiba.",
    "video": "/assets/videos/sinais/curitiba.mp4",
    "poster": "/assets/videos/sinais/curitiba.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/curitiba.webp",
    "bytes": 128119,
    "pagina": "/sinal/curitiba/"
   },
@@ -4961,7 +4961,7 @@
    "exemplo": "O Galo da Madrugada desfila no Recife.",
    "video": "/assets/videos/sinais/recife.mp4",
    "poster": "/assets/videos/sinais/recife.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/recife.webp",
    "bytes": 95895,
    "pagina": "/sinal/recife/"
   },
@@ -4973,7 +4973,7 @@
    "exemplo": "Teresina é a capital do Piauí.",
    "video": "/assets/videos/sinais/teresina.mp4",
    "poster": "/assets/videos/sinais/teresina.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/teresina.webp",
    "bytes": 139569,
    "pagina": "/sinal/teresina/"
   },
@@ -4985,7 +4985,7 @@
    "exemplo": "O Morro do Careca fica em Natal.",
    "video": "/assets/videos/sinais/natal-rn.mp4",
    "poster": "/assets/videos/sinais/natal-rn.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/natal-rn.webp",
    "bytes": 108521,
    "pagina": "/sinal/natal-rn/"
   },
@@ -4997,7 +4997,7 @@
    "exemplo": "Porto Velho fica às margens do rio Madeira.",
    "video": "/assets/videos/sinais/porto-velho.mp4",
    "poster": "/assets/videos/sinais/porto-velho.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/porto-velho.webp",
    "bytes": 120916,
    "pagina": "/sinal/porto-velho/"
   },
@@ -5009,7 +5009,7 @@
    "exemplo": "Boa Vista fica ao norte do Equador.",
    "video": "/assets/videos/sinais/boa-vista.mp4",
    "poster": "/assets/videos/sinais/boa-vista.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/boa-vista.webp",
    "bytes": 102141,
    "pagina": "/sinal/boa-vista/"
   },
@@ -5021,7 +5021,7 @@
    "exemplo": "O pôr do sol no Guaíba, em Porto Alegre, é lindo.",
    "video": "/assets/videos/sinais/porto-alegre.mp4",
    "poster": "/assets/videos/sinais/porto-alegre.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/porto-alegre.webp",
    "bytes": 134522,
    "pagina": "/sinal/porto-alegre/"
   },
@@ -5033,7 +5033,7 @@
    "exemplo": "A Orla de Atalaia fica em Aracaju.",
    "video": "/assets/videos/sinais/aracaju.mp4",
    "poster": "/assets/videos/sinais/aracaju.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/aracaju.webp",
    "bytes": 113465,
    "pagina": "/sinal/aracaju/"
   },
@@ -5045,7 +5045,7 @@
    "exemplo": "Palmas é a capital do Tocantins.",
    "video": "/assets/videos/sinais/palmas.mp4",
    "poster": "/assets/videos/sinais/palmas.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/palmas.webp",
    "bytes": 117196,
    "pagina": "/sinal/palmas/"
   },
@@ -5057,7 +5057,7 @@
    "exemplo": "Eu nasci no Brasil.",
    "video": "/assets/videos/sinais/brasil.mp4",
    "poster": "/assets/videos/sinais/brasil.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/brasil.webp",
    "bytes": 130270,
    "pagina": "/sinal/brasil/"
   },
@@ -5069,7 +5069,7 @@
    "exemplo": "Lisboa é a capital de Portugal.",
    "video": "/assets/videos/sinais/portugal.mp4",
    "poster": "/assets/videos/sinais/portugal.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/portugal.webp",
    "bytes": 117856,
    "pagina": "/sinal/portugal/"
   },
@@ -5081,7 +5081,7 @@
    "exemplo": "Ela estuda nos Estados Unidos.",
    "video": "/assets/videos/sinais/estados-unidos.mp4",
    "poster": "/assets/videos/sinais/estados-unidos.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/estados-unidos.webp",
    "bytes": 89771,
    "pagina": "/sinal/estados-unidos/"
   },
@@ -5093,7 +5093,7 @@
    "exemplo": "Buenos Aires é a capital da Argentina.",
    "video": "/assets/videos/sinais/argentina.mp4",
    "poster": "/assets/videos/sinais/argentina.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/argentina.webp",
    "bytes": 100805,
    "pagina": "/sinal/argentina/"
   },
@@ -5105,7 +5105,7 @@
    "exemplo": "Pequim é a capital da China.",
    "video": "/assets/videos/sinais/china.mp4",
    "poster": "/assets/videos/sinais/china.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/china.webp",
    "bytes": 87081,
    "pagina": "/sinal/china/"
   },
@@ -5117,7 +5117,7 @@
    "exemplo": "Tóquio é a capital do Japão.",
    "video": "/assets/videos/sinais/japao.mp4",
    "poster": "/assets/videos/sinais/japao.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/japao.webp",
    "bytes": 90866,
    "pagina": "/sinal/japao/"
   },
@@ -5129,7 +5129,7 @@
    "exemplo": "Madri é a capital da Espanha.",
    "video": "/assets/videos/sinais/espanha.mp4",
    "poster": "/assets/videos/sinais/espanha.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/espanha.webp",
    "bytes": 116482,
    "pagina": "/sinal/espanha/"
   },
@@ -5141,7 +5141,7 @@
    "exemplo": "Berlim é a capital da Alemanha.",
    "video": "/assets/videos/sinais/alemanha.mp4",
    "poster": "/assets/videos/sinais/alemanha.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/alemanha.webp",
    "bytes": 137576,
    "pagina": "/sinal/alemanha/"
   },
@@ -5153,7 +5153,7 @@
    "exemplo": "Paris é a capital da França.",
    "video": "/assets/videos/sinais/franca.mp4",
    "poster": "/assets/videos/sinais/franca.webp",
-   "ilustracao": null,
+   "ilustracao": "/assets/img/sinais/franca.webp",
    "bytes": 100382,
    "pagina": "/sinal/franca/"
   }
